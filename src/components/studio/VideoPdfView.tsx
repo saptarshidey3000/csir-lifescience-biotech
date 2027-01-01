@@ -76,7 +76,7 @@ export function VideoPdfView({
           )}
           <button
             type="button"
-            className={`btn btn-sm${isVideoWatched ? ' btn-sage' : ' btn-gold'}`}
+            className={`btn btn-sm${isVideoWatched ? ' btn-success' : ' btn-primary'}`}
             onClick={onMarkVideoWatched}
           >
             <CheckCircle2 size={14} />
@@ -95,13 +95,13 @@ export function VideoPdfView({
           />
         ) : (
           <div className="video-placeholder">
-            <PlayCircle size={40} style={{ color: 'var(--gold)' }} />
+            <PlayCircle size={40} style={{ color: 'var(--accent)' }} />
             <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 22, color: 'var(--text-primary)', margin: 0 }}>
               No YouTube playlist attached yet
             </h3>
             <p style={{ maxWidth: 480, fontSize: 13.5, margin: 0 }}>
               This platform is ready for YouTube playlists and individual lecture embeds. Run{' '}
-              <span className="mono" style={{ color: 'var(--gold)' }}>
+              <span className="mono" style={{ color: 'var(--secondary)' }}>
                 python scripts/attach_playlist.py {lecture.id.replace(/-\d+$/, '')} "&lt;playlist-url&gt;"
               </span>{' '}
               to link videos for <strong>{subjectName}</strong>.

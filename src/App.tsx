@@ -91,7 +91,7 @@ export function App() {
           minHeight: '100vh',
           display: 'grid',
           placeItems: 'center',
-          background: 'var(--bg-main)',
+          background: 'var(--background)',
           color: 'var(--text-secondary)',
         }}
       >

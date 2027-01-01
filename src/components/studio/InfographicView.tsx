@@ -22,21 +22,7 @@ export function InfographicView({ chapter, isReviewed, onMarkReviewed }: Infogra
 
   return (
     <div>
-      <div
-        className="no-print"
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          gap: 10,
-          flexWrap: 'wrap',
-          marginBottom: 14,
-          padding: '12px 16px',
-          background: 'var(--surface-1)',
-          border: '1px solid var(--border)',
-          borderRadius: 'var(--radius-md)',
-        }}
-      >
+      <div className="notes-toolbar no-print">
         <div style={{ fontSize: 13, color: 'var(--text-secondary)' }}>
           Scientific summary poster crafted for rapid pre-exam visual recall.
         </div>
@@ -51,7 +37,7 @@ export function InfographicView({ chapter, isReviewed, onMarkReviewed }: Infogra
           </button>
           <button
             type="button"
-            className={`btn btn-sm${isReviewed ? ' btn-sage' : ' btn-gold'}`}
+            className={`btn btn-sm${isReviewed ? ' btn-success' : ' btn-primary'}`}
             onClick={onMarkReviewed}
           >
             <CheckCircle2 size={14} />
@@ -63,7 +49,7 @@ export function InfographicView({ chapter, isReviewed, onMarkReviewed }: Infogra
       <div className={`infographic-poster${isFullscreen ? ' is-fullscreen' : ''}`}>
         {isFullscreen && (
           <div style={{ display: 'flex', justifyContent: 'flex-end', marginBottom: 14 }}>
-            <button type="button" className="btn btn-sm btn-gold" onClick={() => setIsFullscreen(false)}>
+            <button type="button" className="btn btn-sm btn-primary" onClick={() => setIsFullscreen(false)}>
               <X size={14} />
               Exit Fullscreen
             </button>
@@ -71,7 +57,7 @@ export function InfographicView({ chapter, isReviewed, onMarkReviewed }: Infogra
         )}
 
         <div className="info-hero">
-          <span className="pill pill-gold">{infographic.examWeight}</span>
+          <span className="pill pill-primary">{infographic.examWeight}</span>
           <h3>{infographic.headline}</h3>
           <p>{infographic.tagline}</p>
         </div>

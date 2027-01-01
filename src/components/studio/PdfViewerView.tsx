@@ -25,15 +25,7 @@ export function PdfViewerView({ lecture, subjectName }: PdfViewerViewProps) {
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 14, minWidth: 0 }}>
-          <div
-            className="resource-icon-wrap"
-            style={{
-              background: 'var(--gold-soft)',
-              borderColor: 'var(--gold-border)',
-              color: 'var(--gold)',
-              flexShrink: 0,
-            }}
-          >
+          <div className="resource-icon-wrap">
             <FileText size={21} />
           </div>
           <div style={{ minWidth: 0 }}>
@@ -72,7 +64,7 @@ export function PdfViewerView({ lecture, subjectName }: PdfViewerViewProps) {
             href={lecture.driveViewUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn btn-sm btn-gold"
+            className="btn btn-sm btn-primary"
           >
             Open Original
             <ExternalLink size={12} />
@@ -84,7 +76,7 @@ export function PdfViewerView({ lecture, subjectName }: PdfViewerViewProps) {
         {isFullscreen && (
           <button
             type="button"
-            className="btn btn-sm btn-gold mindmap-fs-close"
+            className="btn btn-sm btn-primary mindmap-fs-close"
             onClick={() => setIsFullscreen(false)}
           >
             <X size={14} />

@@ -151,7 +151,7 @@ export function SettingsPage({
         </p>
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 14 }}>
-          <button type="button" className="btn btn-gold" onClick={handleCopyBackup}>
+          <button type="button" className="btn btn-primary" onClick={handleCopyBackup}>
             <Copy size={14} />
             Copy Backup Code
           </button>
@@ -178,7 +178,7 @@ export function SettingsPage({
           aria-label="Backup code"
         />
         {status && (
-          <p className="mono" style={{ fontSize: 12, color: 'var(--gold)', margin: '10px 0 0' }}>
+          <p className="mono" style={{ fontSize: 12, color: 'var(--secondary)', margin: '10px 0 0' }}>
             {status}
           </p>
         )}
@@ -193,7 +193,7 @@ export function SettingsPage({
           Mapped to <strong style={{ color: 'var(--text-primary)' }}>{manifest.totalSubjects}</strong> exact
           subjects, <strong style={{ color: 'var(--text-primary)' }}>{manifest.totalLectures}</strong> original
           Google Drive PDFs ({manifest.totalSizeMB} MB total), and{' '}
-          <strong style={{ color: 'var(--gold)' }}>{studioReadyCount}</strong> generated Chapter Studios.
+          <strong style={{ color: 'var(--secondary)' }}>{studioReadyCount}</strong> generated Chapter Studios.
         </p>
         <a
           href={manifest.driveFolderUrl}

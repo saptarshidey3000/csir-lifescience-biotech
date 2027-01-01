@@ -50,9 +50,9 @@ export function ProfilePage({
               width: 64,
               height: 64,
               borderRadius: 16,
-              background: 'var(--gold-soft)',
-              border: '1px solid var(--gold-border)',
-              color: 'var(--gold)',
+              background: 'var(--surface)',
+              border: '1px solid var(--border)',
+              color: 'var(--accent)',
               display: 'grid',
               placeItems: 'center',
               flexShrink: 0,
@@ -81,7 +81,7 @@ export function ProfilePage({
 
         <div className="subject-hero-stats">
           <div>
-            <div className="metric-value gold">{completedCount}</div>
+            <div className="metric-value accent">{completedCount}</div>
             <div className="metric-label">Chapters Completed</div>
           </div>
           <div>
@@ -109,10 +109,10 @@ export function ProfilePage({
 
         {recentItems.length === 0 ? (
           <div className="empty-state">
-            <Clock size={26} style={{ color: 'var(--gold)' }} />
+            <Clock size={26} style={{ color: 'var(--accent)' }} />
             <h3>No recent history yet</h3>
             <p>Open any subject and chapter workspace to start building your study timeline.</p>
-            <button type="button" className="btn btn-gold" onClick={() => onNavigate({ page: 'subjects' })}>
+            <button type="button" className="btn btn-primary" onClick={() => onNavigate({ page: 'subjects' })}>
               Explore Subjects <ArrowRight size={14} />
             </button>
           </div>
@@ -142,7 +142,7 @@ export function ProfilePage({
                   </div>
                 </div>
                 <span className="pill mono">{formatRelativeTime(accessedAt)}</span>
-                <ArrowRight size={14} style={{ color: 'var(--gold)' }} />
+                <ArrowRight size={14} style={{ color: 'var(--accent)' }} />
               </button>
             ))}
           </div>

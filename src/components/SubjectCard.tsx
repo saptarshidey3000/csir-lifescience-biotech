@@ -1,4 +1,3 @@
-import type { CSSProperties } from 'react';
 import { ArrowUpRight, Sparkles } from 'lucide-react';
 import type { SubjectRecord } from '../types';
 import { getSubjectVisual, shortPhaseLabel } from '../utils/subjects';
@@ -16,24 +15,18 @@ export function SubjectCard({ subject, index, completedCount, studioCount, onOpe
   const Icon = visual.icon;
   const pct = subject.lectureCount > 0 ? Math.round((completedCount / subject.lectureCount) * 100) : 0;
 
-  const style = {
-    '--card-accent': visual.accentHex,
-    '--card-accent-soft': visual.accentSoft,
-    '--card-accent-border': visual.accentBorder,
-  } as CSSProperties;
-
   return (
-    <button type="button" className="subject-card" style={style} onClick={() => onOpen(subject.slug)}>
+    <button type="button" className="subject-card" onClick={() => onOpen(subject.slug)}>
       <div className="subject-card-top">
         <div className="subject-icon-box">
-          <Icon size={21} strokeWidth={1.7} />
+          <Icon size={20} strokeWidth={1.7} />
         </div>
         <div className="subject-order-meta">
           <span className="subject-order-num">
             {visual.orderNumber} · {visual.unitLabel}
           </span>
           {studioCount > 0 ? (
-            <span className="pill pill-gold">
+            <span className="pill pill-primary">
               <Sparkles size={10} />
               {studioCount}/{subject.lectureCount} Studio
             </span>
@@ -50,21 +43,29 @@ export function SubjectCard({ subject, index, completedCount, studioCount, onOpe
         <span>
           {completedCount} / {subject.lectureCount} chapters
         </span>
-        <span style={{ color: pct > 0 ? visual.accentHex : 'var(--text-muted)', fontWeight: 600 }}>
+        <span
+          style={{
+            color: pct === 100 ? 'var(--success)' : pct > 0 ? 'var(--secondary)' : 'var(--text-muted)',
+            fontWeight: 600,
+          }}
+        >
           {pct}%
         </span>
       </div>
       <div className="progress-track">
         <div
           className="progress-fill"
-          style={{ width: `${pct}%`, background: visual.accentHex }}
+          style={{
+            width: `${pct}%`,
+            background: pct === 100 ? 'var(--success)' : 'var(--primary)',
+          }}
         />
       </div>
 
       <div className="subject-card-footer">
         <span className="mono">{subject.totalSizeMB} MB PDFs</span>
         <span className="subject-card-cta">
-          Explore <ArrowUpRight size={14} />
+          Open Subject <ArrowUpRight size={14} />
         </span>
       </div>
     </button>

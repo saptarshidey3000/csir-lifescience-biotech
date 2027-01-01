@@ -1,4 +1,4 @@
-import { useMemo, useState, type CSSProperties } from 'react';
+import { useMemo, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -62,7 +62,7 @@ export function SubjectDetailPage({
       <div className="empty-state">
         <h3>Subject not found</h3>
         <p>We could not find a subject matching “{subjectSlug}” in the curriculum manifest.</p>
-        <button type="button" className="btn btn-gold" onClick={() => onNavigate({ page: 'subjects' })}>
+        <button type="button" className="btn btn-primary" onClick={() => onNavigate({ page: 'subjects' })}>
           <ArrowLeft size={15} />
           Back to Subject Library
         </button>
@@ -76,12 +76,6 @@ export function SubjectDetailPage({
   const studioCount = subject.lectures.filter((l) => l.hasStudioContent).length;
   const pct = subject.lectureCount > 0 ? Math.round((completedCount / subject.lectureCount) * 100) : 0;
 
-  const heroStyle = {
-    '--card-accent': visual.accentHex,
-    '--card-accent-soft': visual.accentSoft,
-    '--card-accent-border': visual.accentBorder,
-  } as CSSProperties;
-
   return (
     <div>
       {/* Breadcrumb */}
@@ -94,7 +88,7 @@ export function SubjectDetailPage({
       </nav>
 
       {/* Subject Hero */}
-      <section className="subject-hero-card" style={heroStyle}>
+      <section className="subject-hero-card">
         <div className="subject-hero-top">
           <div className="subject-hero-identity">
             <div className="subject-hero-icon">
@@ -105,7 +99,7 @@ export function SubjectDetailPage({
                 <span className="pill">{visual.orderNumber} · {visual.unitLabel}</span>
                 <span className="pill">{shortPhaseLabel(subject.phase)}</span>
                 {studioCount > 0 && (
-                  <span className="pill pill-gold">
+                  <span className="pill pill-primary">
                     <Sparkles size={11} />
                     {studioCount}/{subject.lectureCount} Studio Ready
                   </span>
@@ -148,7 +142,7 @@ export function SubjectDetailPage({
             <div className="metric-label">Completed</div>
           </div>
           <div>
-            <div className="metric-value gold">{pct}%</div>
+            <div className="metric-value accent">{pct}%</div>
             <div className="metric-label">Completion</div>
           </div>
           <div>
@@ -159,7 +153,13 @@ export function SubjectDetailPage({
 
         <div style={{ marginTop: 14 }}>
           <div className="progress-track">
-            <div className="progress-fill" style={{ width: `${pct}%`, background: visual.accentHex }} />
+            <div
+              className="progress-fill"
+              style={{
+                width: `${pct}%`,
+                background: pct === 100 ? 'var(--success)' : 'var(--primary)',
+              }}
+            />
           </div>
         </div>
       </section>
@@ -229,7 +229,7 @@ export function SubjectDetailPage({
           <p>Clear your search or filter toggles to browse all {subject.lectureCount} chapters.</p>
           <button
             type="button"
-            className="btn btn-gold"
+            className="btn btn-primary"
             onClick={() => {
               setQuery('');
               setOnlyStudio(false);
@@ -277,7 +277,7 @@ export function SubjectDetailPage({
                     onClick={() => onToggleBookmark(lec.id)}
                     aria-label={isBookmarked ? 'Remove from Revision' : 'Save for Revision'}
                     title={isBookmarked ? 'Saved for Revision' : 'Save for Revision'}
-                    style={{ color: isBookmarked ? 'var(--gold)' : 'var(--text-muted)' }}
+                    style={{ color: isBookmarked ? 'var(--accent)' : 'var(--text-muted)' }}
                   >
                     <Bookmark size={16} fill={isBookmarked ? 'currentColor' : 'none'} />
                   </button>
@@ -291,7 +291,7 @@ export function SubjectDetailPage({
                     PDF Linked
                   </span>
                   {lec.hasStudioContent ? (
-                    <span className="pill pill-gold">
+                    <span className="pill pill-primary">
                       <Sparkles size={10} />
                       Studio Ready
                     </span>
@@ -299,9 +299,9 @@ export function SubjectDetailPage({
                     <span className="pill">Studio Pending</span>
                   )}
                   {done ? (
-                    <span className="pill pill-sage">Completed</span>
+                    <span className="pill pill-success">Completed</span>
                   ) : comp.done > 0 ? (
-                    <span className="pill pill-teal">{comp.pct}% done</span>
+                    <span className="pill pill-warning">{comp.pct}% done</span>
                   ) : null}
                 </div>
 
@@ -315,7 +315,7 @@ export function SubjectDetailPage({
                   </div>
                   <button
                     type="button"
-                    className="btn btn-sm btn-gold"
+                    className="btn btn-sm btn-primary"
                     onClick={() =>
                       onNavigate({
                         page: 'chapter',

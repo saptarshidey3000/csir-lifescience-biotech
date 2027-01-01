@@ -33,7 +33,7 @@ export function QuickRevisionView({
               <Network size={13} />
               Mind Map
             </button>
-            <button type="button" className="btn btn-sm btn-gold" onClick={onOpenInfographic}>
+            <button type="button" className="btn btn-sm btn-primary" onClick={onOpenInfographic}>
               <Sparkles size={13} />
               Poster <ArrowRight size={12} />
             </button>
@@ -41,7 +41,7 @@ export function QuickRevisionView({
         </div>
         {chapter.focusTip && (
           <p style={{ margin: 0, fontSize: 14.5, color: 'var(--text-primary)', lineHeight: 1.6 }}>
-            <strong style={{ color: 'var(--gold)' }}>Priority Focus:</strong> {chapter.focusTip}
+            <strong style={{ color: 'var(--secondary)' }}>Priority Focus:</strong> {chapter.focusTip}
           </p>
         )}
       </div>

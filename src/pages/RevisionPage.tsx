@@ -38,8 +38,8 @@ interface RevisionPageProps {
 
 const STATUS_META: Record<RevisionStatus, { label: string; pillClass: string }> = {
   not_revised: { label: 'Not revised', pillClass: 'pill' },
-  pending: { label: 'Revision pending', pillClass: 'pill pill-gold' },
-  revised: { label: 'Revised', pillClass: 'pill pill-sage' },
+  pending: { label: 'Revision pending', pillClass: 'pill pill-warning' },
+  revised: { label: 'Revised', pillClass: 'pill pill-success' },
 };
 
 export function RevisionPage({
@@ -236,7 +236,7 @@ export function RevisionPage({
       <section className="stats-row-4" aria-label="Revision status summary">
         <div className="surface-card">
           <div className="card-kicker">Saved Chapters</div>
-          <div className="metric-value gold" style={{ marginTop: 8, fontSize: 28 }}>
+          <div className="metric-value accent" style={{ marginTop: 8, fontSize: 28 }}>
             {savedChapters.length}
           </div>
           <div className="mono" style={{ fontSize: 11, color: 'var(--text-muted)', marginTop: 4 }}>
@@ -256,7 +256,7 @@ export function RevisionPage({
 
         <div className="surface-card">
           <div className="card-kicker">Revision Pending</div>
-          <div className="metric-value" style={{ marginTop: 8, fontSize: 28, color: 'var(--gold)' }}>
+          <div className="metric-value" style={{ marginTop: 8, fontSize: 28, color: 'var(--warning)' }}>
             {statusCounts.pending}
           </div>
           <div className="mono" style={{ fontSize: 11, color: 'var(--text-muted)', marginTop: 4 }}>
@@ -266,7 +266,7 @@ export function RevisionPage({
 
         <div className="surface-card">
           <div className="card-kicker">Revised</div>
-          <div className="metric-value" style={{ marginTop: 8, fontSize: 28, color: 'var(--sage)' }}>
+          <div className="metric-value" style={{ marginTop: 8, fontSize: 28, color: 'var(--success)' }}>
             {statusCounts.revised}
           </div>
           <div className="mono" style={{ fontSize: 11, color: 'var(--text-muted)', marginTop: 4 }}>
@@ -301,7 +301,7 @@ export function RevisionPage({
 
         {filteredSavedChapters.length === 0 ? (
           <div className="empty-state">
-            <Bookmark size={26} style={{ color: 'var(--gold)' }} />
+            <Bookmark size={26} style={{ color: 'var(--accent)' }} />
             <h3>{savedChapters.length === 0 ? 'No saved chapters yet' : 'No chapters match this status'}</h3>
             <p>
               {savedChapters.length === 0
@@ -309,9 +309,9 @@ export function RevisionPage({
                 : 'Select another revision status filter to view your saved chapters.'}
             </p>
             {savedChapters.length === 0 && (
-              <button type="button" className="btn btn-gold" onClick={() => onNavigate({ page: 'subjects' })}>
-                Browse Subjects <ArrowRight size={14} />
-              </button>
+            <button type="button" className="btn btn-primary" onClick={() => onNavigate({ page: 'subjects' })}>
+              Browse Subjects <ArrowRight size={14} />
+            </button>
             )}
           </div>
         ) : (
@@ -328,7 +328,7 @@ export function RevisionPage({
                       {done ? <CheckCircle2 size={18} /> : lecture.code}
                     </div>
                     <div style={{ flex: 1, minWidth: 0 }}>
-                      <div className="mono" style={{ fontSize: 10.5, color: 'var(--gold)', marginBottom: 3 }}>
+                      <div className="mono" style={{ fontSize: 10.5, color: 'var(--accent)', marginBottom: 3 }}>
                         {subject.name}
                       </div>
                       <button
@@ -352,7 +352,7 @@ export function RevisionPage({
                       onClick={() => onToggleSavedChapter(lecture.id)}
                       aria-label="Remove from revision"
                       title="Remove from saved chapters"
-                      style={{ color: 'var(--gold)' }}
+                      style={{ color: 'var(--accent)' }}
                     >
                       <Trash2 size={15} />
                     </button>
@@ -363,7 +363,7 @@ export function RevisionPage({
                       <FileText size={10} /> PDF Linked
                     </span>
                     {lecture.hasStudioContent && (
-                      <span className="pill pill-gold">
+                      <span className="pill pill-primary">
                         <Sparkles size={10} /> Studio Ready
                       </span>
                     )}
@@ -385,7 +385,7 @@ export function RevisionPage({
 
                     <button
                       type="button"
-                      className="btn btn-sm btn-gold"
+                      className="btn btn-sm btn-primary"
                       onClick={() =>
                         onNavigate({
                           page: 'chapter',
@@ -469,7 +469,7 @@ export function RevisionPage({
               onChange={(e) => setTopicNote(e.target.value)}
               aria-label="Optional topic note"
             />
-            <button type="submit" className="btn btn-gold" disabled={!topicTitle.trim()}>
+            <button type="submit" className="btn btn-primary" disabled={!topicTitle.trim()}>
               <Plus size={15} />
               Add Topic
             </button>
@@ -478,7 +478,7 @@ export function RevisionPage({
 
         {importantTopics.length === 0 ? (
           <div className="empty-state" style={{ padding: '28px 20px' }}>
-            <Lightbulb size={22} style={{ color: 'var(--gold)' }} />
+            <Lightbulb size={22} style={{ color: 'var(--accent)' }} />
             <p style={{ marginTop: 8, marginBottom: 0 }}>
               No important topics pinned yet. Use the form above to bookmark high-yield concepts.
             </p>
@@ -490,7 +490,7 @@ export function RevisionPage({
               return (
                 <article key={topic.id} className="surface-card" style={{ padding: 18 }}>
                   <div className="surface-card-header" style={{ marginBottom: 8 }}>
-                    <span className="pill pill-gold">Important Topic</span>
+                    <span className="pill pill-primary">Important Topic</span>
                     <button
                       type="button"
                       className="btn btn-ghost btn-icon-sm"
@@ -559,7 +559,7 @@ export function RevisionPage({
 
         {difficultChapters.length === 0 ? (
           <div className="empty-state" style={{ padding: '28px 20px' }}>
-            <AlertTriangle size={22} style={{ color: 'var(--terracotta)' }} />
+            <AlertTriangle size={22} style={{ color: 'var(--error)' }} />
             <p style={{ marginTop: 8, marginBottom: 0 }}>
               No chapters marked difficult yet. Open any chapter and click “Mark Difficult” in its header to
               track it here.
@@ -570,22 +570,14 @@ export function RevisionPage({
             {difficultChapters.map(({ subject, lecture, status }) => (
               <article
                 key={lecture.id}
-                className="chapter-card"
-                style={{ borderColor: 'var(--terracotta-border)' }}
+                className="chapter-card is-difficult"
               >
                 <div className="chapter-card-head">
-                  <div
-                    className="chapter-num-badge"
-                    style={{
-                      background: 'var(--terracotta-soft)',
-                      borderColor: 'var(--terracotta-border)',
-                      color: 'var(--terracotta)',
-                    }}
-                  >
+                  <div className="chapter-num-badge">
                     {lecture.code}
                   </div>
                   <div style={{ flex: 1, minWidth: 0 }}>
-                    <div className="mono" style={{ fontSize: 10.5, color: 'var(--terracotta)', marginBottom: 3 }}>
+                    <div className="mono" style={{ fontSize: 10.5, color: 'var(--error)', marginBottom: 3 }}>
                       {subject.name}
                     </div>
                     <h3 className="chapter-card-title">{lecture.title}</h3>
@@ -605,7 +597,7 @@ export function RevisionPage({
                   <span className={STATUS_META[status].pillClass}>{STATUS_META[status].label}</span>
                   <button
                     type="button"
-                    className="btn btn-sm btn-gold"
+                    className="btn btn-sm btn-primary"
                     onClick={() =>
                       onNavigate({
                         page: 'chapter',
@@ -677,7 +669,7 @@ export function RevisionPage({
               onChange={(e) => setNoteDraft(e.target.value)}
               aria-label="Quick revision note"
             />
-            <button type="submit" className="btn btn-gold" disabled={!noteDraft.trim()}>
+            <button type="submit" className="btn btn-primary" disabled={!noteDraft.trim()}>
               <Plus size={15} />
               Save Note
             </button>
@@ -686,7 +678,7 @@ export function RevisionPage({
 
         {revisionNoteEntries.length === 0 ? (
           <div className="empty-state" style={{ padding: '28px 20px' }}>
-            <NotebookPen size={22} style={{ color: 'var(--teal)' }} />
+            <NotebookPen size={22} style={{ color: 'var(--info)' }} />
             <p style={{ marginTop: 8, marginBottom: 0 }}>
               No revision notes yet. Save a quick note above or write inside any chapter’s Personal Scratchpad.
             </p>
@@ -696,7 +688,7 @@ export function RevisionPage({
             {revisionNoteEntries.map(({ subject, lecture, revisionNote, scratchpad }) => (
               <div key={lecture.id} className="surface-card">
                 <div className="surface-card-header">
-                  <span className="pill pill-teal">
+                  <span className="pill pill-info">
                     {subject.name} · Lec {lecture.code}
                   </span>
                   <div style={{ display: 'flex', gap: 6 }}>
@@ -762,7 +754,7 @@ export function RevisionPage({
 
         {savedQuestions.length === 0 ? (
           <div className="empty-state" style={{ padding: '28px 20px' }}>
-            <HelpCircle size={22} style={{ color: 'var(--lavender)' }} />
+            <HelpCircle size={22} style={{ color: 'var(--accent)' }} />
             <p style={{ marginTop: 8, marginBottom: 0 }}>
               No saved questions yet. Click “Save Question” on any practice question inside a studio chapter’s
               quiz to pin it here.
@@ -780,7 +772,7 @@ export function RevisionPage({
                 >
                   <div style={{ minWidth: 0, flex: 1 }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8, flexWrap: 'wrap' }}>
-                      <span className={`pill ${sq.part === 'C' ? 'pill-terracotta' : 'pill-teal'}`}>
+                      <span className={`pill ${sq.part === 'C' ? 'pill-warning' : 'pill-info'}`}>
                         Part {sq.part}
                       </span>
                       <span className="mono" style={{ fontSize: 11, color: 'var(--text-muted)' }}>
@@ -795,7 +787,7 @@ export function RevisionPage({
                     {found && (
                       <button
                         type="button"
-                        className="btn btn-sm btn-gold"
+                        className="btn btn-sm btn-primary"
                         onClick={() =>
                           onNavigate({
                             page: 'chapter',

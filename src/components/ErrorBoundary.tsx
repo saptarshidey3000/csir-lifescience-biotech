@@ -29,8 +29,8 @@ export class ErrorBoundary extends Component<Props, State> {
             display: 'grid',
             placeItems: 'center',
             padding: 24,
-            background: '#080D10',
-            color: '#EAE4D8',
+            background: 'var(--background)',
+            color: 'var(--text-primary)',
           }}
         >
           <div className="empty-state" style={{ maxWidth: 520 }}>
@@ -38,7 +38,7 @@ export class ErrorBoundary extends Component<Props, State> {
             <p>{this.state.message}</p>
             <button
               type="button"
-              className="btn btn-gold"
+              className="btn btn-primary"
               onClick={() => {
                 this.setState({ hasError: false, message: '' });
                 window.location.hash = '#/subjects';

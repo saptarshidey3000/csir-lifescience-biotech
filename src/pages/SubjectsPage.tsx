@@ -57,9 +57,9 @@ export function SubjectsPage({ manifest, isLectureDone, onNavigate }: SubjectsPa
           <p className="section-eyebrow">CSIR NET Preparation</p>
           <h1 className="page-title">Subjects</h1>
           <p className="section-sub">
-            Browse all {manifest.totalSubjects} CSIR NET Life Sciences &amp; Biotechnology subjects containing{' '}
-            {manifest.totalLectures} original mapped PDFs. {studioSubjectCount} subject currently has complete
-            Chapter Studios ready.
+            Your Study Partner, Always. Browse all {manifest.totalSubjects} CSIR NET Life Sciences &amp; Biotechnology
+            subjects containing {manifest.totalLectures} original mapped PDFs. {studioSubjectCount} subject currently
+            has complete Chapter Studios ready.
           </p>
         </div>
       </div>
@@ -130,7 +130,7 @@ export function SubjectsPage({ manifest, isLectureDone, onNavigate }: SubjectsPa
           <p>Try clearing your search term or selecting “All Phases” to view all 13 subjects.</p>
           <button
             type="button"
-            className="btn btn-gold"
+            className="btn btn-primary"
             onClick={() => {
               setQuery('');
               setPhase('ALL');

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Bookmark, HelpCircle, RotateCcw } from 'lucide-react';
+import { Bookmark, CheckCircle2, HelpCircle, RotateCcw, XCircle } from 'lucide-react';
 import type { ChapterContent, SavedQuestion } from '../../types';
 
 interface QuizViewProps {
@@ -15,7 +15,7 @@ export function QuizView({ chapter, savedQuestions = [], onToggleSaveQuestion }:
   if (questions.length === 0) {
     return (
       <div className="empty-state">
-        <HelpCircle size={26} style={{ color: 'var(--gold)' }} />
+        <HelpCircle size={26} style={{ color: 'var(--accent)' }} />
         <h3>No practice questions available</h3>
         <p>Active recall questions have not been added to this chapter JSON yet.</p>
       </div>
@@ -48,7 +48,7 @@ export function QuizView({ chapter, savedQuestions = [], onToggleSaveQuestion }:
           </div>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-          <span className="pill pill-gold mono">
+          <span className="pill pill-primary mono">
             Score: {correctCount} / {questions.length}
           </span>
           <span className="mono" style={{ fontSize: 12, color: 'var(--text-muted)' }}>
@@ -70,13 +70,13 @@ export function QuizView({ chapter, savedQuestions = [], onToggleSaveQuestion }:
         return (
           <div className="quiz-card" key={qi}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
-              <span className={`pill ${q.part === 'C' ? 'pill-terracotta' : 'pill-teal'}`}>
+              <span className={`pill ${q.part === 'C' ? 'pill-warning' : 'pill-info'}`}>
                 Part {q.part} · {q.part === 'C' ? '4 Marks' : '2 Marks'}
               </span>
               {onToggleSaveQuestion && (
                 <button
                   type="button"
-                  className={`btn btn-sm${isSaved ? ' btn-gold' : ' btn-ghost'}`}
+                  className={`btn btn-sm${isSaved ? ' btn-primary' : ' btn-ghost'}`}
                   onClick={() =>
                     onToggleSaveQuestion({
                       subjectSlug: chapter.subjectSlug,
@@ -98,9 +98,11 @@ export function QuizView({ chapter, savedQuestions = [], onToggleSaveQuestion }:
             <div className="quiz-opts">
               {q.options.map((opt, oi) => {
                 let cls = 'quiz-opt';
+                const isCorrectOpt = oi === q.answerIndex;
+                const isWrongChosen = answered && oi === chosen && !isCorrectOpt;
                 if (answered) {
-                  if (oi === q.answerIndex) cls += ' correct';
-                  else if (oi === chosen) cls += ' wrong';
+                  if (isCorrectOpt) cls += ' correct';
+                  else if (isWrongChosen) cls += ' wrong';
                 }
                 return (
                   <button
@@ -109,10 +111,24 @@ export function QuizView({ chapter, savedQuestions = [], onToggleSaveQuestion }:
                     className={cls}
                     onClick={() => setSelected((prev) => ({ ...prev, [qi]: oi }))}
                   >
-                    <strong className="mono" style={{ marginRight: 8 }}>
-                      {String.fromCharCode(65 + oi)}.
-                    </strong>
-                    {opt}
+                    <span>
+                      <strong className="mono" style={{ marginRight: 8 }}>
+                        {String.fromCharCode(65 + oi)}.
+                      </strong>
+                      {opt}
+                    </span>
+                    {answered && isCorrectOpt && (
+                      <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: 12, flexShrink: 0 }}>
+                        <CheckCircle2 size={15} />
+                        Correct
+                      </span>
+                    )}
+                    {isWrongChosen && (
+                      <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: 12, flexShrink: 0 }}>
+                        <XCircle size={15} />
+                        Incorrect
+                      </span>
+                    )}
                   </button>
                 );
               })}

@@ -94,25 +94,11 @@ export function NotesView({ chapter, isRead, onMarkRead }: NotesViewProps) {
       </div>
 
       {/* Action toolbar */}
-      <div
-        className="no-print"
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          gap: 12,
-          flexWrap: 'wrap',
-          marginBottom: 18,
-          padding: '12px 16px',
-          background: 'var(--surface-1)',
-          border: '1px solid var(--border)',
-          borderRadius: 'var(--radius-md)',
-        }}
-      >
+      <div className="notes-toolbar no-print">
         <div className="mono" style={{ fontSize: 11.5, color: 'var(--text-secondary)' }}>
           Source: <strong style={{ color: 'var(--text-primary)' }}>{chapter.sourcePdf}</strong>
           {chapter.pageCount ? ` · ${chapter.pageCount} pages` : ''} · ~{chapter.readTimeMin} min read ·{' '}
-          <span style={{ color: 'var(--gold)' }}>{progressPct}% scrolled</span>
+          <span style={{ color: 'var(--secondary)' }}>{progressPct}% scrolled</span>
         </div>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
           <button type="button" className="btn btn-sm" onClick={() => window.print()}>
@@ -121,7 +107,7 @@ export function NotesView({ chapter, isRead, onMarkRead }: NotesViewProps) {
           </button>
           <button
             type="button"
-            className={`btn btn-sm${isRead ? ' btn-sage' : ' btn-gold'}`}
+            className={`btn btn-sm${isRead ? ' btn-success' : ' btn-primary'}`}
             onClick={onMarkRead}
           >
             <CheckCircle2 size={14} />
@@ -190,8 +176,9 @@ export function NotesView({ chapter, isRead, onMarkRead }: NotesViewProps) {
                 marginTop: 28,
                 padding: '16px 20px',
                 borderRadius: 'var(--radius-md)',
-                background: 'var(--gold-soft)',
-                border: '1px solid var(--gold-border)',
+                background: 'var(--info-soft)',
+                border: '1px solid var(--info-border)',
+                borderLeft: '3px solid var(--info)',
               }}
             >
               <div
@@ -200,7 +187,7 @@ export function NotesView({ chapter, isRead, onMarkRead }: NotesViewProps) {
                   fontSize: 10.5,
                   letterSpacing: '0.12em',
                   textTransform: 'uppercase',
-                  color: 'var(--gold)',
+                  color: 'var(--info)',
                   marginBottom: 5,
                 }}
               >

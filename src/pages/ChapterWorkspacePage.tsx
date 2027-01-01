@@ -1,4 +1,4 @@
-import { useEffect, useState, type CSSProperties } from 'react';
+import { useEffect, useState } from 'react';
 import {
   AlertTriangle,
   ArrowLeft,
@@ -131,7 +131,7 @@ export function ChapterWorkspacePage({
       <div className="empty-state">
         <h3>Chapter not found</h3>
         <p>The requested chapter could not be located in the curriculum manifest.</p>
-        <button type="button" className="btn btn-gold" onClick={() => onNavigate({ page: 'subjects' })}>
+        <button type="button" className="btn btn-primary" onClick={() => onNavigate({ page: 'subjects' })}>
           <ArrowLeft size={15} />
           Back to Subjects
         </button>
@@ -159,7 +159,7 @@ export function ChapterWorkspacePage({
 
   const renderStudioUnavailable = (resourceLabel: string) => (
     <div className="empty-state">
-      <Sparkles size={26} style={{ color: 'var(--gold)' }} />
+      <Sparkles size={26} style={{ color: 'var(--accent)' }} />
       <h3>{resourceLabel} not generated yet</h3>
       <p>
         {loading
@@ -169,7 +169,7 @@ export function ChapterWorkspacePage({
             : `This chapter currently has its original PDF mapped from Google Drive. Its interactive ${resourceLabel.toLowerCase()} has not been generated yet.`}
       </p>
       <div style={{ display: 'flex', justifyContent: 'center', gap: 10, flexWrap: 'wrap' }}>
-        <button type="button" className="btn btn-gold" onClick={() => openResource('pdf')}>
+        <button type="button" className="btn btn-primary" onClick={() => openResource('pdf')}>
           <FileText size={15} />
           Open Original PDF
         </button>
@@ -201,47 +201,33 @@ export function ChapterWorkspacePage({
         <span className="crumb-current">Lec {lecture.code}</span>
       </nav>
 
-      <header
-        className="workspace-header-card"
-        style={{
-          padding: tab ? '18px 22px 0' : '18px 22px',
-          marginBottom: 20,
-        }}
-      >
-        <div className="workspace-header-top" style={{ alignItems: 'center', gap: 14 }}>
+      <header className={`workspace-header-card${tab ? ' has-tabs' : ''}`}>
+        <div className="workspace-header-top">
           <div style={{ flex: 1, minWidth: 220 }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginBottom: 4 }}>
-              <span className="mono" style={{ fontSize: 11, color: 'var(--gold)', letterSpacing: '0.06em', textTransform: 'uppercase' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+              <span className="workspace-subject-kicker">
                 {subject.name} · Lecture {lecture.code}
               </span>
               {isDone && (
-                <span className="pill pill-sage">
+                <span className="pill pill-success">
                   <CheckCircle2 size={10} />
                   Completed
                 </span>
               )}
               {isDifficult && (
-                <span className="pill pill-terracotta">
+                <span className="pill pill-error">
                   <AlertTriangle size={10} />
                   Difficult
                 </span>
               )}
             </div>
-            <h1
-              className="workspace-title"
-              style={{
-                fontSize: 'clamp(21px, 2.5vw, 27px)',
-                margin: 0,
-              }}
-            >
-              {chapter?.title || lecture.title}
-            </h1>
+            <h1 className="workspace-title">{chapter?.title || lecture.title}</h1>
           </div>
 
-          <div className="workspace-actions" style={{ gap: 7 }}>
+          <div className="workspace-actions">
             <select
               className="select"
-              style={{ height: 34, width: 'auto', minWidth: 140, fontSize: 12 }}
+              style={{ height: 32, width: 'auto', minWidth: 145, fontSize: 12 }}
               value={revStatus}
               aria-label="Chapter revision status"
               onChange={(e) => onSetRevisionStatus(lecture.id, e.target.value as RevisionStatus)}
@@ -263,7 +249,7 @@ export function ChapterWorkspacePage({
 
             <button
               type="button"
-              className={`btn btn-sm${isSaved ? ' btn-gold' : ''}`}
+              className={`btn btn-sm${isSaved ? ' btn-primary' : ''}`}
               onClick={() => onToggleSavedChapter(lecture.id)}
             >
               <Bookmark size={13} fill={isSaved ? 'currentColor' : 'none'} />
@@ -272,7 +258,7 @@ export function ChapterWorkspacePage({
 
             <button
               type="button"
-              className={`btn btn-sm${isDone ? ' btn-sage' : ' btn-gold'}`}
+              className={`btn btn-sm${isDone ? ' btn-success' : ' btn-primary'}`}
               onClick={() => onSetLectureDone(lecture, !isDone)}
             >
               <CheckCircle2 size={14} />
@@ -281,14 +267,13 @@ export function ChapterWorkspacePage({
           </div>
         </div>
 
-        {/* Resource switcher strip shown ONLY when viewing a specific resource (no Overview tab) */}
+        {/* Resource switcher strip shown only when viewing a resource */}
         {tab && (
-          <div className="workspace-tabs-bar" role="tablist" aria-label="Chapter resources" style={{ marginTop: 14 }}>
+          <div className="workspace-tabs-bar" role="tablist" aria-label="Chapter resources">
             <button
               type="button"
-              className="workspace-tab"
+              className="workspace-tab back-tab"
               onClick={() => openResource(null)}
-              style={{ color: 'var(--gold)' }}
             >
               <ArrowLeft size={13} />
               All Resources
@@ -377,29 +362,18 @@ export function ChapterWorkspacePage({
         )}
       </header>
 
-      {/* B. LEARNING RESOURCES (Immediately after compact header — NO Overview section) */}
+      {/* B. LEARNING RESOURCES (Consistent Deep Indigo cards & #A78BFA icons) */}
       {tab === null && (
         <div>
-          <div className="resource-section-label" style={{ marginTop: 0 }}>
-            Primary Resources
-          </div>
+          <div className="resource-section-label">Primary Resources</div>
           <div className="resource-primary-grid">
             {/* 1. Original PDF */}
-            <article
-              className="resource-card featured"
-              style={
-                {
-                  '--res-accent': 'var(--gold)',
-                  '--res-soft': 'var(--gold-soft)',
-                  '--res-border': 'var(--gold-border)',
-                } as CSSProperties
-              }
-            >
+            <article className="resource-card featured">
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
                   <FileText size={20} />
                 </div>
-                <span className="pill pill-gold">Available · {lecture.sizeMB.toFixed(1)} MB</span>
+                <span className="pill pill-success">Available · {lecture.sizeMB.toFixed(1)} MB</span>
               </div>
               <h2 className="resource-card-title">Original PDF</h2>
               <p className="resource-card-desc">
@@ -414,33 +388,24 @@ export function ChapterWorkspacePage({
                 >
                   Open Drive <ExternalLink size={12} />
                 </a>
-                <button type="button" className="btn btn-gold btn-sm" onClick={() => openResource('pdf')}>
+                <button type="button" className="btn btn-primary btn-sm" onClick={() => openResource('pdf')}>
                   Open PDF <ArrowRight size={13} />
                 </button>
               </div>
             </article>
 
             {/* 2. Study Notes */}
-            <article
-              className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}
-              style={
-                {
-                  '--res-accent': 'var(--sage)',
-                  '--res-soft': 'var(--sage-soft)',
-                  '--res-border': 'var(--sage-border)',
-                } as CSSProperties
-              }
-            >
+            <article className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}>
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
                   <BookOpen size={20} />
                 </div>
                 {lecture.hasStudioContent ? (
-                  <span className="pill pill-sage">
+                  <span className="pill pill-primary">
                     Available{chapter?.readTimeMin ? ` · ${chapter.readTimeMin} min` : ''}
                   </span>
                 ) : (
-                  <span className="pill">Not Generated</span>
+                  <span className="pill pill-warning">Not Generated</span>
                 )}
               </div>
               <h2 className="resource-card-title">Study Notes</h2>
@@ -453,7 +418,7 @@ export function ChapterWorkspacePage({
                 </span>
                 <button
                   type="button"
-                  className={`btn btn-sm${lecture.hasStudioContent ? ' btn-gold' : ''}`}
+                  className={`btn btn-sm${lecture.hasStudioContent ? ' btn-primary' : ''}`}
                   onClick={() => openResource('notes')}
                 >
                   {lecture.hasStudioContent ? 'Open Notes' : 'Unavailable'} <ArrowRight size={13} />
@@ -462,24 +427,15 @@ export function ChapterWorkspacePage({
             </article>
 
             {/* 3. Mind Map */}
-            <article
-              className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}
-              style={
-                {
-                  '--res-accent': 'var(--teal)',
-                  '--res-soft': 'var(--teal-soft)',
-                  '--res-border': 'var(--teal-border)',
-                } as CSSProperties
-              }
-            >
+            <article className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}>
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
                   <Network size={20} />
                 </div>
                 {lecture.hasStudioContent ? (
-                  <span className="pill pill-teal">Available</span>
+                  <span className="pill pill-primary">Available</span>
                 ) : (
-                  <span className="pill">Not Generated</span>
+                  <span className="pill pill-warning">Not Generated</span>
                 )}
               </div>
               <h2 className="resource-card-title">Mind Map</h2>
@@ -492,7 +448,7 @@ export function ChapterWorkspacePage({
                 </span>
                 <button
                   type="button"
-                  className={`btn btn-sm${lecture.hasStudioContent ? ' btn-gold' : ''}`}
+                  className={`btn btn-sm${lecture.hasStudioContent ? ' btn-primary' : ''}`}
                   onClick={() => openResource('mindmap')}
                 >
                   {lecture.hasStudioContent ? 'Open Mind Map' : 'Unavailable'} <ArrowRight size={13} />
@@ -501,24 +457,15 @@ export function ChapterWorkspacePage({
             </article>
 
             {/* 4. Infographic */}
-            <article
-              className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}
-              style={
-                {
-                  '--res-accent': 'var(--lavender)',
-                  '--res-soft': 'var(--lavender-soft)',
-                  '--res-border': 'var(--lavender-border)',
-                } as CSSProperties
-              }
-            >
+            <article className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}>
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
                   <Sparkles size={20} />
                 </div>
                 {lecture.hasStudioContent ? (
-                  <span className="pill pill-lavender">Available</span>
+                  <span className="pill pill-primary">Available</span>
                 ) : (
-                  <span className="pill">Not Generated</span>
+                  <span className="pill pill-warning">Not Generated</span>
                 )}
               </div>
               <h2 className="resource-card-title">Infographic</h2>
@@ -531,7 +478,7 @@ export function ChapterWorkspacePage({
                 </span>
                 <button
                   type="button"
-                  className={`btn btn-sm${lecture.hasStudioContent ? ' btn-gold' : ''}`}
+                  className={`btn btn-sm${lecture.hasStudioContent ? ' btn-primary' : ''}`}
                   onClick={() => openResource('infographic')}
                 >
                   {lecture.hasStudioContent ? 'Open Infographic' : 'Unavailable'} <ArrowRight size={13} />
@@ -543,21 +490,12 @@ export function ChapterWorkspacePage({
           <div className="resource-section-label">Additional Resources</div>
           <div className="resource-secondary-grid">
             {/* 5. Video Lectures */}
-            <article
-              className="resource-card"
-              style={
-                {
-                  '--res-accent': 'var(--terracotta)',
-                  '--res-soft': 'var(--terracotta-soft)',
-                  '--res-border': 'var(--terracotta-border)',
-                } as CSSProperties
-              }
-            >
+            <article className="resource-card">
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
                   <PlayCircle size={19} />
                 </div>
-                <span className={`pill${lecture.youtubeUrl || subject.playlistUrl ? ' pill-sage' : ''}`}>
+                <span className={`pill${lecture.youtubeUrl || subject.playlistUrl ? ' pill-success' : ' pill-warning'}`}>
                   {lecture.youtubeUrl || subject.playlistUrl ? 'Available' : 'Not Linked'}
                 </span>
               </div>
@@ -575,21 +513,12 @@ export function ChapterWorkspacePage({
             </article>
 
             {/* 6. Practice Questions */}
-            <article
-              className={`resource-card${!hasQuiz ? ' is-pending' : ''}`}
-              style={
-                {
-                  '--res-accent': 'var(--gold)',
-                  '--res-soft': 'var(--gold-soft)',
-                  '--res-border': 'var(--gold-border)',
-                } as CSSProperties
-              }
-            >
+            <article className={`resource-card${!hasQuiz ? ' is-pending' : ''}`}>
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
                   <HelpCircle size={19} />
                 </div>
-                <span className={`pill${hasQuiz ? ' pill-gold' : ''}`}>
+                <span className={`pill${hasQuiz ? ' pill-primary' : ' pill-warning'}`}>
                   {hasQuiz ? `${chapter?.recallQuiz?.length} Qs` : 'Not Available'}
                 </span>
               </div>
@@ -605,21 +534,12 @@ export function ChapterWorkspacePage({
             </article>
 
             {/* 7. Quick Revision */}
-            <article
-              className={`resource-card${!lecture.hasStudioContent ? ' is-pending' : ''}`}
-              style={
-                {
-                  '--res-accent': 'var(--lavender)',
-                  '--res-soft': 'var(--lavender-soft)',
-                  '--res-border': 'var(--lavender-border)',
-                } as CSSProperties
-              }
-            >
+            <article className={`resource-card${!lecture.hasStudioContent ? ' is-pending' : ''}`}>
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
                   <Zap size={19} />
                 </div>
-                <span className={`pill${lecture.hasStudioContent ? ' pill-lavender' : ''}`}>
+                <span className={`pill${lecture.hasStudioContent ? ' pill-primary' : ' pill-warning'}`}>
                   {lecture.hasStudioContent ? 'Available' : 'Not Available'}
                 </span>
               </div>
@@ -635,21 +555,12 @@ export function ChapterWorkspacePage({
             </article>
 
             {/* 8. Personal Scratchpad */}
-            <article
-              className="resource-card"
-              style={
-                {
-                  '--res-accent': 'var(--teal)',
-                  '--res-soft': 'var(--teal-soft)',
-                  '--res-border': 'var(--teal-border)',
-                } as CSSProperties
-              }
-            >
+            <article className="resource-card">
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
                   <NotebookPen size={19} />
                 </div>
-                <span className={`pill${scratchpadWords > 0 ? ' pill-teal' : ''}`}>
+                <span className={`pill${scratchpadWords > 0 ? ' pill-info' : ' pill-primary'}`}>
                   {scratchpadWords > 0 ? `${scratchpadWords} words` : 'Available'}
                 </span>
               </div>
@@ -789,7 +700,7 @@ export function ChapterWorkspacePage({
         {nextLecture ? (
           <button
             type="button"
-            className="btn btn-gold"
+            className="btn btn-primary"
             onClick={() =>
               onNavigate({
                 page: 'chapter',
@@ -805,7 +716,7 @@ export function ChapterWorkspacePage({
         ) : (
           <button
             type="button"
-            className="btn btn-gold"
+            className="btn btn-primary"
             onClick={() => onNavigate({ page: 'subject', subjectSlug: subject.slug })}
           >
             Finish {subject.name}

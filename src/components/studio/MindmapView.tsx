@@ -23,7 +23,7 @@ interface MindmapViewProps {
 
 const transformer = new Transformer();
 
-const DARK_PALETTE = ['#D6AA70', '#91AA99', '#739B98', '#A69AB9', '#B77F6A'];
+const INDIGO_PALETTE = ['#8B5CF6', '#A78BFA', '#C4B5FD', '#60A5FA', '#A78BFA'];
 
 function setFoldRecursive(node: { payload?: { fold?: number }; children?: unknown[] }, fold: number) {
   if (!node.payload) node.payload = {};
@@ -57,7 +57,7 @@ export function MindmapView({ chapter, isReviewed, onMarkReviewed }: MindmapView
         spacingHorizontal: 100,
         spacingVertical: 10,
         paddingX: 18,
-        color: (node: { state: { depth: number } }) => DARK_PALETTE[node.state.depth % DARK_PALETTE.length],
+        color: (node: { state: { depth: number } }) => INDIGO_PALETTE[node.state.depth % INDIGO_PALETTE.length],
       },
       root,
     );
@@ -104,7 +104,7 @@ export function MindmapView({ chapter, isReviewed, onMarkReviewed }: MindmapView
     if (!svg) return;
     const clone = svg.cloneNode(true) as SVGSVGElement;
     clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
-    clone.style.background = '#0D1417';
+    clone.style.background = '#171329';
     const serializer = new XMLSerializer();
     const source = serializer.serializeToString(clone);
     const blob = new Blob([source], { type: 'image/svg+xml;charset=utf-8' });
@@ -167,7 +167,7 @@ export function MindmapView({ chapter, isReviewed, onMarkReviewed }: MindmapView
           </button>
           <button
             type="button"
-            className={`btn btn-sm${isReviewed ? ' btn-sage' : ' btn-gold'}`}
+            className={`btn btn-sm${isReviewed ? ' btn-success' : ' btn-primary'}`}
             onClick={onMarkReviewed}
           >
             <CheckCircle2 size={14} />
@@ -180,7 +180,7 @@ export function MindmapView({ chapter, isReviewed, onMarkReviewed }: MindmapView
         {isFullscreen && (
           <button
             type="button"
-            className="btn btn-sm btn-gold mindmap-fs-close"
+            className="btn btn-sm btn-primary mindmap-fs-close"
             onClick={() => setIsFullscreen(false)}
           >
             <X size={14} />
