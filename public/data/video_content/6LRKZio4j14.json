@@ -1,0 +1,179 @@
+{
+  "video_id": "6LRKZio4j14",
+  "playlist_id": "youtube-PLdrssI0Y3cR4",
+  "subject_id": "plant-physiology",
+  "title": "CSIR NET Life Sciences : CSIR NET Plant Physiology (Concepts and PYQs) for CSIR NET Exam 2024",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This JSON is grounded in an evenly sampled digest of 61 out of 169 30-second transcript blocks across 1:35:01; intervening question stems and exact multiple-choice options not shown in the sampled blocks are omitted rather than reconstructed.",
+    "At 08:57 and 1:21:18, auto-captions rendered 'glucosinolates' as 'ग्लूकोसिनोलते' / 'ग्लूकोसिनलेट्स', 'Brassicaceae' as 'ब्रास केसी', and 'myrosinase' as 'माइरोसिन' (alongside beta-thioglucosidase); standard botanical terms are used.",
+    "At 11:04–12:37, auto-captions printed 'सिरके दिय/सिरके यन रिदम' for 'circadian rhythm'.",
+    "At 22:15–27:00 and 43:45–47:01, auto-captions rendered 'ROS' as 'रॉस', 'chitinase' as 'काइट निज', and 'hydrogen peroxide' as 'हाइड्रोजन पोक्स इड/पेक्सा इड'; standard terms are used.",
+    "At 50:35–55:16, auto-captions rendered 'molybdenum iron protein' as 'मोलिन/मलिम आयरन प्रोटीन' and 'homodimer' as 'होमोडायने'; check lecture slides for exact question option wording on nifD/nifK stoichiometry.",
+    "At 1:04:09–1:14:55, auto-captions rendered 'methylerythritol phosphate (MEP)' as 'मिथाइल राथल फास्फेट' / 'मैप पाथवे', 'mevalonic acid (MVA)' as 'मेलनिक/मेवलोनिक एसिड', 'sesquiterpenes' as 'सेस्क टोपन', 'squalene' as 'स्क्वानॉर्म', and 'geranyl pyrophosphate' as 'जरना इल/जनाइल पायरोफॉस्फेट'; standard biochemical names are used.",
+    "At 1:25:35–1:27:06, auto-captions rendered 'plasmodesmata' as 'प्लाजमा टेस्मा/प्लाज्म डिस्मा'."
+  ],
+  "summary": {
+    "overview": "A 95-minute Plant Physiology PYQ-and-concept session covering high-yield CSIR NET topics from 2023 combined shift papers alongside core mechanisms: secondary metabolite classes and biosynthetic pathways (MVA, MEP, shikimic acid), plant immunity (R proteins, hypersensitive response, SAR, PR proteins, salicylic acid), photoperiodism and circadian rhythms, phloem sucrose loading, nitrogenase complex architecture, ROS/H2O2 signaling, apoplastic/symplastic transport, and halophyte stress adaptations.",
+    "mainTopics": [
+      "CSIR NET 50–55 day revision strategy centered on repeated PYQ practice",
+      "Secondary metabolites: terpenes (MVA/MEP pathways), phenolics (shikimic acid pathway), alkaloids, and glucosinolates",
+      "Circadian rhythms, cryptochrome, and leaf water content vs near-infrared reflectance",
+      "Plant innate immunity, R gene/protein activation, intracellular Ca2+, ROS, HR, and SAR",
+      "Photoperiodism: critical day length, short-day vs long-day plants, and night-break interruption",
+      "Nitrogenase complex structure: dinitrogenase (MoFe protein, nifD2K2 tetramer) and dinitrogenase reductase",
+      "Phloem bulk flow (sucrose as non-reducing sugar) and apoplastic/symplastic/transcellular transport",
+      "Abiotic stress physiology: ion sequestration in halophytes and osmotic adjustment"
+    ],
+    "importantExplanations": [
+      "Alkaloids are the largest group among nitrogen-containing secondary metabolites, while glucosinolates (mustard oil glycosides) characterize Brassicaceae and are hydrolyzed by myrosinase (beta-thioglucosidase) into toxic/deterrent aglycone products upon herbivory.",
+      "Terpenes derive from 5-carbon isoprene building blocks (IPP/DMAPP) via the MVA and MEP pathways; adding IPP to geranyl pyrophosphate (C10, monoterpene precursor) produces farnesyl pyrophosphate (C15, sesquiterpene precursor), while squalene relates to triterpenes.",
+      "In Systemic Acquired Resistance (SAR), pathogen effectors entering the plant cell trigger R-gene/R-protein activation, driving intracellular Ca2+ elevation, ROS generation, hypersensitive response (HR), salicylic acid synthesis, and antimicrobial PR proteins such as chitinases.",
+      "Short-day plants (SDPs) flower when uninterrupted dark periods exceed the critical length; interrupting the night with a flash of light resets the plant into a vegetative state.",
+      "The nitrogenase enzyme complex consists of two components: dinitrogenase (MoFe protein, a heterotetramer of two nifD and two nifK subunits housing the active-site metal cluster) and dinitrogenase reductase (Fe protein), which delivers electrons to the MoFe protein.",
+      "Symplastic transport moves water and minerals through plasmodesmata connecting adjacent cells, whereas apoplastic transport occurs mainly through cell walls and transcellular transport crosses membranes such as the tonoplast/vacuoles."
+    ],
+    "keyTakeaways": [
+      "Phenolics (coumarins, tannins) are primarily synthesized from aromatic amino acids like phenylalanine via the shikimic acid pathway, whereas terpenes come from MVA/MEP pathways.",
+      "Sucrose—a non-reducing sugar—is the predominant form translocated during phloem bulk flow.",
+      "H2O2 (hydrogen peroxide) acts as a harmful reactive oxygen species when unchecked, yet also participates in signaling during incompatible plant–pathogen interactions where its accumulation is NOT delayed.",
+      "Dinitrogenase (MoFe protein) is an alpha2-beta2 heterotetramer (nifD2K2), NOT a homodimer.",
+      "Halophytes tolerate salinity by sequestering excess ions and adjusting osmotic potential to limit cellular damage from free radicals."
+    ],
+    "finalSummary": "This Plant Physiology lecture integrates rapid concept refreshers with CSIR NET PYQ analysis spanning plant defense signaling, nitrogen fixation, solute transport, photoperiodism, and abiotic stress. Emphasizing biosynthetic pathway origins (MVA/MEP vs shikimic acid), vascular/cellular transport routes, and exact molecular complexes (nifD2K2 nitrogenase, R-protein-mediated SAR) equips students to eliminate trap options quickly during the exam."
+  },
+  "timestamps": [
+    { "time": "00:02", "seconds": 2, "title": "Session Introduction", "description": "Welcome to the CSIR NET Plant Physiology concepts and PYQs session." },
+    { "time": "00:38", "seconds": 38, "title": "50–55 Day Revision Strategy", "description": "Focus on revising completed topics and repeatedly solving the last 5 years of PYQs." },
+    { "time": "05:49", "seconds": 349, "title": "Secondary Metabolites Overview", "description": "Introduction to major classes: terpenoids/terpenes, phenolics, and alkaloids." },
+    { "time": "07:24", "seconds": 444, "title": "Nitrogen-Containing Compounds", "description": "Alkaloids identified as the largest group of nitrogen-containing secondary metabolites." },
+    { "time": "08:57", "seconds": 537, "title": "Glucosinolates in Brassicaceae", "description": "Mustard oil glycosides (glucosinolates) characteristic of the Brassicaceae family." },
+    { "time": "11:04", "seconds": 664, "title": "Circadian Rhythm & Cryptochrome", "description": "Explains 24-hour biological rhythms and why requiring an external light/dark cycle does not define circadian rhythmicity." },
+    { "time": "19:05", "seconds": 1145, "title": "Pathogen Recognition & SAR", "description": "Plant cell surface receptors, intracellular effectors, and Systemic Acquired Resistance (SAR)." },
+    { "time": "22:15", "seconds": 1335, "title": "R Proteins, ROS & Hypersensitive Response", "description": "R-gene activation drives intracellular Ca2+, ROS, HR, salicylic acid, and PR proteins (chitinase)." },
+    { "time": "31:53", "seconds": 1913, "title": "Phloem Bulk Flow & Sucrose", "description": "Sucrose as the major non-reducing sugar transported during phloem bulk flow." },
+    { "time": "36:58", "seconds": 2218, "title": "Photoperiodism & Night-Break Experiment", "description": "Critical day length for SDPs vs LDPs; interrupting darkness prevents flowering in SDPs." },
+    { "time": "43:45", "seconds": 2625, "title": "H2O2 & Reactive Oxygen Species", "description": "Dual role of hydrogen peroxide as a damaging ROS and rapid signal during incompatible interactions." },
+    { "time": "52:07", "seconds": 3127, "title": "Nitrogenase Complex Architecture", "description": "Dinitrogenase (MoFe tetramer: two nifD and two nifK subunits) and dinitrogenase reductase (Fe protein)." },
+    { "time": "1:04:09", "seconds": 3849, "title": "Terpene & Phenolic Biosynthetic Pathways", "description": "MVA and MEP pathways for terpenes versus shikimic acid pathway for aromatic amino acids and phenolics." },
+    { "time": "1:09:20", "seconds": 4160, "title": "Farnesyl Pyrophosphate (C15) Branch Point", "description": "Addition of IPP (C5) to GPP (C10) produces FPP (C15), precursor of sesquiterpenes and triterpenes." },
+    { "time": "1:21:18", "seconds": 4878, "title": "Myrosinase & Glucosinolate Hydrolysis", "description": "Beta-thioglucosidase (myrosinase) converts glucosinolates to deterrent aglycone intermediates upon herbivory." },
+    { "time": "1:25:35", "seconds": 5135, "title": "Apoplastic, Symplastic & Transcellular Transport", "description": "Distinguishing cell-wall (apoplastic), plasmodesmata (symplastic), and tonoplast/vacuole (transcellular) pathways." },
+    { "time": "1:30:24", "seconds": 5424, "title": "Halophytes & Salinity Adaptation", "description": "Ion sequestration and osmotic potential regulation under high salt stress." }
+  ],
+  "study_notes": "## 1. Lecture Overview & Exam Strategy\n\nThis Plant Physiology lecture reviews concepts and PYQs (including combined 2023 Shift 1 and Shift 2 questions). Key exam advice from the opening minutes:\n- With ~50–55 days remaining, prioritize **revising completed topics** instead of starting many brand-new ones.\n- Solve the **last 5 years of PYQs repeatedly** (e.g., revisit the same paper weekly) rather than treating a single pass as mastery.\n\n---\n\n## 2. Plant Secondary Metabolites\n\n### Major Classes & Biosynthetic Origins\n\n| Class | Biosynthetic Pathway / Origin | Key Examples Mentioned |\n| :--- | :--- | :--- |\n| **Terpenes / Terpenoids** | **MVA** (mevalonic acid) and **MEP** (methylerythritol phosphate) pathways | Monoterpenes, sesquiterpenes, triterpenes, taxol (referenced) |\n| **Phenolics** | **Shikimic acid pathway** (via aromatic amino acids, e.g., phenylalanine) | Coumarins, tannins |\n| **Nitrogen-Containing Compounds** | Amino acid-derived *(alkaloids are the largest subgroup)* | Alkaloids, **glucosinolates** (mustard oil glycosides in *Brassicaceae*) |\n\n### Isoprenoid Building Blocks & Branch Point\n- Terpenes are assembled from 5-carbon units (**IPP**, isopentenyl pyrophosphate; **DMAPP**, dimethylallyl pyrophosphate):\n\n$$\\text{GPP (C}_{10}\\text{)} + \\text{IPP (C}_5\\text{)} \\longrightarrow \\text{FPP (C}_{15}\\text{, Farnesyl Pyrophosphate)}$$\n\n- **GPP (`C10`)** $\\rightarrow$ precursor for **monoterpenes**.\n- **FPP (`C15`)** $\\rightarrow$ branch point for **sesquiterpenes** and **triterpenes** (via squalene, *supplementary context: two FPP units condense to form C30 squalene*).\n\n### Glucosinolate Anti-Herbivory Mechanism\n- Found prominently in the **Brassicaceae** (mustard) family.\n- Upon tissue damage/consumption by an herbivore, the enzyme **beta-thioglucosidase** (also called **myrosinase**) hydrolyzes glucosinolates into an **aglycone** intermediate and deterrent products, preventing further feeding.\n\n---\n\n## 3. Plant Immunity: R Genes, ROS & SAR\n\n- **Surface Recognition vs. Effector-Triggered Pathway:** Pathogens interact with plant cell-surface receptors and can also deliver effectors inside the host cell.\n- **R-Gene Activation:** Intracellular effector recognition activates **Resistance (`R`) genes**, producing **R proteins**.\n- **Downstream Cascade for Systemic Acquired Resistance (SAR):**\n  1. Surge in **intracellular $\\text{Ca}^{2+}$** concentration.\n  2. Generation of **Reactive Oxygen Species (ROS)** — including superoxide, **$\\text{H}_2\\text{O}_2$**, and hydroxyl radicals — which damage cells if unchecked.\n  3. **Hypersensitive Response (HR)**, triggering **SAR**.\n  4. Synthesis of **salicylic acid** *(note: the lecture highlights a question distractor stating an unrelated compound does not depend on or enhance salicylic acid)*.\n  5. Production of **Pathogenesis-Related (PR) proteins**, e.g., antibacterial compounds and **chitinases** (which degrade **chitin** in fungal cell walls).\n\n### Hydrogen Peroxide ($\\text{H}_2\\text{O}_2$) Exam Point\n- $\\text{H}_2\\text{O}_2$ is both a potentially harmful ROS and a rapid defense signal.\n- Trap statement rejected in the lecture: $\\text{H}_2\\text{O}_2$ production is **NOT always delayed** during incompatible interactions — rather, it is rapidly synthesized and accumulated.\n\n---\n\n## 4. Photoperiodism, Circadian Rhythms & Reflectance\n\n- **Circadian Rhythms:** Endogenous ~24-hour biological rhythms involving **cryptochrome** across organisms. A statement claiming a rhythm operates *only* in the presence of an external 24-hour light/dark cycle is **incorrect** (does not apply to true circadian rhythms).\n- **Leaf Reflectance:** Leaf **water content** governs reflectance in the **near-infrared (NIR)** region (distinguishing it from carotenoid/xanthophyll visible-range absorption).\n- **Short-Day Plants (SDPs) vs. Long-Day Plants (LDPs):**\n  - **Critical Length Example:** 24 h cycle split at 12 h light / 12 h dark.\n  - **SDPs** flower when the uninterrupted **dark period** exceeds the critical duration. A **flash of light interrupting the dark period** suppresses flowering and keeps the SDP vegetative.\n  - **LDPs** require the opposite (longer light / shorter dark) to flower.\n\n---\n\n## 5. Nitrogenase Complex Architecture\n\n| Component | Alternative Name | Subunit Composition | Core Role |\n| :--- | :--- | :--- | :--- |\n| **Dinitrogenase** | **MoFe protein** | **Heterotetramer** (`nifD2K2`: 2 D + 2 K subunits) | Houses the active-site metal cluster where $\\text{N}_2$ binds |\n| **Dinitrogenase reductase** | **Fe protein** | Separate smaller component | Delivers electrons to the MoFe protein |\n\n- **High-yield trap:** Statements claiming the MoFe protein is a *homodimer* are **false**.\n\n---\n\n## 6. Transport Pathways & Abiotic Stress Physiology\n\n### Phloem Bulk Flow\n- **Sucrose** is a **non-reducing sugar** and represents the **majority** of sugar translocated via phloem bulk flow (reject options saying *only* reducing sugars move).\n\n### Three Radial Transport Routes\n\n| Pathway | Primary Route | Key Structure |\n| :--- | :--- | :--- |\n| **Apoplastic** | Extracellular continuum | **Cell wall** *(NOT plasmodesmata)* |\n| **Symplastic** | Cytoplasm-to-cytoplasm continuum | **Plasmodesmata** |\n| **Transcellular** | Across cell membranes & compartments | **Tonoplast / vacuoles** |\n\n### Salinity Stress & Halophytes\n- Excess mineral/salt ion accumulation in the cytoplasm causes ionic toxicity and free-radical damage leading to cell death.\n- **Halophytes** adapt to high-salinity habitats by **sequestering excess ions** and managing changes in **osmotic potential**.\n\n---\n\n## 7. Quick Exam Summary\n1. **Alkaloids** = largest nitrogen-containing secondary metabolite group; **glucosinolates** = *Brassicaceae* + **myrosinase**.\n2. **Terpenes** = MVA/MEP pathways (`GPP C10`, `FPP C15`); **phenolics** = shikimic acid pathway.\n3. **SAR** = R protein $\\rightarrow$ $\\text{Ca}^{2+}$ / ROS / HR $\\rightarrow$ salicylic acid + PR proteins (chitinase).\n4. **Nitrogenase MoFe protein** = **`nifD2K2` tetramer**, NOT homodimer.\n5. **Apoplastic** = cell wall; **symplastic** = plasmodesmata; **transcellular** = tonoplast/vacuole.",
+  "key_concepts": [
+    {
+      "name": "Glucosinolates & Myrosinase",
+      "definition": "Nitrogen- and sulfur-containing mustard oil glycosides typical of Brassicaceae, hydrolyzed upon tissue damage.",
+      "explanation": "When herbivores chew Brassicaceae leaves, beta-thioglucosidase (myrosinase) cleaves glucosinolates into aglycone intermediates and deterrent compounds that prevent repeated feeding.",
+      "importance": "Frequently tested secondary metabolite defense mechanism in CSIR NET Plant Physiology.",
+      "relatedConcepts": ["Brassicaceae", "Herbivory Defense", "Secondary Metabolites"],
+      "source": "lecture"
+    },
+    {
+      "name": "Terpene vs. Phenolic Biosynthetic Pathways",
+      "definition": "Distinct metabolic routes producing terpenoids (MVA/MEP) versus phenolic compounds (shikimic acid).",
+      "explanation": "Terpenes originate from 5-carbon units (IPP/DMAPP) via the mevalonic acid (MVA) or methylerythritol phosphate (MEP) pathways, with GPP (C10) forming monoterpenes and FPP (C15) acting as a branch point for sesquiterpenes and triterpenes. Phenolics such as coumarins and tannins stem from aromatic amino acids made in the shikimic acid pathway.",
+      "importance": "Directly helps eliminate pathway-mismatch distractors in Part B and Part C MCQs.",
+      "relatedConcepts": ["Farnesyl Pyrophosphate", "IPP", "Shikimic Acid Pathway"],
+      "source": "lecture"
+    },
+    {
+      "name": "Systemic Acquired Resistance (SAR) & R Proteins",
+      "definition": "An inducible whole-plant defense state triggered downstream of effector recognition by R proteins.",
+      "explanation": "Effector binding activates R genes to produce R proteins, raising intracellular Ca2+ and generating ROS. This induces the hypersensitive response (HR), salicylic acid signaling, and PR proteins including antibacterial peptides and fungal-wall-degrading chitinases.",
+      "importance": "Core plant–pathogen signaling cascade regularly tested alongside H2O2 and salicylic acid questions.",
+      "relatedConcepts": ["Hypersensitive Response", "Reactive Oxygen Species", "Chitinase"],
+      "source": "lecture"
+    },
+    {
+      "name": "Nitrogenase Complex (nifD2K2)",
+      "definition": "Two-component enzyme complex catalyzing biological nitrogen fixation.",
+      "explanation": "Comprises dinitrogenase (MoFe protein, a heterotetramer of two nifD and two nifK subunits housing the metal cluster for N2 binding) and dinitrogenase reductase (Fe protein), which transfers electrons to the MoFe protein.",
+      "importance": "Stoichiometry (tetramer vs homodimer) is a classic CSIR NET MCQ trap.",
+      "relatedConcepts": ["Dinitrogenase", "Dinitrogenase Reductase", "Biological Nitrogen Fixation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Photoperiodism & Night-Break Interruption",
+      "definition": "Plant flowering control based on the relative lengths of day and uninterrupted darkness.",
+      "explanation": "Short-day plants (SDPs) require dark periods longer than the critical length to flower. Flashing light during the night breaks the dark period and drives SDPs back into a vegetative state, while long-day plants (LDPs) show the opposite requirement.",
+      "importance": "One of the most repeated diagram-based Plant Physiology topics.",
+      "relatedConcepts": ["Critical Length", "Short-Day Plants", "Long-Day Plants"],
+      "source": "lecture"
+    },
+    {
+      "name": "Apoplastic, Symplastic & Transcellular Transport",
+      "definition": "Three cellular routes governing radial movement of water and minerals in plant tissues.",
+      "explanation": "Apoplastic transport moves predominantly through the cell wall continuum, symplastic transport travels cell-to-cell through plasmodesmata, and transcellular transport crosses the tonoplast and vacuoles.",
+      "importance": "Clean definitional distinction often tested in match/combination items.",
+      "relatedConcepts": ["Plasmodesmata", "Tonoplast", "Sucrose Phloem Flow"],
+      "source": "lecture"
+    },
+    {
+      "name": "Halophyte Osmotic Adaptation",
+      "definition": "Physiological strategies enabling plants to survive high-salinity environments.",
+      "explanation": "To prevent ion toxicity, osmotic imbalance, and free-radical-mediated cell death, halophytes sequester excess ions and adjust their osmotic potential.",
+      "importance": "Representative abiotic stress physiology concept linked to ionic homeostasis.",
+      "relatedConcepts": ["Ion Sequestration", "Osmotic Potential", "ROS"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# CSIR NET Plant Physiology: Concepts & PYQs (6LRKZio4j14)\n## 1. Secondary Metabolites\n- Terpenes / Terpenoids\n  - MVA & MEP pathways\n  - IPP (C5) + GPP (C10) → FPP (C15)\n  - Monoterpenes, sesquiterpenes, triterpenes\n- Phenolics (coumarins, tannins)\n  - Shikimic acid pathway\n  - Aromatic amino acids (phenylalanine)\n- Nitrogen-Containing Compounds\n  - Alkaloids (largest group)\n  - Glucosinolates (Brassicaceae)\n    - Hydrolyzed by myrosinase (beta-thioglucosidase)\n## 2. Plant Immunity & ROS\n- Effector → R gene → R protein\n- Intracellular Ca2+ surge\n- ROS (superoxide, H2O2, hydroxyl radicals)\n- Hypersensitive Response (HR) → SAR\n- Salicylic acid & PR proteins (chitinase)\n## 3. Light, Rhythms & Photoperiodism\n- Circadian rhythm (endogenous ~24 h, cryptochrome)\n- Leaf water content → NIR reflectance\n- SDP vs LDP & critical length\n- Night-break flash inhibits SDP flowering\n## 4. Nitrogenase Complex\n- Dinitrogenase (MoFe protein): nifD2K2 tetramer\n- Dinitrogenase reductase (Fe protein): delivers electrons\n## 5. Transport & Stress Physiology\n- Phloem bulk flow: sucrose (non-reducing sugar)\n- Radial routes\n  - Apoplastic: cell wall\n  - Symplastic: plasmodesmata\n  - Transcellular: tonoplast / vacuoles\n- Halophytes: ion sequestration & osmotic adjustment",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which enzyme hydrolyzes glucosinolates in Brassicaceae into deterrent aglycone intermediates upon herbivory?",
+      "options": ["Chitinase", "Myrosinase (beta-thioglucosidase)", "Dinitrogenase reductase", "PEP carboxylase"],
+      "answerIndex": 1,
+      "explanation": "As covered at 1:21:18, beta-thioglucosidase—also known as myrosinase—converts glucosinolates into aglycone intermediates and anti-herbivory products when tissue is chewed."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which structural description accurately represents the MoFe protein (dinitrogenase) of the nitrogenase complex?",
+      "options": [
+        "A monomer containing only iron clusters",
+        "A homodimer encoded by a single nifK gene",
+        "A heterotetramer formed by two nifD and two nifK subunits",
+        "An RNA-dependent enzyme located in the phloem"
+      ],
+      "answerIndex": 2,
+      "explanation": "The lecture clarifies (53:42–55:16) that the MoFe protein (dinitrogenase, nifDK) is a tetramer composed of two identical D subunits and two identical K subunits—NOT a homodimer."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which cellular transport route predominantly moves water and minerals through plasmodesmata?",
+      "options": ["Apoplastic pathway", "Symplastic pathway", "Transcellular vacuolar pathway", "Phloem bulk flow only"],
+      "answerIndex": 1,
+      "explanation": "At 1:25:35–1:27:06, the lecture explicitly separates apoplastic transport (cell wall) from symplastic transport (plasmodesmata) and transcellular transport (tonoplast/vacuoles)."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Explain why interrupting a long dark period with a brief flash of light prevents flowering in a short-day plant (SDP).",
+      "modelAnswer": "Short-day plants require an uninterrupted dark period exceeding the critical length to induce flowering. Flashing light during darkness breaks that continuous dark period, shifting the SDP out of the flowering state and back into a vegetative state.",
+      "explanation": "Grounded in the photoperiodism analysis at 36:58–40:04, which contrasts full darkness (SDP flowering) against light-interrupted darkness (vegetative state)."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "easy",
+      "question": "Name the biosynthetic pathway(s) responsible for (a) terpenes and (b) phenolic compounds such as coumarins and tannins.",
+      "modelAnswer": "(a) Terpenes: Mevalonic acid (MVA) pathway and methylerythritol phosphate (MEP) pathway. (b) Phenolic compounds (coumarins, tannins): Shikimic acid pathway via aromatic amino acids such as phenylalanine.",
+      "explanation": "Directly summarized across 1:04:09–1:05:42 and revisited at 1:32:03."
+    },
+    {
+      "type": "application",
+      "difficulty": "hard",
+      "question": "A fungal pathogen introduces an effector inside a plant cell that is recognized by a host R protein. Outline the sequential defense events that lead to Systemic Acquired Resistance (SAR).",
+      "modelAnswer": "Effector recognition activates the R gene to produce R protein, driving an increase in intracellular Ca2+ and generation of ROS (including H2O2). ROS triggers the hypersensitive response (HR), which induces SAR alongside salicylic acid accumulation and synthesis of PR proteins such as chitinases that degrade fungal chitin cell walls.",
+      "explanation": "Synthesizes the defense cascade presented between 20:45 and 27:00 of the lecture."
+    }
+  ]
+}

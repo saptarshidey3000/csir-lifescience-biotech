@@ -1,0 +1,177 @@
+{
+  "video_id": "2dhje_qLjco",
+  "playlist_id": "youtube-PLVcfKAZOewNk",
+  "subject_id": "cell-biology",
+  "title": "Cell Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This 5-hour rapid revision digest samples 61 of 503 30-second blocks evenly across the lecture; topics falling between sampled blocks are intentionally omitted rather than inferred.",
+    "At 1:23:53, auto-captions transcribed 'lipid rafts' as 'लिपिड ड्राफ्ट्स' and 'sphingolipids' as 'फिंगोलिपिड'.",
+    "At 1:33:29, 'cis double bond' appeared as 'फिफ्थ डबल बंड' (immediately confirmed as 'सिस बॉन्ड').",
+    "At 1:49:41 and 1:55:06, auto-captions rendered 'isoprene/farnesyl' as 'आइसोपिन/फर्नेसाइल' and 'FRAP' as 'प्रफ'.",
+    "At 2:20:56, 'sodium-glucose symporter' appeared as 'इंपॉर्टर' (symporter/SGLT in ORS epithelial transport).",
+    "At 3:04:40, the lecturer places Arp2/3 at the minus end for branching; biologically, Arp2/3 nucleates branched actin filaments from the side of an existing filament and caps the minus end of the new daughter branch.",
+    "At 3:30:09, 'Sec61/Sec62/Sec63/Sec71' translocons appeared as 'सेक्स 61 / सेक्स 62 63 71'.",
+    "At 3:40:57 and 3:52:32, 'Rab GEF' and 'Ran GEF' appeared as 'रैब जेफ' and 'रन जीडीपी का जेफ'.",
+    "At 3:57:16, 'OXA1', 'TIC', and 'TOC' translocons appeared as 'ऑग्ज़ा वन/ऑक्साइन' and 'टिक और टॉक'.",
+    "At 4:28:12 and 4:34:34, 'Wee1 kinase', 'CAK', and 'Ras-MAPK' appeared as 'वी1 काइनेज़', 'सीए के', and 'रैश मैप के'.",
+    "At 4:39:21, auto-captions transcribed 'MDM2 + बब प्रलोन' in the DNA-damage checkpoint context; 'बब प्रलोन' is phonetically garbled and should be verified against the lecture slide (likely a checkpoint regulator such as p53/pRb)."
+  ],
+  "summary": {
+    "overview": "A comprehensive 5-hour one-shot revision lecture (CSIR-DBT Merged Dec 2026, 60 Days Challenge) covering core CSIR NET Cell Biology topics through rapid Q&A recall: bacterial envelopes, major organelles (nucleus, mitochondria, SER, lysosomes, glyoxysomes), plasma membrane structure/fluidity/FRAP, membrane transport and action potential, cytoskeleton (actin/Arp2/3, microtubules, drugs), protein trafficking (Sec61, COPI, Rab, Ran, TIM/TOM/OXA1, TIC/TOC), and cell-cycle regulation (cyclin–CDKs, Wee1, CAK, Ras–MAPK, and DNA damage checkpoints).",
+    "mainTopics": [
+      "Prokaryotic envelopes (capsule/slime layer, peptidoglycan cell wall) and eukaryotic organelles (nucleus, mitochondria, SER, lysosomes, glyoxysomes)",
+      "Plasma membrane lipid composition, lipid rafts, transition temperature (Tm), cis vs. trans unsaturation, and flip-flop enzymes",
+      "Membrane proteins (transmembrane helices, lipid anchors like farnesyl groups, peripheral interactions) and FRAP fluidity assays",
+      "Membrane transport (simple/facilitated diffusion, P-type and V-type pumps, SGLT in ORS), ion channels, and action potential phases",
+      "Cytoskeleton: actin nucleation/branching (Arp2/3), microtubule motor proteins, and metaphase-arresting antimitotic drugs",
+      "Protein trafficking: co- vs. post-translational pathways (SRP, Sec61/62/63/71), COPI retrograde transport, Rab GTPases, Ran-dependent nuclear transport, and mitochondrial/chloroplast translocons (TIM/TOM/OXA1, TIC/TOC)",
+      "Cell-cycle phases, yeast Cdk1, G1/S commitment checkpoint, cyclin–CDK regulation (Wee1, CAK), Ras–MAPK growth-factor signaling, and DNA-damage checkpoints"
+    ],
+    "importantExplanations": [
+      "Mitochondria contain circular dsDNA chromosomes and remain semiautonomous with mutual dependencies on the eukaryotic host cell, so neither can survive independently.",
+      "Plasma membrane fluidity rises with cis double bonds and lowers with saturated acyl chains (which raise the gel-to-fluid transition temperature Tm); lipid rafts are enriched in cholesterol, sphingolipids, and glycolipids.",
+      "Active transport across membranes uses P-type ATPases (self-phosphorylating, e.g., Na⁺/K⁺-ATPase) and V-type H⁺-ATPases (maintaining acidic lysosomal/vacuolar pH), while secondary active transport via apical Na⁺–glucose symporters drives ORS water uptake.",
+      "Co-translational translocation arrests elongation via SRP and uses the Sec61 complex, whereas post-translational translocation in eukaryotes uses the Sec62/63/71 complex; mitochondrial inner-membrane insertion can involve the OXA1 translocon.",
+      "Vesicle targeting uses Rab-GTP/Rab-GEF switches, while nuclear import/export relies on a Ran-GTP gradient maintained by nuclear Ran-GEF.",
+      "At cell-cycle transitions, Wee1 places inhibitory phosphates on CDK whereas CAK adds activating phosphates; once the G1/S checkpoint is passed, the cell commits to completing division."
+    ],
+    "keyTakeaways": [
+      "Revise MCQs actively by identifying why every wrong statement is false and how it could be modified into a true statement.",
+      "Distinguish nuclear lamin (intermediate filament inside nucleus) from laminin (ECM protein) and note heavy metals are used to stain membranes for microscopy.",
+      "Remember the three translocon sets: ER (Sec61 co-translational; Sec62/63/71 post-translational), Mitochondria (TIM/TOM/OXA1), and Chloroplast (TIC/TOC).",
+      "In action potentials, depolarization involves Na⁺ influx (closing K⁺ channels as discussed), reaching near the Na⁺ equilibrium potential.",
+      "This is a rapid revision session intended for students who have already studied the core syllabus, not a substitute for first-time complete coverage."
+    ],
+    "finalSummary": "This one-shot lecture systematically connects structural cell biology (organelles, membranes, cytoskeleton) with dynamic cellular processes (transport, electrophysiology, vesicular/organellar protein trafficking, and cyclin–CDK cell-cycle checkpoints) using active-recall prompts tailored for the merged CSIR-DBT Life Sciences exam."
+  },
+  "timestamps": [
+    { "time": "00:18", "seconds": 18, "title": "Session Introduction & Revision Strategy", "description": "Opens the 60 Days Challenge Cell Biology one-shot and explains active error-correction while solving MCQs." },
+    { "time": "11:58", "seconds": 718, "title": "Bacterial Envelope & Peptidoglycan Cell Wall", "description": "Covers bacterial capsule/slime layer adhesion roles and the peptidoglycan cell wall." },
+    { "time": "17:14", "seconds": 1034, "title": "Nucleus, Nuclear Envelope & Lamin vs. Laminin", "description": "Reviews the double-membraned animal nucleus and contrasts nuclear lamin with laminin (22:21)." },
+    { "time": "27:23", "seconds": 1643, "title": "Mitochondrial Genome & Semiautonomy", "description": "Explains single circular dsDNA genome copies in mitochondria and mutual host-organelle dependence." },
+    { "time": "37:18", "seconds": 2238, "title": "SER Functions & Lysosomal V-type ATPase", "description": "Summarizes smooth ER lipid synthesis, detoxification, Ca²⁺ storage, and acidic lysosomal V-type H⁺-ATPase (41:57)." },
+    { "time": "52:13", "seconds": 3133, "title": "Glyoxysomes & Transition to Plasma Membrane", "description": "Notes fat-to-carbohydrate conversion in germinating seeds and introduces plasma membrane staining and structure." },
+    { "time": "1:06:47", "seconds": 4007, "title": "Phospholipid Backbone & Membrane Lipids", "description": "Reviews glycerol-backbone phospholipids (fatty acids + phosphate + alcohol) and unsaturation significance." },
+    { "time": "1:23:53", "seconds": 5033, "title": "Lipid Rafts, Tm & Cis/Trans Fluidity", "description": "Defines lipid rafts (cholesterol, sphingolipids, glycolipids), transition temperature Tm, and cis vs. trans double bonds." },
+    { "time": "1:39:42", "seconds": 5982, "title": "Flip-Flop Enzymes, Membrane Proteins & FRAP", "description": "Discusses phospholipid translocation enzymes, membrane-spanning helices, farnesyl lipid anchors, and FRAP." },
+    { "time": "2:10:57", "seconds": 7857, "title": "Membrane Transport & Active Pumps", "description": "Contrasts osmosis/aquaporins, P-type (Na⁺/K⁺-ATPase) and V-type pumps, and ORS Na⁺–glucose symport." },
+    { "time": "2:25:42", "seconds": 8742, "title": "Ion Channels, Selectivity Filter & Action Potential", "description": "Reviews channel saturation, hydration-shell stripping at selectivity filters, RMP, and Na⁺-driven depolarization." },
+    { "time": "3:00:03", "seconds": 10803, "title": "Cytoskeleton: Actin, Arp2/3 & Microtubules", "description": "Outlines ABPs (Arp2/3 branching), microtubule motors, and metaphase-arresting drugs." },
+    { "time": "3:19:11", "seconds": 11951, "title": "Protein Trafficking: SRP & Sec Translocons", "description": "Compares transmembrane vs. vesicular transport, SRP elongation arrest, Sec61, and Sec62/63/71 complexes." },
+    { "time": "3:36:21", "seconds": 12981, "title": "COPI, Rab GTPases & Ran Nuclear Transport", "description": "Covers COPI retrograde transport, Rab-GEF vesicle targeting, and Ran-GTP/GDP gated nuclear transport." },
+    { "time": "3:57:16", "seconds": 14236, "title": "Mitochondrial & Chloroplast Translocons", "description": "Reviews TIM/TOM, OXA1 insertion translocon in mitochondria, and TIC/TOC in chloroplasts." },
+    { "time": "4:02:59", "seconds": 14579, "title": "Cell Cycle Phases, Cyclin–CDKs & Checkpoints", "description": "Walks through interphase/M-phase events, G1/S commitment checkpoint, and yeast Cdk1." },
+    { "time": "4:28:12", "seconds": 16092, "title": "Wee1, CAK, Ras–MAPK & DNA Damage Checkpoint", "description": "Summarizes inhibitory (Wee1) vs. activating (CAK) phosphorylation, growth-factor Ras–MAPK signaling, and MDM2 checkpoint cues." }
+  ],
+  "study_notes": "## 1. Revision Strategy & Scope\n\n- **Active MCQ Review:** Do not only check the right option—explain *why* each wrong statement is false, correct it, and anticipate how CSIR NET can reword it.\n- This 5-hour session is a **high-speed recall marathon** for candidates who have already covered core Cell Biology.\n\n---\n\n## 2. Prokaryotic Envelope & Eukaryotic Organelles\n\n| Structure / Organelle | Key Features Highlighted in Lecture |\n| :--- | :--- |\n| **Bacterial Glycocalyx** | Capsule or slime layer aids **adhesion and attachment** |\n| **Bacterial Cell Wall** | Composed of **peptidoglycan** |\n| **Nucleus** | Largest, most prominent organelle in animal cells; double membrane (inner + outer = **nuclear envelope**) |\n| **Nuclear Lamin vs. Laminin** | Asked as a direct distinction *(supplementary context: **lamins** are nuclear intermediate filament proteins lining the inner nuclear membrane; **laminin** is an extracellular matrix glycoprotein)* |\n| **Mitochondria** | Circular **dsDNA** genome copies; mutual interdependence with the eukaryotic cell prevents independent survival |\n| **Smooth ER (SER)** | **Lipid synthesis**, **detoxification**, and **Ca²⁺ storage** |\n| **Lysosomes / Vacuoles** | Acidic pH maintained by **V-type H⁺-ATPase** proton pumps |\n| **Glyoxysomes** | Present in **seeds**; convert fats/oils into carbohydrates to supply energy for germination |\n\n---\n\n## 3. Plasma Membrane Structure, Fluidity & FRAP\n\n- **Microscopy Staining:** **Heavy metals** are used to stain membranes so they settle in the membrane and enhance visibility.\n- **Phospholipids (most abundant):** **Glycerol backbone + fatty acids + phosphate + alcohol**.\n- **Lipid Rafts:** Specialized membrane microdomains enriched in **cholesterol, sphingolipids, and glycolipids**.\n- **Transition Temperature ($T_m$):** Temperature at which a gel-like (semi-solid) membrane converts to a fluid state.\n  - **Saturated fatty acids:** tighter packing → lower fluidity → **higher $T_m$**.\n  - **Unsaturated (*cis* double bonds):** kinks reduce packing → **higher fluidity** → **lower $T_m$**.\n- **Phospholipid Flip-Flop Enzymes:** Transbilayer movement of phospholipids is regulated by specialized enzymes (concentration-gradient-dependent ATP-independent scrambling vs. ATP-driven translocases).\n- **Membrane Proteins:**\n  - Transmembrane segments use specific secondary structures suited to the hydrophobic core.\n  - **Lipid anchors:** repeated 5-carbon **isoprene** units form a **farnesyl** group for protein–membrane tethering.\n  - **Peripheral proteins** associate via non-covalent interactions.\n- **FRAP (Fluorescence Recovery After Photobleaching):** Measures **recovery time** after photobleaching to infer lateral mobility and **membrane fluidity**.\n\n---\n\n## 4. Membrane Transport & Action Potential\n\n| Mechanism / Pump | Characteristics & Lecture Example |\n| :--- | :--- |\n| **Simple vs. Facilitated Diffusion** | Passive; water crosses slowly via osmosis or rapidly via **aquaporins** |\n| **P-type ATPase** | Undergoes **phosphorylation** during transport; e.g., **Na⁺/K⁺-ATPase** |\n| **V-type ATPase** | Found on **vacuoles/lysosomes**; pumps H⁺ to maintain acidic pH |\n| **Secondary Active (Symport)** | Apical **Na⁺–glucose symporter** in intestinal epithelium drives **ORS** rehydration |\n| **Ion Channels** | Passive only, show **saturation**, and use a **selectivity filter** that removes the ion's **hydration shell** |\n\n### Action Potential Essentials\n- **Resting Membrane Potential (RMP):** High Na⁺ outside, high K⁺ inside.\n- **Depolarization:** K⁺ channels close, **Na⁺ channels open** and Na⁺ rushes in → membrane potential approaches the **equilibrium potential of Na⁺ ($E_{\\text{Na}}$)**.\n\n$$\nE_{\\text{Na}} \\approx \\text{peak depolarization target (conceptual lecture rule)}\n$$\n\n---\n\n## 5. Cytoskeleton & Antimitotic Drugs\n\n- Key exam areas: actin-binding proteins (ABPs), microtubule-binding proteins (MBPs), intermediate filament types/locations, and **cytoskeletal drugs**.\n- **Actin Nucleation & Branching:** **Arp2/3** drives **actin branching** into a web-like network *(accuracy note: Arp2/3 binds the side of an existing filament to nucleate a daughter branch and caps that daughter's minus end)*.\n- **Microtubules:** Motor proteins power cargo transport; antimitotic drugs mentioned in lecture cause **metaphase (M-phase) arrest**.\n\n---\n\n## 6. Protein Trafficking & Organellar Translocons\n\n- **Two major transport modes:** **Transmembrane transport** (via protein channels/translocons) vs. **vesicular transport** (membrane-bound vesicles).\n- **ER Targeting Pathways:**\n  - **Co-translational:** **SRP** halts translation **elongation**; translocation proceeds through the **Sec61 complex**.\n  - **Post-translational (eukaryotes):** Uses the **Sec62/63/71 complex**.\n- **Vesicular Transport:**\n  - **COPI:** **Retrograde transport** (Golgi → ER).\n  - **Rab GTPases:** Specific Rab proteins label vesicles and target membranes; **Rab-GEF** exchanges GDP for **GTP** to activate vesicle targeting.\n- **Nuclear Gated Transport:**\n  - Bidirectionally moves proteins between cytosol and nucleus through nucleoporins.\n  - Driven by the **Ran-GTP/GDP** cycle, with nuclear **Ran-GEF** converting Ran-GDP → **Ran-GTP**.\n- **Endosymbiotic Organelle Translocons:**\n  - **Mitochondria:** **TOM / TIM** complexes, plus **OXA1** translocon (inserts/transfers proteins from matrix back into/across inner membrane — high-yield exam topic).\n  - **Chloroplasts:** **TOC / TIC** complexes.\n\n---\n\n## 7. Cell Cycle, Cyclin–CDKs & Checkpoints\n\n- Divided into **Interphase** (preparatory: G1, S, G2) and **M Phase** (division).\n- **M-phase onset / prophase hallmarks:** centrosomes/centrioles move to opposite poles, spindle formation begins, nuclear envelope breaks down, chromatin condenses into visible chromosomes, nucleolus disappears.\n- **Yeast:** Single CDK (**Cdk1**) partners with different cyclins across phases (cyclin = regulatory subunit).\n- **G1/S Restriction / Commitment Point:** Most important checkpoint—once crossed, the cell commits to completing the cycle.\n- **CDK Phosphorylation Control:**\n  - **Wee1 kinase:** Adds **inhibitory** phosphates.\n  - **CAK (CDK-Activating Kinase):** Adds **activating** phosphates.\n- **Growth-Factor Entry (G0 → G1):** Growth factors activate **Ras–MAPK signaling**.\n- **DNA Damage Checkpoint:** **MDM2** acts with checkpoint regulators *(verify slide: garbled caption 'बब प्रलोन')*; without damage the cycle proceeds, while single- or double-strand breaks halt progression.\n- **M-phase Phosphorylation Targets:** Lamin breakdown (nuclear envelope disassembly), actin depolymerization, and MBP phosphorylation to assemble spindle fibers.\n\n---\n\n## 8. Examination-Oriented Summary\n1. Match **translocons to organelles**: `Sec61` (ER co-translational), `Sec62/63/71` (ER post-translational), `TOM/TIM/OXA1` (mitochondria), `TOC/TIC` (chloroplast).\n2. Match **pumps to mechanism**: **P-type** = phosphorylated intermediate (Na⁺/K⁺-ATPase); **V-type** = lysosomal/vacuolar acidification.\n3. Remember **cis double bonds ↑ fluidity, ↓ $T_m$**; **saturated chains ↓ fluidity, ↑ $T_m$**.\n4. Keep **Wee1 (inhibitory)** vs. **CAK (activating)** opposite in CDK regulation.\n5. Remember **SRP pauses elongation** and **COPI mediates retrograde transport**.",
+  "key_concepts": [
+    {
+      "name": "Lipid Rafts & Transition Temperature (Tm)",
+      "definition": "Ordered membrane microdomains enriched in cholesterol, sphingolipids, and glycolipids, paired with the gel-to-fluid transition temperature Tm.",
+      "explanation": "Saturated fatty acids pack tightly and elevate Tm, whereas cis double bonds introduce kinks that increase membrane fluidity and reduce Tm.",
+      "importance": "Core CSIR Part B/C conceptual foundation for membrane biophysics.",
+      "relatedConcepts": ["Phospholipids", "Cis/Trans Unsaturation", "FRAP"],
+      "source": "lecture"
+    },
+    {
+      "name": "FRAP (Fluorescence Recovery After Photobleaching)",
+      "definition": "Fluorescence microscopy technique quantifying lateral mobility of membrane components.",
+      "explanation": "After photobleaching a region, faster fluorescence recovery indicates higher mobile elements and greater membrane fluidity.",
+      "importance": "Frequently tested experimental assay for plasma membrane dynamics.",
+      "relatedConcepts": ["Lipid Rafts", "Membrane Fluidity"],
+      "source": "lecture"
+    },
+    {
+      "name": "P-type vs. V-type ATPases",
+      "definition": "Two classes of ATP-driven membrane pumps maintaining ionic and pH gradients.",
+      "explanation": "P-type pumps (e.g., Na⁺/K⁺-ATPase) become covalently phosphorylated during transport, while V-type H⁺-ATPases pump protons into lysosomes and vacuoles to keep their lumen acidic.",
+      "importance": "High-yield classification table for active membrane transport questions.",
+      "relatedConcepts": ["Na+/K+-ATPase", "Lysosome Acidification", "ORS Symport"],
+      "source": "lecture"
+    },
+    {
+      "name": "Ion Channel Selectivity Filter",
+      "definition": "Narrow pore region that confers ion specificity during passive channel transport.",
+      "explanation": "To pass through the selectivity filter, an ion must strip its surrounding hydration shell, enabling selective transport without ATP hydrolysis.",
+      "importance": "Key distinction between passive ion channels and carrier transporters.",
+      "relatedConcepts": ["Saturation", "Action Potential", "Depolarization"],
+      "source": "lecture"
+    },
+    {
+      "name": "Sec61, Sec62/63/71 & OXA1 Translocons",
+      "definition": "Channel complexes mediating transmembrane protein translocation across ER and mitochondrial membranes.",
+      "explanation": "Co-translational ER import pauses elongation via SRP and uses Sec61; eukaryotic post-translational ER import uses Sec62/63/71; mitochondrial inner-membrane insertion uses OXA1 alongside TOM/TIM.",
+      "importance": "Direct match-the-following favorite in CSIR NET Cell Biology.",
+      "relatedConcepts": ["SRP", "TOM/TIM", "TOC/TIC"],
+      "source": "lecture"
+    },
+    {
+      "name": "Rab GTPases & Ran-GTP Nuclear Cycle",
+      "definition": "Small GTPase switches governing vesicular targeting (Rab) and nucleocytoplasmic transport (Ran).",
+      "explanation": "Rab-GEF exchanges GDP for GTP to activate vesicle-to-target recognition, while nuclear Ran-GEF converts Ran-GDP to Ran-GTP to drive cargo release inside the nucleus.",
+      "importance": "Unifies GTPase switch logic across two distinct trafficking routes.",
+      "relatedConcepts": ["COPI", "Nucleoporins", "Gated Transport"],
+      "source": "lecture"
+    },
+    {
+      "name": "Wee1 vs. CAK CDK Regulation",
+      "definition": "Opposing kinases controlling CDK catalytic activity during cell-cycle progression.",
+      "explanation": "Wee1 introduces inhibitory phosphorylation on CDK, whereas CAK (CDK-Activating Kinase) adds activating phosphorylation; together with cyclins and checkpoint sensors (e.g., MDM2/DNA damage pathways), they gate transitions.",
+      "importance": "Central regulatory logic for G1/S and G2/M checkpoint mutation questions.",
+      "relatedConcepts": ["Cyclin–CDK", "G1/S Checkpoint", "Ras–MAPK"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Cell Biology One Shot (2dhje_qLjco)\n## 1. Prokaryotes & Organelles\n- Bacteria: capsule/slime layer (adhesion), peptidoglycan wall\n- Nucleus: double membrane, nuclear lamin vs. laminin\n- Mitochondria: circular dsDNA, semiautonomous\n- SER: lipid synthesis, detoxification, Ca²⁺ storage\n- Lysosome: acidic pH via V-type H⁺-ATPase\n- Glyoxysome: seed fat → carbohydrate\n## 2. Plasma Membrane\n- Lipids: glycerol phospholipids, sphingolipids, glycolipids, cholesterol\n- Lipid rafts & Tm (cis ↑ fluidity, saturated ↑ Tm)\n- Proteins: transmembrane helices, farnesyl (isoprene) anchor\n- Assay: FRAP measures recovery time & fluidity\n## 3. Transport & Action Potential\n- Diffusion: osmosis, aquaporins, facilitated (saturable)\n- Pumps: P-type (Na⁺/K⁺-ATPase), V-type (H⁺-ATPase)\n- ORS: apical Na⁺–glucose symporter\n- Ion channels: selectivity filter strips hydration shell\n- Depolarization: Na⁺ influx → near E_Na\n## 4. Cytoskeleton\n- Actin: Arp2/3 branching\n- Microtubules: motor proteins & metaphase-arrest drugs\n## 5. Protein Trafficking\n- ER: SRP pauses elongation → Sec61 (co-translational); Sec62/63/71 (post-translational)\n- Vesicles: COPI (retrograde), Rab-GEF/Rab-GTP\n- Nucleus: gated transport, nuclear Ran-GEF\n- Organelles: TOM/TIM/OXA1 (mito), TOC/TIC (chloroplast)\n## 6. Cell Cycle\n- Interphase (G1, S, G2) & M phase (prophase hallmarks)\n- Yeast: single Cdk1 + different cyclins\n- G1/S commitment checkpoint & Ras–MAPK entry\n- Kinases: Wee1 (inhibitory) vs. CAK (activating)\n- DNA damage checkpoint: MDM2 axis",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which translocon complex specifically handles co-translational translocation into the eukaryotic ER, and which protein halts elongation during targeting?",
+      "options": ["Sec62/63/71 and Ran-GEF", "Sec61 complex and SRP", "OXA1 and Rab-GEF", "TIC/TOC and Arp2/3"],
+      "answerIndex": 1,
+      "explanation": "As reviewed in the lecture (3:25:05–3:30:09), SRP pauses translation elongation and co-translational translocation proceeds through the Sec61 complex; Sec62/63/71 acts in eukaryotic post-translational ER translocation."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "During ion transport across selective ion channels, what must happen to the ion at the selectivity filter before crossing the pore?",
+      "options": ["It must be covalently phosphorylated like in P-type pumps", "Its hydration shell must be removed", "It must bind a Rab-GTP adaptor", "It must be packaged into a COPI vesicle"],
+      "answerIndex": 1,
+      "explanation": "The lecture highlights (2:25:42) that ion channels strip the hydration shell at the selectivity filter so that only the naked, properly sized ion passes through passively."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which kinase places inhibitory phosphorylation on CDKs, and which kinase places activating phosphorylation?",
+      "options": ["CAK is inhibitory; Wee1 is activating", "Wee1 is inhibitory; CAK is activating", "Both Wee1 and CAK are inhibitory", "Rab-GEF is inhibitory; Ran-GEF is activating"],
+      "answerIndex": 1,
+      "explanation": "At 4:28:12, the lecture states that Wee1 kinase mediates inhibitory phosphorylation while CAK (CDK-Activating Kinase) performs activating phosphorylation."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "How do lipid rafts and fatty acid saturation influence the transition temperature (Tm) and fluidity of a plasma membrane?",
+      "modelAnswer": "Lipid rafts are compact microdomains enriched in cholesterol, sphingolipids, and glycolipids. Membranes rich in saturated fatty acids pack tightly, have lower fluidity, and therefore require more heat (higher Tm) to shift from a gel-like state to a fluid state. Cis double bonds create kinks that loosen packing, raising fluidity and lowering Tm.",
+      "explanation": "Directly synthesizes the membrane biophysics review across 1:23:53–1:33:29."
+    },
+    {
+      "type": "definition",
+      "difficulty": "easy",
+      "question": "Define P-type and V-type ATPase pumps and give one cellular example of each mentioned in the lecture.",
+      "modelAnswer": "P-type ATPases are ATP-driven pumps that undergo phosphorylation during solute transport (e.g., the Na⁺/K⁺-ATPase). V-type ATPases are vacuolar/lysosomal H⁺-ATPase proton pumps that hydrolyze ATP to maintain an acidic organellar lumen (e.g., lysosomal acidification).",
+      "explanation": "Covers the pump classification taught at 41:57 and 2:16:01."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "A mitochondrial matrix protein must be inserted across/into the inner mitochondrial membrane via the conservative sorting pathway. Which translocon mentioned in the lecture handles this step, and how does it compare to chloroplast translocons?",
+      "modelAnswer": "The OXA1 translocon handles insertion/transfer across the mitochondrial inner membrane alongside the TOM and TIM import complexes. In contrast, chloroplasts use the TOC and TIC translocon complexes.",
+      "explanation": "Connects the organellar translocon comparison presented at 3:57:16."
+    }
+  ]
+}

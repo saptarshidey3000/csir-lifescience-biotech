@@ -1,0 +1,183 @@
+{
+  "video_id": "5kC-TlmhLys",
+  "playlist_id": "youtube-PLdVcSkFn3rbI",
+  "subject_id": "development-biology",
+  "title": "Evolution of Behaviour Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Digest contains 61 evenly sampled 30s blocks out of 196 total across 1:42:54; intermediate worked steps (e.g., exact numerical values in the nephew/niece inclusive fitness calculation at 48:25–51:33 and some GATE/MCQs) are partially sampled and should be checked against the full video.",
+    "At 04:19, auto-captions transcribed 'Vervet monkey' as 'वॉरवेट मंकी' and 'alarm call' as 'अलार्म खोल'.",
+    "At 05:51 and 1:17:27, auto-captions rendered 'natural selection' / 'sexual selection' as 'नेचुरल सेक्शन' / 'सेक्सुअल सेक्शन', and 'Fisherian runaway' (mentioned at 1:08:11) as 'आर ए फिशर वाला मॉडल'.",
+    "At 57:21 and 1:34:08, auto-captions rendered 'Ivan Pavlov' as 'इयान पैवलो', 'habituation' as 'हैबचुएशन', and 'startles' as 'स्टार्स/स्टारले/स्टारल्स'.",
+    "Note that the digest metadata assigns subject_id 'development-biology' (playlist-level mapping); the lecture content itself covers Evolution of Behaviour (CSIR NET Unit 11)."
+  ],
+  "summary": {
+    "overview": "This Part 2 practice and concept session on the evolution of behaviour explains altruistic behaviour through classic biological examples (vervet monkey alarm calls, vampire bat blood sharing, worker honeybee defensive stinging), derives coefficients of relatedness (r) in diploid and haplodiploid systems, applies Hamilton's rule (rB > C) and inclusive fitness calculations, and closes with practice questions covering sexual selection, dominance hierarchies, insight learning, latent learning, and habituation versus sensitization.",
+    "mainTopics": [
+      "Altruistic behaviour: actor cost versus recipient benefit and classic examples",
+      "Haplodiploid sex determination in eusocial honeybees (diploid queen/workers vs. haploid drone)",
+      "Coefficient of relatedness (r) calculations in diploid and haplodiploid families",
+      "Hamilton's rule (rB > C) and predicting evolution of helping behaviour",
+      "Direct, indirect, and inclusive fitness numerical problem-solving",
+      "Sexual selection (Fisherian runaway concept) and stabilizing selection recap",
+      "Dominance hierarchy, insight learning, latent learning, habituation, and sensitization"
+    ],
+    "importantExplanations": [
+      "In an altruistic act, the actor incurs a direct survival or reproductive cost (C) while increasing the recipient's fitness (B); examples include vervet monkey alarm calls, vampire bat blood regurgitation to unfed roost-mates, and worker honeybees dying after stinging a vertebrate intruder.",
+      "In haplodiploid honeybees, males (drones) develop from unfertilized haploid eggs (n), while queens and workers are diploid (2n). A mother shares r = 0.5 with her son, whereas a son transmits 100% of his genome into gametes, giving r = 1.0 from son to mother.",
+      "Because all sperm from a haploid father are genetically identical, full sisters share 100% of their paternal set (0.5 of total genome) plus on average 50% of their maternal set (0.25 of total genome), yielding an average relatedness of r = 0.75—higher than a female's relatedness to her own offspring (r = 0.5).",
+      "Under Hamilton's rule (rB > C), altruistic helping evolves whenever the genetic benefit to the recipient weighted by relatedness (rB) exceeds the actor's direct cost (C); e.g., when a worker loses 1 offspring (C = 1) to help a queen produce extra offspring, rB > 1 favors helping.",
+      "Inclusive fitness is the sum of direct fitness (offspring produced directly weighted by r = 0.5 each) and indirect fitness (relatives' surviving offspring aided by the actor weighted by the actor's r to those relatives).",
+      "Learned behaviours discussed include insight learning (chimpanzee stacking boxes to reach suspended bananas), latent learning (hidden learning displayed only when needed), habituation (decreasing response to a repeated harmless stimulus, e.g., fish ceasing to startle at hand claps or a new dog ignoring harmless visitors), and sensitization (increasing response to a stimulus)."
+    ],
+    "keyTakeaways": [
+      "Always verify the direction of relatedness in haplodiploids: mother → son is 0.5, son → mother is 1.0, and full sister ↔ full sister averages 0.75.",
+      "Hamilton's rule condition for altruism to evolve is rB > C (higher r makes altruism easier to evolve).",
+      "Inclusive fitness = Direct fitness + Indirect fitness (never forget to multiply surviving own offspring by r = 0.5 in diploid organisms).",
+      "Dominance hierarchies (e.g., yellow baboons) grant dominant individuals preferential access to food and mates.",
+      "Habituation reduces responsiveness to repeated benign stimuli; sensitization heightens responsiveness."
+    ],
+    "finalSummary": "The lecture bridges evolutionary theory and quantitative CSIR NET problem-solving for animal behaviour. By linking haplodiploid relatedness asymmetry (r = 0.75 between full sisters) directly to Hamilton's rule (rB > C) and inclusive fitness accounting, it explains why eusocial altruism evolves, before reinforcing key innate and learned behaviour classifications including dominance hierarchies, insight learning, latent learning, and habituation."
+  },
+  "timestamps": [
+    { "time": "00:09", "seconds": 9, "title": "Session Introduction & Scope", "description": "Opening remarks introducing Part 2 of Evolution of Behaviour questions covering basic innate and learned behaviour." },
+    { "time": "01:15", "seconds": 75, "title": "Innate vs. Learned Behaviour Overview", "description": "Context on commonly tested topics and note that rarer evolution questions will be covered separately." },
+    { "time": "02:16", "seconds": 136, "title": "Altruistic Behaviour: Actor & Recipient", "description": "Defines altruistic behaviour involving an actor performing a costly act that benefits another individual." },
+    { "time": "04:19", "seconds": 259, "title": "Alarm Calling in Vervet Monkeys", "description": "Illustrates predation risk when a vervet monkey gives an alarm call to warn group members of a predator." },
+    { "time": "09:29", "seconds": 569, "title": "Blood Sharing in Vampire Bats", "description": "Explains how fed vampire bats share blood meals with roost-mates that failed to feed that night." },
+    { "time": "11:33", "seconds": 693, "title": "Worker Honeybee Defensive Stinging", "description": "Describes suicidal stinging by worker bees when defending the colony against vertebrate intruders." },
+    { "time": "13:06", "seconds": 786, "title": "Haplodiploid Sex Determination", "description": "Distinguishes haploid drones developing from unfertilized eggs from diploid queens and workers." },
+    { "time": "14:39", "seconds": 879, "title": "Hamilton's Rule: Cost (C) & Benefit (B)", "description": "Introduces the cost to the actor (C) and benefit to the recipient (B) in altruistic interactions." },
+    { "time": "18:47", "seconds": 1127, "title": "Coefficient of Relatedness (r)", "description": "Defines r as the proportion of genes/genome shared between individuals across mating systems." },
+    { "time": "20:21", "seconds": 1221, "title": "Mother–Son vs. Son–Mother Relatedness", "description": "Walks through haplodiploid inheritance showing why mother-to-son differs from son-to-mother relatedness." },
+    { "time": "27:43", "seconds": 1663, "title": "Full-Sister Relatedness in Haplodiploids", "description": "Compares female offspring genotypes to derive an average relatedness of r = 0.75 among full sisters." },
+    { "time": "31:30", "seconds": 1890, "title": "Applying Hamilton's Rule (rB > C)", "description": "Demonstrates numerically how higher r enables helping behaviour to evolve when rB exceeds C." },
+    { "time": "48:25", "seconds": 2905, "title": "Inclusive Fitness Practice Problem", "description": "Sets up direct and indirect fitness calculation involving 5 surviving offspring plus saving nieces/nephews." },
+    { "time": "58:54", "seconds": 3534, "title": "Exam Strategy & Mindset Guidance", "description": "Brief mid-lecture discussion on staying calm, focused revision, and avoiding exam-hall stress." },
+    { "time": "1:17:27", "seconds": 4647, "title": "Sexual Selection & Trait Exaggeration", "description": "Explains female preference driving exaggeration of a male trait (runaway sexual selection concept)." },
+    { "time": "1:20:31", "seconds": 4831, "title": "Eusocial Insects Relatedness Question", "description": "Contrasts sister-to-sister relatedness (r = 0.75) with female-to-offspring relatedness (r = 0.5)." },
+    { "time": "1:26:47", "seconds": 5207, "title": "Dominance Hierarchy in Yellow Baboons", "description": "Identifies yellow baboons as an example of dominance hierarchy providing preferential food and mate access." },
+    { "time": "1:30:30", "seconds": 5430, "title": "Insight Learning Example", "description": "Presents the chimpanzee/monkey problem with hanging bananas and wooden boxes on the floor." },
+    { "time": "1:32:34", "seconds": 5554, "title": "Latent Learning", "description": "Defines hidden learning that is acquired earlier and expressed only when needed." },
+    { "time": "1:34:08", "seconds": 5648, "title": "Habituation vs. Sensitization", "description": "Contrasts decreasing response (habituation, e.g., fish tank hand-clap) with increasing response (sensitization)." }
+  ],
+  "study_notes": "## 1. Lecture Overview\n\nThis session focuses on the **evolutionary basis of altruistic behaviour**, **kin selection**, **Hamilton's rule**, and **inclusive fitness**, followed by practice questions on **innate and learned animal behaviours**.\n\n---\n\n## 2. Altruistic Behaviour & Classic Examples\n\n- **Definition:** An **actor** performs a behaviour that **reduces its own direct survival or reproductive success (cost, $C$)** while **increasing the fitness of another individual / recipient (benefit, $B$)**.\n- Because natural selection ordinarily eliminates traits that lower an individual's own survival or reproduction, altruism requires an evolutionary explanation (kin selection / indirect fitness).\n\n### Examples Discussed in Lecture\n1. **Vervet Monkey Alarm Calls:** A monkey spotting a predator gives an alarm call warning the group, drawing predator attention and lowering its own survival probability.\n2. **Vampire Bat Food Sharing:** Bats returning with a blood meal regurgitate/share blood with roost-mates that failed to feed that night.\n3. **Worker Honeybee Defensive Stinging:** Workers sting vertebrate intruders to protect the hive; the stinger becomes lodged in the intruder's skin, killing the worker.\n\n---\n\n## 3. Haplodiploidy & Coefficient of Relatedness ($r$)\n\n### Haplodiploid System in Honeybees\n- **Males (Drones):** Develop from **unfertilized eggs** → **haploid ($n$)**.\n- **Females (Queens & Workers):** Develop from **fertilized eggs** → **diploid ($2n$)**.\n\n### Coefficient of Relatedness ($r$)\n$r$ measures the probability/proportion of genes shared by common descent between actor and recipient.\n\n| Relationship | System | Value of $r$ |\n| :--- | :--- | :---: |\n| **Monozygotic twins** | Diploid | `1.0` |\n| **Parent ↔ Offspring** | Diploid | `0.5` |\n| **Mother → Son** | Haplodiploid | `0.5` |\n| **Son → Mother** | Haplodiploid | `1.0` |\n| **Full Sister ↔ Full Sister** | Haplodiploid | **`0.75`** |\n| **Female ↔ Own Offspring** | Haplodiploid | `0.5` |\n| **Aunt/Uncle ↔ Niece/Nephew** *(diploid, supplementary context)* | Diploid | `0.25` |\n\n### Why Are Haplodiploid Full Sisters Related by $r = 0.75$?\n- All sperm from a haploid father carry the **exact same paternal genome** → sisters share **100%** of their paternal chromosomes ($0.5$ of their total genome).\n- From their diploid mother, sisters share **50%** on average of their maternal chromosomes ($0.25$ of their total genome).\n- Total average relatedness:\n\n$$r_{\\text{sister-sister}} = 0.5 + 0.25 = 0.75$$\n\nBecause $0.75 > 0.5$, a female worker is genetically **more closely related to her full sisters than to her own offspring**, favoring the evolution of eusocial helping.\n\n---\n\n## 4. Hamilton's Rule & Inclusive Fitness\n\n### Hamilton's Rule\nAltruistic behaviour evolves when the genetic benefit to the recipient, weighted by relatedness ($r$), exceeds the cost to the actor:\n\n$$r \\cdot B > C$$\n\n- **$r$** = coefficient of relatedness between actor and recipient\n- **$B$** = fitness benefit gained by the recipient (e.g., extra offspring produced)\n- **$C$** = fitness cost paid by the actor (e.g., own offspring foregone)\n\n### Inclusive Fitness\n$$\\text{Inclusive Fitness} = \\text{Direct Fitness} + \\text{Indirect Fitness}$$\n\n- **Direct fitness (diploid):** Number of own surviving reproducing offspring × $r$ (`0.5`). In the lecture problem where 5 of 10 offspring survive to reproduce:\n\n$$\\text{Direct Fitness} = 0.5 \\times 5 = 2.5$$\n\n- **Indirect fitness:** Additional surviving relatives aided by the actor × $r$ between actor and those relatives *(exact count of nieces/nephews was truncated in the sampled transcript blocks — verify against full recording)*.\n\n---\n\n## 5. Additional Behaviour & Selection Concepts Covered\n\n### Sexual Selection (Runaway Concept)\n- When females prefer a specific male trait, the **male trait becomes increasingly exaggerated** alongside female preference for that trait (Fisherian runaway selection, referenced at `1:08:11` and `1:17:27`).\n\n### Stabilizing Selection Recap\n- In the trait-distribution graph (`1:22:39`), the **mean stays constant** (e.g., 8.5) while **standard deviation decreases** (variance narrows around the mean).\n\n### Behaviour Categories Practiced\n\n| Behaviour / Learning Type | Key Feature / Lecture Example |\n| :--- | :--- |\n| **Dominance Hierarchy** | Social ranking granting preferential access to **food and mates** (e.g., **yellow baboons**). |\n| **Insight Learning** | Sudden problem-solving without trial-and-error (e.g., monkey/chimpanzee stacking boxes to reach hanging bananas). |\n| **Latent Learning** | Learning acquired silently and displayed only later when a need/incentive arises. |\n| **Habituation** | **Decreasing response** to a repeated, harmless stimulus (e.g., fish ceasing to startle at hand claps; dog stopping barking at familiar harmless visitors). |\n| **Sensitization** | **Increasing response** to a repeated or noxious stimulus. |\n\n---\n\n## 6. Key Definitions\n- **Altruism:** Behaviour reducing the actor's direct fitness while increasing the recipient's fitness.\n- **Haplodiploidy:** Sex-determination system in which unfertilized eggs yield haploid males and fertilized eggs yield diploid females.\n- **Inclusive Fitness:** Sum of direct fitness (own offspring) and indirect fitness (aided relatives' offspring weighted by $r$).\n\n---\n\n## 7. Examination-Oriented Summary\n1. For altruism questions, always plug numbers cleanly into **`rB > C`** and identify clearly who is the **actor** ($C$) and who is the **recipient** ($B$).\n2. Memorize haplodiploid $r$ asymmetries: **`mother → son = 0.5`**, **`son → mother = 1.0`**, **`sister ↔ sister = 0.75`**, **`female ↔ own offspring = 0.5`**.\n3. In **inclusive fitness** problems, never count raw offspring as direct fitness—multiply own surviving offspring by **`0.5`** (in diploid species).\n4. Distinguish **habituation** (response ↓) from **sensitization** (response ↑), and recognize **yellow baboons** as a classic dominance hierarchy example.\n5. *Scope note:* Part of the session (`58:54–1:15:23`) includes informal Q&A and exam-mindset mentoring rather than new syllabus concepts.",
+  "key_concepts": [
+    {
+      "name": "Altruistic Behaviour",
+      "definition": "A behaviour in which an actor lowers its own survival or reproductive success to benefit a recipient.",
+      "explanation": "Examples discussed include vervet monkey alarm calls, vampire bat blood sharing with unfed individuals, and worker honeybee suicidal stinging to defend the colony.",
+      "importance": "Core evolutionary puzzle explained by kin selection and inclusive fitness.",
+      "relatedConcepts": ["Hamilton's Rule", "Kin Selection", "Inclusive Fitness"],
+      "source": "lecture"
+    },
+    {
+      "name": "Haplodiploidy",
+      "definition": "A sex-determination system where males (drones) are haploid from unfertilized eggs and females (queens/workers) are diploid from fertilized eggs.",
+      "explanation": "Generates asymmetric relatedness values inside honeybee colonies: son → mother is 1.0, mother → son is 0.5, and full sisters share r = 0.75 on average.",
+      "importance": "Explains the frequent evolution of eusocial worker sterility in Hymenoptera.",
+      "relatedConcepts": ["Coefficient of Relatedness (r)", "Eusocial Insects"],
+      "source": "lecture"
+    },
+    {
+      "name": "Coefficient of Relatedness (r)",
+      "definition": "The fraction of genes/genome shared between two individuals by common descent.",
+      "explanation": "Equals 1.0 for monozygotic twins, 0.5 for diploid parent-offspring, 0.75 for haplodiploid full sisters, and 0.25 for diploid nieces/nephews (supplementary context).",
+      "importance": "Directly scales the benefit term (B) in Hamilton's rule and indirect fitness.",
+      "relatedConcepts": ["Hamilton's Rule", "Haplodiploidy"],
+      "source": "lecture"
+    },
+    {
+      "name": "Hamilton's Rule (rB > C)",
+      "definition": "Quantitative criterion stating that altruism evolves when relatedness-weighted benefit exceeds the actor's cost.",
+      "explanation": "Even if an actor sacrifices 1 unit of direct fitness (C = 1), helping evolves whenever r × B > 1—favored by high relatedness (r) or high recipient gain (B).",
+      "importance": "Highest-yield equation in CSIR NET behavioural ecology questions.",
+      "relatedConcepts": ["Altruistic Behaviour", "Coefficient of Relatedness (r)"],
+      "source": "lecture"
+    },
+    {
+      "name": "Inclusive Fitness",
+      "definition": "The total genetic contribution of an individual equal to direct fitness plus indirect fitness.",
+      "explanation": "Direct fitness counts surviving own offspring multiplied by r (0.5 in diploids). Indirect fitness counts extra surviving relatives produced due to the actor's help, multiplied by r.",
+      "importance": "Frequently tested as numerical Part C problems.",
+      "relatedConcepts": ["Direct Fitness", "Indirect Fitness", "Hamilton's Rule"],
+      "source": "lecture"
+    },
+    {
+      "name": "Dominance Hierarchy",
+      "definition": "A social ranking structure within a group that establishes preferential access to resources.",
+      "explanation": "Exemplified in the lecture by yellow baboons; dominant individuals gain priority access to both food and mates.",
+      "importance": "Classic social behaviour term tested in conceptual MCQs.",
+      "relatedConcepts": ["Agonistic Behaviour", "Social Behaviour"],
+      "source": "lecture"
+    },
+    {
+      "name": "Insight & Latent Learning",
+      "definition": "Two cognitive learning modes: sudden problem-solving (insight) and delayed expression of acquired information (latent).",
+      "explanation": "Insight learning is illustrated by a chimpanzee stacking wooden boxes to reach hanging bananas; latent learning stays hidden until an incentive/need triggers its display.",
+      "importance": "Helps differentiate cognitive learning types from associative conditioning.",
+      "relatedConcepts": ["Learned Behaviour", "Trial-and-Error Learning"],
+      "source": "lecture"
+    },
+    {
+      "name": "Habituation vs. Sensitization",
+      "definition": "Non-associative learning forms involving decreased (habituation) or increased (sensitization) response to repeated stimuli.",
+      "explanation": "A fish transferred to a tank initially startles at hand claps but later stops responding (habituation); a new dog stops barking at harmless visitors. Sensitization does the opposite.",
+      "importance": "Commonly tested definitions in innate/learned behaviour MCQs.",
+      "relatedConcepts": ["Non-associative Learning", "Stimulus Response"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Evolution of Behaviour Part 2 (5kC-TlmhLys)\n## 1. Altruistic Behaviour\n- Actor pays cost (C); Recipient gains benefit (B)\n- Classic Examples\n  - Vervet monkey alarm calls\n  - Vampire bat blood sharing\n  - Worker honeybee suicidal stinging\n## 2. Haplodiploidy & Relatedness (r)\n- Drone (male): haploid (n), unfertilized egg\n- Queen & Worker (female): diploid (2n)\n- Relatedness Values\n  - Monozygotic twins: r = 1.0\n  - Diploid parent ↔ offspring: r = 0.5\n  - Haplodiploid mother → son: r = 0.5\n  - Haplodiploid son → mother: r = 1.0\n  - Haplodiploid full sisters: r = 0.75\n## 3. Hamilton's Rule & Fitness\n- Hamilton's Rule: rB > C\n- Inclusive Fitness\n  - Direct fitness (0.5 × surviving own offspring)\n  - Indirect fitness (r × aided relatives' offspring)\n## 4. Selection & Learning Types\n- Sexual selection: trait exaggeration\n- Stabilizing selection: constant mean, lower SD\n- Dominance hierarchy (yellow baboons)\n  - Priority access to food & mates\n- Learning\n  - Insight learning (box & banana)\n  - Latent learning (expressed when needed)\n  - Habituation (response ↓)\n  - Sensitization (response ↑)",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "In a haplodiploid honeybee colony, what is the average coefficient of relatedness (r) between two full sisters?",
+      "options": ["0.25", "0.50", "0.75", "1.00"],
+      "answerIndex": 2,
+      "explanation": "Full sisters share 100% of their paternal genome (0.5 of total) from the haploid father and on average 50% of their maternal genome (0.25 of total) from the diploid mother, totaling r = 0.75."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "A worker honeybee foregoes producing 1 own offspring (C = 1) to help the queen raise extra full sisters. What is the minimum value of rB needed for this altruistic act to be favored under Hamilton's rule?",
+      "options": ["Less than 0.5", "Equal to 0.75", "Greater than 1.0", "Greater than 2.0"],
+      "answerIndex": 2,
+      "explanation": "Under Hamilton's rule (rB > C), helping evolves only when rB exceeds the actor's cost C. Since C = 1, rB must be greater than 1.0."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "A fish placed in a new aquarium initially startles whenever someone claps nearby, but after repeated harmless claps it stops responding. Which form of learning is this?",
+      "options": ["Sensitization", "Habituation", "Latent learning", "Insight learning"],
+      "answerIndex": 1,
+      "explanation": "Habituation is defined as a gradual decrease in responsiveness to a repeated, harmless stimulus (lecture 1:34:08–1:35:40)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In yellow baboons, social dominance hierarchies primarily confer which advantage to higher-ranking individuals?",
+      "options": ["Increased haploid male production", "Preferential access to food and mates", "Complete elimination of genetic drift", "Permanent loss of learned behaviours"],
+      "answerIndex": 1,
+      "explanation": "As highlighted at 1:26:47–1:28:18, dominance hierarchy provides dominant individuals preferential access to food and mates."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Explain why mother-to-son relatedness differs from son-to-mother relatedness in haplodiploid organisms.",
+      "modelAnswer": "A diploid mother (2n) passes half of her chromosomes to her unfertilized egg, so she shares 50% of her genome with her son (mother → son, r = 0.5). In contrast, the haploid son (n) inherits all of his chromosomes exclusively from his mother, so 100% of his genome is present in her (son → mother, r = 1.0).",
+      "explanation": "Asymmetry arises directly from the ploidy difference between diploid mothers and haploid males (20:21–21:57)."
+    },
+    {
+      "type": "application",
+      "difficulty": "hard",
+      "question": "In a diploid species, an individual has 10 offspring of which 5 survive to reproduce. Calculate its direct fitness component toward inclusive fitness, and state what additional term is needed for total inclusive fitness.",
+      "modelAnswer": "Direct fitness = 0.5 × 5 surviving reproducing offspring = 2.5. To obtain total inclusive fitness, add indirect fitness: (coefficient of relatedness r) × (number of additional surviving offspring of relatives produced solely due to the individual's help).",
+      "explanation": "Matches the inclusive fitness structure worked through at 48:25–51:33, weighting surviving own offspring by r = 0.5."
+    }
+  ]
+}

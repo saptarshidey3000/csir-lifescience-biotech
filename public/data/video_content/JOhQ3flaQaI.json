@@ -1,0 +1,202 @@
+{
+  "video_id": "JOhQ3flaQaI",
+  "playlist_id": "youtube-PLRCavZUMOEC0",
+  "subject_id": "biochemistry",
+  "title": "Biochemistry | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Transcript digest is evenly sampled (61 of 105 30-second blocks across 1:09:57), so a few intermediate examples (e.g., exact pH values on the whiteboard at 10:02–11:55 and the exact chemical reagent at 1:02:00) are not fully captured verbatim.",
+    "At 15:24–16:50, auto-captions printed 'pH 2' for what the lecturer then immediately calls '+2' (charge +2 vs. −5); standard charge notation is used.",
+    "At 37:11–38:13, the lecturer points to slide diagrams naming techniques that detect 3°, 2°, and 1° structure loss; those specific technique names are not spoken in the sampled digest blocks — verify against the video slide.",
+    "At 59:25, auto-captions rendered 'trypsin' as 'ट्रिप्सिन', 'chymotrypsin' as 'काइमोट्रिप्सिन', 'lysine' as 'लाइसिन', and 'phenylalanine' as 'फिनाइल एलेनिन'.",
+    "At 1:02:00, the lecturer describes chemical cleavage after methionine ('नंबर वन ये मेथियोनीन के बाद डाइजेशन करते हैं'); standard textbook reagent is CNBr (cyanogen bromide) — verify slide label.",
+    "At 1:04:29, auto-captions rendered 'A280 / OD value' as 'ए टू एट वैल्यू मीन्स ओडी वैल्यू'."
+  ],
+  "summary": {
+    "overview": "A focused 70-minute rapid revision session opening the 60 Days Challenge on protein chemistry. It progresses systematically through protein solubility (hydration layer diameter, salting out, pH relative to pI, net charge, and hydrophilic percentage vs. count), protein denaturation and melting temperature (Tm) including unfolded/misfolded/aggregated free-energy states, peptide sequencing cleavage rules (trypsin, chymotrypsin, pepsin, carboxypeptidase A/B, proline blocking, and methionine chemical cleavage), and UV absorbance (A280) increase upon denaturation.",
+    "mainTopics": [
+      "Protein solubility in water and the hydration layer diameter relationship",
+      "Salting out: effect of high salt concentration ('third party') on solubility",
+      "pH vs. pI symmetry: protonation, deprotonation, and net charge comparisons (+2 vs. −5)",
+      "Analogy to agarose gel electrophoresis: surface topology vs. molecular weight",
+      "Percentage vs. absolute count of hydrophilic residues",
+      "Hierarchical protein denaturation (3° → 2° → 1°), reversibility, and melting temperature (Tm)",
+      "Unfolded, misfolded, and aggregated protein states (intra- vs. inter-molecular interactions; lowest free energy of aggregates)",
+      "Peptide sequencing cleavage specificities, proline-blocking rule, and UV absorbance (A280) of denatured proteins"
+    ],
+    "importantExplanations": [
+      "Protein solubility depends inversely on the diameter of the hydration layer described in the lecture (smaller hydration layer diameter → higher solubility; verify whiteboard diagram context).",
+      "Salt acts as a 'third party' between protein and water; at extremely high salt concentrations, solubility decreases sharply — a phenomenon known as salting out.",
+      "Symmetrical distances from pI (e.g., pH 4 vs. pH 8 when pI = 6) produce equivalent magnitudes of protonation (positive) and deprotonation (negative).",
+      "Just as linear vs. circular DNA migration on an agarose gel can only be attributed to topology when molecular weights are equal, comparing solubility of proteins of differing lengths requires using percentage hydrophilicity rather than raw residue counts.",
+      "Thermal denaturation progresses hierarchically: loss of 3° and 2° structure can be reversible upon cooling, whereas loss of 1° structure is irreversible; Tm is the temperature at which 50% of the protein is denatured/unfolded.",
+      "Proline bends the polypeptide backbone; when positioned right at/adjacent to a protease cleavage site it prevents protease action, whereas a proline positioned away/on the opposite side permits normal cleavage."
+    ],
+    "keyTakeaways": [
+      "Salting out = precipitation/decreased solubility at very high salt concentration.",
+      "When comparing two proteins of different lengths, compare hydrophilic percentage (e.g., both 40%) rather than total count of hydrophilic amino acids.",
+      "Higher structural stability directly yields a higher melting temperature (Tm), where 50% of protein is unfolded.",
+      "Aggregation involves uncontrolled inter-molecular interactions and occupies the lowest free energy among unfolded, misfolded, and aggregated states.",
+      "Trypsin cleaves after Lys/Arg; chymotrypsin after Trp/Tyr/Phe; carboxypeptidases A and B act from the C-terminus; chemical cleavage after Met (CNBr); denatured proteins show higher A280 because buried aromatic residues become exposed."
+    ],
+    "finalSummary": "This concise protein-chemistry sprint links physical principles (hydration, salt, pH/pI charge, and hydrophilic percentage) to thermodynamic behavior (Tm, reversibility, aggregation free energy) and practical biochemical characterization (protease/chemical sequencing with proline rules and A280 UV hyperchromicity upon unfolding)."
+  },
+  "timestamps": [
+    { "time": "01:33", "seconds": 93, "title": "Session Start: Protein Chemistry Sprint", "description": "Opens the first 60 Days Challenge class by prioritizing protein chemistry revision." },
+    { "time": "02:08", "seconds": 128, "title": "Protein Solubility in Water", "description": "Introduces water as the solvent surrounding protein molecules." },
+    { "time": "03:13", "seconds": 193, "title": "Hydration Layer Diameter", "description": "Defines the hydration layer around a protein and compares smaller vs. larger layer diameters." },
+    { "time": "05:49", "seconds": 349, "title": "Introducing Salt as the 'Third Party'", "description": "Moves beyond two-party protein–water interaction to examine how salt influences solubility." },
+    { "time": "07:47", "seconds": 467, "title": "Salting Out", "description": "Defines salting out as decreased protein solubility at extremely high salt concentration." },
+    { "time": "10:02", "seconds": 602, "title": "pH vs. pI Example (pI = 6)", "description": "Sets up solubility comparison at different pH values around a protein with pI = 6." },
+    { "time": "13:06", "seconds": 786, "title": "Symmetric Protonation & Deprotonation", "description": "Compares pH 4 vs. pH 8 (around pI 6) and pH 4 vs. pH 10 in terms of net positive/negative charge." },
+    { "time": "15:24", "seconds": 924, "title": "Net Charge Comparison (+2 vs. −5)", "description": "Compares two proteins with net charges +2 and −5 to judge magnitude of water interaction and solubility." },
+    { "time": "24:09", "seconds": 1449, "title": "Agarose Gel Analogy: Surface Topology", "description": "Draws an analogy to agarose gel electrophoresis migration governed by surface topology." },
+    { "time": "26:44", "seconds": 1604, "title": "Equal Molecular Weight Requirement", "description": "Stresses that comparing linear vs. circular DNA migration is valid only when both share the same molecular weight." },
+    { "time": "30:41", "seconds": 1841, "title": "Percentage vs. Count of Hydrophilic Residues", "description": "Shows why two proteins of different lengths can both have 40% hydrophilic residues (e.g., 2 out of 5)." },
+    { "time": "33:24", "seconds": 2004, "title": "Protein Denaturation Introduction", "description": "Begins discussing stepwise structural loss under increasing temperature." },
+    { "time": "35:41", "seconds": 2141, "title": "Reversibility (2°/3°) vs. Loss of 1° Structure", "description": "Contrasts renaturation upon cooling after 3°/2° loss with irreversible loss of 1° structure." },
+    { "time": "37:11", "seconds": 2231, "title": "Detecting Intact 3°, 2°, and 1° Structures", "description": "Points to analytical techniques used to verify integrity at each structural level." },
+    { "time": "38:54", "seconds": 2334, "title": "Melting Temperature (Tm)", "description": "Defines Tm as the temperature at which 50% of the protein is denatured/unfolded (example: 50 °C)." },
+    { "time": "42:16", "seconds": 2536, "title": "Stability–Tm Correlation", "description": "States directly that greater protein stability results in a higher melting point (Tm)." },
+    { "time": "48:55", "seconds": 2935, "title": "Unfolded, Misfolded & Aggregated States", "description": "Distinguishes newly synthesized unfolded chains, intra-molecular misfolding, and inter-molecular aggregation." },
+    { "time": "52:07", "seconds": 3127, "title": "Aggregated State Has Lowest Free Energy", "description": "Explains that irregular aggregated protein polymers occupy the lowest free-energy level." },
+    { "time": "53:29", "seconds": 3209, "title": "Peptide & Protein Sequencing", "description": "Transitions to enzymatic and chemical cleavage methods for sequencing peptides." },
+    { "time": "55:33", "seconds": 3333, "title": "Proline Blocking Cleavage", "description": "Demonstrates cases where cleavage occurs vs. fails due to neighboring proline position." },
+    { "time": "59:25", "seconds": 3565, "title": "Protease Cleavage Specificities", "description": "Reviews Trypsin (Lys, Arg), Chymotrypsin (Trp, Tyr, Phe), and Pepsin specificities." },
+    { "time": "1:00:42", "seconds": 3642, "title": "Carboxypeptidases A & B (C-Terminal)", "description": "Highlights that Carboxypeptidase A and B cleave from the C-terminus, unlike N-terminal reagents." },
+    { "time": "1:02:00", "seconds": 3720, "title": "Chemical Cleavage After Methionine", "description": "Notes the chemical cleavage reagent targeting methionine residues (supplementary: CNBr)." },
+    { "time": "1:05:34", "seconds": 3934, "title": "Why Proline Blocks Proteases", "description": "Explains mechanistically that proline bends the polypeptide chain, stopping the protease from acting at that site." },
+    { "time": "1:06:07", "seconds": 3967, "title": "Higher A280 Absorbance of Denatured Protein", "description": "Shows that denatured/unfolded proteins exhibit higher UV absorbance (A280) because aromatic amino acids become exposed." }
+  ],
+  "study_notes": "## 1. Factors Governing Protein Solubility\n\n### Protein–Water & Hydration Layer\n- Considering **protein** as the first party and **water** as the second party, the lecture compares **hydration layer diameter** (03:13–04:19): **smaller diameter $\\rightarrow$ greater solubility** *(verify exact board labels)*.\n\n### Salt Concentration ('Third Party')\n- Introducing **salt** alters protein–water balance.\n- **Salting out:** At **extremely high salt concentrations**, protein solubility **decreases**, causing precipitation.\n\n### pH Relative to Isoelectric Point ($pI$)\n- Example ($pI = 6$):\n  - **pH 4** (2 units below $pI$) $\\rightarrow$ **protonation** (net positive charge)\n  - **pH 8** (2 units above $pI$) $\\rightarrow$ **deprotonation** (net negative charge)\n  - Symmetrical displacement from $pI$ yields equivalent magnitudes of protonation/deprotonation; compare wider displacement (e.g., **pH 4 vs. pH 10**) for greater net charge and higher water interaction.\n- **Charge magnitude example:** Between net charge **`+2`** and **`−5`**, higher magnitude net charge promotes stronger protein–water interaction and solubility *(note: lecture illustrates `2 amino` vs. `5 carboxyl` group logic)*.\n\n### Controlling for Length & Topology\n- **Agarose gel analogy:** Comparing migration of **linear vs. circular DNA** reveals **surface topology** only if both molecules share the **same molecular weight**.\n- **Hydrophilic percentage rule:** When comparing proteins of **different lengths**, normalize by **percentage** of hydrophilic residues (e.g., 2/5 = **40%**) rather than raw count.\n\n---\n\n## 2. Protein Denaturation, $T_m$ & Folding States\n\n### Hierarchical Loss & Reversibility\n- Increasing temperature disrupts protein structure sequentially: **3° $\\rightarrow$ 2° $\\rightarrow$ 1°**.\n- Loss of **3°** or **2°** structure can be **reversed (renatured)** by restoring cold conditions; loss of **1° (primary)** sequence integrity is **irreversible**.\n\n### Melting Temperature ($T_m$)\n- Defined as the temperature at which a protein is **50% denatured (50% unfolded)**.\n- **Direct rule:**\n\n$$\\uparrow \\text{Protein Stability} \\implies \\uparrow T_m$$\n\n### Unfolded vs. Misfolded vs. Aggregated\n| State | Interaction Type | Free Energy Note (Lecture) |\n| :--- | :--- | :--- |\n| **Unfolded** | Newly synthesized, lacking native fold | Higher than aggregated |\n| **Misfolded** | Altered **intra-molecular** interactions | Intermediate |\n| **Aggregated** | Unregulated **inter-molecular** polymers | **Lowest free energy** |\n\n---\n\n## 3. Peptide & Protein Sequencing Cleavage Rules\n\n| Reagent / Enzyme | Type | Cleavage Specificity / Direction |\n| :--- | :--- | :--- |\n| **Trypsin** | Endopeptidase | **Lys (K), Arg (R)** |\n| **Chymotrypsin** | Endopeptidase | **Trp (W), Tyr (Y), Phe (F)** *(aromatic residues)* |\n| **Pepsin** | Endopeptidase | Mentioned in lecture table *(verify slide list)* |\n| **Carboxypeptidase A & B** | Exopeptidase | Cleaves from **C-terminus** *(unlike N-terminal reagents)* |\n| **Chemical reagent** *(CNBr)* | Chemical | Cleaves after **Methionine (M)** |\n\n### The Proline Rule\n- **Proline bends the polypeptide chain**, preventing the protease from properly engaging and cleaving the substrate.\n- **Site-position check:**\n  - Proline **at/adjacent to the cleavage site (or blocking terminal position)** $\\rightarrow$ **No digestion**.\n  - Proline located **away / on the opposite side** $\\rightarrow$ **Normal digestion proceeds**.\n\n---\n\n## 4. UV Absorbance ($A_{280}$) Upon Denaturation\n\n- Comparing native vs. thermally denatured protein **OD / $A_{280}$**:\n  - **Denatured (unfolded) protein has HIGHER absorbance** than native protein.\n  - **Reason:** In the folded state, **aromatic amino acids** are buried inside the core; unfolding **exposes** them to UV light, increasing absorbance.\n\n---\n\n## 5. Examination-Oriented Takeaways\n1. **Salting out** occurs at **very high salt** concentrations, driving solubility **down**.\n2. Always compare **% hydrophilicity**, not raw count, when protein lengths differ.\n3. **$T_m$ = 50% unfolded**; higher stability always equals higher $T_m$.\n4. **Aggregates** are stabilized by uncontrolled **inter-molecular** interactions and occupy the **lowest free energy**.\n5. Never forget the **proline kink rule** when predicting trypsin/chymotrypsin peptide fragments.\n6. **Unfolded protein $\\rightarrow$ exposed aromatics $\\rightarrow$ higher $A_{280}$.**",
+  "key_concepts": [
+    {
+      "name": "Salting Out",
+      "definition": "Decrease in protein solubility and resulting precipitation at extremely high salt concentrations.",
+      "explanation": "Salt acts as a third party competing with the protein for water interactions; beyond high concentration thresholds, solubility drops sharply.",
+      "importance": "Standard protein purification and solubility principle tested in CSIR NET.",
+      "relatedConcepts": ["Hydration Layer", "Protein Precipitation"],
+      "source": "lecture"
+    },
+    {
+      "name": "pH–pI Symmetry & Net Charge",
+      "definition": "Relationship between solution pH relative to pI, protonation/deprotonation, and protein–water interaction.",
+      "explanation": "Equal shifts above or below pI (e.g., pH 8 and pH 4 for pI = 6) generate comparable magnitudes of negative or positive charge; larger net charge magnitude enhances water interaction.",
+      "importance": "Essential for ranking solubility across multiple pH conditions.",
+      "relatedConcepts": ["Isoelectric Point (pI)", "Protonation", "Deprotonation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Hydrophilic Percentage Normalization",
+      "definition": "Comparing solubility potential using percentage rather than absolute count of hydrophilic residues.",
+      "explanation": "Parallel to needing equal molecular weight when attributing agarose gel shifts to DNA topology, proteins of unequal lengths must be compared by percentage (e.g., 40%).",
+      "importance": "Prevents common exam traps comparing long vs. short peptides.",
+      "relatedConcepts": ["Surface Topology", "Molecular Weight"],
+      "source": "lecture"
+    },
+    {
+      "name": "Protein Melting Temperature (Tm)",
+      "definition": "Temperature at which 50% of a protein population is denatured/unfolded.",
+      "explanation": "Directly reflects conformational stability: a more stable protein requires higher temperature to reach 50% unfolding and thus shows a higher Tm.",
+      "importance": "Key quantitative descriptor of protein thermal stability.",
+      "relatedConcepts": ["Denaturation", "Renaturation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Misfolding vs. Aggregation",
+      "definition": "Distinction between altered intra-molecular folding and uncontrolled inter-molecular polymerization.",
+      "explanation": "While misfolding alters interactions within a chain, aggregation forms irregular multi-chain polymers that sit at the lowest free-energy level.",
+      "importance": "Explains why aggregation is thermodynamically hard to reverse.",
+      "relatedConcepts": ["Free Energy", "Unfolded State"],
+      "source": "lecture"
+    },
+    {
+      "name": "Proline Cleavage-Blocking Rule",
+      "definition": "Inhibition of proteolytic cleavage when proline introduces a backbone bend at the cleavage site.",
+      "explanation": "Because proline kinks the polypeptide chain, endopeptidases cannot properly act on susceptible bonds adjacent to proline, whereas distant prolines allow normal cleavage.",
+      "importance": "Frequently exploited trap in trypsin/chymotrypsin peptide-mapping questions.",
+      "relatedConcepts": ["Trypsin", "Chymotrypsin", "Carboxypeptidase A/B"],
+      "source": "lecture"
+    },
+    {
+      "name": "A280 Hyperchromicity Upon Denaturation",
+      "definition": "Increased UV absorbance at 280 nm when a protein unfolds.",
+      "explanation": "Native folding buries aromatic amino acids inside the interior; thermal denaturation exposes these aromatic residues, raising OD / A280.",
+      "importance": "Simple optical readout to monitor protein unfolding experimentally.",
+      "relatedConcepts": ["Aromatic Amino Acids", "Thermal Denaturation"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Biochemistry — 60 Days Challenge (JOhQ3flaQaI)\n## 1. Protein Solubility\n- Hydration layer diameter vs solubility\n- Third party (salt): Salting out at very high [salt]\n- pH vs pI (e.g., pI = 6; pH 4 vs 8 symmetric)\n- Net charge magnitude (+2 vs −5)\n- Agarose analogy: match MW before comparing topology\n- Compare % hydrophilic residues, not raw count\n## 2. Denaturation & Free Energy\n- Stepwise loss: 3° → 2° (reversible) vs 1° (irreversible)\n- Tm = temperature at 50% unfolded\n- ↑ Stability → ↑ Tm\n- Unfolded vs Misfolded (intra) vs Aggregated (inter, lowest ΔG)\n## 3. Peptide Sequencing Rules\n- Trypsin: Lys, Arg\n- Chymotrypsin: Trp, Tyr, Phe\n- Carboxypeptidase A & B: C-terminal\n- Chemical cleavage: after Met (CNBr)\n- Proline rule: bends chain → blocks adjacent cleavage\n## 4. UV Absorbance (A280)\n- Denatured protein > Native protein A280\n- Cause: exposed aromatic amino acids",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "What happens to protein solubility during 'salting out'?",
+      "options": [
+        "Solubility increases sharply at extremely high salt concentration",
+        "Solubility decreases at extremely high salt concentration",
+        "Solubility remains constant regardless of salt concentration",
+        "The primary sequence hydrolyzes"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 07:47, the lecture defines salting out as decreased protein solubility occurring at extremely high salt concentration."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "What defines the melting temperature (Tm) of a protein?",
+      "options": [
+        "Temperature at which 100% of primary structure is broken",
+        "Temperature at which 50% of the protein is denatured/unfolded",
+        "Temperature at which salting out begins",
+        "Temperature at which A280 reaches zero"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 38:54, the lecture defines Tm as the temperature where the protein is 50% denatured (50% unfolded)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which statement correctly compares UV absorbance (A280) of native versus thermally denatured protein?",
+      "options": [
+        "Native protein has higher A280 because aromatics are tightly packed",
+        "Denatured protein has higher A280 because aromatic residues become exposed",
+        "Both have identical A280 values",
+        "A280 disappears completely after unfolding"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 1:06:07–1:08:17, the lecture explains that denatured protein gives higher absorbance because unfolding exposes previously buried aromatic amino acids."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Among the protein states discussed in the lecture (unfolded, misfolded, aggregated), which occupies the lowest free-energy level?",
+      "options": [
+        "Unfolded",
+        "Misfolded",
+        "Aggregated",
+        "All share the exact same energy"
+      ],
+      "answerIndex": 2,
+      "explanation": "At 52:07, the lecturer states explicitly that the irregular aggregated protein polymer has the lowest free energy."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Why does proline positioned at a cleavage site block proteolytic digestion by trypsin or chymotrypsin?",
+      "modelAnswer": "Proline bends the polypeptide backbone, distorting the local conformation of the substrate. Because the protease must bind and engage the target bond before catalyzing cleavage, this bend prevents the protease from acting at that site.",
+      "explanation": "Directly explains the structural mechanism given at 55:33–58:54 and 1:05:34–1:06:07."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "easy",
+      "question": "List the cleavage specificities mentioned in the lecture for Trypsin, Chymotrypsin, Carboxypeptidase A/B, and the methionine-targeting chemical reagent.",
+      "modelAnswer": "Trypsin: Lys, Arg | Chymotrypsin: Trp, Tyr, Phe (aromatic amino acids) | Carboxypeptidase A & B: cleave from the C-terminus | Chemical cleavage reagent (supplementary: CNBr): cleaves after Methionine.",
+      "explanation": "Matches the sequencing summary covered from 59:25 to 1:02:00."
+    }
+  ]
+}

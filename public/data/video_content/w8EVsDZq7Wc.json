@@ -1,0 +1,197 @@
+{
+  "video_id": "w8EVsDZq7Wc",
+  "playlist_id": "youtube-PLVcfKAZOewNk",
+  "subject_id": "cell-biology",
+  "title": "Practice Session Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Digest contains 61 evenly sampled 30-second blocks out of 143 across a 2:00:53 live session.",
+    "Auto-caption phonetic renderings normalized: 'सी एफ टी आर' → CFTR (03:34), 'एमडीआर' → MDR (05:47), 'फ्रप' → FRAP (12:10), 'हेजॉक/हेजहोग' → Hedgehog (1:15:25), 'फ्रिज़ल्ड' → Frizzled (1:15:25), 'एलआरपी' → LRP (1:15:25), 'मरकैप्टो इथेनॉल' → β-mercaptoethanol (1:01:31), 'टी एस जी' → TSG (tumor suppressor gene, 1:06:28), 'न्यूरोस्पोरा' → Neurospora (1:59:27).",
+    "At 44:26, the lecturer uses a chlorine-substituted alkene example purely to illustrate cis vs. trans geometric isomerism.",
+    "At 1:01:31, the proteolytic digestion diagram contrasts F(ab')2 vs. Fab+Fab+Fc products; the specific enzyme names (pepsin vs. papain) fall just outside the sampled snippet — verify against slide visuals.",
+    "At 1:56:41, auto-captions print '9:3:1' while the speaker verbally counts 9 orange-brown, 3 orange, 3 brown, and 1 colorless (i.e., 9:3:3:1)."
+  ],
+  "summary": {
+    "overview": "A 2 hour 53 second mixed-topic live practice session (Part 2) integrating Cell Biology, Cell Signalling, Immunology, and Inheritance Biology. The session walks through membrane transport and labeling techniques (CFTR, MDR, FRAP, photoaffinity labeling, topology assays), membrane fluidity and dual-temperature cholesterol buffering, MHC Class I/II/III distinctions and MHC restriction, antibody cleavage fragments, signaling receptors (RTK, Hedgehog, Wnt), action potential channel phases, complementary/additive gene ratios, ABO parentage logic, interrupted-mating gene-order mapping, and Neurospora tetrad segregation.",
+    "mainTopics": [
+      "Membrane transporters (CFTR Cl- transporter, MDR/P-glycoprotein, muscle GLUT4 facilitated diffusion)",
+      "Membrane-protein assays: FRAP lateral diffusion, hydrophobic photoaffinity labeling, and N-/C-terminal antibody topology",
+      "Membrane biophysics: fatty acid chain length, cis/trans bends, Tm, and dual-temperature cholesterol buffering",
+      "Immunology: MHC-I/II vs. soluble MHC-III, antibody cleavage (F(ab')2 vs. Fab/Fc, β-mercaptoethanol), and MHC restriction (A × B F1)",
+      "Signalling & cancer: enzyme-coupled receptors vs. GPCRs, FGF/Hedgehog/Wnt receptors, TSG logic (P/Q/Z), and cancer stem cells",
+      "Action potential electrophysiology: threshold, Na+ inactivation, and delayed K+ channel repolarization",
+      "Inheritance Biology: complementary genes (9:7), ABO blood-group ambiguity, independent-pathway 9:3:3:1 ratio, and Neurospora",
+      "Bacterial conjugation / interrupted-mating gene-order mapping (e.g., A–D–B–C via co-transfer frequencies)"
+    ],
+    "importantExplanations": [
+      "Hydrophobic photoaffinity labeling specifically tags membrane-spanning domains inside the hydrophobic core without disrupting structure, whereas immunochemical and standard metabolic labeling cannot guarantee penetration into the transmembrane region.",
+      "MHC Class I resides on nucleated cells, MHC Class II on APCs (macrophages, dendritic cells, B cells), and MHC Class III is a soluble protein—NOT membrane-attached.",
+      "Cholesterol buffers membrane fluidity at BOTH high and low temperatures; never assume it functions at only one temperature extreme.",
+      "Antibody cleavage distinguishes intact F(ab')2 fragments from separate Fab + Fab + Fc fragments, while β-mercaptoethanol reduces disulfide bonds.",
+      "During action potential repolarization, voltage-gated Na+ channels enter an inactive state while delayed K+ channels open to restore membrane polarity.",
+      "In ABO paternity/baby-swap logic, if parental genotype zygosity (e.g., IAIA vs. IAi) is not specified in the question, you must enumerate ALL valid genotypes rather than assuming homozygosity."
+    ],
+    "keyTakeaways": [
+      "GPCRs signal through G-proteins; they do NOT directly possess intrinsic catalytic activity like enzyme-coupled receptors.",
+      "Key ligand–receptor pairs: FGF → RTK; Hedgehog → Patched / Smoothened; Wnt → Frizzled / LRP.",
+      "In interrupted-mating / co-transfer gene mapping, the highest co-transfer frequency reveals the closest neighboring gene (yielding A–D–B–C).",
+      "Complementary genes give a 9:7 F2 ratio; two independent pathways with visible intermediates give 9:3:3:1.",
+      "Neurospora is the classic model organism for studying segregation of alleles via tetrad analysis."
+    ],
+    "finalSummary": "Part 2 delivers broad cross-unit synthesis across Cell Biology, Signalling, Immunology, and Inheritance Biology. Students leave with sharp technical rules—picking hydrophobic photoaffinity labeling for transmembrane spans, distinguishing soluble MHC-III, applying dual-temperature cholesterol regulation, enumerating all unstated genotypes in ABO logic, and ordering bacterial genes cleanly via co-transfer frequency."
+  },
+  "timestamps": [
+    { "time": "00:46", "seconds": 46, "title": "Session Introduction", "description": "Mix-and-match practice across Cell Signalling, Cell Biology, and Inheritance Biology." },
+    { "time": "03:34", "seconds": 214, "title": "CFTR & MDR / P-Glycoprotein", "description": "Identifies chloride transport defect in CFTR mutation and links MDR protein / P-glycoprotein." },
+    { "time": "07:32", "seconds": 452, "title": "Phospholipid Interactions", "description": "Examines hydrophilic heads and interactions between neighboring phospholipids." },
+    { "time": "10:27", "seconds": 627, "title": "Viral Endocytosis & Fusion", "description": "Traces receptor binding, internalization via endocytosis, and subsequent membrane fusion." },
+    { "time": "12:10", "seconds": 730, "title": "FRAP for Lateral Diffusion", "description": "Alternate framing confirming FRAP measures lateral diffusion in membranes." },
+    { "time": "14:53", "seconds": 893, "title": "Photoaffinity Labeling of TM Domains", "description": "Hydrophobic photoaffinity labeling targets membrane-spanning domains compared with immunochemical or metabolic labeling." },
+    { "time": "18:40", "seconds": 1120, "title": "MHC Class I, II & Soluble Class III", "description": "Nucleated cells (MHC-I), APCs (MHC-II), and clarifies MHC-III is soluble rather than membrane-bound." },
+    { "time": "22:41", "seconds": 1361, "title": "Enzyme-Coupled Receptors vs. GPCRs", "description": "Compares catalytic domains of enzyme-coupled receptors against GPCRs that require intermediary G-proteins." },
+    { "time": "27:44", "seconds": 1664, "title": "Insulin & GLUT4 Glucose Uptake", "description": "High blood sugar triggers insulin release, activating GLUT4-mediated uptake (facilitated diffusion in muscles at 1:35:07)." },
+    { "time": "41:12", "seconds": 2472, "title": "Fatty Acid Kinks, Chain Length & Tm", "description": "Bends reduce close packing (↑fluidity); longer chains increase interactions (↓fluidity); compares cis/trans and Tm." },
+    { "time": "49:11", "seconds": 2951, "title": "Cholesterol Dual-Temperature Role", "description": "Emphasizes cholesterol regulates fluidity at BOTH high and low temperatures." },
+    { "time": "53:40", "seconds": 3220, "title": "Transmembrane Topology Assay", "description": "Uses membrane-impermeant antibodies and permeabilization to locate N- and C-termini visually." },
+    { "time": "59:59", "seconds": 3599, "title": "Antibody Fragmentation & β-ME", "description": "Contrasts F(ab')2 vs. separated Fab/Fab/Fc cleavage products and β-mercaptoethanol disulfide reduction." },
+    { "time": "1:06:28", "seconds": 3988, "title": "P / Q / Z / TSG Regulatory Logic", "description": "Traces activation/inhibition arrows to infer combined effect of P and Q on tumor suppressor gene (TSG) and division." },
+    { "time": "1:11:56", "seconds": 4316, "title": "MHC Restriction (A, B & F1 Cross)", "description": "Explains why both Strain A and F1 (A×B) T cells proliferate in response to Strain A macrophages." },
+    { "time": "1:15:25", "seconds": 4525, "title": "FGF, Hedgehog & Wnt Receptors", "description": "Matches FGF→RTK, Hedgehog→Patched/Smoothened, and Wnt→Frizzled/LRP." },
+    { "time": "1:20:38", "seconds": 4838, "title": "Cancer Stem Cells & Mutation Burden", "description": "Links surviving cancer stem cells to tumor relapse and compares mutation steps needed in dividing vs. non-dividing cells." },
+    { "time": "1:27:23", "seconds": 5243, "title": "Action Potential Channel Phases", "description": "Covers threshold, peak, Na+ channel inactivation, and delayed K+ channel opening during repolarization." },
+    { "time": "1:36:25", "seconds": 5785, "title": "Complementary Genes (9:7 Ratio)", "description": "Illustrates complementary interaction (white × white → blue) yielding a 9:7 ratio (confirmed at 1:46:38)." },
+    { "time": "1:39:48", "seconds": 5988, "title": "ABO Blood-Group Parentage Logic", "description": "Shows why all possible heterozygous/homozygous genotypes must be considered unless explicitly restricted." },
+    { "time": "1:47:41", "seconds": 6461, "title": "Interrupted-Mating Gene Ordering", "description": "Explains conjugation time-point interruption and orders genes A–D–B–C using co-transfer frequencies (1:52:14)." },
+    { "time": "1:55:38", "seconds": 6938, "title": "Two-Pathway Dihybrid Ratio (9:3:3:1)", "description": "Maps 9 orange-brown : 3 orange : 3 brown : 1 colorless from two independent genetic pathways." },
+    { "time": "1:59:27", "seconds": 7167, "title": "Neurospora Tetrad Analysis", "description": "Identifies Neurospora as the classic model to study allele segregation; assigns logical homework question." }
+  ],
+  "study_notes": "## 1. Lecture Overview\n\nPart 2 mixes **Cell Biology**, **Cell Signalling**, **Immunology**, and **Inheritance Biology** questions with strong emphasis on experimental design and genetic mapping logic.\n\n---\n\n## 2. Membrane Biology, Assays & Biophysics\n\n### Transporters & Labeling Assays\n- **`CFTR`:** Chloride (`Cl-`) transporter whose mutation causes defective `Cl-` transport.\n- **`MDR` / P-glycoprotein:** Mentioned in multidrug-resistance efflux context.\n- **`GLUT4`:** Mediates insulin-stimulated **facilitated diffusion** of glucose in muscles.\n- **Hydrophobic photoaffinity labeling:** Best choice to selectively tag **membrane-spanning domains** inside the hydrophobic core without disrupting structure.\n- **Topology assay:** Draw the membrane first! Antibodies cannot cross intact plasma membranes; **permeabilization** is required to label intracellular termini.\n- **`FRAP`:** Measures **lateral diffusion** of membrane components.\n\n### Fluidity, $T_m$ & Cholesterol\n- **Unsaturated kinks** disrupt close packing → **increase fluidity**.\n- **Longer fatty acid chains** increase hydrophobic interactions → **decrease fluidity**.\n- **Saturated vs. unsaturated $T_m$:** Saturated membranes have lower fluidity and **higher transition temperature ($T_m$)**.\n- **Cholesterol rule:** Acts at **both high and low temperatures** (never assume only one!).\n\n---\n\n## 3. Immunology & Receptor Signalling\n\n### MHC Classes & Restriction\n- **`MHC-I`:** Present on **all nucleated cells**.\n- **`MHC-II`:** Present on **APCs** (macrophages, dendritic cells, B cells).\n- **`MHC-III`:** **Soluble protein** (NOT membrane-attached!).\n- **MHC restriction (`A × B → F1`):** Both **Strain A** and **`F1`** T cells proliferate when presented by **Strain A** macrophages because `F1` shares Strain A MHC expression.\n\n### Antibody Cleavage Fragments\n- One cleavage condition retains both `Fab` arms linked as **`F(ab')2`**; the other separates **`Fab`, `Fab`, and `Fc`** *(exact enzyme labels omitted in snippet; verify pepsin vs. papain against slides)*.\n- **`β-mercaptoethanol`** reduces **disulfide bonds**.\n\n### Key Signalling Receptor Pairs\n| Ligand | Receptor(s) |\n| :--- | :--- |\n| **`FGF`** | **Receptor Tyrosine Kinase (RTK)** |\n| **`Hedgehog`** | **Patched & Smoothened** |\n| **`Wnt`** | **Frizzled & LRP** |\n\n- **Enzyme-coupled receptors** carry extracellular ligand-binding, transmembrane, and intracellular catalytic domains. **GPCRs** couple to **G-proteins** rather than acting directly as enzymes.\n\n---\n\n## 4. Action Potential Phases\n- **Threshold → Depolarization → Peak:** Voltage-gated `Na+` channels drive depolarization.\n- **Repolarization:** Voltage-gated `Na+` channels become **inactive** (cannot immediately reopen to routine signals), while **delayed `K+` channels** open afterward.\n\n---\n\n## 5. Inheritance Biology & Gene Mapping\n\n### Classical Ratios & Genotype Discipline\n- **Complementary genes:** Cross of two white mutants can yield blue/red dominant phenotype; `F2` ratio = **`9:7`**.\n- **Two independent pathways (`A` and `B`):** Produces **`9:3:3:1`** → 9 orange-brown (`A– B–`), 3 orange (`A– bb`), 3 brown (`aa B–`), 1 colorless (`aa bb`) *(auto-caption printed `9:3:1` while speaker enumerated all four classes)*.\n- **ABO parentage logic:** Unless homozygosity is explicitly stated, **enumerate ALL possible genotypes** (e.g., `IAIA` and `IAi` for Group A; `IBIB` and `IBi` for Group B).\n- **Model organism:** **`Neurospora`** is used to study **segregation of alleles**.\n\n### Interrupted-Mating / Co-Transfer Gene Mapping\n- Interrupting bacterial conjugation at timed intervals (10, 20, 30 min, etc.) reveals transfer order.\n- In co-transfer comparisons (`1:52:14`), **`D` co-transferred with `B` 68 times vs. with `C` 43 times** → `B` is closer to `D` than `C` → order: **`A – D – B – C`**.\n\n---\n\n## 6. Examination-Oriented Summary\n1. Never assume homozygous genotypes unless explicitly stated in the question.\n2. Remember **`MHC-III` is soluble** and **cholesterol works at both temperature extremes**.\n3. Always visualize membrane topology (intact vs. permeabilized) before selecting the labeled terminus.\n4. Practice conjugation gene-ordering by prioritizing **highest co-transfer frequency** for adjacent genes.",
+  "key_concepts": [
+    {
+      "name": "Hydrophobic Photoaffinity Labeling",
+      "definition": "Selective chemical tagging method for transmembrane protein segments.",
+      "explanation": "Targets the hydrophobic membrane-spanning domain without perturbing structure, avoiding penetration doubts seen with immunochemical or metabolic labeling.",
+      "importance": "High-yield experimental-method selection question.",
+      "relatedConcepts": ["Transmembrane Topology", "FRAP"],
+      "source": "lecture"
+    },
+    {
+      "name": "MHC Class III (Soluble)",
+      "definition": "Non-membrane-bound class of MHC locus products.",
+      "explanation": "Unlike membrane-bound MHC-I (nucleated cells) and MHC-II (APCs), MHC-III encodes soluble proteins.",
+      "importance": "Classic recent-exam distractor noted directly by the lecturer.",
+      "relatedConcepts": ["MHC Class I", "MHC Class II", "MHC Restriction"],
+      "source": "lecture"
+    },
+    {
+      "name": "Cholesterol Dual-Temperature Buffering",
+      "definition": "Regulation of lipid bilayer fluidity across both high and low temperatures.",
+      "explanation": "Cholesterol participates in stabilizing membrane fluidity at both temperature extremes; assuming a single-temperature role is a common misconception.",
+      "importance": "Frequently tested true/false statement in Unit 2.",
+      "relatedConcepts": ["Transition Temperature (Tm)", "Unsaturated Kinks"],
+      "source": "lecture"
+    },
+    {
+      "name": "Action Potential Channel Timing",
+      "definition": "Sequential gating of Na+ and delayed K+ channels during neuronal firing.",
+      "explanation": "After reaching peak depolarization, Na+ channels enter an inactive state while delayed K+ channels open to repolarize the membrane.",
+      "importance": "Distinguishes 'inactive' from 'closed' states and delayed vs. early K+ conductance.",
+      "relatedConcepts": ["Threshold", "Repolarization"],
+      "source": "lecture"
+    },
+    {
+      "name": "Hedgehog & Wnt Receptor Complexes",
+      "definition": "Canonical developmental signaling ligand–receptor pairings.",
+      "explanation": "FGF binds RTK, Hedgehog signals via Patched and Smoothened, and Wnt binds Frizzled and LRP.",
+      "importance": "Direct matching staple in CSIR NET Unit 4.",
+      "relatedConcepts": ["RTK", "GPCR", "Enzyme-Coupled Receptors"],
+      "source": "lecture"
+    },
+    {
+      "name": "Antibody Disulfide & Proteolytic Fragments",
+      "definition": "Structural cleavage products revealing Fab and Fc architecture.",
+      "explanation": "Proteolysis yields either linked F(ab')2 or separated Fab + Fab + Fc fragments; β-mercaptoethanol breaks disulfide bonds.",
+      "importance": "Frequently tested diagram-identification problem in Immunology.",
+      "relatedConcepts": ["Fab", "Fc", "Disulfide Bonds"],
+      "source": "lecture"
+    },
+    {
+      "name": "Interrupted-Mating Co-Transfer Mapping",
+      "definition": "Determining linear bacterial gene order from conjugation transfer frequency.",
+      "explanation": "Higher co-transfer frequency indicates closer linkage (e.g., D–B at 68 vs. D–C at 43 places B next to D, giving A–D–B–C).",
+      "importance": "Guaranteed high-scoring analytical Genetics problem.",
+      "relatedConcepts": ["Conjugation", "Hfr"],
+      "source": "lecture"
+    },
+    {
+      "name": "Complementary (9:7) & Independent (9:3:3:1) Ratios",
+      "definition": "Modified vs. classical dihybrid F2 ratios from two-gene pathway architecture.",
+      "explanation": "Complementary genes require both dominant alleles (9:7). Two independent pathways controlling separate traits/intermediates yield 9:3:3:1.",
+      "importance": "Connects pathway logic directly to genetic ratios.",
+      "relatedConcepts": ["ABO Genotypes", "Neurospora"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Practice Session Part 2 (w8EVsDZq7Wc)\n## 1. Membrane Biology & Assays\n- CFTR (Cl-), MDR/P-gp, GLUT4 (facilitated diffusion)\n- FRAP: lateral diffusion\n- Hydrophobic photoaffinity: membrane-spanning domain\n- Topology: permeabilization needed for cytoplasmic side\n- Fluidity: unsaturated kinks ↑, long chains ↓\n- Cholesterol: acts at BOTH high & low temp\n## 2. Immunology\n- MHC-I: nucleated cells; MHC-II: APCs; MHC-III: soluble\n- MHC restriction: A & F1 T cells respond to A macrophages\n- Cleavage: F(ab')2 vs Fab+Fab+Fc; β-ME cuts S–S bonds\n## 3. Signalling & Action Potential\n- FGF → RTK; Hedgehog → Patched/Smoothened; Wnt → Frizzled/LRP\n- GPCR ≠ direct enzyme\n- Cancer stem cells → tumor relapse\n- Action potential: Na+ inactivation + delayed K+ repolarization\n## 4. Inheritance Biology\n- Complementary genes: 9:7\n- Two independent pathways: 9:3:3:1\n- ABO logic: test ALL possible genotypes\n- Conjugation mapping: highest co-transfer = closest (A–D–B–C)\n- Neurospora: allele segregation",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which method is best suited to selectively label the membrane-spanning domain of an integral membrane protein without disrupting its structure?",
+      "options": [
+        "Surface immunochemical labeling",
+        "Hydrophobic photoaffinity labeling",
+        "Extracellular trypsin digestion",
+        "Standard hydrophilic dye staining"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 14:53–15:55, hydrophobic photoaffinity labeling is selected because it enters the hydrophobic membrane-spanning region specifically."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which of the following is the correct ligand–receptor pair as matched in the lecture?",
+      "options": [
+        "FGF → Frizzled and LRP",
+        "Hedgehog → Patched and Smoothened",
+        "Wnt → Receptor Tyrosine Kinase",
+        "Hedgehog → GLUT4"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 1:15:25: FGF → RTK, Hedgehog → Patched/Smoothened, and Wnt → Frizzled/LRP."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In an interrupted-mating co-transfer dataset starting from gene A, gene D co-transfers with B in 68 instances and with C in 43 instances. What is the correct gene order?",
+      "options": ["A – D – C – B", "A – D – B – C", "A – B – C – D", "A – C – D – B"],
+      "answerIndex": 1,
+      "explanation": "At 1:52:14, because D co-transfers more frequently with B (68) than with C (43), B lies closer to D than C does, yielding A – D – B – C."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which MHC class encodes soluble proteins rather than membrane-attached antigen-presenting molecules?",
+      "options": ["MHC Class I", "MHC Class II", "MHC Class III", "Both Class I and Class II"],
+      "answerIndex": 2,
+      "explanation": "At 19:42, the lecture specifically emphasizes that MHC Class III is soluble, NOT membrane-attached."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Explain why F1 (Strain A × Strain B) T cells proliferate when exposed to Strain A macrophages, just like Strain A T cells.",
+      "modelAnswer": "Because F1 inherits MHC genes from both Strain A and Strain B, F1 T cells recognize and interact with Strain A MHC molecules on Strain A macrophages, enabling proliferation in both A and F1 groups.",
+      "explanation": "Directly reflects the MHC restriction explanation at 1:11:56–1:13:30."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "easy",
+      "question": "State the dual-temperature rule for cholesterol in lipid bilayers and the effect of β-mercaptoethanol on antibodies.",
+      "modelAnswer": "Cholesterol regulates membrane fluidity at BOTH high and low temperatures (not exclusively one). β-mercaptoethanol reduces disulfide bonds between antibody chains.",
+      "explanation": "Combines the exact points emphasized at 49:11 and 1:01:31."
+    }
+  ]
+}

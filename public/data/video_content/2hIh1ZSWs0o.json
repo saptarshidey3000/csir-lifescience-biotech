@@ -1,0 +1,192 @@
+{
+  "video_id": "2hIh1ZSWs0o",
+  "playlist_id": "youtube-PLVcfKAZOewNk",
+  "subject_id": "cell-biology",
+  "title": "Practice Session Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Digest contains 61 evenly sampled 30-second blocks out of 116 across a 1:43:21 live session.",
+    "Auto-caption phonetic renderings normalized for bacterial genetic markers: 'थियोनिन/थिओनिन' → thr (threonine), 'मिथ/मिथियोनिन' → met (methionine), 'एसटीआर' → str (streptomycin resistance), 'पीयूआर/पी' → pur, 'प्रो' → pro, 'हिज' → his, 'सिस्टीन' → cys (cysteine), 'ल्यूसीन' → leu (leucine).",
+    "Other normalized terms: 'मेनो सिक्स फॉस्फेट' → mannose-6-phosphate (1:32:27), 'एंटरो ग्रेड' → anterograde (1:32:27), 'क्यूबे' → Kuby Immunology (1:40:55).",
+    "At 30:03 vs. 33:10 vs. 38:32, auto-captions report str entry time slightly inconsistently (22 vs. 20 min; gap from met=5 is 15 min if str=20, while speaker also compares 12 min gap for met–thr [5 to 17] vs. 20 min for str) — verify the exact problem table on lecture slides."
+  ],
+  "summary": {
+    "overview": "A 1 hour 43 minute live practice session (Part 3) strongly focused on Inheritance Biology and Bacterial Genetics, rounded out with high-yield Cell Biology and Immunology review. Step-by-step whiteboard walkthroughs demystify Meiosis I vs. Meiosis II nondisjunction gamete ploidy, F+/F-/Hfr/F' bacterial states, multi-Hfr interrupted-mating gene mapping, selective plating assays, epistasis/complementary ratios, genetic map units (cM), vesicular coat sorting, RTK domains, integrins, and MHC tolerance.",
+    "mainTopics": [
+      "Duplicate dominant epistasis (minimum one dominant allele) & environmental variation in clones",
+      "Meiosis I vs. Meiosis II nondisjunction diagrams (n+1, n-1, and normal n gametes)",
+      "Bacterial fertility states: F+, F-, Hfr, and F' partial diploids",
+      "Interrupted-mating gene-order mapping: merging multiple Hfr strains & breaking ties via transfer-time gaps",
+      "Drosophila X-linked notation, complementary genes (9:7), recessive epistasis (9:3:4), and 1:2:1 ratios",
+      "Independent-assortment probability math, fixed allelic loci, and genetic distance (1 cM = 1% recombination)",
+      "Selective plating assay for bacterial gene transfer (Leu + Thr supplemented, Cys selection)",
+      "Cell biology/immunology wrap-up: lipid rafts, vesicular coats (M6P, COPI, COPII, clathrin), RTK, integrins, complement (IgG/IgM), and MHC"
+    ],
+    "importantExplanations": [
+      "When comparing genetically identical clones, phenotypic variation cannot be attributed to genotype differences—it must come from environmental effects.",
+      "Meiosis I nondisjunction causes homologous chromosomes to fail to separate, yielding abnormal n+1 and n-1 gametes. In contrast, Meiosis II nondisjunction occurring in just one secondary cell after normal Meiosis I yields two normal (n) gametes plus one n+1 and one n-1 gamete.",
+      "An F' plasmid forms by imprecise excision from an Hfr chromosome, carrying a small segment of host chromosomal DNA and producing duplicated regions (partial diploidy).",
+      "When merging multiple Hfr transfer sequences hits an ambiguous branch (e.g., met followed by thr vs. str), resolve order using the transfer-time gap—smaller gap indicates the closer, earlier-entering gene.",
+      "In selective plating, any media supplement omitted (e.g., cysteine when Leu and Thr are supplied) acts as the strict survival filter: only recipients inheriting functional cys+ genes form colonies.",
+      "Integrins are αβ transmembrane linker proteins connecting ECM to the cytoskeleton; they do NOT bind carbohydrates in the tested 'not true' statement."
+    ],
+    "keyTakeaways": [
+      "Duplicate dominant logic: any single dominant allele across loci suffices (15:1 in dihybrid crosses).",
+      "1 centiMorgan (cM) = 1% recombination frequency.",
+      "Recessive epistasis gives a 9:3:4 F2 ratio (e.g., 9 black : 3 chocolate : 4 yellow).",
+      "Complement activation is triggered by IgG and IgM.",
+      "COPI = cis-Golgi retrograde budding; COPII = anterograde transport; M6P receptor = lysosomal sorting; clathrin = endocytic vesicles."
+    ],
+    "finalSummary": "Part 3 equips students with concrete diagramming habits for Genetics—explicitly drawing Meiosis I vs. Meiosis II nondisjunction rather than memorizing outputs, aligning multiple Hfr maps with time-gap tie-breakers, and tracing selective-media survival rules. It closes with crisp Cell Biology and Immunology checkpoints covering lipid raft affinity, COPI/COPII/M6P/clathrin sorting, monomeric RTKs, αβ integrins, and Kuby-recommended MHC tolerance."
+  },
+  "timestamps": [
+    { "time": "00:20", "seconds": 20, "title": "Session Introduction", "description": "Teases a Monday YouTube announcement and introduces the Inheritance Biology–focused practice session." },
+    { "time": "05:55", "seconds": 355, "title": "Duplicate Dominant Logic (15:1)", "description": "Minimum one dominant allele across loci suffices; only the fully recessive class lacks the dominant trait." },
+    { "time": "10:26", "seconds": 626, "title": "Clones & Environmental Effect", "description": "Because clones share identical genotypes, observed phenotypic variation reflects environmental influence." },
+    { "time": "12:28", "seconds": 748, "title": "Meiosis I Nondisjunction Walkthrough", "description": "Step-by-step diploid (2n) diagram showing homologous failure to separate yielding n+1 and n-1 gametes." },
+    { "time": "19:08", "seconds": 1148, "title": "F+, F-, Hfr & F' Bacterial States", "description": "Distinguishes free F plasmid, integrated Hfr, and excised F' plasmid carrying host chromosomal genes." },
+    { "time": "26:05", "seconds": 1565, "title": "Simple Interrupted-Mating Order", "description": "Assembles linear transfer order C–A–B–D from sequential appearance." },
+    { "time": "30:03", "seconds": 1803, "title": "Merging Multi-Hfr Maps & Time Tie-Breaker", "description": "Aligns three Hfr sequences (met, thr, str, pur, pro, his) and breaks met branch ambiguity using transfer-time gaps (33:10, 38:32)." },
+    { "time": "40:19", "seconds": 2419, "title": "Drosophila X-Linked Notation", "description": "Maps yellow body (y) and red eyes (w+) on X chromosome paired with Y chromosome." },
+    { "time": "43:19", "seconds": 2599, "title": "Complementary Genes (9:7)", "description": "Intergenic/non-allelic complementation producing end-product only in A– B– (9/16)." },
+    { "time": "47:34", "seconds": 2854, "title": "Recessive Epistasis (9:3:4)", "description": "Classic 9 black : 3 chocolate : 4 yellow Labrador ratio illustrating epistasis." },
+    { "time": "50:46", "seconds": 3046, "title": "Independent-Assortment Probability", "description": "Multiplies individual locus probabilities: (2/4) × (1/4) × (2/4) = 4/64." },
+    { "time": "55:13", "seconds": 3313, "title": "Gamete Combination Cross", "description": "Derives offspring genotypes from A B1 / A B2 gametes." },
+    { "time": "58:35", "seconds": 3515, "title": "Fixed Allelic Locus Rule", "description": "Alleles of the same gene occupy the exact same locus and never shift chromosomal positions." },
+    { "time": "1:03:58", "seconds": 3838, "title": "1:2:1 Phenotypic = Genotypic Ratio", "description": "Reviews heterozygote expression yielding identical 1:2:1 phenotypic and genotypic ratios." },
+    { "time": "1:07:28", "seconds": 4048, "title": "Meiosis II Nondisjunction Walkthrough", "description": "Normal Meiosis I followed by nondisjunction in one cell yields 2 normal (n), 1 n-1, and 1 n+1 gametes." },
+    { "time": "1:12:42", "seconds": 4362, "title": "Map Unit Definition (cM)", "description": "Defines 1 centiMorgan (cM) = 1% recombination frequency." },
+    { "time": "1:16:02", "seconds": 4562, "title": "Hedgehog Receptors Recap", "description": "Quick reminder: Patched and Smoothened mediate Hedgehog signaling." },
+    { "time": "1:18:07", "seconds": 4687, "title": "Complement Activation (IgG / IgM)", "description": "Identifies IgG and IgM as complement-activating antibody classes." },
+    { "time": "1:21:22", "seconds": 4882, "title": "Selective Plating Assay (Cys Filter)", "description": "On Leu+Thr media, only donor-recipient recombinants carrying cys+ can grow and survive." },
+    { "time": "1:28:47", "seconds": 5327, "title": "Lipid Raft Size & Affinity", "description": "Raft size depends on binding affinity between sphingolipids, cholesterol, and neighboring lipids." },
+    { "time": "1:32:27", "seconds": 5547, "title": "Vesicular Trafficking Match", "description": "Matches M6P receptor (lysosome), cis-Golgi COPI, COPII anterograde, and clathrin endocytic vesicle." },
+    { "time": "1:35:05", "seconds": 5705, "title": "RTK Architecture", "description": "Most RTKs are monomeric with extracellular ligand-binding, transmembrane, and intracellular catalytic domains." },
+    { "time": "1:38:25", "seconds": 5905, "title": "Integrin Properties", "description": "αβ transmembrane ECM–cytoskeleton linker; identifies carbohydrate-binding claim as NOT true." },
+    { "time": "1:40:55", "seconds": 6055, "title": "MHC Positive Selection & Tolerance", "description": "Reviews MHC display of self-peptides for positive selection/tolerance; recommends Kuby textbook." }
+  ],
+  "study_notes": "## 1. Lecture Overview\n\nPart 3 focuses heavily on **Inheritance Biology & Bacterial Genetics** (diagrammed nondisjunction, Hfr mapping, selective plating, classical ratios) plus a crisp **Cell Biology & Immunology** wrap-up.\n\n---\n\n## 2. Nondisjunction & Chromosomal Rules\n\n| Event | Meiosis I | Meiosis II (in 1 of 2 cells) | Resulting Gametes |\n| :--- | :---: | :---: | :--- |\n| **Meiosis I Nondisjunction** | Homologs fail to separate | Proceeds | Abnormal **`n+1`** and **`n-1`** gametes |\n| **Meiosis II Nondisjunction** | Normal separation | Sister chromatids fail in 1 cell | **2 normal (`n`)**, **1 (`n-1`)**, **1 (`n+1`)** |\n\n- **Fixed locus rule:** Alleles of a gene always occupy the **same chromosomal locus**.\n- **Clones rule:** Genetically identical clones showing phenotypic variation reflect **environmental effects**.\n- **Map distance:** $$1\\text{ cM} = 1\\%\\text{ recombination frequency}$$\n\n---\n\n## 3. Bacterial Genetics & Mapping\n\n### Fertility States\n- **`F-`:** Contains main chromosome only.\n- **`F+`:** Main chromosome + free `F` plasmid.\n- **`Hfr`:** `F` plasmid **integrated** into the main chromosome.\n- **`F'`:** `F` plasmid excises from `Hfr` carrying a **small segment of host chromosome** (creates partial diploidy / two copies of those genes).\n\n### Interrupted-Mating Mapping Tips\n1. Write each `Hfr` transfer order separately before merging to avoid circular repetitions/confusion.\n2. When a branch creates ambiguity (e.g., `met → thr` vs. `met → str`), **check the transfer-time gap**:\n   - `met` (5 min) → `thr` (17 min): **12 min gap** (closer / enters earlier).\n   - `met` → `str`: larger gap (farther / enters later; *verify exact `str` minute value on slides — captions show 20 vs. 22 min*).\n\n### Selective Plating Assay\n- If recipient auxotrophs require `cys`, `leu`, and `thr`, and the plate supplies **`leu` + `thr`**, then **`cys+` is the selective marker**: only recombinants able to synthesize cysteine survive.\n\n---\n\n## 4. Classical Genetics Ratios & Probability\n\n| Interaction / Cross | Characteristic F₂ Ratio | Key Rule |\n| :--- | :---: | :--- |\n| **Duplicate dominant** | **`15:1`** (dihybrid) | Minimum **1 dominant allele** across loci suffices |\n| **Complementary genes** | **`9:7`** | Requires **both** dominant loci (`A– B–`) |\n| **Recessive epistasis** | **`9:3:4`** | e.g., 9 black : 3 chocolate : 4 yellow |\n| **Incomplete / codominance** | **`1:2:1`** | Phenotypic ratio = genotypic ratio |\n\n- **Product rule example (`50:46`):**\n$$P(Aa\\,BB\\,Cc) = \\frac{2}{4} \\times \\frac{1}{4} \\times \\frac{2}{4} = \\frac{4}{64}$$\n\n---\n\n## 5. Cell Biology & Immunology Wrap-Up\n\n### Vesicular Trafficking Match (`1:32:27`)\n- **Mannose-6-phosphate receptor** → **Lysosome** sorting\n- **`COPI` vesicle** → Budding from **`cis`-Golgi** (retrograde)\n- **`COPII` vesicle** → **Anterograde** transport\n- **Clathrin-coated vesicle** → **Endocytic** vesicle\n\n### Signalling, ECM & Immunity\n- **Lipid rafts:** Size depends on **binding affinity** between sphingolipids, cholesterol, and other membrane lipids.\n- **`RTK`:** Most are **monomeric** with extracellular ligand-binding, transmembrane, and intracellular catalytic domains.\n- **`Integrin`:** **`αβ`** transmembrane linker binding **ECM to cytoskeleton** (carbohydrate-binding statement marked *not true*).\n- **Hedgehog receptors:** **`Patched`** and **`Smoothened`**.\n- **Complement activation:** Driven by **`IgG`** and **`IgM`**.\n- **`MHC`:** Tested for **positive selection** and displays **self-peptides** for Class I/II tolerance *(reference: Kuby Immunology)*.\n\n---\n\n## 6. Examination-Oriented Summary\n1. Always **sketch nondisjunction** by hand—never guess `n+1`/`n-1` counts from memory.\n2. Align **multi-Hfr sequences separately first**, then resolve branch ties using **transfer-time gaps**.\n3. In **selective plating**, immediately circle the nutrient **missing** from the medium—that is your survival gate.\n4. Keep `COPI`/`COPII`/`M6P`/`clathrin` and `9:7` / `9:3:4` / `15:1` ratios crisp for Part B.",
+  "key_concepts": [
+    {
+      "name": "Meiosis I vs. Meiosis II Nondisjunction",
+      "definition": "Distinct chromosomal separation failures yielding different aneuploid gamete ratios.",
+      "explanation": "Meiosis I failure separates homologs improperly to yield n+1 and n-1 gametes. Meiosis II failure in one secondary cell after normal Meiosis I yields 2 normal (n), 1 n-1, and 1 n+1 gametes.",
+      "importance": "High-yield diagramming problem in CSIR NET Unit 8.",
+      "relatedConcepts": ["Aneuploidy", "Homologous Chromosomes"],
+      "source": "lecture"
+    },
+    {
+      "name": "F+, F-, Hfr & F' Plasmids",
+      "definition": "Four bacterial fertility plasmid states governing DNA transfer and partial diploidy.",
+      "explanation": "F- lacks F; F+ holds free F; Hfr has integrated F; F' excises F carrying a small piece of host chromosome, duplicating those chromosomal genes.",
+      "importance": "Essential foundation for conjugation and merodiploid genetics.",
+      "relatedConcepts": ["Conjugation", "Interrupted Mating"],
+      "source": "lecture"
+    },
+    {
+      "name": "Multi-Hfr Mapping & Time-Gap Tie-Breaking",
+      "definition": "Combining multiple linear transfer maps using entry-time intervals.",
+      "explanation": "Align individual Hfr maps separately; resolve ambiguous neighboring markers by comparing elapsed transfer minutes (smaller gap = closer linkage).",
+      "importance": "Frequently tested Section C bacterial-mapping puzzle.",
+      "relatedConcepts": ["met / thr / str Markers", "Conjugation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Selective Plating Assay",
+      "definition": "Using defined growth media lacking one essential nutrient to isolate recombinants.",
+      "explanation": "On media supplemented with Leu and Thr, only recipient cells receiving the functional cys+ gene can grow.",
+      "importance": "Directly tests experimental logic in bacterial transformation/conjugation.",
+      "relatedConcepts": ["Auxotroph", "Prototroph"],
+      "source": "lecture"
+    },
+    {
+      "name": "Classical Epistasis & Duplicate Ratios",
+      "definition": "Characteristic F2 ratios reflecting non-allelic gene interactions.",
+      "explanation": "Duplicate dominant = 15:1 (at least one dominant allele); complementary genes = 9:7; recessive epistasis = 9:3:4 (black:chocolate:yellow); incomplete/codominance = 1:2:1.",
+      "importance": "Core rapid-recognition toolkit for Genetics MCQs.",
+      "relatedConcepts": ["Product Rule", "1 cM = 1% Recombination"],
+      "source": "lecture"
+    },
+    {
+      "name": "Vesicular Coat Matching (COPI, COPII, M6P, Clathrin)",
+      "definition": "Specific coat/receptor assignments across the secretory and endocytic pathways.",
+      "explanation": "M6P receptor targets lysosomal enzymes, COPI buds from cis-Golgi, COPII mediates anterograde transport, and clathrin forms endocytic vesicles.",
+      "importance": "Repeatedly asked Part B/C matching table in Unit 2.",
+      "relatedConcepts": ["Golgi", "Lysosome", "Endocytosis"],
+      "source": "lecture"
+    },
+    {
+      "name": "RTK & Integrin Architecture",
+      "definition": "Key transmembrane signaling and ECM-linkage protein families.",
+      "explanation": "Most RTKs are monomeric with extracellular ligand-binding, transmembrane, and intracellular catalytic domains. Integrins are αβ transmembrane linkers binding ECM to the cytoskeleton (not carbohydrates in the tested claim).",
+      "importance": "Core membrane-receptor structural facts.",
+      "relatedConcepts": ["Hedgehog / Patched / Smoothened", "Lipid Rafts"],
+      "source": "lecture"
+    },
+    {
+      "name": "Complement Activation (IgG / IgM) & MHC Tolerance",
+      "definition": "Humoral effector activation and thymic self-peptide display.",
+      "explanation": "IgG and IgM activate complement. MHC molecules present self-peptides for positive selection and maintaining Class I/II tolerance.",
+      "importance": "High-yield Immunology wrap-up facts (reference: Kuby).",
+      "relatedConcepts": ["Positive Selection", "Self-Peptides"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Practice Session Part 3 (2hIh1ZSWs0o)\n## 1. Nondisjunction & Genetics Rules\n- Meiosis I failure → n+1 & n-1 gametes\n- Meiosis II failure (1 cell) → 2n, n-1, n+1\n- Clones varying → environmental effect\n- Alleles stay at fixed loci\n- 1 cM = 1% recombination\n## 2. Ratios & Probability\n- Duplicate dominant: 15:1\n- Complementary genes: 9:7\n- Recessive epistasis: 9:3:4\n- Incomplete/codominance: 1:2:1\n- Product rule: (2/4)×(1/4)×(2/4) = 4/64\n## 3. Bacterial Genetics\n- F-, F+, Hfr (integrated), F' (excised w/ host DNA)\n- Multi-Hfr maps: align separately + use time gap\n- Selective plating: missing nutrient (cys) selects recombinants\n## 4. Cell Bio & Immunology Wrap-Up\n- Lipid raft size depends on lipid binding affinity\n- Vesicles: M6P (lysosome), COPI (cis-Golgi), COPII (anterograde), clathrin (endocytic)\n- RTK: monomeric, 3 domains\n- Integrin: αβ ECM–cytoskeleton linker\n- Complement: IgG & IgM\n- MHC: positive selection & self-peptide tolerance",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "If Meiosis I completes normally and nondisjunction occurs in ONLY one of the two daughter cells during Meiosis II, what set of gametes is produced?",
+      "options": [
+        "All four gametes are normal (n)",
+        "Two n+1 gametes and two n-1 gametes",
+        "Two normal (n) gametes, one n-1 gamete, and one n+1 gamete",
+        "One diploid (2n) gamete and three normal (n) gametes"
+      ],
+      "answerIndex": 2,
+      "explanation": "As diagrammed at 1:07:28–1:10:47, the normal secondary cell produces two n gametes while the cell experiencing Meiosis II nondisjunction produces one n-1 and one n+1 gamete."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which bacterial state results when an F plasmid excises from an Hfr chromosome while carrying a small segment of the host bacterial chromosome?",
+      "options": ["F-", "F+", "F'", "Auxotroph"],
+      "answerIndex": 2,
+      "explanation": "At 22:33–23:36, F' is defined as the excised F plasmid that brings a small portion of main chromosomal DNA along with it."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which antibody classes are noted in the lecture as activators of the complement system?",
+      "options": ["IgA and IgE", "IgG and IgM", "IgD and IgE", "IgA and IgD"],
+      "answerIndex": 1,
+      "explanation": "At 1:18:07, the lecture explicitly states complement activation is performed by IgG and IgM."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "In the vesicular trafficking matching question, which coat protein mediates anterograde transport?",
+      "options": ["Clathrin", "COPI", "COPII", "Mannose-6-phosphate receptor"],
+      "answerIndex": 2,
+      "explanation": "At 1:32:27, the matches are: M6P receptor → lysosome, COPI → cis-Golgi budding, COPII → anterograde transport, and clathrin → endocytic vesicles."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "Recipient bacteria require cysteine, leucine, and threonine to grow. After gene transfer from a wild-type donor, recipients are plated on minimal media supplemented with leucine and threonine ONLY. Which genotype survives?",
+      "modelAnswer": "Only recombinants that have acquired the functional gene to synthesize cysteine (cys+) survive, because leucine and threonine are already supplied in the medium.",
+      "explanation": "Directly grounded in the selective-plating explanation at 1:21:22–1:23:24."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Why does observing different phenotypes among genetically identical plant clones rule out genotypic variation and point directly to environmental effects?",
+      "modelAnswer": "By definition, clones possess identical genotypes, so neither polygenic genotypic differences nor distinct genotypes can cause phenotypic variation among them. Therefore, the observed variation must result from environmental effects.",
+      "explanation": "Directly reflects the reasoning at 10:26."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "video_id": "BmUidN727TU",
+  "playlist_id": "youtube-PLVcfKAZOewNk",
+  "subject_id": "cell-biology",
+  "title": "Cell Biology Ultimate Revision | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Digest contains 61 evenly sampled 30-second blocks out of 140 across a 1:48:45 live practice session; brief intermediate prompts between sampled blocks are not included.",
+    "Auto-caption phonetic renderings corrected to standard terms: 'वी1 काइनेज़' → Wee1 kinase (06:22), 'इंक फोर' → INK4 family (04:49), 'रन/रैन जीटीपी' → Ran-GTP (16:06, 18:39, 1:20:08), 'क्लिथरीन' → clathrin (23:42), 'एपी1 और जीजीए वन' → AP1 & GGA1 (23:42), 'सिक वन' → Sic1 (34:10), 'सेक 61/सेक्स 61' → Sec61 translocon (53:15, 54:45), 'फ्रैप' → FRAP (1:05:35), 'एआरp 2323' → Arp2/3 (1:27:23), 'डायनिन' → dynein (1:24:52).",
+    "At 17:08, auto-captions rendered 'जीटीपीए' where the lecture discusses GTPase-activating hydrolysis returning nuclear transport factors to the cytosol (likely RanGAP).",
+    "At 1:15:17, 'कोलन' appears in a brief snippet about the outer leaflet (likely phosphatidylcholine/choline-containing phospholipid) — verify against slide visuals.",
+    "At 1:18:11, auto-captions briefly compress the cis vs. trans fatty acid fluidity explanation; biologically, cis double bonds introduce stronger kinks and raise fluidity more than trans bonds.",
+    "At 07:26, the CDK1–Cyclin B G2/M pairing line is cut off at the end of the sampled block."
+  ],
+  "summary": {
+    "overview": "A 1 hour 48 minute live question-driven revision lecture under the 60 Days Challenge covering core CSIR NET Cell Biology topics, blending DBT-style, CSIR NET-style, and bonus analytical problems. Rather than passive note-reading, the session revises cell cycle regulation, nucleocytoplasmic transport, vesicular trafficking, DNA replication licensing, membrane transport and asymmetry, ER protein targeting, cytoskeleton dynamics, and cell junctions by dissecting each option and walking through normal function before mutant outcomes.",
+    "mainTopics": [
+      "Cell cycle regulation: CDK inhibitors (INK4), Wee1 kinase, and phase-specific Cyclin–CDK complexes",
+      "Nuclear Pore Complex (NPC) architecture and Ran-GTP-regulated nuclear import/export",
+      "Vesicular coat assembly and uncoating: ARF-GTP, AP1/GGA1, clathrin, and COPI considerations",
+      "DNA replication licensing: ORC, pre-replicative complex (pre-RC) in G1, and Sic1/p27 degradation via SCF",
+      "Membrane biology: Na+/K+-ATPase, fatty acid cis/trans fluidity, phospholipid asymmetry (flippase/scramblase), and FRAP",
+      "Co-translational ER targeting via SRP, SRP receptor, Sec61 translocon, signal peptidase, and chaperone retrieval",
+      "Cytoskeleton & motor proteins: microtubule polarity (dynein, kinesin-5), actin nucleation (formin, Arp2/3), and inhibitor effects",
+      "Cell junctions (gap junctions, desmosomes, tight junctions) and Section C flowchart problem-solving strategy"
+    ],
+    "importantExplanations": [
+      "CDK inhibitors (such as the INK4 family) are distinct regulatory proteins that bind CDKs; they are NOT intrinsic inhibitory subunits of the CDK molecule itself.",
+      "In nucleocytoplasmic transport, cytosolic importin binds NLS-bearing cargo and crosses the NPC; nuclear Ran-GTP triggers cargo release, whereas cytosolic GTP hydrolysis disassembles the returning Ran-GTP–importin/exportin complexes.",
+      "During co-translational ER targeting, SRP binds the emerging N-terminal signal peptide and docks at the ER SRP receptor; GTP hydrolysis releases SRP, translation resumes through the Sec61 channel, and signal peptidase cleaves the peptide.",
+      "Loss of ER-resident chaperone retrieval causes misfolded proteins to accumulate inside the ER lumen because folding quality control fails before export.",
+      "In Section C mutation questions, determine the wild-type normal function first, draw small flowcharts/diagrams on paper, and only then predict the mutant phenotype (e.g., loss of NLS leaves the protein in the cytoplasm).",
+      "Under cytoskeleton-inhibitor treatment, blocking actin polymerization prevents contractile ring formation and arrests cytokinesis, while phosphatidylserine externalization occurs when flippases stop working and scramblases equilibrate lipids down their gradient."
+    ],
+    "keyTakeaways": [
+      "Wee1 kinase inhibits CDK activity via inhibitory phosphorylation; activating CDK requires removing inhibition, not activating Wee1.",
+      "Always pair the right Ran nucleotide state with compartment: Ran-GTP drives cargo release inside the nucleus during import.",
+      "Na+/K+-ATPase pumps 3 Na+ out and 2 K+ in using ATP against concentration gradients, maintaining resting membrane potential rather than directly firing action potentials.",
+      "Arp2/3 nucleates actin from the side of an existing filament to create a new barbed (+)-end growth site.",
+      "Use active question-analysis (error tracking + mini-diagrams + normal-function-first logic) rather than passively re-reading notes."
+    ],
+    "finalSummary": "This session turns passive Cell Biology revision into active problem-solving across cell-cycle control, Ran-driven nuclear transport, ARF/clathrin vesicle trafficking, pre-RC licensing, ER/SRP translocation, membrane fluidity/asymmetry, and cytoskeletal motors. Its core exam heuristic is consistent throughout: map the wild-type pathway with compact diagrams first, pinpoint compartment-specific molecular states (GTP vs. GDP, inner vs. outer leaflet, plus vs. minus ends), and then evaluate every experimental or mutant perturbation."
+  },
+  "timestamps": [
+    { "time": "00:16", "seconds": 16, "title": "Session Introduction & 60 Days Plan", "description": "Overview of the 4-day Cell Biology revision plan using mixed CSIR NET, DBT, and bonus practice questions." },
+    { "time": "04:49", "seconds": 289, "title": "CDK Inhibitors (INK4 Family)", "description": "Clarifies that CDK inhibitors are separate proteins binding CDKs, not intrinsic inhibitory subunits of CDK." },
+    { "time": "06:22", "seconds": 382, "title": "Wee1 Kinase & Phase-Specific CDKs", "description": "Explains inhibitory phosphorylation by Wee1 kinase and maps Cyclin–CDK pairs across S and G2 phases (CDK2–Cyclin A, CDK1–Cyclin A)." },
+    { "time": "13:26", "seconds": 806, "title": "Nuclear Pore Complex (NPC) Structure", "description": "Nucleoporins form the central channel, nuclear/cytosolic rings, and attached protein filaments spanning cytosol and nucleus." },
+    { "time": "16:06", "seconds": 966, "title": "Ran-GTP Regulated Import & Export", "description": "Traces NLS-cargo + importin entry, Ran-GTP cargo release inside the nucleus, and GTP-hydrolysis-driven recycling in the cytosol." },
+    { "time": "22:08", "seconds": 1328, "title": "Mutant ARF & Vesicle Trafficking", "description": "Section C analysis of ARF-GTP recruiting AP1/GGA1 adaptors and clathrin, GTP-hydrolysis uncoating, and fusion disruption." },
+    { "time": "32:32", "seconds": 1952, "title": "ORC, Pre-RC & Sic1/p27 Licensing", "description": "G1 origin recognition by ORC forms pre-RC; Sic1/p27 inhibit it until S-phase CDK2–Cyclin activates SCF ubiquitin ligase for degradation." },
+    { "time": "37:39", "seconds": 2259, "title": "ER–Golgi & Nuclear Envelope Continuity", "description": "Explains vesicular connection between ER and Golgi and continuity of ER membrane with the outer nuclear membrane." },
+    { "time": "41:25", "seconds": 2485, "title": "Na+/K+-ATPase Function", "description": "Reviews 3 Na+ out / 2 K+ in active transport against gradients, resting membrane potential generation, and distinction from action potential." },
+    { "time": "52:14", "seconds": 3134, "title": "Co-Translational ER Targeting (SRP & Sec61)", "description": "Walks through N-terminal signal peptide recognition, SRP receptor docking, GTP hydrolysis, Sec61 entry, and signal peptidase cleavage." },
+    { "time": "55:46", "seconds": 3346, "title": "In Vitro Microsome Insertion Logic", "description": "Compares outcomes when SRP is added with or without ER microsomes during translation." },
+    { "time": "1:01:27", "seconds": 3687, "title": "NLS Deletion & Mutation Strategy", "description": "Shows why lacking an NLS traps proteins in the cytoplasm and advises writing normal function before evaluating mutations." },
+    { "time": "1:05:35", "seconds": 3935, "title": "FRAP Lateral Mobility Analysis", "description": "Introduces a FRAP experiment comparing fluorescence recovery rates of integral membrane proteins A and B." },
+    { "time": "1:11:13", "seconds": 4273, "title": "ER Chaperone Retrieval Defect", "description": "Explains why defective chaperone retrieval leads first to accumulation of misfolded proteins in the ER lumen." },
+    { "time": "1:18:11", "seconds": 4691, "title": "Cis vs. Trans Fatty Acid Fluidity", "description": "Compares double-bond bending in unsaturated fatty acids and relative increases in membrane fluidity." },
+    { "time": "1:23:19", "seconds": 4999, "title": "Microtubule Polarity & Motor Proteins", "description": "Maps minus ends at the cell center and distinguishes dynein (minus-end directed) from kinesin-5 in mitotic chromosome movement." },
+    { "time": "1:27:23", "seconds": 5243, "title": "Actin Nucleation: Formin & Arp2/3", "description": "Illustrates Arp2/3 binding a parent filament to nucleate a new barbed (+)-end actin branch." },
+    { "time": "1:30:16", "seconds": 5416, "title": "Gap Junctions & Ionic Coupling", "description": "Distinguishes direct ionic coupling via gap junctions from anchoring desmosomes and sealing tight junctions." },
+    { "time": "1:33:36", "seconds": 5616, "title": "Cytoskeleton Inhibitors & Cytokinesis", "description": "Analyzes microtubule vs. actin polymerization inhibitors; blocking actin halts contractile ring assembly and cytokinesis." },
+    { "time": "1:37:32", "seconds": 5852, "title": "Non-Degradable Cyclin B1", "description": "Examines spindle assembly checkpoint behavior using a Cyclin B1 variant lacking its destruction box." },
+    { "time": "1:40:43", "seconds": 6043, "title": "Phosphatidylserine Flipping & Scramblase", "description": "Explains normal inner-leaflet localization of phosphatidylserine and externalization by scramblase when flippases cease functioning." }
+  ],
+  "study_notes": "## 1. Lecture Overview\n\nThis **60 Days Challenge** live revision uses **CSIR NET, DBT, and bonus questions** to actively revise high-yield **Cell Biology** topics:\n- Cell cycle regulation & DNA replication licensing\n- Nuclear Pore Complex (NPC) & Ran-GTP transport\n- Vesicular coat assembly (`ARF`, `AP1/GGA1`, `clathrin`)\n- Co-translational ER targeting (`SRP`, `Sec61`) & chaperone retrieval\n- Membrane transport, fluidity, lipid asymmetry & FRAP\n- Cytoskeleton motors, nucleation, inhibitors & cell junctions\n\n---\n\n## 2. Cell Cycle & DNA Replication Licensing\n\n### CDK Regulation & Phase Specificity\n- **CDK Inhibitors (e.g., `INK4` family):** Separate inhibitory proteins that bind CDKs; they are **not** intrinsic inhibitory subunits of the CDK molecule.\n- **Wee1 Kinase:** Inhibits CDK activity via inhibitory phosphorylation (activating Wee1 suppresses rather than promotes CDK activity).\n- **Phase pairings discussed:**\n  - **S phase:** `CDK2` + `Cyclin A`\n  - **G2 phase:** `CDK1` + `Cyclin A`\n  - *(G2→M/M-phase prompt truncated in digest; non-degradable `Cyclin B1` lacking the destruction box was analyzed in the spindle assembly checkpoint question at `1:37:32`.)*\n\n### Pre-Replicative Complex (pre-RC) Licensing\n$$\\text{G1: ORC binds origin} \\longrightarrow \\text{Pre-RC forms (inhibited by Sic1/p27)} \\xrightarrow{\\text{S: CDK2–Cyclin} \\to \\text{SCF}} \\text{Ubiquitination & degradation of Sic1/p27} \\longrightarrow \\text{Replication starts}$$\n\n- **ORC (Origin Recognition Complex)** identifies origins and helps assemble the pre-RC during **G1**.\n- **`Sic1` and `p27`** keep the pre-RC inhibited until S phase.\n- In **S phase**, `CDK2–Cyclin` activates **`SCF` ubiquitin ligase**, targeting `Sic1`/`p27` for ubiquitination and degradation so replication fires.\n\n---\n\n## 3. Nucleocytoplasmic Transport (NPC & Ran Cycle)\n\n- **NPC Structure:** Built from **nucleoporin** proteins forming a central channel, cytoplasmic/nucleoplasmic rings, and attached protein filaments.\n- **Import pathway:**\n  1. Cytosolic **importin** binds cargo carrying a **Nuclear Localization Signal (NLS)**.\n  2. Complex crosses the NPC sequentially into the nucleus.\n  3. Nuclear **`Ran-GTP`** binds importin and triggers **cargo release**.\n  4. `Importin + Ran-GTP` return to the cytosol, where GTP hydrolysis resets the cycle *(note: auto-captions say 'जीटीपीए', referring to GTPase-activating hydrolysis)*.\n- **Deletion rule:** If a protein **lacks an NLS**, it fails to enter the nucleus and remains trapped in the **cytoplasm**.\n- **Export contrast:** Export complexes dissociate in the cytosol following GTP hydrolysis, returning exportin and Ran back to the nucleus.\n\n---\n\n## 4. Vesicular Trafficking & ER Protein Targeting\n\n### ARF-Dependent Coat Assembly\n- **`ARF-GTP`** recruits adaptor proteins (**`AP1`** and **`GGA1`**), which recruit **clathrin** to build the vesicle coat.\n- **GTP hydrolysis** on `ARF` drives vesicle **uncoating**.\n- In cells expressing **mutant `ARF`**, defective vesicle formation/uncoating can also disrupt downstream **fusion with the target membrane**.\n\n### Co-Translational ER Targeting (`SRP` → `Sec61`)\n$$\\text{N-term signal peptide} \\xrightarrow{\\text{SRP binds}} \\text{ER SRP receptor} \\xrightarrow{\\text{GTP hydrolysis}} \\text{SRP released} \\longrightarrow \\text{Sec61 translocon} \\xrightarrow{\\text{Signal peptidase}} \\text{ER lumen}$$\n\n- **In vitro microsome rule:** Adding `SRP` **with** ER microsomes allows recognition and insertion; adding `SRP` **without** microsomes provides no target ER membrane for insertion.\n- **Chaperone retrieval failure:** ER chaperones must be retrieved to assist protein folding; if retrieval fails, **misfolded proteins accumulate inside the ER lumen** as the primary effect.\n- **Membrane continuity:** The **ER membrane** is physically continuous with the **outer nuclear membrane** (inner + outer membranes form the nuclear envelope), and connects to the **Golgi** via **vesicles**.\n\n---\n\n## 5. Membrane Biology & Ion Transport\n\n| Concept | Key Lecture Rule |\n| :--- | :--- |\n| **`Na+/K+-ATPase`** | Actively pumps **3 `Na+` out** and **2 `K+` in** using ATP against concentration gradients; maintains **resting membrane potential** (does not directly generate the action potential). |\n| **Unsaturated Fatty Acids** | Introduce kinks/bends that increase **membrane fluidity**. **Cis** double bonds bend more strongly (higher fluidity) than **trans** *(verify exact slide diagram)*. |\n| **Phospholipid Asymmetry** | **Phosphatidylserine (PS)** is normally restricted to the **inner leaflet**. When **flippases** stop working, **scramblase** moves PS outward down its concentration gradient. |\n| **FRAP Experiment** | Tracks **lateral mobility** of integral membrane proteins by comparing fluorescence recovery times (e.g., protein A recovering within 2 min). |\n\n---\n\n## 6. Cytoskeleton, Motors & Cell Junctions\n\n### Motors & Nucleation\n- **Microtubules:** Minus ends oriented toward the cell center (near nucleus). **Dynein** moves toward the **minus (−) end**; **Kinesin-5** functions during chromosome movement in cell division.\n- **Actin nucleation:** Mediated by **formin** and the **`Arp2/3` complex**. When `Arp2/3` binds along a parent actin filament, it creates a nucleation site acting like a **barbed (+)-end** branch.\n- **Inhibitor experiment:** Blocking **actin polymerization** prevents formation of the **contractile ring**, arresting **cytokinesis**.\n\n### Cell Junction Comparison\n- **Gap junctions:** Direct ionic/electrical coupling allowing ions to pass directly from one cell to another.\n- **Tight junctions:** Prevent free passage of molecules between cells.\n- **Desmosomes:** Anchoring junctions (do not mediate ionic coupling).\n\n---\n\n## 7. Examination-Oriented Strategy & Summary\n1. **Draw first, think second:** For long Section C questions, sketch mini-flowcharts/membranes on scratch paper instead of solving purely in your head.\n2. **Normal function before mutant:** Never hunt straight from options—write down the wild-type mechanism first, then apply the mutation.\n3. **Active assessment:** Reading notes creates an illusion of mastery; evaluate readiness via timed questions and error analysis.",
+  "key_concepts": [
+    {
+      "name": "CDK Inhibitors (INK4) & Wee1 Kinase",
+      "definition": "External negative regulators that inhibit Cyclin–CDK activity.",
+      "explanation": "INK4-family inhibitors are separate proteins that bind CDKs rather than intrinsic CDK subunits. Wee1 kinase blocks CDK activity through inhibitory phosphorylation.",
+      "importance": "Distinguishes external inhibition from CDK subunit structure in cell-cycle MCQs.",
+      "relatedConcepts": ["CDK2–Cyclin A", "CDK1–Cyclin A", "Cyclin B1"],
+      "source": "lecture"
+    },
+    {
+      "name": "Ran-GTP Nuclear Transport Cycle",
+      "definition": "Compartmentalized GTPase switch powering directional import and export through the NPC.",
+      "explanation": "Nuclear Ran-GTP triggers cargo release from importin after crossing the nucleoporin-lined NPC. Cytosolic GTP hydrolysis disassembles returning complexes to reset importin/exportin.",
+      "importance": "High-yield CSIR concept frequently tested by swapping Ran-GTP vs. Ran-GDP.",
+      "relatedConcepts": ["Nuclear Pore Complex (NPC)", "Nucleoporins", "NLS"],
+      "source": "lecture"
+    },
+    {
+      "name": "ARF-GTP Vesicle Coat Cycle",
+      "definition": "Small GTPase controlling adaptor/clathrin recruitment and uncoating during vesicle budding.",
+      "explanation": "ARF-GTP recruits AP1 and GGA1 adaptors followed by clathrin; GTP hydrolysis triggers uncoating. Mutant ARF disrupts formation, uncoating, and downstream fusion.",
+      "importance": "Links GTP-hydrolysis cycles directly to vesicular trafficking defects.",
+      "relatedConcepts": ["AP1 / GGA1", "Clathrin", "COPI"],
+      "source": "lecture"
+    },
+    {
+      "name": "Pre-RC Licensing & SCF Degradation",
+      "definition": "G1 assembly and S-phase activation of DNA replication origins.",
+      "explanation": "ORC binds origins in G1 to build the pre-RC, kept inactive by Sic1 and p27. In S phase, CDK2–Cyclin activates SCF ubiquitin ligase to degrade Sic1/p27 and trigger replication.",
+      "importance": "Connects ubiquitin-proteasome degradation directly to S-phase entry.",
+      "relatedConcepts": ["ORC", "Sic1 / p27", "SCF Ubiquitin Ligase"],
+      "source": "lecture"
+    },
+    {
+      "name": "Co-Translational ER Targeting (SRP & Sec61)",
+      "definition": "Signal-peptide-guided insertion of nascent proteins into the ER membrane or lumen.",
+      "explanation": "SRP binds the N-terminal signal peptide and docks at the ER SRP receptor. GTP hydrolysis releases SRP, the polypeptide enters the Sec61 translocon, and signal peptidase cleaves the signal peptide.",
+      "importance": "Classic Section C microsome/in vitro translation experiment framework.",
+      "relatedConcepts": ["Signal Peptide", "Signal Peptidase", "Microsomes"],
+      "source": "lecture"
+    },
+    {
+      "name": "Na+/K+-ATPase",
+      "definition": "Primary active transporter maintaining electrochemical Na+ and K+ gradients.",
+      "explanation": "Uses ATP hydrolysis to pump 3 Na+ out of the cell and 2 K+ in against their concentration gradients, generating the resting membrane potential.",
+      "importance": "Frequently tested distinction: maintains resting potential rather than directly generating the action potential.",
+      "relatedConcepts": ["Resting Membrane Potential", "Active Transport"],
+      "source": "lecture"
+    },
+    {
+      "name": "Phosphatidylserine Asymmetry (Flippase vs. Scramblase)",
+      "definition": "Controlled distribution of phosphatidylserine between inner and outer plasma membrane leaflets.",
+      "explanation": "Normally retained on the inner leaflet; when flippase activity ceases, scramblase moves phosphatidylserine to the outer leaflet down its concentration gradient.",
+      "importance": "Core membrane-asymmetry principle tested in apoptosis and cell-biology questions.",
+      "relatedConcepts": ["Membrane Fluidity", "Inner Leaflet"],
+      "source": "lecture"
+    },
+    {
+      "name": "Dynein & Arp2/3 Cytoskeletal Mechanics",
+      "definition": "Minus-end microtubule motor and branched actin-filament nucleator.",
+      "explanation": "Dynein walks toward microtubule minus ends (cell center), whereas kinesin-5 moves chromosomes during division. Arp2/3 nucleates new actin filaments mimicking barbed (+)-end growth; blocking actin inhibits the contractile ring and cytokinesis.",
+      "importance": "Combines polarity, motor directionality, and drug-inhibition readouts.",
+      "relatedConcepts": ["Formin", "Kinesin-5", "Contractile Ring"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Cell Biology Ultimate Revision (BmUidN727TU)\n## 1. Cell Cycle & Replication\n- CDK Inhibitors (INK4): separate proteins\n- Wee1 kinase: inhibitory phosphorylation\n- Cyclin–CDK pairs: CDK2–CycA (S), CDK1–CycA (G2)\n- Non-degradable Cyclin B1: lacks destruction box\n- Pre-RC Licensing\n  - G1: ORC binds origin → pre-RC\n  - Inhibited by Sic1 & p27\n  - S phase: CDK2–Cyclin → SCF → degradation\n## 2. Nuclear Transport & Vesicles\n- NPC built by nucleoporins\n- Import: NLS + Importin → Nuclear Ran-GTP releases cargo\n- Cytosolic GTP hydrolysis recycles receptors\n- ARF-GTP → AP1/GGA1 → Clathrin coat\n- GTP hydrolysis → uncoating\n## 3. ER Targeting & Organelles\n- ER continuous with outer nuclear membrane\n- SRP binds N-term signal peptide → SRP receptor\n- GTP hydrolysis → Sec61 translocon → signal peptidase\n- Chaperone retrieval defect → misfolded protein buildup\n## 4. Membranes & Transport\n- Na+/K+-ATPase: 3 Na+ out, 2 K+ in (resting potential)\n- Unsaturated cis bends > trans for fluidity\n- PS normally inner leaflet; scramblase externalizes\n- FRAP measures lateral mobility\n## 5. Cytoskeleton & Junctions\n- Dynein: minus-end directed motor\n- Kinesin-5: mitotic chromosome movement\n- Arp2/3 & Formin: actin nucleation (+ end)\n- Blocking actin → no contractile ring → no cytokinesis\n- Gap junctions: ionic coupling",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which molecule directly binds the importin–cargo complex inside the nucleus to trigger release of NLS-bearing cargo?",
+      "options": ["Ran-GDP", "Ran-GTP", "ARF-GTP", "Sec61"],
+      "answerIndex": 1,
+      "explanation": "As explained at 16:06–18:39 and 1:20:08, Ran-GTP inside the nucleus binds importin and releases the NLS-bearing cargo; Ran-GDP is not the dissociating trigger."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "During S phase, how is the inhibition of the pre-replicative complex (pre-RC) by Sic1 and p27 relieved to allow DNA replication to start?",
+      "options": [
+        "Wee1 kinase phosphorylates ORC directly",
+        "CDK2–Cyclin activates SCF ubiquitin ligase to degrade Sic1 and p27",
+        "Arp2/3 cleaves Sic1 from the origin",
+        "INK4 proteins displace Sic1 from the nuclear envelope"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 34:10–35:11, the lecture details that Sic1/p27 restrain the pre-RC until S-phase CDK2–Cyclin activates SCF ubiquitin ligase, leading to ubiquitination and degradation of Sic1/p27."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which junction type permits direct ionic coupling (movement of ions directly from the cytoplasm of one cell into an adjacent cell)?",
+      "options": ["Tight junction", "Desmosome", "Gap junction", "Hemidesmosome"],
+      "answerIndex": 2,
+      "explanation": "At 1:30:16, the lecture explicitly contrasts gap junctions (direct ionic coupling) with tight junctions (seal against movement) and desmosomes."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Treating dividing mammalian cells with an inhibitor that blocks actin polymerization prevents which specific stage of cell division?",
+      "options": [
+        "Origin recognition by ORC",
+        "ER chaperone retrieval",
+        "Contractile ring formation and cytokinesis",
+        "Resting membrane potential maintenance"
+      ],
+      "answerIndex": 2,
+      "explanation": "At 1:35:09, the lecture explains that the contractile ring is composed of actin filaments; blocking actin polymerization prevents contractile ring formation and halts cytokinesis."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Describe the step-by-step consequence if a cell performs translation of an ER-targeted protein in vitro with SRP added, but WITHOUT ER microsomes present.",
+      "modelAnswer": "SRP recognizes the emerging N-terminal signal peptide on the ribosome, but because no ER microsomes (and therefore no SRP receptor or Sec61 translocon) are present, docking, GTP-hydrolysis-driven SRP release, membrane insertion, and signal peptidase cleavage cannot occur.",
+      "explanation": "Directly derived from the SRP/microsome analysis at 52:14–55:46."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "easy",
+      "question": "State the stoichiometry of the Na+/K+-ATPase pump and clarify whether it directly generates the resting membrane potential or the action potential.",
+      "modelAnswer": "It actively pumps 3 Na+ ions out of the cell and 2 K+ ions into the cell per ATP cycle against their concentration gradients. It generates/maintains the resting membrane potential, NOT the action potential directly.",
+      "explanation": "Directly mirrors the breakdown at 41:25–44:02."
+    }
+  ]
+}

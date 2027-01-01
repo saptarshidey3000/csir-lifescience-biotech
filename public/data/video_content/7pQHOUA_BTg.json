@@ -1,0 +1,188 @@
+{
+  "video_id": "7pQHOUA_BTg",
+  "playlist_id": "youtube-PLdrssI0Y3cR4",
+  "subject_id": "plant-physiology",
+  "title": "CSIR NET Question practice Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This JSON is grounded in 61 evenly sampled 30-second blocks out of 158 total blocks across 1:38:46; omitted question stems and distractor wording are not fabricated.",
+    "At 07:39–10:45, auto-captions rendered 'nonsense-mediated decay' without naming 'NMD' literally, describing EJC-linked detection of premature stop codons and mRNA degradation ('चिंग करने का काम').",
+    "At 15:10, 'Okazaki fragments' appeared as 'ओकासा के फ्रेगमेंट'.",
+    "At 32:38–35:15, 'GID1' appeared as 'गिड वन' / 'जीआईडी वन' and 'DELLA' as 'डेला'.",
+    "At 40:48–43:23, auto-captions transcribed 'threonine' / 'serine' / 'cysteine' loosely as 'थ्रियोनिन/क्रयोनिन', 'सिरीन', and 'द स्टीन' (standard bacterial editing enzyme example: threonyl-tRNA synthetase).",
+    "At 48:45–52:52, 'geminin' appeared as 'जेमिनिन', 'CDT1' as 'सीडीटी वन', 'APC/C' as 'एपीसी / एनाफेज प्रमोटिंग कॉम्प्लेक्स स्लैश साइक्लोजोम', and 'MCM2–7' as 'एमसीएम 227'.",
+    "At 55:51, 'SWI/SNF' appeared as 'स्वाई एसएनएफ'; at 1:07:14, 'erythromycin' as 'इराइथ्रोमाइसिन'; at 1:25:14, 'deformylase' as 'डीफॉर्माइलेज़'."
+  ],
+  "summary": {
+    "overview": "Part 2 of the 60-day CSIR NET challenge analyzes 2022 PYQ-style questions across core molecular biology—roles of introns and EJC-linked mRNA decay, bacterial replisome/Okazaki fragments, aminoacyl-tRNA synthetase proofreading, origin licensing (CDT1, geminin, APC/C, MCM2–7), SWI/SNF chromatin remodeling, erythromycin inhibition, polar mutations in operons, and fMet deformylation—plus plant signaling questions on phytochrome night breaks and gibberellin/DELLA–GID1 degradation.",
+    "mainTopics": [
+      "Introns: alternative splicing, miRNA encoding, exon junction complex (EJC), and decay of PTC-containing mRNAs",
+      "Bacterial replisome and Okazaki fragment length in E. coli (1,000–2,000 bp)",
+      "Phytochrome (Pr ↔ Pfr) night-break experiments, photomorphogenesis flashes, and GA–GID1–DELLA degradation",
+      "Aminoacyl-tRNA synthetase fidelity: catalytic pocket vs editing site",
+      "Eukaryotic origin licensing (G1 vs S phase): CDT1, geminin, APC/C, and MCM2–7 helicase loading",
+      "SWI/SNF chromatin remodeling (histone variants, nucleosome sliding) and reversible HAT/HDAC acetylation",
+      "Erythromycin inhibition of bacterial elongation via the peptide tunnel & fMet deformylation (plus Pol III / 5'-cap)",
+      "Polar effect of mutations in operons (coupled transcription–translation, Rho termination) and tRNA suppressors"
+    ],
+    "importantExplanations": [
+      "DELLA proteins act as negative regulators inhibiting PIFs when gibberellic acid (GA) is absent; GA binding enables GID1 to interact with DELLA and target it for proteasomal degradation—so stating DELLA degradation is 'GID1-independent' is false.",
+      "Aminoacyl-tRNA synthetases achieve high fidelity using two distinct sites: a catalytic site that charges tRNA and an editing site that checks and hydrolyzes misacylated tRNAs.",
+      "Eukaryotic origin licensing loads the MCM2–7 helicase during G1 phase (NOT S phase). Geminin blocks repeated licensing by inhibiting CDT1, while APC/C (anaphase-promoting complex/cyclosome) degrades geminin at mitosis/early G1 to free CDT1.",
+      "SWI/SNF chromatin remodelers loosen condensed DNA to activate transcription by swapping in histone variants or sliding nucleosomes. Histone acetylation (HAT) and deacetylation (HDAC) are reversible reactions catalyzed by different enzymes.",
+      "Erythromycin blocks bacterial protein elongation/translocation inside the exit tunnel rather than preventing the very first peptide bond; it permits initial short-peptide formation before arresting elongation.",
+      "Because bacterial transcription and translation are coupled in operons, a nonsense mutation can cause a polar effect via Rho-dependent premature transcription termination—whereas an intergenic suppressor mutation in a tRNA gene reads through the stop codon by inserting an amino acid."
+    ],
+    "keyTakeaways": [
+      "Introns generate diverse protein isoforms, can encode miRNAs, and aid quality control via EJC-linked decay of premature-stop-codon mRNAs.",
+      "Okazaki fragments in E. coli are 1,000–2,000 bp long.",
+      "In photoperiodism/photomorphogenesis flashes, R → FR cancels out the response, while R → FR → R restores Pfr and triggers photomorphogenesis.",
+      "Single qualifier words like 'independent', 'S phase' instead of 'G1', or 'first peptide bond' are the most common CSIR NET MCQ traps.",
+      "Following prokaryotic translation completion, deformylase removes the formyl group from initiator fMet; eukaryotic 5' caps protect mRNA from exonucleases and facilitate splicing."
+    ],
+    "finalSummary": "This detailed 2022-focused practice session spotlights exact wording traps across molecular biology and plant hormone/light signaling. Mastering binary checkpoints—G1 vs S loading of MCM2–7, GID1-dependent DELLA degradation, editing-site proofreading, exit-tunnel elongation arrest by erythromycin, and coupled transcription–translation polar effects—directly builds CSIR NET Part C accuracy."
+  },
+  "timestamps": [
+    { "time": "05:04", "seconds": 304, "title": "Introns: Isoforms & miRNA Encoding", "description": "Introns enable diverse protein products and can encode regulatory miRNAs." },
+    { "time": "07:39", "seconds": 459, "title": "Exon Junction Complex & mRNA Decay", "description": "EJC marks exon junctions and triggers degradation of transcripts carrying premature stop codons." },
+    { "time": "15:10", "seconds": 910, "title": "E. coli Okazaki Fragment Length", "description": "Bacterial Okazaki fragments measure 1,000–2,000 bp in E. coli." },
+    { "time": "21:12", "seconds": 1272, "title": "Phytochrome Night-Break & Flashes", "description": "Red vs red→far-red vs red→far-red→red flash outcomes on Pfr levels and photomorphogenesis." },
+    { "time": "32:38", "seconds": 1958, "title": "GA Signaling: GID1 & DELLA Degradation", "description": "DELLA inhibits PIFs; GA + GID1 targets DELLA for proteasomal degradation (NOT GID1-independent)." },
+    { "time": "40:48", "seconds": 2448, "title": "Aminoacyl-tRNA Synthetase Editing Site", "description": "Catalytic site vs editing site hydrolyzing misacylated aminoacyl-tRNAs in E. coli." },
+    { "time": "47:11", "seconds": 2831, "title": "Origin Licensing (G1 vs S Phase)", "description": "MCM2–7 helicase loads in G1 (NOT S phase); geminin blocks re-licensing by inhibiting CDT1." },
+    { "time": "50:17", "seconds": 3017, "title": "APC/C Destroys Geminin", "description": "APC/C (cyclosome) degrades geminin in M/early G1 to free CDT1 for origin licensing." },
+    { "time": "57:23", "seconds": 3443, "title": "SWI/SNF Chromatin Remodeling", "description": "Opens chromatin for transcription activation via histone variant exchange and nucleosome sliding." },
+    { "time": "1:01:32", "seconds": 3692, "title": "Reversible Histone Acetylation", "description": "HAT and HDAC catalyze forward and reverse directions; acetylation promotes activation, NOT repression." },
+    { "time": "1:07:14", "seconds": 4034, "title": "Erythromycin Tunnel Arrest", "description": "Inhibits elongation/translocation after initial peptide bonds (does NOT block the first peptide bond)." },
+    { "time": "1:15:28", "seconds": 4528, "title": "Polar Effect in Bacterial Operons", "description": "Coupled transcription–translation allows nonsense mutations to trigger Rho-dependent premature termination." },
+    { "time": "1:19:35", "seconds": 4775, "title": "Intergenic tRNA Suppressor Mutation", "description": "Mutant tRNA recognizes a stop codon and inserts an amino acid, bypassing termination." },
+    { "time": "1:25:14", "seconds": 5114, "title": "Deformylase & Initiator fMet", "description": "Removes the formyl group from N-terminal fMet after bacterial translation completes." },
+    { "time": "1:35:47", "seconds": 5747, "title": "5'-Cap Functions & Wrap-Up", "description": "Protects mRNA against exoribonucleases and facilitates splicing of nascent transcripts." }
+  ],
+  "study_notes": "## 1. Introns, Replisome & Fidelity\n\n### Multi-Faceted Roles of Introns\n- Enable generation of **different protein isoforms** from the same gene.\n- Can encode regulatory **miRNAs** modulating gene expression.\n- Recruit the **Exon Junction Complex (EJC)** at exon boundaries, promoting **decay of faulty mRNAs containing premature stop codons**.\n\n### Bacterial Replisome & tRNA Charging\n- **Okazaki fragment length** in *E. coli*: **`1,000–2,000 bp`**.\n- **Aminoacyl-tRNA Synthetase Fidelity:** Uses two distinct pockets:\n  1. **Catalytic site:** charges tRNA with amino acid.\n  2. **Editing site:** verifies accuracy and **hydrolyzes misacylated tRNAs**.\n\n---\n\n## 2. Plant Signaling: Phytochrome & Gibberellin\n\n### Phytochrome Flash Sequence Rules\n- **Night break in SDPs:** Red light converts `Pr` $\\rightarrow$ `Pfr`, interrupting the dark period.\n- **Photomorphogenesis flashes:**\n  - `R` $\\rightarrow$ `Pfr` accumulates $\\rightarrow$ **photomorphogenesis ON** *(unless followed by prolonged dark reversion)*.\n  - `R → FR` $\\rightarrow$ `Pfr` reverts to `Pr` $\\rightarrow$ **photomorphogenesis OFF**.\n  - `R → FR → R` $\\rightarrow$ `Pfr` restored $\\rightarrow$ **photomorphogenesis ON**.\n\n### Gibberellin (`GA`)–`GID1`–`DELLA` Pathway\n- **Without GA:** **DELLA** acts as a **negative regulator** by inhibiting **PIFs** (phytochrome-interacting factors).\n- **With GA:** **GA + GID1** interact with **DELLA**, targeting DELLA for **proteasomal degradation** and derepressing GA-responsive genes.\n- **Exam trap:** Statements saying DELLA degradation is *independent of GID1* are **FALSE**.\n\n---\n\n## 3. Eukaryotic Replication Licensing & Chromatin Remodeling\n\n### Origin Licensing Checkpoint (`G1` vs `S` Phase)\n\n| Regulator | Phase / Action |\n| :--- | :--- |\n| **`MCM2–7` helicase** | Loaded during **`G1` phase** *(NOT `S` phase!)* |\n| **Geminin** | Inhibits **`CDT1`** to prevent re-licensing |\n| **`APC/C` (cyclosome)** | **Degrades geminin** in M / early `G1` to free `CDT1` |\n\n### `SWI/SNF` Remodeling & Histone Acetylation\n- **`SWI/SNF`** complexes **open/decondense chromatin** to promote **transcription activation** via:\n  1. Replacing canonical histones with **histone variants**.\n  2. **Sliding nucleosomes** along DNA.\n- **Histone acetylation** is **reversible**, catalyzed by distinct enzymes (**HAT** vs **HDAC**). Acetylation promotes **activation**—NOT repression.\n\n---\n\n## 4. Translation Inhibitors, Polar Effect & End Processing\n\n- **Erythromycin:** Binds near the **peptide exit tunnel**, allowing short initial peptide-bond formation before blocking **elongation/translocation**. *(Trap rejected: it does **NOT** prevent even the first peptide bond.)*\n- **Polar Effect of Mutation:** Occurs specifically in **operons** because prokaryotic transcription and translation are **coupled**. A nonsense mutation exposes nascent RNA, allowing **Rho** to trigger premature transcription termination.\n- **Intergenic Suppressor Mutation:** A second mutation in a **tRNA gene** produces a tRNA that reads a stop codon and inserts an amino acid instead of terminating.\n- **Prokaryotic `fMet` Removal:** At the end of protein synthesis, **deformylase** strips the **formyl (`–CHO`)** group from initiator formyl-methionine.\n- **5' Cap Functions:** Protects mRNA from **exoribonuclease** degradation and **facilitates splicing** of the nascent transcript *(RNA Pol III also reviewed briefly at 1:31:53)*.",
+  "key_concepts": [
+    {
+      "name": "GID1-Dependent DELLA Degradation",
+      "definition": "Core gibberellin signaling switch that removes transcriptional repression.",
+      "explanation": "DELLA proteins inhibit PIFs in the absence of GA. When GA binds GID1, the complex interacts with DELLA and routes it for proteasomal degradation—strictly requiring GID1.",
+      "importance": "Classic single-word trap ('GID1-independent') in CSIR NET Plant Physiology.",
+      "relatedConcepts": ["DELLA Proteins", "PIFs", "Proteasomal Degradation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Eukaryotic Origin Licensing (MCM2–7, CDT1, Geminin, APC/C)",
+      "definition": "Cell-cycle-restricted loading of replicative helicase ensuring DNA replicates once per cycle.",
+      "explanation": "MCM2–7 helicase loads in G1 (not S phase). Geminin prevents re-licensing by inhibiting CDT1, and APC/C destroys geminin at M/early G1 to release CDT1 for the next cycle.",
+      "importance": "Very high-yield CSIR NET Unit 3 regulation question.",
+      "relatedConcepts": ["G1 Phase", "CDT1", "APC/C Cyclosome"],
+      "source": "lecture"
+    },
+    {
+      "name": "SWI/SNF Chromatin Remodeling",
+      "definition": "ATP-dependent machinery that opens condensed chromatin for transcription activation.",
+      "explanation": "Facilitates DNA accessibility by exchanging histone variants or sliding nucleosomes. Works alongside reversible histone acetylation (HAT) and deacetylation (HDAC).",
+      "importance": "Central transcriptional regulation concept.",
+      "relatedConcepts": ["Nucleosome Sliding", "Histone Variants", "HAT & HDAC"],
+      "source": "lecture"
+    },
+    {
+      "name": "Erythromycin Peptide-Tunnel Inhibition",
+      "definition": "Antibiotic blocking bacterial translation elongation after initial peptide formation.",
+      "explanation": "Its binding leaves a tunnel space allowing initiation and short initial peptide synthesis before blocking translocation/elongation—so it does NOT block the first peptide bond.",
+      "importance": "Repeated Part C antibiotic mechanism distractor.",
+      "relatedConcepts": ["Translocation", "Elongation", "Bacterial Ribosome"],
+      "source": "lecture"
+    },
+    {
+      "name": "Polar Effect & Intergenic tRNA Suppression",
+      "definition": "Coupled transcription–translation consequence in bacterial operons and its genetic bypass.",
+      "explanation": "A premature stop codon inside an operon gene triggers Rho-dependent premature transcription termination affecting downstream genes. An intergenic suppressor mutation in a tRNA gene reads through the stop codon by inserting an amino acid.",
+      "importance": "Key prokaryotic genetics linkage connecting mutations to transcription.",
+      "relatedConcepts": ["Operon", "Rho-Dependent Termination", "Suppressor tRNA"],
+      "source": "lecture"
+    },
+    {
+      "name": "Aminoacyl-tRNA Synthetase Editing Site",
+      "definition": "Proofreading pocket ensuring accurate tRNA aminoacylation.",
+      "explanation": "Separate from the catalytic pocket, the editing site inspects charged tRNAs and hydrolyzes mismatched aminoacyl-tRNAs to preserve translation fidelity.",
+      "importance": "Explains the biochemical basis of translational accuracy.",
+      "relatedConcepts": ["Catalytic Site", "Translation Fidelity"],
+      "source": "lecture"
+    },
+    {
+      "name": "Peptide Deformylase & 5'-Cap Function",
+      "definition": "Post-synthetic N-terminal processing in bacteria and cotranscriptional mRNA protection in eukaryotes.",
+      "explanation": "Deformylase removes the formyl group from bacterial initiator fMet after synthesis. In eukaryotes, the 5' cap shields mRNA from exonucleases and facilitates splicing.",
+      "importance": "Clean rapid-recall distinction between prokaryotic and eukaryotic gene expression.",
+      "relatedConcepts": ["fMet", "Exoribonuclease", "Nascent Transcript Splicing"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# CSIR NET Question Practice Part 2 (7pQHOUA_BTg)\n## 1. RNA, Introns & Replisome\n- Introns: isoforms, miRNA encoding, EJC-linked decay of PTC mRNAs\n- E. coli Okazaki fragments: 1,000–2,000 bp\n- Aminoacyl-tRNA synthetase: catalytic site + editing site\n- 5' cap: exonuclease protection + splicing\n## 2. Plant Signaling\n- Phytochrome flashes: R→FR cancels; R→FR→R restores Pfr\n- GA signaling: DELLA inhibits PIFs; GA + GID1 → DELLA proteasomal degradation\n## 3. Licensing & Chromatin\n- Origin licensing\n  - MCM2–7 loaded in G1 (NOT S phase)\n  - Geminin inhibits CDT1\n  - APC/C degrades geminin (M / early G1)\n- SWI/SNF: histone variant swap & nucleosome sliding\n- HAT / HDAC: reversible acetylation (activation)\n## 4. Translation & Operon Genetics\n- Erythromycin: exit tunnel arrests elongation (allows 1st peptide bond)\n- Polar effect: coupled tx-tl → Rho premature termination\n- Intergenic suppressor: mutant tRNA reads stop codon\n- Deformylase removes formyl group from fMet",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which statement about eukaryotic replication origin licensing is FALSE?",
+      "options": [
+        "MCM2–7 helicase is loaded onto origins during S phase",
+        "Geminin prevents re-licensing by inhibiting CDT1",
+        "APC/C degrades geminin in mitosis/early G1 to free CDT1",
+        "Origin licensing separates helicase loading from firing"
+      ],
+      "answerIndex": 0,
+      "explanation": "Explained at 52:52: MCM2–7 helicase loading occurs in G1 phase—claiming it loads in S phase makes Option A incorrect."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which enzyme removes the formyl group from bacterial N-terminal formyl-methionine after protein synthesis completes?",
+      "options": ["Transformylase", "Deformylase", "Primase", "HDAC"],
+      "answerIndex": 1,
+      "explanation": "Stated at 1:25:14: deformylase removes the formyl group from initiator fMet at the end of prokaryotic translation."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "How does erythromycin inhibit bacterial protein synthesis?",
+      "options": [
+        "It blocks formation of even the very first peptide bond",
+        "It acts via the exit tunnel to permit short initial peptide synthesis before blocking elongation/translocation",
+        "It degrades the 5'-methylguanosine cap",
+        "It prevents aminoacyl-tRNA synthetase proofreading"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 1:08:44–1:10:18, the lecturer emphasizes erythromycin leaves space allowing short initial peptide bonds before halting elongation/translocation."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "In gibberellin signaling, why is the statement 'DELLA degradation is independent of GID1' incorrect?",
+      "options": [
+        "DELLA is degraded by DNA helicase",
+        "DELLA degradation requires interaction with GA and the GID1 receptor prior to proteasomal degradation",
+        "GID1 inhibits PIFs directly without DELLA",
+        "DELLA is never degraded in plant cells"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 32:38–35:15, GID1 interaction with DELLA is strictly required to license DELLA proteasomal degradation."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Explain why a nonsense mutation inside an upstream gene of a bacterial operon can trigger a polar effect on transcription.",
+      "modelAnswer": "In bacteria, transcription and translation are coupled inside operons. A nonsense mutation terminates translation prematurely, allowing Rho protein to engage and cause premature transcription termination—reducing expression of downstream operon genes.",
+      "explanation": "Directly summarized across 1:15:28–1:18:01."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "easy",
+      "question": "List two mechanisms by which SWI/SNF chromatin remodeling complexes loosen DNA for transcription activation.",
+      "modelAnswer": "(1) Replacing canonical histone proteins with histone variants, and (2) sliding nucleosomes along the DNA to expose binding sites.",
+      "explanation": "Matches 58:26–1:00:00 of the lecture."
+    }
+  ]
+}

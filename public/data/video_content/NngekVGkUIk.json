@@ -1,0 +1,204 @@
+{
+  "video_id": "NngekVGkUIk",
+  "playlist_id": "youtube-PLdrssI0Y3cR4",
+  "subject_id": "plant-physiology",
+  "title": "CSIR NET June 2026 Life Science | Molecular Biology Part 1 | JRF Selection Party",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This JSON is grounded in a 61-block evenly sampled transcript digest covering 00:11 to 4:12:53 (61/466 30-second blocks). As announced at 00:42, the session is split between Dr. Ankita Tripathi (genome organization) and Priyanka ma'am (eukaryotic gene regulation and epigenetics).",
+    "At 00:24:13 and 00:33:22, auto-captions transcribed 'histidine' as 'हिस्टरीन' and 'histone chaperone' as 'हिस्टोन शेपॉन'.",
+    "At 00:55:06 and 00:59:42, 'MNase' (micrococcal nuclease) was garbled as 'एमएस' / 'एमएनए से'.",
+    "At 01:31:15, 'NOR' (Nucleolar Organizing Region) was transcribed as 'नर रीजन' / 'न्यूक्लियर ऑर्गेनाइजिंग रीजन'.",
+    "At 02:24:42, auto-captions printed 'क्रोमोडोमेन' (chromodomain) for both acetylation and methylation; biologically, bromodomain recognizes acetylation while chromodomain recognizes methylation (verify slide text).",
+    "At 02:46:11, 'proteasomal degradation' was transcribed as 'प्रियोजोमिल डिग्रेडेशन'; at 03:09:12, 'SWI/SNF' as 'स्विच निफ्ट'.",
+    "At 03:24:26, 'DNMT' was rendered as 'डीएनए एम्टी' and '5-methylcytosine' initially as 'फाइव प्राइम मिथाइल ट्रांस साइटोसिन' before the speaker clarified 5-methylcytosine.",
+    "At 03:51:55–03:56:31, the sampled digest mentions a 5' UTR IRE followed by transferrin receptor stability under low iron; in standard molecular biology, ferritin carries a 5' UTR IRE (translational repression at low iron) while transferrin receptor carries 3' UTR IREs (mRNA stabilization at low iron) — verify the intermediate slide transition."
+  ],
+  "summary": {
+    "overview": "A 4.2-hour CSIR NET June 2026 Molecular Biology Part 1 marathon combining two complementary segments: Dr. Ankita Tripathi teaches genome organization and chromosome structure (histones, nucleosome assembly, MNase digestion, compaction ladder, SAR, cohesins, NOR), followed by Priyanka ma'am covering eukaryotic gene regulation and epigenetics (hypersensitivity sites, histone PTMs, nucleosome remodeling, DNA methylation/CpG islands, and IRE-mediated iron regulation).",
+    "mainTopics": [
+      "Viral nucleic acids (DNA vs RNA viruses) and chromatin packaging of linear dsDNA",
+      "Histone chemistry (lysine, arginine, histidine), histone chaperones, conserved vs variable histones, and octamer assembly",
+      "Nucleosome core (1.65 turns, 146–147 bp), beads-on-a-string, and MNase digestion (~200 bp ladder)",
+      "Higher-order compaction (2 nm → 11 nm → solenoid → loops), AT-rich SAR, cohesins, NOR (acrocentric chromosomes), and chromonema",
+      "DNase I hypersensitivity sites and histone post-translational modifications (acetylation, methylation, phosphorylation, ubiquitination)",
+      "Histone code examples (H3K4/H3K36 active vs H3K9/H3K27me3 repressive) and reader domains (bromodomain vs chromodomain)",
+      "Nucleosome remodeling (SWI/SNF activation vs repressive family, histone exchange, nucleosome eviction)",
+      "DNA methylation (DNMT → 5-methylcytosine, CpG depletion, unmethylated CpG islands) and iron-responsive element (IRE) regulation"
+    ],
+    "importantExplanations": [
+      "Histones are basic (positively charged) proteins enriched in lysine, arginine, and histidine. An octamer assembles from an H3–H4 tetramer plus two H2A–H2B dimers, wrapping ~146–147 bp of DNA in 1.65 turns.",
+      "Micrococcal nuclease (MNase) preferentially cleaves exposed linker DNA between nucleosomes, producing ~200 bp DNA fragment intervals on gel electrophoresis.",
+      "Histone acetylation neutralizes positive charge, lowering histone–DNA and nucleosome–nucleosome affinity to open chromatin; by contrast, histone methylation does NOT alter electrostatic charge directly.",
+      "Specific histone methylation marks dictate transcriptional outcome: H3K4 and H3K36 methylation associate with transcriptional activation, whereas H3K9 methylation and H3K27 trimethylation cause transcriptional repression.",
+      "In eukaryotic genomes, CpG dinucleotides occur at roughly one-fifth of expected frequency, and ~80% of them are methylated globally; however, CpG islands remain predominantly unmethylated.",
+      "Bacteria methylate both adenine and cytosine, whereas eukaryotes primarily methylate cytosine (forming 5-methylcytosine via DNMT)."
+    ],
+    "keyTakeaways": [
+      "Compaction ladder: 2 nm DNA → 11 nm nucleosome → 30 nm solenoid → loops anchored at AT-rich SARs → metaphase chromosome.",
+      "NORs (Nucleolar Organizing Regions) reside on human acrocentric chromosomes.",
+      "Acetylation recruits bromodomains (reduces charge/opens chromatin); methylation recruits chromodomains (does not change charge).",
+      "SWI/SNF remodeling family typically drives transcriptional activation; chromatin can also be remodeled by histone exchange or full nucleosome eviction.",
+      "Ubiquitin is a 76-amino-acid protein tag marking substrates for proteasomal degradation."
+    ],
+    "finalSummary": "This two-instructor Part 1 marathon links physical DNA packaging directly to dynamic transcriptional control—progressing from basic histone chemistry, 147 bp nucleosomes, MNase ladders, and SAR/NOR landmarks to epigenetic histone marks, SWI/SNF remodeling, CpG-island DNA methylation, and post-transcriptional IRE iron regulation."
+  },
+  "timestamps": [
+    { "time": "00:11", "seconds": 11, "title": "Session Introduction & Faculty Split", "description": "Dr. Ankita outlines Part 1: genome organization (her segment) and gene regulation/epigenetics (Priyanka ma'am)." },
+    { "time": "06:29", "seconds": 389, "title": "DNA vs RNA Viruses", "description": "Briefly notes that viruses may contain either DNA or RNA as genetic material." },
+    { "time": "19:54", "seconds": 1194, "title": "Packaging Linear dsDNA", "description": "Linear double-stranded eukaryotic DNA converts into chromosomes with sister chromatids after S-phase replication." },
+    { "time": "24:13", "seconds": 1453, "title": "Basic Amino Acids in Histones", "description": "Histones are enriched in basic amino acids: lysine, arginine, and histidine." },
+    { "time": "33:22", "seconds": 2002, "title": "Histone Chaperones", "description": "Introduces nucleosome assembly proteins (histone chaperones)." },
+    { "time": "37:27", "seconds": 2247, "title": "Conserved vs Variable Histones", "description": "Compares highly conserved sequences against variable regions in lower eukaryotes." },
+    { "time": "41:36", "seconds": 2496, "title": "Octamer Assembly", "description": "Explains dimer vs tetramer alignment during histone octamer formation." },
+    { "time": "46:22", "seconds": 2782, "title": "1.65 Turns / 146–147 bp Wrapped DNA", "description": "Quantifies DNA wrapped around each nucleosome core." },
+    { "time": "51:03", "seconds": 3063, "title": "Beads-on-a-String Structure", "description": "Describes sequential nucleosome array appearance along DNA." },
+    { "time": "55:06", "seconds": 3306, "title": "MNase Linker DNA Digestion", "description": "Micrococcal nuclease cleaves accessible linker DNA between adjacent nucleosomes." },
+    { "time": "59:42", "seconds": 3582, "title": "MNase ~200 bp Ladder MCQ", "description": "Interprets gel bands at ~200 bp intervals following increasing MNase treatment." },
+    { "time": "1:09:04", "seconds": 4144, "title": "Compaction Hierarchy to Loops", "description": "Tracks 2 nm DNA → 11 nm nucleosome → solenoid → loops." },
+    { "time": "1:13:10", "seconds": 4390, "title": "SAR (Scaffold Attachment Region)", "description": "Defines AT-rich SAR regions anchoring chromatin loops." },
+    { "time": "1:17:13", "seconds": 4633, "title": "Cohesins & Sister Chromatids", "description": "Head-to-tail cohesin attachment holds duplicated sister chromatids together." },
+    { "time": "1:21:56", "seconds": 4916, "title": "Genome Organization Summary", "description": "Reviews the full compaction diameter ladder as a Part C arrangement question." },
+    { "time": "1:31:15", "seconds": 5475, "title": "NOR on Acrocentric Chromosomes", "description": "Locates Nucleolar Organizing Regions (NORs) on human acrocentric chromosomes." },
+    { "time": "1:35:23", "seconds": 5723, "title": "Chromonema / Chromonemata", "description": "Defines wrapped DNA-protein threads inside a chromosome." },
+    { "time": "2:07:18", "seconds": 7638, "title": "Eukaryotic Regulatory Proteins", "description": "Priyanka ma'am's segment covers regulatory proteins binding DNA regulatory sequences." },
+    { "time": "2:11:26", "seconds": 7886, "title": "Hypersensitivity Sites", "description": "Defines open, transcriptionally active chromatin regions as hypersensitivity sites." },
+    { "time": "2:15:29", "seconds": 8129, "title": "8 Classes of Histone PTMs", "description": "Notes eight identified histone modification types named by the added chemical group." },
+    { "time": "2:20:06", "seconds": 8406, "title": "Histone Acetylation Mechanism", "description": "Reduces histone affinity for DNA and weakens nucleosome–nucleosome packing." },
+    { "time": "2:24:42", "seconds": 8682, "title": "Acetylation vs Methylation Reader Domains", "description": "Distinguishes acetylation reader (bromodomain) and methylation reader (chromodomain); see verification note." },
+    { "time": "2:28:49", "seconds": 8929, "title": "Methylation Does Not Alter Charge", "description": "Contrasts charge-neutral methylation with charge-neutralizing lysine acetylation." },
+    { "time": "2:37:27", "seconds": 9447, "title": "H3K27 Trimethylation", "description": "Histone methyltransferase complex catalyzes H3K27me3 repressive mark." },
+    { "time": "2:42:03", "seconds": 9723, "title": "Kinases vs Phosphatases", "description": "Kinases add phosphate groups; phosphatases remove phosphate groups." },
+    { "time": "2:46:11", "seconds": 9971, "title": "Ubiquitination (76 aa Tag)", "description": "Addition of 76-amino-acid ubiquitin marks proteins for proteasomal degradation." },
+    { "time": "2:50:40", "seconds": 10240, "title": "H3K4/K36 Active vs H3K9 Repressive", "description": "High-yield MCQ linking methylation site to transcriptional activation or repression." },
+    { "time": "3:05:06", "seconds": 11106, "title": "Why Nucleosome Remodeling Is Needed", "description": "Tightly packed DNA requires remodeling to permit transcription factor access." },
+    { "time": "3:09:12", "seconds": 11352, "title": "SWI/SNF vs Repressive Remodelers", "description": "Contrasts activating SWI/SNF complexes with repressive remodeling families." },
+    { "time": "3:13:48", "seconds": 11628, "title": "Histone Exchange & Nucleosome Eviction", "description": "Explains histone variant exchange and full removal of nucleosomes." },
+    { "time": "3:24:26", "seconds": 12266, "title": "DNA Methylation (DNMT → 5mC)", "description": "DNA methyltransferase converts cytosine into 5-methylcytosine." },
+    { "time": "3:28:32", "seconds": 12512, "title": "Eukaryotic vs Bacterial Methylation", "description": "Eukaryotes methylate cytosine; bacteria methylate both adenine and cytosine." },
+    { "time": "3:33:09", "seconds": 12789, "title": "CpG Dinucleotide Frequency", "description": "CpG dinucleotides occur at roughly 1/5th of expected frequency in eukaryotic genomes." },
+    { "time": "3:37:46", "seconds": 13066, "title": "CpG Islands Stay Unmethylated", "description": "~80% of CpGs globally are methylated, whereas CpG islands rarely show methylation." },
+    { "time": "3:51:55", "seconds": 13915, "title": "Iron Responsive Element (IRE)", "description": "Discusses IRE stem-loop localization at the 5' UTR of regulated mRNAs." },
+    { "time": "3:56:31", "seconds": 14191, "title": "Iron Concentration & Receptor Regulation", "description": "Contrasts low-iron vs high-iron control of iron-uptake receptor mRNA." }
+  ],
+  "study_notes": "## 1. Genome Organization & Chromosome Structure *(Dr. Ankita Tripathi)*\n\n### Histone Chemistry & Nucleosome Core\n- **Basic Proteins:** Histones are rich in positively charged basic amino acids: **lysine, arginine, and histidine**.\n- **Histone Chaperones:** Specialized nucleosome assembly proteins escort histones during packaging.\n- **Conservation:** *Conserved* = similar amino-acid sequences across eukaryotes; *variable* = divergent in lower eukaryotes (e.g., protists).\n- **Octamer & DNA Wrapping:** Built from an **H3–H4 tetramer** + two **H2A–H2B dimers**, wrapping **146–147 bp** of dsDNA in **1.65 turns** (*beads-on-a-string*).\n\n### MNase Digestion Assay\n- **Micrococcal nuclease (MNase)** preferentially cuts **linker DNA** between nucleosomes.\n- Partial digestion produces a characteristic gel ladder with **~200 bp band intervals** (core + linker repeat).\n\n### Higher-Order Compaction Ladder\n$$2\\text{ nm DNA} \\longrightarrow 11\\text{ nm nucleosome} \\longrightarrow 30\\text{ nm solenoid} \\longrightarrow \\text{chromatin loops (SAR)} \\longrightarrow \\text{chromosome}$$\n\n- **SAR (*Scaffold Attachment Region*):** **AT-rich** sequences anchoring chromatin loops to the nuclear scaffold.\n- **Cohesins:** Attach duplicated **sister chromatids** head-to-tail along their length.\n- **NOR (*Nucleolar Organizing Region*):** Located on human **acrocentric chromosomes**.\n- **Chromonema / Chromonemata:** The wrapped DNA–protein thread inside a chromosome.\n\n---\n\n## 2. Eukaryotic Gene Regulation & Epigenetics *(Priyanka ma'am)*\n\n### Chromatin Accessibility & Histone PTMs\n- **Hypersensitivity Sites:** Open, **transcriptionally active** chromatin regions readily accessed by nucleases/regulatory proteins.\n- **8 Identified Classes of Histone PTMs** (named by added chemical group), highlighting four exam favorites:\n\n| Modification | Enzymes | Charge Effect | Reader / Key Outcome |\n| :--- | :--- | :--- | :--- |\n| **Acetylation** | HAT / HDAC *(supp.)* | **Neutralizes + charge** (lowers histone–DNA & nucleosome–nucleosome affinity) | **Bromodomain** *(verify slide)*; opens chromatin |\n| **Methylation** | Histone methyltransferase | **No charge change** | **Chromodomain**; site-dependent activation or repression |\n| **Phosphorylation** | **Kinases** (+) / **Phosphatases** (−) | Adds negative charge | Modulates chromatin dynamics |\n| **Ubiquitination** | Ubiquitin ligase system | Adds **76-aa ubiquitin** tag | Marks substrates for proteasomal degradation |\n\n### High-Yield Histone Methylation Code\n| Mark | Transcriptional Outcome |\n| :--- | :--- |\n| **H3K4** methylation | **Active** transcription |\n| **H3K36** methylation | **Active** transcription |\n| **H3K9** methylation | **Repression** |\n| **H3K27me3** (trimethylation) | **Repression** |\n\n### Nucleosome Remodeling\n- Needed to expose tightly wrapped promoter motifs (e.g., TATA elements) for transcription.\n- **SWI/SNF family:** Generally promotes **transcriptional activation** (contrasted with a repressive remodeler family).\n- Additional mechanisms: **histone exchange** and full **nucleosome eviction**.\n\n### DNA Methylation & CpG Islands\n- **Enzyme & Product:** **DNMT** converts cytosine to **5-methylcytosine**.\n- **Kingdom Difference:** Eukaryotes methylate **cytosine**; bacteria methylate **both adenine and cytosine**.\n- **CpG Distribution Rule:**\n  - CpG dinucleotides appear at only **~1/5th** of their statistically expected frequency across eukaryotic genomes.\n  - Globally, **~80% of CpGs are methylated**.\n  - **Exception:** **CpG islands** remain **largely unmethylated** (or very rarely methylated).\n\n### Post-Transcriptional Example: Iron-Responsive Element (IRE)\n- Discusses stem-loop **IRE** elements controlling iron homeostasis genes in **low-iron vs. high-iron** conditions *(see verification note regarding 5' UTR ferritin vs 3' UTR transferrin receptor IRE positions)*.\n\n---\n\n## 3. Examination Summary\n1. **MNase ~200 bp ladder** proves regular nucleosome repeat spacing along DNA.\n2. **SARs are AT-rich**; **NORs sit on acrocentric chromosomes**.\n3. **Acetylation neutralizes positive charge**; **methylation does not change charge**.\n4. **H3K4/H3K36 = active**; **H3K9/H3K27me3 = repressive**.\n5. **~80% of genomic CpGs methylated**, whereas **CpG islands are typically unmethylated**.",
+  "key_concepts": [
+    {
+      "name": "Nucleosome Core & 1.65 Turns",
+      "definition": "Fundamental chromatin unit containing 146–147 bp of dsDNA wrapped around a histone octamer.",
+      "explanation": "Composed of an H3–H4 tetramer and two H2A–H2B dimers rich in lysine, arginine, and histidine. Successive nucleosomes form the 11 nm beads-on-a-string array.",
+      "importance": "Core structural baseline for all genome organization questions.",
+      "relatedConcepts": ["Histone Chaperones", "MNase Digestion"],
+      "source": "lecture"
+    },
+    {
+      "name": "MNase Digestion Assay",
+      "definition": "Nuclease assay producing ~200 bp DNA fragment ladders from isolated nuclei.",
+      "explanation": "Micrococcal nuclease cleaves accessible linker DNA between nucleosomes while leaving wrapped core DNA protected, revealing regular nucleosome spacing on agarose gels.",
+      "importance": "Classic experimental interpretation MCQ in CSIR NET Unit 3.",
+      "relatedConcepts": ["Linker DNA", "Nucleosome Repeat Length"],
+      "source": "lecture"
+    },
+    {
+      "name": "Scaffold Attachment Region (SAR)",
+      "definition": "AT-rich DNA sequences anchoring chromatin loops to the chromosomal scaffold.",
+      "explanation": "Organizes higher-order loops beyond the 30 nm solenoid fiber to compact chromosomes inside the nucleus.",
+      "importance": "Frequently tested sequence-composition fact (SAR = AT-rich).",
+      "relatedConcepts": ["Compaction Ladder", "Chromatin Loops"],
+      "source": "lecture"
+    },
+    {
+      "name": "Histone Acetylation vs Methylation",
+      "definition": "Two major histone tail modifications with opposite effects on electrostatic charge.",
+      "explanation": "Acetylation reduces positive charge, loosening histone–DNA and nucleosome–nucleosome interactions. Methylation leaves charge unaltered and acts via specific reader proteins.",
+      "importance": "High-yield statement-based conceptual distinction.",
+      "relatedConcepts": ["Bromodomain", "Chromodomain"],
+      "source": "lecture"
+    },
+    {
+      "name": "Activating vs Repressive Histone Methylation Marks",
+      "definition": "Site-specific lysine methylation outcomes forming part of the histone code.",
+      "explanation": "H3K4 and H3K36 methylation mark transcriptionally active regions, whereas H3K9 methylation and H3K27 trimethylation mediate transcriptional repression.",
+      "importance": "One of the most frequently tested memorization tables in CSIR epigenetics.",
+      "relatedConcepts": ["Histone Methyltransferase", "Chromatin Remodeling"],
+      "source": "lecture"
+    },
+    {
+      "name": "SWI/SNF Nucleosome Remodeling",
+      "definition": "Chromatin-remodeling protein family that opens compacted DNA for transcription.",
+      "explanation": "Facilitates transcription-factor binding alongside histone exchange and full nucleosome eviction mechanisms.",
+      "importance": "Links chromatin structure to transcriptional initiation.",
+      "relatedConcepts": ["Nucleosome Eviction", "Histone Exchange"],
+      "source": "lecture"
+    },
+    {
+      "name": "CpG Island Methylation Rule",
+      "definition": "Depleted genomic CpG dinucleotides that are ~80% methylated globally but unmethylated inside CpG islands.",
+      "explanation": "DNMT generates 5-methylcytosine in eukaryotes (whereas bacteria methylate both A and C). Unmethylated CpG islands allow promoter accessibility.",
+      "importance": "Directly tested in the lecture's multiple-statement MCQ on gene expression.",
+      "relatedConcepts": ["DNMT", "5-Methylcytosine", "Hypersensitivity Sites"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Molecular Biology Part 1 (NngekVGkUIk)\n## 1. Genome Organization (Dr. Ankita)\n- Histones: Lys, Arg, His (basic / positive)\n- Histone chaperones (assembly proteins)\n- Octamer: H3-H4 tetramer + 2x (H2A-H2B)\n- 1.65 turns = 146–147 bp wrapped\n- MNase cuts linker DNA → ~200 bp ladder\n- Compaction: 2 nm → 11 nm → solenoid → loops\n- AT-rich SAR, cohesins, NOR (acrocentric)\n## 2. Histone PTMs & Code (Priyanka ma'am)\n- Hypersensitivity sites = open active chromatin\n- Acetylation: reduces + charge (bromodomain)\n- Methylation: no charge change (chromodomain)\n  - Active: H3K4, H3K36\n  - Repressive: H3K9, H3K27me3\n- Phosphorylation: kinases (+) / phosphatases (-)\n- Ubiquitination: 76-aa degradation tag\n## 3. Remodeling, DNA Methylation & IRE\n- Remodelers: SWI/SNF (active) vs repressive\n- Histone exchange & nucleosome eviction\n- DNMT: cytosine → 5-methylcytosine\n- Bacteria: A & C | Eukaryotes: C\n- CpG: 1/5th expected; 80% methylated; islands unmethylated\n- Iron homeostasis: IRE stem-loop regulation",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Treatment of isolated nuclei with increasing concentrations of micrococcal nuclease (MNase) yields DNA bands at ~200 bp intervals on gel electrophoresis because:",
+      "options": [
+        "MNase cleaves exclusively inside the H3–H4 tetramer",
+        "MNase preferentially cleaves accessible linker DNA between nucleosomes",
+        "DNA is degraded completely at AT-rich telomeres only",
+        "Histones cross-link into 200 nm solenoid rings"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 00:55:06–00:59:42, the lecture explains that MNase cuts exposed linker DNA between nucleosomes, producing ~200 bp repeat intervals."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which pair of histone lysine methylation marks is associated with transcriptionally ACTIVE chromatin as highlighted in the lecture?",
+      "options": ["H3K9 and H3K27", "H3K4 and H3K36", "H3K9 and H3K36", "H3K27 and H3K4"],
+      "answerIndex": 1,
+      "explanation": "At 02:50:40, the lecturer explicitly states that H3K4 and H3K36 methylation drive active transcription, whereas H3K9 (and H3K27me3 at 02:37:27) drive repression."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which statement correctly distinguishes eukaryotic DNA methylation from bacterial DNA methylation?",
+      "options": [
+        "Eukaryotes methylate both adenine and cytosine; bacteria methylate only cytosine",
+        "Eukaryotes primarily methylate cytosine (5-methylcytosine); bacteria methylate both adenine and cytosine",
+        "CpG islands are always 100% methylated in active human promoters",
+        "Global genomic CpGs are only 1–5% methylated"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 03:28:32 and 03:37:46, the lecture notes that eukaryotes methylate cytosine (forming 5mC via DNMT), bacteria methylate both adenine and cytosine, and ~80% of CpGs globally are methylated while CpG islands remain largely unmethylated."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Why does histone acetylation relax chromatin structure whereas histone methylation does not directly alter histone–DNA electrostatic attraction?",
+      "modelAnswer": "Acetylation adds an acetyl group to positively charged lysine residues, neutralizing their positive charge and thereby weakening electrostatic attraction to negatively charged DNA as well as between neighboring nucleosomes. Methylation does not change the net charge on lysine, so it regulates chromatin mainly by recruiting specific reader/effector complexes.",
+      "explanation": "Reflects the mechanism explained at 02:20:06 and 02:28:49."
+    },
+    {
+      "type": "definition",
+      "difficulty": "easy",
+      "question": "Define Scaffold Attachment Regions (SARs) and Nucleolar Organizing Regions (NORs) based on the lecture.",
+      "modelAnswer": "SARs (Scaffold Attachment Regions) are AT-rich DNA sequences where chromatin loops anchor onto the chromosomal scaffold during higher-order compaction. NORs (Nucleolar Organizing Regions) are chromosomal regions generally located on human acrocentric chromosomes.",
+      "explanation": "Directly grounded in the descriptions at 01:13:10 and 01:31:15."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "easy",
+      "question": "Name the three basic amino acids enriched in histone proteins and state the approximate length of DNA wrapped in 1.65 turns around a nucleosome core.",
+      "modelAnswer": "Basic amino acids: lysine, arginine, and histidine. Wrapped DNA length: 146–147 bp (in 1.65 turns).",
+      "explanation": "Directly sourced from 00:24:13 and 00:46:22 of the lecture."
+    }
+  ]
+}

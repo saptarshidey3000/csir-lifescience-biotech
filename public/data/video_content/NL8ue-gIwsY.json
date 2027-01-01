@@ -1,0 +1,229 @@
+{
+  "video_id": "NL8ue-gIwsY",
+  "playlist_id": "youtube-PLRCavZUMOEC0",
+  "subject_id": "biochemistry",
+  "title": "Biochemistry One Shot | CSIR-DBT Merged Dec 2026 Life Sciences",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Transcript digest is evenly sampled (61 of 575 30-second blocks across 5:08:01), so intermediate worked problems and exact slide diagrams between sampled timestamps are not verbatim in the digest.",
+    "At 08:10, auto-captions transcribed 'zwitterion' as 'जटर आयन' and 'deprotonation' as 'डीप्रोटेशन'; standard terminology is used.",
+    "At 19:04, auto-captions printed 'एस्पेट' for aspartate; at 1:21:37, 'रामचंद्र प्लॉट' for Ramachandran plot; at 2:00:22, 'हेल्प प्लॉट' for Hill plot; at 4:16:58, 'पैेंड्रोम' for palindrome.",
+    "At 1:27:22, the lecturer explicitly notes an error in an AI-generated slide regarding the 3₁₀-helix (stating it should be 10, not missing 1) — verify the exact slide table for residues/turn, atoms per H-bond ring, and axial rise.",
+    "At 1:43:50, auto-captions rendered 'β-sheet' as 'बीटा एंटी पैरेलल सेट' / 'बीटा पैरेलल सेट'.",
+    "At 3:38:17, auto-captions rendered 'disulfide' as 'डाइस सल्फर' and 'DTT' as 'डीटी'; at 3:54:51, 'competitive inhibition' as 'कंपेरेटिव इनबिशन'.",
+    "At 4:05:44, auto-captions printed 'अल्फा 4' / 'alpha 166' for α(1→4) linear and α(1→6) branch glycosidic linkages; standard linkage notation is used.",
+    "At 4:34:21, auto-captions transcribed the PCR annealing temperature formula as 0.3 × Tm(primer) + 0.7 × Tm(product) − 4.9. Standard Rychlik formula uses −14.9 — verify the exact constant shown on the lecture slide."
+  ],
+  "summary": {
+    "overview": "A comprehensive 5-hour one-shot biochemistry revision lecture emphasizing conceptual understanding and problem-solving over rote memorization. The session devotes its first four hours deeply to protein chemistry (amino acids, pI/charge, solubility, PTMs, Ramachandran/secondary structure, Hill cooperativity, denaturation/free energy, SDS-PAGE, and enzyme inhibition), followed by carbohydrates, lipid unsaturation/Tm, nucleic acid repeats and PCR formulas, and core metabolic pathways (glycolysis, PPP, TCA cycle, and mitochondrial respiration).",
+    "mainTopics": [
+      "Amino acid chemistry, zwitterionic acid–base behavior, pH/pI charge calculation, and point mutations",
+      "Protein solubility vs. precipitation, surface area effects (sphere < cylinder < cube), and disulfide bond redox chemistry",
+      "Transamination, deamination, post-translational modifications (PTMs), and solid-phase chemical (C→N) vs. biological (N→C) peptide synthesis",
+      "Protein structure levels: isopeptide bonds, Ramachandran plot, α/3₁₀ helices, parallel vs. antiparallel β-sheets, and pH-driven transitions",
+      "Ligand binding and Hill plot cooperativity (hemoglobin vs. myoglobin, positive vs. negative cooperativity)",
+      "Protein stability, melting temperature (Tm), unfolding/misfolding/aggregation free-energy landscape, and SDS-PAGE with DTT analysis",
+      "Enzyme kinetics (k2 << k1, k−1) and competitive inhibition analysis via Vmax and Km comparison",
+      "Carbohydrate linkages (α1→4, α1→6), lipid unsaturation/Tm, DNA repeats/palindromes, hyperchromic shift, PCR annealing temperature, and central metabolism (glycolysis, PPP, TCA, intact mitochondria)"
+    ],
+    "importantExplanations": [
+      "A zwitterion is amphoteric: it acts as an acid when donating a proton and as a base when accepting a proton, governing net protein charge across the pH 0–14 scale relative to pI.",
+      "Solubility and precipitation are reciprocal outcomes; for a given percentage of hydrophilic residues, geometry strongly alters exposed surface area in the order sphere < cylinder < cube, affecting surface hydrophilicity.",
+      "Antiparallel β-sheets are more stable than parallel β-sheets because their hydrogen-bond geometry (donor–H–acceptor angle) is 180°, compared to 150° in parallel β-sheets.",
+      "In the Hill plot, replacing velocity (v) and Km in the Michaelis–Menten equation with fractional occupancy (θ) and Kd yields log[θ/(1−θ)] = n log[L] − log Kd; positive cooperativity makes successive O₂ binding progressively easier.",
+      "Ligand binding stabilizes a protein and raises its melting temperature (Tm); across folding states, aggregation occupies the lowest free-energy level, below folded/misfolded/unfolded states discussed in the lecture.",
+      "In DNA thermal denaturation, absorbance at 260 nm (A260) increases (e.g., from ~1.0 to ~1.37 to ~1.6) due to strand separation; direct and inverted repeats contain spacers whereas palindromes have no spacer."
+    ],
+    "keyTakeaways": [
+      "Protein chemistry dominates the session (~4 hours) because structural, electrophoretic, and kinetic problem-solving underpins CSIR NET and research-level biology.",
+      "Always check whether synthesis is biological (N→C) or solid-phase chemical synthesis (C→N), and distinguish standard peptide bonds from side-chain isopeptide bonds.",
+      "In SDS-PAGE with DTT, disulfide bridges break to separate covalently linked subunits; carefully trace which bands originate from which complex lane.",
+      "In competitive inhibition analysis, compare apparent Km values across inhibitor concentrations — the curve with the lowest Km represents the uninhibited enzyme.",
+      "Glycolysis regulation centers on ATP as the decisive energy signal and PFK-1 modulation (including fructose-2,6-bisphosphate), feeding directly into the pentose phosphate pathway (via glucose-6-phosphate) and the TCA cycle."
+    ],
+    "finalSummary": "This marathon one-shot integrates core biochemistry from amino acid titration and protein structural geometry through Hill cooperativity, denaturation thermodynamics, electrophoresis, enzyme kinetics, biomolecules, and central metabolism. Its recurring message is to apply foundational principles—charge, surface geometry, H-bond angles, redox state, affinity shifts, and free energy—directly to experimental data and exam problems."
+  },
+  "timestamps": [
+    { "time": "01:21", "seconds": 81, "title": "Biochemistry One-Shot Introduction", "description": "Lecturer outlines the conceptual, application-focused one-shot format combining theory with embedded practice questions." },
+    { "time": "02:22", "seconds": 142, "title": "Amino Acid Chemistry Begins", "description": "Opening transition into amino acid structure, properties, and integrated test questions." },
+    { "time": "08:10", "seconds": 490, "title": "Zwitterion Acid–Base Behavior", "description": "Explains how a zwitterion acts as both proton donor (acid) and proton acceptor (base), introducing protonation/deprotonation." },
+    { "time": "13:19", "seconds": 799, "title": "pH vs. pI Charge Exercise", "description": "Walkthrough example on a protein with 10 amino groups, 6 carboxyl groups, and pI = 5 as pH changes across 0–14." },
+    { "time": "19:04", "seconds": 1144, "title": "Aspartate, Glutamate & Single-Group Differences", "description": "Compares amino acid pairs differing by a single atom or functional group (following aspartate/glutamate discussion)." },
+    { "time": "24:21", "seconds": 1461, "title": "Point Mutation & Ligand Binding", "description": "Examines how a single point mutation can abolish a protein's ability to bind its native substrate or ligand." },
+    { "time": "37:03", "seconds": 2223, "title": "Protein Solubility vs. Precipitation", "description": "Establishes the reciprocal relationship between protein solubility and precipitation." },
+    { "time": "43:15", "seconds": 2595, "title": "Shape & Surface Area Order", "description": "Compares surface area (sphere < cylinder < cube) and its effect on surface-exposed hydrophilicity at equal composition." },
+    { "time": "48:29", "seconds": 2909, "title": "Identifying Disulfide Bonds", "description": "Discusses oxidized disulfide bridges and how they can be reduced or further oxidized for identification." },
+    { "time": "54:17", "seconds": 3257, "title": "Transamination & Deamination", "description": "Covers amino-group transfer converting amino acids to keto acids and vice versa." },
+    { "time": "59:30", "seconds": 3570, "title": "Post-Translational Modifications (PTMs)", "description": "Highlights protein PTMs such as phosphorylation on target residues including tyrosine." },
+    { "time": "1:05:15", "seconds": 3915, "title": "Quaternary Structure Features", "description": "Summarizes inter-subunit symmetry, contact interfaces, allosteric interactions, and binding cooperativity." },
+    { "time": "1:10:38", "seconds": 4238, "title": "Solid-Phase (C→N) vs. Biological (N→C) Synthesis", "description": "Clarifies that chemical solid-phase peptide synthesis proceeds C→N, opposite to biological N→C synthesis." },
+    { "time": "1:16:26", "seconds": 4586, "title": "Isopeptide Bond Formation", "description": "Explains isopeptide bonds formed between side-chain amino and carboxyl groups rather than the backbone." },
+    { "time": "1:21:37", "seconds": 4897, "title": "Ramachandran Plot Basics", "description": "Introduces backbone torsion angles around Cα–C and N–Cα relative to the planar C–N peptide bond." },
+    { "time": "1:27:22", "seconds": 5242, "title": "Correcting AI Slide Error on 3₁₀-Helix", "description": "Lecturer catches and corrects a numerical error regarding the 3₁₀-helix (10-atom H-bond ring), warning students to verify AI-generated tables." },
+    { "time": "1:43:50", "seconds": 6230, "title": "Antiparallel vs. Parallel β-Sheet Stability", "description": "Explains higher stability of antiparallel β-sheets via 180° hydrogen-bond angle compared to 150° in parallel sheets." },
+    { "time": "1:49:33", "seconds": 6573, "title": "pH-Induced Secondary Structure Transitions", "description": "Discusses how sweeping pH (0–14) drives charged homopolymers such as polylysine between random coil and structured forms." },
+    { "time": "2:00:22", "seconds": 7222, "title": "Hill Plot Kinetics Introduction", "description": "Introduces Hill plot kinetics for analyzing cooperative ligand binding." },
+    { "time": "2:05:37", "seconds": 7537, "title": "Deriving Binding Equation from Michaelis–Menten", "description": "Maps v0 = Vmax[S]/([S]+Km) to fractional occupancy θ using ligand concentration and Kd." },
+    { "time": "2:11:16", "seconds": 7876, "title": "Linearized Hill Equation", "description": "Writes the log form: log[θ/(1−θ)] = n log[L] − log Kd." },
+    { "time": "2:16:29", "seconds": 8189, "title": "Positive Cooperativity in Oxygen Binding", "description": "Explains how binding the first O₂ makes subsequent oxygen binding progressively easier." },
+    { "time": "2:22:17", "seconds": 8537, "title": "Myoglobin vs. Hemoglobin at θ = 0.5", "description": "Compares half-saturation (θ = 0.5) using [L]/([L]+Kd) for myoglobin and hemoglobin." },
+    { "time": "2:33:20", "seconds": 9200, "title": "Negative Cooperativity & Curve Shifts", "description": "Explains how right-shift/left-shift interpretations reverse between positive and negative cooperativity." },
+    { "time": "2:39:21", "seconds": 9561, "title": "Side-Chain Dihedral Angles (χ₁–χ₄)", "description": "Reviews side-chain bonds (N–Cα–Cβ–Cγ–Cδ–Cε) defining χ₁, χ₂, χ₃ and notes when χ₄ exists." },
+    { "time": "2:50:26", "seconds": 10226, "title": "Protein Purification by pH", "description": "Practice question asking which pH selectively keeps Protein B in supernatant/precipitate for purification." },
+    { "time": "3:02:46", "seconds": 10966, "title": "Ligand Binding & Melting Temperature (Tm)", "description": "Explains that ligand-bound proteins are more stable and therefore exhibit a higher melting temperature (Tm)." },
+    { "time": "3:07:57", "seconds": 11277, "title": "Free Energy of Unfolded, Misfolded & Aggregated States", "description": "Ranks relative free-energy levels across protein folding, misfolding, unfolding, and aggregation (aggregation lowest)." },
+    { "time": "3:19:27", "seconds": 11967, "title": "SDS-PAGE Band Prediction Problem", "description": "Asks how many bands appear across lanes A, B, and C relative to the molecular weight marker." },
+    { "time": "3:31:03", "seconds": 12663, "title": "Disulfide-Linked Subunits & DTT Analysis", "description": "Analyzes a trimeric protein (A, B, C) with disulfide-linked subunits before and after DTT reduction." },
+    { "time": "3:43:23", "seconds": 13403, "title": "Enzyme Kinetics Rate-Constant Condition", "description": "Highlights the steady-state/rapid-equilibrium case where k₂ << k₁ and k₂ << k₋₁." },
+    { "time": "3:49:32", "seconds": 13772, "title": "Inhibitor Concentration Series & Vmax", "description": "Sets up assays at 0, 1, 3, and 5 mM inhibitor identifying Vmax and ½Vmax for the uninhibited enzyme." },
+    { "time": "3:54:51", "seconds": 14091, "title": "Competitive Inhibition: Comparing Km", "description": "Identifies the uninhibited curve as the one exhibiting the lowest Km value (e.g., 1/12)." },
+    { "time": "4:05:44", "seconds": 14744, "title": "Polysaccharide Linkages: α(1→4) & α(1→6)", "description": "Distinguishes linear side linkages α(1→4) from branch points α(1→6)." },
+    { "time": "4:11:35", "seconds": 15095, "title": "Unsaturation, Stability & Tm", "description": "Explains why unsaturation reduces stability and lowers melting temperature (Tm)." },
+    { "time": "4:16:58", "seconds": 15418, "title": "Direct Repeats, Inverted Repeats & Palindromes", "description": "States the key structural difference: direct and inverted repeats contain spacers, whereas palindromes have no spacer." },
+    { "time": "4:22:46", "seconds": 15766, "title": "DNA Melting & Hyperchromic Shift (A260)", "description": "Shows A260 rising with thermal denaturation (~1.0 → ~1.37 → ~1.6)." },
+    { "time": "4:34:21", "seconds": 16461, "title": "PCR Annealing Temperature Formula", "description": "Presents empirical formula combining Tm(primer) and Tm(product) (auto-caption reads −4.9; check slide for −14.9)." },
+    { "time": "4:45:14", "seconds": 17114, "title": "Glycolysis Regulation (ATP, PFK-1, F-2,6-BP)", "description": "Positions ATP as the master regulator deciding glycolytic flux and introduces fructose-2,6-bisphosphate activation of PFK-1." },
+    { "time": "4:50:20", "seconds": 17420, "title": "Hb Right-Shift & PPP Link", "description": "Notes reduced O₂ affinity upon rightward sigmoidal shift and connects glucose-6-phosphate from glycolysis to the pentose phosphate pathway." },
+    { "time": "4:55:59", "seconds": 17759, "title": "TCA Cycle Reaction Types", "description": "Recommends classifying each step as condensation, dehydration, hydration, decarboxylation, oxidation, or substrate-level phosphorylation." },
+    { "time": "5:01:10", "seconds": 18070, "title": "Intact Mitochondrial Respiration", "description": "Traces O₂ consumption coupled to ATP synthesis from ADP and Pi in healthy, intact mitochondria." }
+  ],
+  "study_notes": "## 1. Session Scope & Approach\n\nThis 5-hour **CSIR-DBT Biochemistry One Shot** prioritizes **conceptual integration and problem-solving** over memorization. Approximately **4 hours** are dedicated to **protein chemistry**, reflecting its central weight in data-interpretation exams and research, followed by **carbohydrates, lipids, nucleic acids, PCR primer thermodynamics, and central metabolism**.\n\n---\n\n## 2. Amino Acid Chemistry, Charge & Solubility\n\n### Zwitterions & pH–pI Behavior\n- A **zwitterion** is amphoteric: it acts as an **acid** when donating a proton ($H^+$) and as a **base** when accepting a proton.\n- Protein net charge depends on the balance of **protonation** (positive) and **deprotonation** (negative) relative to the **isoelectric point ($pI$)** across the pH scale (0–14):\n  - Below $pI$: net **positive** charge\n  - Above $pI$: net **negative** charge\n- Lecture practice setup: track net charge of a protein with **10 amino groups**, **6 carboxyl groups**, and **$pI = 5$** as pH increases.\n- **Point mutations** substituting even a single atom/functional group (e.g., comparing closely related residues such as aspartate/glutamate families) can completely abolish **substrate/ligand binding**.\n\n### Solubility, Precipitation & Surface Geometry\n- **Solubility** and **precipitation** are **reciprocal**: higher solubility $\\leftrightarrow$ lower precipitation.\n- For proteins with identical percentage hydrophilicity (e.g., 40%), **3D shape controls surface exposure**. Increasing surface-area-to-volume order:\n\n$$\\text{Sphere} < \\text{Cylinder} < \\text{Cube}$$\n\n- A cube exposes more hydrophilic area on its surface than a sphere of comparable composition.\n\n### Disulfide Bonds, Amino-Group Reactions & PTMs\n- **Disulfide bonds** represent the **oxidized** state of cysteine side chains; they can be chemically **reduced** (e.g., with DTT) or **further oxidized** during structural characterization.\n- **Transamination & deamination** interconvert **amino acids** and **keto acids** by transferring or removing amino groups.\n- **Post-translational modifications (PTMs)**—such as phosphorylation targeting specific residues including **tyrosine**—modulate protein function.\n\n---\n\n## 3. Peptide Synthesis & Protein Structural Hierarchy\n\n| Feature | Key Lecture Distinction |\n| :--- | :--- |\n| **Biological synthesis** | Proceeds **N-terminus → C-terminus** |\n| **Solid-phase chemical synthesis** | Proceeds **C-terminus → N-terminus** |\n| **Standard peptide bond** | Backbone $\\alpha$-amino + $\\alpha$-carboxyl group |\n| **Isopeptide bond** | Involves **side-chain** amino and carboxyl groups |\n| **Quaternary structure** | Reports subunit symmetry, contact interfaces, allostery, and cooperativity |\n\n### Ramachandran Plot & Secondary Structures\n- The **Ramachandran plot** evaluates backbone rotations around **$N–C_\\alpha$** ($\\phi$) and **$C_\\alpha–C$** ($\\psi$) flanking the planar **$C–N$** peptide bond *(supplementary notation: $\\phi$ and $\\psi$)*. Side-chain dihedral angles (**$\\chi_1, \\chi_2, \\chi_3, \\dots$**) follow $N–C_\\alpha–C_\\beta–C_\\gamma–C_\\delta–C_\\varepsilon$; higher $\\chi$ angles require the corresponding downstream side-chain atoms.\n- **Slide-verification warning from lecture (1:27:22):** The lecturer flagged an AI-generated slide error concerning the **$3_{10}$-helix** (reminding students to double-check tabulated helix parameters such as residues/turn, H-bond ring size = 10 atoms, and axial length for 100 residues).\n- **$\\beta$-Sheet Stability:**\n\n| Sheet Type | H-Bond Angle (Donor–H–Acceptor) | Relative Stability |\n| :--- | :---: | :--- |\n| **Antiparallel $\\beta$-sheet** | **$180^\\circ$** | **More stable** |\n| **Parallel $\\beta$-sheet** | **$150^\\circ$** | Less stable |\n\n- **pH-Driven Secondary Structure:** Charged homopolymers such as **polylysine** remain **random coil** at low pH (protonated, positively charged repulsion) and transition toward ordered structure at higher pH as charge repulsion decreases.\n\n---\n\n## 4. Ligand Binding & Hill Plot Cooperativity\n\nStarting from the Michaelis–Menten equation and substituting velocity ($v$) with **fractional occupancy ($\\theta$)** and $K_m$ with **$K_d$**:\n\n$$\\theta = \\frac{[L]}{[L] + K_d}$$\n\nFor cooperative binding with Hill coefficient $n$, the linearized **Hill equation** is:\n\n$$\\log\\left(\\frac{\\theta}{1 - \\theta}\\right) = n\\log[L] - \\log K_d$$\n\n- **Positive cooperativity (e.g., Hemoglobin–$O_2$):** Binding the first $O_2$ makes binding the 2nd, 3rd, and 4th $O_2$ progressively easier.\n- **Myoglobin vs. Hemoglobin:** Both share a similar heme binding site for $O_2$; compare half-saturation points ($\\theta = 0.5$) to evaluate relative affinity.\n- **Negative cooperativity caution:** The affinity interpretation of rightward vs. leftward curve shifts reverses under negative regulation compared to standard positive cooperativity.\n\n---\n\n## 5. Stability, Free Energy & SDS-PAGE Analysis\n\n- **Ligand binding & $T_m$:** Ligand-bound protein is thermodynamically **more stable**, resulting in a **higher melting temperature ($T_m$)**.\n- **Free-energy ranking highlighted in lecture (3:07:57):** **Aggregated** state lies at the **lowest free energy**; lecture compares folding, misfolding, and unfolding energies (always check exact diagram axes on slides).\n- **pH-based purification:** Manipulate pH relative to target protein $pI$ to partition target protein (e.g., Protein B) selectively into supernatant vs. precipitate.\n- **SDS-PAGE with DTT:** Treating multisubunit complexes (e.g., subunits A, B, C with disulfide-linked pairs) with **DTT** cleaves **disulfide bonds**, allowing identification of covalently linked vs. non-covalently associated subunits by comparing reduced vs. non-reduced lanes against molecular-weight markers.\n\n---\n\n## 6. Enzyme Kinetics & Inhibition\n\n- Key kinetic condition discussed (3:43:23): **$k_2 \\ll k_1$** and **$k_2 \\ll k_{-1}$**.\n- **Competitive inhibition assay series:** Measure rates across increasing inhibitor concentrations (e.g., 0, 1, 3, 5 mM) alongside the uninhibited control (0 mM).\n  - Read **$V_{max}$** and **$\\frac{1}{2}V_{max}$**.\n  - **Exam shortcut:** Compare apparent **$K_m$** values — the **uninhibited enzyme** has the **lowest $K_m$** (in the worked plot at 3:54:51, curve C had the lowest $K_m$).\n\n---\n\n## 7. Carbohydrates, Lipids, Nucleic Acids & PCR\n\n### Carbohydrates & Lipids\n- **Polysaccharide linkages:** Linear chain linkages are **$\\alpha(1\\rightarrow 4)$**; branch points are **$\\alpha(1\\rightarrow 6)$**.\n- **Unsaturation & $T_m$:** Greater **unsaturation** decreases structural stability and therefore **lowers melting temperature ($T_m$)**.\n\n### Nucleic Acid Repeats & Thermal Denaturation\n| Repeat Type | Spacer Present? |\n| :--- | :---: |\n| **Direct repeat** | Yes |\n| **Inverted repeat** | Yes |\n| **Palindrome** | **No spacer** |\n\n- **Hyperchromic shift:** Thermal denaturation increases UV absorbance at 260 nm (**$A_{260}$** rising from ~1.0 to ~1.37 to ~1.6 in the lecture schematic).\n- **PCR annealing temperature ($T_a$):** Formula printed in auto-captions (4:34:21):\n\n$$T_a = 0.3\\,T_m(\\text{primer}) + 0.7\\,T_m(\\text{product}) - 4.9$$\n\n> *Verification note:* Standard Rychlik formula uses **$-14.9$** rather than **$-4.9$** — confirm the slide value directly.\n\n---\n\n## 8. Central Metabolism Overview\n\n- **Glycolysis regulation:** **ATP** acts as the ultimate regulator determining whether glycolysis proceeds; **PFK-1** is additionally regulated by **fructose-2,6-bisphosphate**.\n- **Pentose Phosphate Pathway (PPP) link:** Connects directly to glycolysis at **glucose-6-phosphate**.\n- **Oxygen-binding shift:** A **rightward shift** in the sigmoidal hemoglobin $O_2$-dissociation curve drastically **reduces $O_2$ affinity**.\n- **TCA cycle exam strategy:** Classify every step by **reaction type** — condensation, dehydration, hydration, decarboxylation, oxidation, or substrate-level phosphorylation.\n- **Intact mitochondrial respiration:** Healthy, intact mitochondria consume **$O_2$** while converting **ADP + $P_i \\rightarrow$ ATP**.\n\n---\n\n## 9. Exam-Oriented Takeaways\n1. Never confuse **biological N→C** with **solid-phase chemical C→N** peptide synthesis.\n2. Remember **antiparallel $\\beta$-sheet ($180^\\circ$)** > **parallel $\\beta$-sheet ($150^\\circ$)** in H-bond stability.\n3. In **competitive inhibition**, higher inhibitor concentration increases apparent $K_m$; the **lowest $K_m$** belongs to the **uninhibited** enzyme.\n4. Always check for **spacers** to separate direct/inverted repeats from true **palindromes**.\n5. For **TCA cycle**, focus on **reaction types** alongside enzymes and products.",
+  "key_concepts": [
+    {
+      "name": "Zwitterion & Isoelectric Point (pI)",
+      "definition": "Amphoteric ionic form of an amino acid/protein capable of acting as both proton donor (acid) and proton acceptor (base).",
+      "explanation": "Relative to pI, lowering pH favors protonation (net positive charge) while raising pH favors deprotonation (net negative charge), controlling solubility and purification behavior.",
+      "importance": "Core foundation for titration, solubility, electrophoresis, and pH-based purification problems.",
+      "relatedConcepts": ["Protonation", "Deprotonation", "Protein Solubility"],
+      "source": "lecture"
+    },
+    {
+      "name": "Surface Area & Protein Solubility",
+      "definition": "Reciprocal relationship between solubility and precipitation modulated by 3D shape and exposed hydrophilic area.",
+      "explanation": "Among equal hydrophilic percentages, surface area increases in the order sphere < cylinder < cube, exposing progressively more hydrophilic groups to water.",
+      "importance": "High-yield conceptual reasoning beyond simply counting polar residues.",
+      "relatedConcepts": ["Hydrophilicity", "Precipitation", "Hydration"],
+      "source": "lecture"
+    },
+    {
+      "name": "Isopeptide Bond & Synthesis Polarity",
+      "definition": "Non-backbone amide bond linking side-chain amino and carboxyl groups; chemical vs. biological synthesis directionality.",
+      "explanation": "Normal biological translation proceeds N→C, whereas solid-phase chemical synthesis proceeds C→N. Isopeptide bonds join side-chain functional groups instead of α-backbone groups.",
+      "importance": "Frequently tested distinction in protein chemistry and peptide engineering.",
+      "relatedConcepts": ["Peptide Bond", "Solid-Phase Synthesis"],
+      "source": "lecture"
+    },
+    {
+      "name": "Antiparallel vs. Parallel β-Sheet Stability",
+      "definition": "Stability difference governed by hydrogen-bond geometry between adjacent β-strands.",
+      "explanation": "Antiparallel β-sheets form linear 180° donor–H–acceptor hydrogen bonds, making them more stable than parallel β-sheets with bent 150° angles.",
+      "importance": "Classic CSIR NET structural biochemistry fact.",
+      "relatedConcepts": ["Ramachandran Plot", "Secondary Structure", "3₁₀-Helix"],
+      "source": "lecture"
+    },
+    {
+      "name": "Hill Plot & Binding Cooperativity",
+      "definition": "Linearized kinetic model log[θ/(1−θ)] = n log[L] − log Kd describing cooperative ligand binding.",
+      "explanation": "Derived by substituting occupancy θ and Kd for velocity v and Km. Positive cooperativity (e.g., hemoglobin) eases successive O₂ binding, whereas negative cooperativity reverses curve-shift affinity intuitions.",
+      "importance": "Essential quantitative framework for hemoglobin/myoglobin and allosteric protein questions.",
+      "relatedConcepts": ["Hemoglobin", "Myoglobin", "Allostery", "Fractional Occupancy"],
+      "source": "lecture"
+    },
+    {
+      "name": "Protein Melting Temperature (Tm) & Free Energy",
+      "definition": "Thermal stability metric increased by ligand binding and placed within a folding free-energy landscape.",
+      "explanation": "Ligand-bound proteins are stabilized and display higher Tm values. Across states discussed in lecture, aggregation occupies the lowest free-energy level.",
+      "importance": "Links thermodynamics directly to denaturation assays and protein misfolding.",
+      "relatedConcepts": ["Ligand Binding", "Aggregation", "Misfolding"],
+      "source": "lecture"
+    },
+    {
+      "name": "Competitive Inhibition & Km Comparison",
+      "definition": "Reversible enzyme inhibition pattern identifiable by increased apparent Km across inhibitor concentrations.",
+      "explanation": "Given kinetic curves at multiple inhibitor concentrations (e.g., 0, 1, 3, 5 mM), the curve with the lowest Km corresponds to the uninhibited normal enzyme.",
+      "importance": "Direct exam shortcut for interpreting Michaelis–Menten plots.",
+      "relatedConcepts": ["Vmax", "k2 << k1", "Michaelis–Menten Kinetics"],
+      "source": "lecture"
+    },
+    {
+      "name": "DNA Repeats, Hyperchromic Shift & PCR Ta",
+      "definition": "Structural sequence motifs (direct, inverted, palindrome), UV denaturation readout (A260), and annealing temperature estimation.",
+      "explanation": "Direct and inverted repeats contain spacers whereas palindromes have none. Thermal melting elevates A260 (~1.0 → ~1.6). Empirical Ta depends on primer and product Tm.",
+      "importance": "Bridges nucleic acid biophysics with practical PCR primer design.",
+      "relatedConcepts": ["A260", "Melting Temperature", "PCR"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Biochemistry One Shot (NL8ue-gIwsY)\n## 1. Amino Acids & Solubility\n- Zwitterion: proton donor (acid) & acceptor (base)\n- pH vs pI determines net charge\n- Point mutations abolish ligand binding\n- Solubility reciprocal to precipitation\n- Surface area order: Sphere < Cylinder < Cube\n- Disulfide redox, transamination, deamination & PTMs\n## 2. Protein Structure & Synthesis\n- Biological (N→C) vs Solid-phase chemical (C→N)\n- Isopeptide bond: side-chain NH2 + COOH\n- Ramachandran plot & side-chain χ angles\n- Helix check (verify 3₁₀-helix AI slide error)\n- β-sheets: Antiparallel (180°) > Parallel (150°)\n- pH-driven coil ↔ structure (e.g., polylysine)\n## 3. Binding, Stability & Methods\n- Hill plot: log[θ/(1−θ)] = n log[L] − log Kd\n- Hemoglobin positive cooperativity vs Myoglobin\n- Ligand binding stabilizes protein (↑ Tm)\n- Free energy: Aggregation lowest\n- pH/pI purification & SDS-PAGE + DTT\n## 4. Enzyme Kinetics & Inhibition\n- Rapid-equilibrium case: k₂ << k₁, k₋₁\n- Inhibitor series (0, 1, 3, 5 mM)\n- Competitive inhibition: lowest Km = uninhibited\n## 5. Biomolecules, Nucleic Acids & Metabolism\n- Polysaccharides: α(1→4) linear, α(1→6) branch\n- Unsaturation lowers stability & Tm\n- Repeats: Direct/Inverted (spacer) vs Palindrome (no spacer)\n- DNA melting: ↑ A260 hyperchromic shift\n- PCR annealing temperature formula\n- Glycolysis (ATP, PFK-1, F-2,6-BP) → PPP (G6P) → TCA reaction types → Intact mitochondria (O₂ → ATP)",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Why is an antiparallel β-sheet more stable than a parallel β-sheet according to the lecture?",
+      "options": [
+        "It lacks hydrogen bonds between strands",
+        "Its donor–H–acceptor hydrogen-bond angle is 180° instead of 150°",
+        "It contains only proline residues",
+        "It is formed exclusively by isopeptide bonds"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 1:43:50, the lecture explains that antiparallel β-sheets exhibit a linear 180° hydrogen-bond angle (donor–H–acceptor), conferring greater stability than the 150° angle in parallel β-sheets."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Three proteins all contain 40% hydrophilic residues, but adopt spherical, cylindrical, and cubic geometries respectively. Rank them in increasing order of surface area:",
+      "options": [
+        "Cube < Cylinder < Sphere",
+        "Cylinder < Sphere < Cube",
+        "Sphere < Cylinder < Cube",
+        "Sphere < Cube < Cylinder"
+      ],
+      "answerIndex": 2,
+      "explanation": "At 43:15, the lecture explicitly ranks increasing surface area as sphere < cylinder < cube, explaining why equal percentage hydrophilicity yields different surface exposure."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which DNA repeat motif contains NO spacer sequence between its repeating units?",
+      "options": [
+        "Direct repeat",
+        "Inverted repeat",
+        "Palindrome",
+        "Tandem spacer repeat"
+      ],
+      "answerIndex": 2,
+      "explanation": "At 4:16:58, the lecturer contrasts direct repeats and inverted repeats (both contain spacers) with palindromes (no spacer)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In a set of kinetic curves representing competitive inhibition at different inhibitor concentrations, how do you identify the uninhibited (control) enzyme curve?",
+      "options": [
+        "It has the highest Km value",
+        "It has the lowest Km value",
+        "It has the lowest Vmax value",
+        "It fails to approach Vmax"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 3:54:51, the lecture shows that among the compared curves, the one with the lowest Km represents the uninhibited normal enzyme."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Explain how the Hill equation is structurally adapted from the Michaelis–Menten equation, and what positive cooperativity implies for oxygen binding to hemoglobin.",
+      "modelAnswer": "The Michaelis–Menten form v0 = Vmax[S]/([S]+Km) is converted to binding equilibrium by replacing velocity (v) with fractional occupancy (θ) and Km with Kd. Taking logs with Hill coefficient n yields log[θ/(1−θ)] = n log[L] − log Kd. In positive cooperativity (hemoglobin), binding of the first O₂ facilitates binding of the second, third, and subsequent O₂ molecules.",
+      "explanation": "Summarizes the derivation and oxygen-binding cooperativity covered between 2:05:37 and 2:16:29."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "medium",
+      "question": "State the difference in polarity between biological peptide synthesis and solid-phase chemical synthesis, and define an isopeptide bond.",
+      "modelAnswer": "Biological peptide synthesis proceeds from N-terminus to C-terminus, whereas solid-phase chemical synthesis proceeds from C-terminus to N-terminus. An isopeptide bond forms between a side-chain amino group and a side-chain carboxyl group rather than between α-amino and α-carboxyl backbone groups.",
+      "explanation": "Directly reflects the lecture distinctions at 1:10:38 and 1:16:26."
+    }
+  ]
+}

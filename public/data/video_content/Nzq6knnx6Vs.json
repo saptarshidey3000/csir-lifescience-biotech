@@ -1,0 +1,200 @@
+{
+  "video_id": "Nzq6knnx6Vs",
+  "playlist_id": "youtube-PLdVcSkFn3rbI",
+  "subject_id": "development-biology",
+  "title": "Tool Kit Development Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "At 24:12, auto-captions garbled the lecturer's Hindi mnemonics for Drosophila anterior/posterior maternal genes ('बैकक स्वालो एक्स्ट्रा पेट्रोल' ≈ bicoid/swallow/exuperantia; 'तंदूरी मोमोज इन कनेडियन ऑस्कर' ≈ tudor/oskar, etc.) — verify mnemonic exact list against lecture slides.",
+    "At 1:19:57, captions rendered 'engrailed' as 'इनग्रेड' and 'fushi tarazu' as 'फुशी तराजू'; standard Drosophila gene names are used.",
+    "At 1:25:06, captions rendered 'Frizzled' as 'फ्रिजल' and 'Dishevelled' as 'डीएसएच'/'डिसहबल्ड'/'डिसबल्ड'; standard Wnt/Wingless pathway names are used.",
+    "At 1:41:33, captions rendered 'eyeless' as 'आईलैस'/'आईलेस' (note: in Drosophila, homothorax promotes antennal fate and eyeless promotes eye fate; verify exact slide note).",
+    "At 2:07:46, the transcript states Xnr is highest ventrally and lowest dorsally ('वेंट्रल साइड में XNR मैक्सिमम होगा। डोर्सल साइड में XNR बिल्कुल कम होगा'); note for exam review that standard Xenopus literature describes the highest Xnr gradient on the DORSAL-vegetal side driven by β-catenin + VegT (compare with this same lecturer's statement at 34:03 of T3Cu2B07Cjc!).",
+    "At 3:37:07, captions rendered 'EOMES' as 'ईओएमएस'/'ईएमएस', 'PSX1' as 'पीएसएक्स वन', and 'HAND1' as 'हैंड वन'; at 3:43:38, 'OCT4' and 'NANOG' as 'ऑक्ट फोर' and 'नैनोक'/'नैनो'; standard mammalian transcription factor names are used.",
+    "At 4:12:04, captions rendered 'bindin' as 'बंडीन' and at 4:00:31 'resact' as 'रिसेक्ट'; standard sea urchin fertilization protein names are used."
+  ],
+  "summary": {
+    "overview": "A 5.3-hour Part 1 one-shot revision covering foundational CSIR NET Developmental Biology systems: Drosophila melanogaster segmentation and axis specification (Gurken-Torpedo, Tube-Pelle-Cactus-Dorsal, Torso terminal genes, gap/pair-rule/segment polarity/homeotic cascades), amphibian axis formation and Spemann organizer grafts (cortical rotation, β-catenin, Nieuwkoop center, ligature and dorsal-lip transplantation experiments), early mammalian lineage specification (Hippo/Lats/YAP, E-cadherin, CDX2 vs OCT4/NANOG), sea urchin fertilization and skeletogenic micromeres (resact, fucose sulfate, bindin), and morphogen gradients with autonomous vs conditional specification.",
+    "mainTopics": [
+      "Drosophila axis specification: Gurken-Torpedo, Dorsal nuclear translocation (Pelle/Cactus), and Torso terminal genes",
+      "Drosophila zygotic cascade: gap genes (Krüppel), pair-rule genes (7 → 14), segment polarity (Wingless/Engrailed), and parasegments",
+      "Homeotic genes in Drosophila: Antennapedia (repressing Homothorax & Eyeless) and Ultrabithorax",
+      "Amphibian axis specification, cortical rotation, β-catenin, Xnr, and Spemann organizer / ligature experiments",
+      "Mammalian blastocyst specification: Hippo/Lats/YAP, E-cadherin, trophoblast (CDX2/Eomes/Psx1/Hand1) vs ICM (OCT4/NANOG)",
+      "Sea urchin fertilization (resact, fucose sulfate, acrosomal reaction, bindin) and large micromere induction",
+      "Morphogen gradient thresholds and autonomous vs conditional specification experiments"
+    ],
+    "importantExplanations": [
+      "In Drosophila, maternal genes act first (anterior bicoid/swallow/exuperantia, posterior nanos/oskar group, dorsal-ventral Gurken-Torpedo and Toll-Tube-Pelle-Cactus pathway, terminal Torso for acron/telson), then activate the zygotic cascade: gap genes → pair-rule genes (7 stripes) → secondary pair-rule/segment polarity genes (14 segments/parasegments) → homeotic selector genes.",
+      "A parasegment comprises the posterior compartment of one segment plus the anterior compartment of the next adjacent segment; segment polarity is maintained by reciprocal Wingless (Wnt) signaling through Frizzled and Dishevelled alongside Engrailed expression.",
+      "In Drosophila homeotic control, Antennapedia normally represses Homothorax (antennal fate) and Eyeless (eye fate) in the thoracic region.",
+      "In amphibians, sperm entry triggers microtubule-mediated cortical rotation that stabilizes β-catenin dorsally; grafting the early gastrula dorsal lip of the blastopore (Spemann organizer) to a ventral host induces a secondary head/axis, while a late gastrula dorsal lip induces trunk and tail structures.",
+      "In early mammalian embryos, E-cadherin-mediated cell contact activates the Hippo pathway in inner cells to specify the Inner Cell Mass (ICM, marked by OCT4 and NANOG repressing CDX2), whereas outer cells express CDX2, Eomes, Psx1, and Hand1 to form trophoblast (placenta).",
+      "In sea urchin fertilization, resact ensures species-specific sperm chemotaxis, fucose sulfate triggers the acrosomal reaction (with calcium influx and acrosomal process formation), and bindin mediates sperm-egg recognition; large micromeres autonomously form skeletogenic mesoderm."
+    ],
+    "keyTakeaways": [
+      "Drosophila hierarchy: Maternal genes → Gap genes → Pair-rule genes (7) → Segment polarity genes (14) → Homeotic (Hox) genes.",
+      "Early gastrula dorsal lip graft = head structures; late gastrula dorsal lip (archenteron roof lower zone) = trunk and tail.",
+      "Mammalian blastocyst: Outer cells = Trophoblast (CDX2, Eomes, Psx1, Hand1); Inner cells = ICM (Hippo active via E-cadherin → OCT4 + NANOG ⊣ CDX2).",
+      "Sea urchin fertilization sequence: Resact (species-specific chemotaxis) → Fucose sulfate (acrosomal reaction trigger) → Acrosomal process & Bindin → Ca²⁺ influx.",
+      "Autonomous specification retains fate when blastomeres are isolated; conditional specification changes fate depending on neighboring cells (demonstrated in amphibian blastula transplants)."
+    ],
+    "finalSummary": "This Part 1 marathon delivers a rapid, diagram-driven sweep through Drosophila genetics, amphibian induction and organizer biology, mammalian blastocyst lineage segregation, sea urchin fertilization and micromeres, and the core conceptual dichotomy of autonomous versus conditional specification. It sets the stage for Part 2 (C. elegans, vertebrate eye, and tetrapod limb development)."
+  },
+  "timestamps": [
+    { "time": "00:23", "seconds": 23, "title": "Session Introduction", "description": "Introduces the one-shot short revision format covering major developmental biology models." },
+    { "time": "08:13", "seconds": 493, "title": "Drosophila Axis Specification", "description": "Overview of how anterior, posterior, dorsal, and ventral axes are established in Drosophila." },
+    { "time": "13:26", "seconds": 806, "title": "Gurken–Torpedo Signaling", "description": "Directional movement and binding of Gurken to Torpedo receptors in Drosophila." },
+    { "time": "19:07", "seconds": 1147, "title": "Pelle Activation & Cactus Degradation", "description": "Signaling releases Dorsal-related factor by activating Pelle and degrading Cactus." },
+    { "time": "24:12", "seconds": 1452, "title": "Maternal Gene Mnemonics", "description": "Short mnemonics for anterior (bicoid, swallow, exuperantia) and posterior (tudor, oskar) groups." },
+    { "time": "29:50", "seconds": 1790, "title": "Torso Terminal Genes", "description": "Torso receptor activity at both poles specifies the acron and telson." },
+    { "time": "40:47", "seconds": 2447, "title": "Maternal → Zygotic Transition", "description": "Shift from maternal effect gene products to zygotic gene regulation." },
+    { "time": "46:39", "seconds": 2799, "title": "Gap, Pair-Rule & Segment Polarity", "description": "Maternal genes activate gap genes, initiating the three-tier zygotic segmentation cascade." },
+    { "time": "57:33", "seconds": 3453, "title": "Krüppel & Segment Domains", "description": "How Krüppel expression marks middle thoracic/abdominal domains relative to head." },
+    { "time": "1:03:15", "seconds": 3795, "title": "7 vs 14 Segments (Pair-Rule & Polarity)", "description": "Primary pair-rule genes establish 7 divisions; secondary pair-rule/segment polarity establish 14." },
+    { "time": "1:08:25", "seconds": 4105, "title": "Parasegment Concept", "description": "Defines a parasegment as posterior part of one segment plus anterior part of the next." },
+    { "time": "1:19:57", "seconds": 4797, "title": "Even-Skipped, Fushi Tarazu & Engrailed", "description": "Even-skipped and fushi tarazu promote engrailed and inhibit wingless." },
+    { "time": "1:25:06", "seconds": 5106, "title": "Wingless–Frizzled–Dishevelled", "description": "Paracrine Wingless binds Frizzled on neighboring cells to activate Dishevelled (DSH)." },
+    { "time": "1:35:52", "seconds": 5752, "title": "Antennapedia & Ultrabithorax", "description": "Focuses homeotic selector mutations around Antennapedia and Ultrabithorax." },
+    { "time": "1:41:33", "seconds": 6093, "title": "Antennapedia Targets", "description": "Antennapedia represses Homothorax (antenna) and Eyeless (eye)." },
+    { "time": "1:47:20", "seconds": 6440, "title": "Transition to Amphibian Development", "description": "Concludes Drosophila revision and introduces amphibian embryology." },
+    { "time": "1:56:51", "seconds": 7011, "title": "Cortical Rotation in Amphibians", "description": "Microtubules from the sperm centriole rotate pigmented cortical cytoplasm." },
+    { "time": "2:02:32", "seconds": 7352, "title": "β-Catenin Dorsal Localization", "description": "Contrasts β-catenin presence dorsally with its absence ventrally." },
+    { "time": "2:07:46", "seconds": 7666, "title": "Xnr Gradient Discussion", "description": "Discusses Xenopus Nodal-Related (Xnr) gradient (see verification note regarding D-V polarity)." },
+    { "time": "2:13:33", "seconds": 8013, "title": "Dorsal Lip Cell Movement", "description": "Different migrating cohorts at the dorsal lip of the blastopore form distinct structures." },
+    { "time": "2:24:25", "seconds": 8665, "title": "Organizer Ventral Graft", "description": "Transplanting dorsal tissue containing Nieuwkoop center/organizer to a host's ventral side." },
+    { "time": "2:30:30", "seconds": 9030, "title": "Spemann Ligature Experiment", "description": "Analyzes outcomes of constricting a fertilized amphibian zygote." },
+    { "time": "2:41:47", "seconds": 9707, "title": "Conditional Induction Graft", "description": "Presumptive epidermis moved to the neural region differentiates into nervous tissue." },
+    { "time": "2:47:53", "seconds": 10073, "title": "Early Gastrula Dorsal Lip Graft", "description": "Early dorsal lip grafted into blastocoel induces head structures (two-headed embryo)." },
+    { "time": "2:53:03", "seconds": 10383, "title": "Late Dorsal Lip → Trunk & Tail", "description": "Lower archenteron roof / late dorsal lip induces trunk and tail structures." },
+    { "time": "3:20:35", "seconds": 12035, "title": "BMP & Wnt in Neural Ectoderm", "description": "How BMP inhibition and Wnt signaling distinguish head/brain from trunk/spinal cord." },
+    { "time": "3:26:14", "seconds": 12374, "title": "Mammalian Epiblast & Hypoblast", "description": "ICM differentiates into epiblast (complete embryo) and hypoblast." },
+    { "time": "3:31:30", "seconds": 12690, "title": "Hippo / Lats / YAP in ICM", "description": "Introduces Hippo, Lats, and YAP regulation specifying inner cells as ICM." },
+    { "time": "3:37:07", "seconds": 13027, "title": "Trophoblast Genes", "description": "CDX2, Eomes, Psx1, and Hand1 specify trophoblast lineage." },
+    { "time": "3:43:38", "seconds": 13418, "title": "OCT4 & NANOG Repress CDX2", "description": "Inner cell mass cells express OCT4 and NANOG to inhibit CDX2." },
+    { "time": "3:49:12", "seconds": 13752, "title": "E-Cadherin & Hippo Pathway", "description": "E-cadherin activates Hippo signaling in inner cells; disrupting it impairs polarity." },
+    { "time": "3:55:24", "seconds": 14124, "title": "Sea Urchin Fertilization Intro", "description": "Taxonomy (marine echinoderm invertebrate) and fertilization context." },
+    { "time": "4:00:31", "seconds": 14431, "title": "Resact Species Specificity", "description": "Resact guides sperm chemotaxis in a strictly species-specific manner." },
+    { "time": "4:06:21", "seconds": 14781, "title": "Fucose Sulfate & Acrosomal Reaction", "description": "Stepwise events beginning with egg jelly fucose sulfate trigger and acrosomal process formation." },
+    { "time": "4:12:04", "seconds": 15124, "title": "Bindin & Calcium Influx", "description": "Acrosomal protein bindin and intracellular calcium elevation during fertilization." },
+    { "time": "4:23:07", "seconds": 15787, "title": "Large Micromeres & Skeletogenesis", "description": "Large micromeres produce skeletogenic mesoderm in sea urchin embryos." },
+    { "time": "4:33:50", "seconds": 16430, "title": "Morphogen Gradient Thresholds", "description": "Different concentration thresholds switch on distinct target genes (Gene A vs Gene B)." },
+    { "time": "4:44:54", "seconds": 17094, "title": "Autonomous vs Conditional Spec.", "description": "Side-by-side conceptual contrast of autonomous and conditional specification." },
+    { "time": "4:56:36", "seconds": 17796, "title": "Amphibian Conditional Proof", "description": "Transplanting amphibian blastula cells shows fate depends on neighboring signals." }
+  ],
+  "study_notes": "## 1. Session Overview\n\nThis Part 1 one-shot marathon synthesizes five core topics of **Developmental Biology** for CSIR NET Life Sciences:\n1. ***Drosophila melanogaster* Axis & Segmentation Genetics**\n2. **Amphibian Axis Specification & Spemann Organizer**\n3. **Early Mammalian Lineage Segregation**\n4. **Sea Urchin Fertilization & Micromere Induction**\n5. **Morphogen Gradients & Specification Modes**\n\n---\n\n## 2. *Drosophila* Axis & Segmentation Genetics\n\n### Maternal Effect Pathways\n- **Anterior / Posterior Systems:** Anchored by maternal mRNAs (mnemonics used in lecture: *bicoid/swallow/exuperantia* anteriorly; *tudor/oskar* posteriorly).\n- **Terminal System:** **`Torso`** receptor activation at both anterior and posterior poles specifies the **acron** (anterior) and **telson** (posterior).\n- **Dorsal–Ventral System:**\n  - **`Gurken`** binds **`Torpedo`** receptor directionally.\n  - Downstream activation of **`Pelle`** triggers degradation of **`Cactus`**, freeing the nuclear transcription factor *(Dorsal)*.\n\n### Zygotic Segmentation Cascade\n\n$$\\text{Maternal Genes} \\longrightarrow \\text{Gap Genes} \\longrightarrow \\text{Pair-Rule (7)} \\longrightarrow \\text{Segment Polarity (14)} \\longrightarrow \\text{Homeotic Genes}$$\n\n- **Gap Genes:** e.g., **`Krüppel`** divides the embryo into broad regional domains.\n- **Pair-Rule Genes:** Primary pair-rule genes establish **7 stripes**; secondary pair-rule genes refine into **14 units**.\n- **Parasegment:** Posterior portion of one segment + anterior portion of the next adjacent segment.\n- **Segment Polarity Signaling:**\n  - **`even-skipped` (`eve`)** and **`fushi tarazu` (`ftz`)** promote **`engrailed` (`en`)** and inhibit **`wingless` (`wg`)**.\n  - Secreted **`Wingless`** (Wnt family) binds **`Frizzled`** on neighboring cells → activates **`Dishevelled` (`DSH`)**.\n- **Homeotic Genes:** **`Antennapedia` (`Antp`)** and **`Ultrabithorax` (`Ubx`)** govern segment identity. Specifically, **`Antp`** represses **`Homothorax`** (antenna) and **`Eyeless`** (eye) *(verify slide wording in verification notes)*.\n\n---\n\n## 3. Amphibian Axis & Spemann Organizer\n\n### Cortical Rotation & Dorsal Determinants\n- Sperm centriole organizes microtubules that drive **cortical rotation** of the outer pigmented cytoplasm.\n- **Dorsal side:** **`β-catenin`** accumulates and promotes organizer formation.\n- **Ventral side:** **`β-catenin`** is absent.\n- *Verification note:* At `2:07:46` the transcript briefly states Xnr is highest ventrally; standard *Xenopus* literature places the highest **Xnr** gradient on the **dorsal-vegetal** side downstream of β-catenin and VegT.\n\n### Key Transplantation & Ligature Results\n\n| Experiment | Developmental Outcome |\n| :--- | :--- |\n| **Spemann ligature** on fertilized zygote | Half receiving dorsal gray crescent forms a complete embryo; ventral half forms belly piece *(recap)* |\n| **Early gastrula dorsal lip** grafted into host blastocoel | Induces **head structures** (secondary head/axis) |\n| **Late gastrula dorsal lip** / lower archenteron roof graft | Induces **trunk and tail** structures |\n| **Presumptive epidermis** grafted into neural region | Adopts **nervous tissue** fate (conditional specification) |\n| **BMP & Wnt patterning** in neural ectoderm | Low BMP + inhibited Wnt → head/brain; low BMP + active Wnt → trunk/spinal cord |\n\n---\n\n## 4. Mammalian Blastocyst Lineage Segregation\n\n| Cell Population | Key Active Genes / Pathway | Resulting Structures |\n| :--- | :--- | :--- |\n| **Outer cells (Trophoblast)** | **`CDX2`**, **`Eomes`**, **`Psx1`**, **`Hand1`** | **Placenta** (extraembryonic) |\n| **Inner cells (ICM)** | **`E-cadherin` → `Hippo` / `Lats` / `YAP` regulation** → **`OCT4`** + **`NANOG`** (⊣ `CDX2`) | **Epiblast** (complete embryo) & **Hypoblast** |\n\n- Experimentally eliminating **E-cadherin** disrupts both cell polarity and Hippo-mediated ICM specification.\n\n---\n\n## 5. Sea Urchin Fertilization & Micromeres\n\n- **Species-Specific Chemotaxis:** **`Resact`** peptide ensures sperm recognize only eggs of the same species.\n- **Acrosomal Reaction:** Triggered by **fucose sulfate** in egg jelly → **acrosomal process** elongation → exposure of acrosomal protein **`Bindin`** + intracellular **Ca²⁺ influx**.\n- **Fertilization Cone / Heparin Note:** Treating eggs with heparin induces abnormal/multiple fertilization cones (noted as an experimental exception).\n- **Large Micromeres:** Autonomously form **skeletogenic mesoderm**.\n\n---\n\n## 6. Morphogen Gradients & Specification Modes\n\n- **Morphogen Gradient:** Concentration crosses distinct thresholds (`T₁`, `T₂`) to switch on different genes (e.g., high morphogen → Gene A; intermediate → Gene B).\n- **Autonomous Specification:** Isolated cells retain their intrinsic developmental fate independently of neighbors.\n- **Conditional Specification:** Cell fate is determined by interactions with surrounding cells (classic proof: amphibian blastula transplants).\n\n---\n\n## 7. Exam Takeaways\n1. Remember **Torso = acron & telson**; **Wingless → Frizzled → Dishevelled**; **eve/ftz → engrailed**.\n2. Remember **early vs late dorsal lip** graft outcomes (head vs trunk/tail).\n3. Remember **OCT4 + NANOG ⊣ CDX2** in mammalian ICM vs **CDX2/Eomes/Psx1/Hand1** in trophoblast.\n4. Remember sea urchin **Resact** (chemotaxis), **Fucose sulfate** (acrosomal trigger), and **Bindin** (species recognition protein).",
+  "key_concepts": [
+    {
+      "name": "Drosophila Segmentation Cascade",
+      "definition": "Hierarchical gene activation dividing the Drosophila embryo from broad maternal domains into 14 segments.",
+      "explanation": "Maternal factors activate gap genes (e.g., Krüppel), which drive pair-rule genes (7 stripes), followed by segment polarity genes (14 units; Wingless/Engrailed) and finally homeotic selector genes (Antp, Ubx).",
+      "importance": "Core Part B and Part C genetics framework in CSIR NET Unit 5.",
+      "relatedConcepts": ["Torso", "Krüppel", "Parasegment", "Wingless"],
+      "source": "lecture"
+    },
+    {
+      "name": "Gurken–Torpedo & Pelle–Cactus Pathways",
+      "definition": "Drosophila maternal pathways establishing dorsal-ventral asymmetry.",
+      "explanation": "Gurken binds Torpedo receptor directionally, while downstream Pelle activation triggers degradation of Cactus to liberate nuclear Dorsal activity.",
+      "importance": "Explains maternal-effect polarity mutants in Drosophila.",
+      "relatedConcepts": ["Dorsal", "Cactus", "Pelle"],
+      "source": "lecture"
+    },
+    {
+      "name": "Wingless / Frizzled / Dishevelled Signaling",
+      "definition": "Wnt-family paracrine loop maintaining segment polarity boundaries.",
+      "explanation": "Wingless secreted from one cell binds Frizzled receptors on adjacent cells, activating Dishevelled (DSH) to sustain reciprocal signaling next to Engrailed-expressing cells.",
+      "importance": "Connects Drosophila segment polarity directly to canonical Wnt signaling.",
+      "relatedConcepts": ["Engrailed", "Even-Skipped", "Fushi Tarazu"],
+      "source": "lecture"
+    },
+    {
+      "name": "Spemann Organizer & Cortical Rotation",
+      "definition": "Amphibian dorsal signaling center induced by sperm-triggered cortical rotation and β-catenin.",
+      "explanation": "Early gastrula dorsal lip grafts induce head structures; late gastrula dorsal lip grafts induce trunk and tail structures.",
+      "importance": "Classic experimental embryology benchmark for induction.",
+      "relatedConcepts": ["β-Catenin", "Nieuwkoop Center", "Ligature Experiment"],
+      "source": "lecture"
+    },
+    {
+      "name": "Mammalian Hippo / CDX2 / OCT4–NANOG",
+      "definition": "First lineage decision splitting outer trophoblast from inner cell mass (ICM) in mammals.",
+      "explanation": "E-cadherin activates Hippo signaling in inner cells, allowing OCT4 and NANOG expression to repress CDX2. Outer cells express CDX2, Eomes, Psx1, and Hand1 to form trophoblast.",
+      "importance": "High-yield question area in mammalian embryology and stem cell biology.",
+      "relatedConcepts": ["Epiblast", "Hypoblast", "E-Cadherin"],
+      "source": "lecture"
+    },
+    {
+      "name": "Sea Urchin Fertilization Proteins (Resact, Fucose Sulfate, Bindin)",
+      "definition": "Key egg and sperm molecules mediating species-specific sea urchin fertilization.",
+      "explanation": "Resact provides species-specific chemotaxis, fucose sulfate triggers the acrosomal reaction, and bindin is the acrosomal recognition protein accompanied by Ca²⁺ influx.",
+      "importance": "Frequent match-the-following topic in Unit 5.",
+      "relatedConcepts": ["Acrosomal Reaction", "Large Micromeres"],
+      "source": "lecture"
+    },
+    {
+      "name": "Autonomous vs Conditional Specification",
+      "definition": "Two fundamental modes by which embryonic cells acquire developmental fate.",
+      "explanation": "Autonomously specified cells retain their fate when isolated (e.g., sea urchin large micromeres), whereas conditionally specified cells respond to neighboring signals (e.g., amphibian blastula grafts).",
+      "importance": "Foundational concept framing virtually all transplantation questions.",
+      "relatedConcepts": ["Morphogen Gradient", "Thresholds"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Tool Kit Dev Bio Part 1 (Nzq6knnx6Vs)\n## 1. Drosophila Development\n- Maternal Pathways\n  - Anterior/Posterior mnemonics (bicoid, oskar)\n  - Terminal: Torso → acron & telson\n  - D–V: Gurken–Torpedo; Pelle degrades Cactus\n- Zygotic Cascade\n  - Gap genes (Krüppel)\n  - Pair-rule genes (7 stripes)\n  - Segment polarity (14; parasegments)\n  - eve/ftz → engrailed\n  - Wingless → Frizzled → Dishevelled\n- Homeotic Genes\n  - Antennapedia (represses Homothorax, Eyeless)\n  - Ultrabithorax\n## 2. Amphibian Development\n- Cortical rotation & dorsal β-catenin\n- Spemann organizer / dorsal lip grafts\n  - Early lip → head structures\n  - Late lip → trunk & tail\n- Ligature & conditional neural induction\n- Wnt + BMP in head vs trunk ectoderm\n## 3. Mammalian Blastocyst\n- Epiblast (embryo) vs Hypoblast\n- Inner ICM: E-cadherin → Hippo → OCT4/NANOG (⊣ CDX2)\n- Outer Trophoblast: CDX2, Eomes, Psx1, Hand1\n## 4. Sea Urchin & Concepts\n- Resact (species-specific chemotaxis)\n- Fucose sulfate → acrosomal reaction → Bindin\n- Large micromeres → skeletogenic mesoderm\n- Morphogen thresholds; autonomous vs conditional",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "In Drosophila, which receptor pathway acts at both embryonic termini to specify the acron and telson?",
+      "options": ["Gurken–Torpedo", "Torso", "Frizzled–Dishevelled", "Wingless"],
+      "answerIndex": 1,
+      "explanation": "At 29:50, the lecturer states that Torso expression at the anterior and posterior ends promotes acron and telson formation."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which set of genes specifies the outer trophoblast lineage in early mammalian blastocysts?",
+      "options": [
+        "OCT4 and NANOG only",
+        "CDX2, Eomes, Psx1, and Hand1",
+        "Resact and Bindin",
+        "Krüppel and Engrailed"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 3:37:07, the lecture explicitly lists CDX2, Eomes, Psx1, and Hand1 as trophoblast-specifying genes."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In sea urchin fertilization, which molecule provides species-specific sperm chemotaxis toward the egg?",
+      "options": ["Bindin", "Resact", "Heparin", "Dishevelled"],
+      "answerIndex": 1,
+      "explanation": "At 4:00:31, resact is emphasized as conferring species specificity so sperm recognize only their own species."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "hard",
+      "question": "Contrast the developmental outcome of transplanting an early gastrula dorsal lip versus a late gastrula dorsal lip to a host amphibian embryo.",
+      "modelAnswer": "Transplanting an early gastrula dorsal lip of the blastopore induces head structures (forming a secondary anterior axis/two-headed embryo), whereas transplanting a late gastrula dorsal lip (or lower archenteron roof region) induces posterior trunk and tail structures.",
+      "explanation": "Reflects the sequential organizer induction experiments discussed across 2:47:53–2:53:03."
+    },
+    {
+      "type": "definition",
+      "difficulty": "easy",
+      "question": "Define a 'parasegment' in Drosophila embryogenesis.",
+      "modelAnswer": "A parasegment is a repeating developmental unit composed of the posterior portion of one anatomical segment together with the anterior portion of the immediately following segment.",
+      "explanation": "Matches the definition given around 1:08:25."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "Explain how E-cadherin, the Hippo pathway, OCT4/NANOG, and CDX2 interact to segregate the Inner Cell Mass from the trophoblast in mammals.",
+      "modelAnswer": "In inner cells, E-cadherin-mediated contacts activate the Hippo pathway (involving Lats/YAP regulation), allowing OCT4 and NANOG to be expressed. OCT4 and NANOG repress CDX2, maintaining pluripotent ICM identity. Outer cells lack this full symmetric contact and express CDX2 (along with Eomes, Psx1, and Hand1) to become trophoblast.",
+      "explanation": "Integrates the mammalian lineage steps discussed across 3:31:30–3:49:12."
+    }
+  ]
+}

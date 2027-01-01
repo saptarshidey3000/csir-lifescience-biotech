@@ -1,0 +1,176 @@
+{
+  "video_id": "qLQQpzKtU9g",
+  "playlist_id": "youtube-PLdVcSkFn3rbI",
+  "subject_id": "development-biology",
+  "title": "Evolution of behaviour | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Digest contains 61 evenly sampled 30s blocks out of 176 total across 1:38:39; several exact MCQ option texts (e.g., Green-beard question at 09:48, alarm-call loudness matrix at 24:41–28:41, and biological/phylogenetic species concept prompt at 1:19:10–1:30:33) are partially sampled.",
+    "At 51:49, the lecturer momentarily misspoke 'पॉलीगाइनी के केस में रिप्रोडक्टिव वेरियंस... अमंग फीमेल' while contrasting polyandry and polygyny; at 37:31 and 50:18 the lecturer correctly stated that in polygyny reproductive variance is higher among males (and in polyandry among females). Standard biology is used in the notes.",
+    "Auto-caption phonetic renders: 'मोल क्रिकेट' (mole cricket/cricket at 40:33), 'न्यूप्टियल गिफ्ट' (nuptial gift), 'फैकंडिटी' (fecundity), 'हॉक/डव' (Hawk/Dove), 'बोवर बर्ड' (bowerbird), and 'टैक्सोनॉमिक इन्फ्लेशन' (taxonomic inflation).",
+    "At 1:02:06, the lecturer refers to the scientist who coined 'parental investment' without naming them in the sampled block (standard literature: Robert Trivers, 1972 — verify slide).",
+    "Note that digest metadata maps subject_id to 'development-biology' at the playlist level; actual lecture content covers Evolution of Behaviour and speciation concepts."
+  ],
+  "summary": {
+    "overview": "This Part 1 behaviour evolution session works through conceptual and problem-solving questions spanning maternal investment trade-offs, the green-beard effect, Hawk–Dove evolutionary game theory, alarm-call cost–benefit optimization, parental care and reproductive variance across mating systems (polygyny, polyandry, biparental care), anisogamy and mate choice, indirect selection via kin association, and a brief closing note on taxonomic inflation across species concepts.",
+    "mainTopics": [
+      "Parental care trade-off: high maternal investment leading to fewer reproductive events and lower fecundity",
+      "Green-beard effect: recognizable heritable trait driving selective cooperation",
+      "Game theory: Hawk–Dove strategy matrix, value (V), cost (C), and net payoff",
+      "Alarm-call loudness optimization via cost–benefit comparison",
+      "Parental care patterns, operational sex ratio (OSR), and reproductive variance",
+      "Anisogamy (cheap sperm vs. costly eggs), nuptial gifts, and honeybee drone mating cost",
+      "Indirect selection via kin association and direct vs. indirect fitness",
+      "Taxonomic inflation and biological vs. phylogenetic species concepts"
+    ],
+    "importantExplanations": [
+      "Very high maternal investment reduces the number of reproductive events and lowers lifetime maternal fecundity (total offspring produced over a lifetime) because energy and time are heavily committed per offspring.",
+      "In the Hawk–Dove game, Hawks always fight (aggressive) while Doves avoid fighting: Dove–Dove shares resources (V/2), Hawk–Dove lets Hawk monopolize V while Dove retreats (0), and Hawk–Hawk splits the payoff while paying fighting injury cost C ((V − C)/2). Because injury cost typically exceeds resource value (C > V), pure Hawk aggression can be costly.",
+      "Natural selection favors the alarm-call loudness level maximizing net benefit (benefit to kin/group minus personal predation cost).",
+      "Under polygyny with female-only parental care (e.g., satin bowerbird), a few males secure many matings while others get none, creating high reproductive variance among males. Under polyandry with male-only care, females compete and show higher reproductive variance. Biparental care equalizes reproductive variance around a 1:1 operational sex ratio.",
+      "Parental investment is any investment in a current offspring (time, energy, risk, or reduced future reproduction) that decreases the parent's ability to invest in future offspring. In honeybees, the drone dies immediately after a single aerial mating—an extreme cost of reproduction.",
+      "Taxonomic inflation occurs when populations or subspecies are excessively split into separate species (e.g., via strict phylogenetic species concept application), artificially inflating species counts compared to the biological species concept."
+    ],
+    "keyTakeaways": [
+      "High maternal investment → fewer reproductive events and lower lifetime fecundity.",
+      "Hawk–Dove payoffs (assuming C > V): Hawk vs. Dove = V vs. 0; Dove vs. Dove = V/2; Hawk vs. Hawk = (V − C)/2.",
+      "Polygyny (female care) → high male reproductive variance; Polyandry (male care) → high female reproductive variance; Biparental care → roughly equal variance.",
+      "Gamete investment asymmetry (anisogamy): females invest in costly eggs, while males invest in cheaper sperm and often compete via displays or nuptial gifts.",
+      "Direct fitness counts own offspring; indirect fitness arises from helping kin (indirect selection / kin selection)."
+    ],
+    "finalSummary": "Through structured game-theory and behavioural-ecology problems, the lecture demonstrates how evolutionary outcomes hinge on explicit cost–benefit trade-offs: parental investment versus future fecundity, resource value (V) versus fighting cost (C) in Hawk–Dove encounters, and gamete/care asymmetry driving operational sex ratios and reproductive variance across mating systems. It closes by connecting direct versus indirect fitness to kin selection and cautioning against taxonomic inflation."
+  },
+  "timestamps": [
+    { "time": "00:46", "seconds": 46, "title": "Session Introduction", "description": "Introduces Evolution of Behaviour topics including altruism and optimal foraging theory." },
+    { "time": "02:58", "seconds": 178, "title": "Maternal Investment & Fecundity Trade-off", "description": "Explains why very high maternal investment produces fewer reproductive events and lower fecundity." },
+    { "time": "09:48", "seconds": 588, "title": "Green-Beard Effect", "description": "Describes a visible trait variant enabling individuals to recognize others carrying the same variation." },
+    { "time": "11:19", "seconds": 679, "title": "Game Theory: Hawk–Dove Setup", "description": "Introduces Hawk (aggressive) and Dove (non-aggressive) strategies in predator/resource competition." },
+    { "time": "14:36", "seconds": 876, "title": "Hawk vs. Dove Interactions", "description": "Breaks down outcomes for Dove–Dove sharing, Dove–Hawk retreat, and Hawk–Hawk conflict." },
+    { "time": "19:24", "seconds": 1164, "title": "Resource Value (V) vs. Injury Cost (C)", "description": "Explains why fighting injury cost (C) is greater than the value of the contested resource (V)." },
+    { "time": "23:08", "seconds": 1388, "title": "Net Benefit in Hawk–Hawk Conflict", "description": "Derives the average Hawk–Hawk payoff as (V − C)/2." },
+    { "time": "24:41", "seconds": 1481, "title": "Alarm-Call Loudness & Cost–Benefit", "description": "Compares loudness options (P, Q, R, S) to show selection favors highest net benefit over cost." },
+    { "time": "30:13", "seconds": 1813, "title": "Parental Care & Reproductive Variance", "description": "Introduces reproductive variance and how it differs under male vs. female parental care." },
+    { "time": "33:58", "seconds": 2038, "title": "Polygyny & Bowerbird Example", "description": "Contrasts monogamous females providing care with polygynous males (e.g., bowerbird) having skewed mating success." },
+    { "time": "39:01", "seconds": 2341, "title": "Male Care & Nuptial Gifts", "description": "Discusses male parental investment and nuptial gifts in insects such as crickets." },
+    { "time": "43:37", "seconds": 2617, "title": "Operational Sex Ratio & Biparental Care", "description": "Explains equal reproductive variance in biparental care versus skewed OSR in uniparental systems." },
+    { "time": "50:18", "seconds": 3018, "title": "Variance in Polygyny vs. Polyandry", "description": "Clarifies male reproductive variance under polygyny and contrasts it with polyandry." },
+    { "time": "1:02:06", "seconds": 3726, "title": "Defining Parental Investment", "description": "Defines parental investment as time, energy, survival risk, and future reproductive cost devoted to current offspring." },
+    { "time": "1:07:39", "seconds": 4059, "title": "Honeybee Drone Mating Cost", "description": "Gives the example of male honeybees (drones) dying after a single aerial mating with the queen." },
+    { "time": "1:09:15", "seconds": 4155, "title": "Indirect Selection via Kin Association", "description": "Identifies indirect selection in a population as selection acting via kin association (kin selection)." },
+    { "time": "1:11:02", "seconds": 4262, "title": "Anisogamy & Gamete Cost", "description": "Explains why costly female gametes vs. cheap male gametes drive male courtship/investment behaviors." },
+    { "time": "1:27:27", "seconds": 5247, "title": "Direct vs. Indirect Fitness", "description": "Distinguishes fitness gained through own offspring versus helping genetic relatives." },
+    { "time": "1:28:58", "seconds": 5338, "title": "Taxonomic Inflation", "description": "Defines taxonomic inflation as artificially raising species counts by elevating subspecies/populations." },
+    { "time": "1:32:35", "seconds": 5555, "title": "Conflict of Interest in Mating Systems", "description": "Asks which mating system (polyandry, promiscuity, monogamy, polygamy) minimizes conflict of interest." }
+  ],
+  "study_notes": "## 1. Lecture Overview\n\nThis session covers core **evolutionary behaviour** frameworks through applied questions: **maternal investment trade-offs**, **Hawk–Dove game theory**, **cost–benefit optimization of alarm calls**, **parental care and reproductive variance across mating systems**, **anisogamy**, **indirect (kin) selection**, and **taxonomic inflation**.\n\n---\n\n## 2. Parental Investment & Fecundity Trade-Off\n\n- **Parental Investment:** Any allocation of time, energy, survival risk, or future reproductive potential devoted to a current offspring (reducing ability to invest in future offspring).\n- **High maternal investment consequence:** Leads to **fewer reproductive events** and **low lifetime maternal fecundity** (total offspring produced over a lifetime).\n- **Extreme mating cost example:** A **honeybee drone** mates once in flight with the queen and dies upon detaching.\n\n---\n\n## 3. Hawk–Dove Game Theory\n\nTwo behavioural strategies compete for a resource of value $V$, where the injury cost of losing a fight is $C$ (typically **$C > V$**):\n\n| Focal Player | Opponent | Outcome | Net Payoff to Focal Player |\n| :---: | :---: | :--- | :---: |\n| **Hawk** *(aggressive)* | **Dove** | Dove retreats; Hawk takes entire resource | **$V$** |\n| **Dove** *(non-aggressive)* | **Hawk** | Dove avoids fight; leaves resource | **$0$** |\n| **Dove** | **Dove** | Resource shared peacefully | **$V/2$** |\n| **Hawk** | **Hawk** | Both fight; half win $V$, half suffer injury $-C$ | **$(V - C)/2$** |\n\n- **Key biological insight:** Because the cost of serious injury exceeds the benefit of winning a single resource ($C > V$), pure fighting carries a negative net payoff when meeting another Hawk:\n\n$$\\text{Net payoff (Hawk vs. Hawk)} = \\frac{V - C}{2}$$\n\n- **Alarm-call loudness analogy (`24:41–28:41`):** Natural selection compares **cost vs. benefit** across signal variants and favors the variant yielding the highest **net benefit** (low cost, high benefit).\n\n---\n\n## 4. Mating Systems, Parental Care & Reproductive Variance\n\n- **Operational Sex Ratio (OSR):** Ratio of sexually active males to sexually active females ready to mate.\n- **Reproductive Variance:** Difference in reproductive success among individuals of the same sex (some get many matings, others get none).\n\n| Mating System | Parental Care | Sexually Active Excess | High Reproductive Variance In |\n| :--- | :--- | :--- | :---: |\n| **Polygyny** *(e.g., bowerbird)* | **Female-only care** | More active males than receptive females | **Males** |\n| **Polyandry** | **Male-only care** | More active females than receptive males | **Females** |\n| **Monogamy / Biparental Care** | **Both parents** | ~1:1 operational sex ratio | **Roughly equal** |\n\n### Anisogamy & Mate Choice\n- **Females** produce large, energetically **costly gametes (eggs)**.\n- **Males** produce tiny, **cheap gametes (sperm)**, driving males to compete or provide investments such as **nuptial gifts** (e.g., crickets/insects) or prefer larger, more fecund females.\n\n---\n\n## 5. Indirect Selection & Green-Beard Effect\n\n- **Green-Beard Effect:** A recognizable, visible phenotypic trait variation allowing bearers to identify others carrying the same variation.\n- **Indirect Selection:** Selection acting through **kin association (kin selection)** rather than personal reproduction.\n  - **Direct fitness:** Offspring produced by the focal individual itself.\n  - **Indirect fitness:** Additional offspring produced by relatives aided by the focal individual.\n\n---\n\n## 6. Taxonomic Inflation & Species Concepts\n\n- **Taxonomic Inflation:** Artificially increasing the recognized number of species by treating **subspecies or geographically separated populations** as distinct species.\n- The lecturer compares the **Biological Species Concept (BSC)** (centered on reproductive isolation) with the **Phylogenetic Species Concept (PSC)** (which uses genetic/molecular phylogeny data and can split populations into separate species more aggressively).\n\n---\n\n## 7. Key Definitions\n- **Fecundity:** Total reproductive output (number of offspring produced over an individual's lifetime).\n- **Operational Sex Ratio (OSR):** Ratio of reproductively available males to females at a given time.\n- **Reproductive Variance:** Variance in mating/reproductive success among members of one sex.\n- **Taxonomic Inflation:** Over-splitting subspecies or populations into distinct species.\n\n---\n\n## 8. Examination-Oriented Summary\n1. High parental investment trades off against **fewer reproductive events** and **lower fecundity**.\n2. Know the **Hawk–Dove payoff expressions** cold: `V`, `0`, `V/2`, and `(V − C)/2` (with injury cost `C > V`).\n3. Link parental care directly to variance: **female care (polygyny) → high male variance**; **male care (polyandry) → high female variance**; **biparental care → equal variance**.\n4. Remember **anisogamy**: cheap sperm vs. costly eggs underlies male competition and nuptial gifts.\n5. Indirect selection always maps to **kin selection / kin association**.",
+  "key_concepts": [
+    {
+      "name": "Parental Investment Trade-Off",
+      "definition": "Allocation of time, energy, survival risk, and future reproductive potential to current offspring at the expense of future reproduction.",
+      "explanation": "When maternal investment is very high, mothers experience fewer reproductive events and lower lifetime fecundity.",
+      "importance": "Connects life-history theory to behavioural ecology MCQs.",
+      "relatedConcepts": ["Fecundity", "Cost of Reproduction"],
+      "source": "lecture"
+    },
+    {
+      "name": "Hawk–Dove Game Theory Model",
+      "definition": "An evolutionary game modeling aggressive (Hawk) vs. peaceful (Dove) strategies over a contested resource.",
+      "explanation": "Yields payoffs V (Hawk vs. Dove), 0 (Dove vs. Hawk), V/2 (Dove vs. Dove), and (V − C)/2 (Hawk vs. Hawk). Since injury cost C exceeds value V, pure aggression carries heavy costs.",
+      "importance": "High-yield quantitative model tested repeatedly in CSIR NET Unit 11.",
+      "relatedConcepts": ["Cost–Benefit Analysis", "Evolutionarily Stable Strategy"],
+      "source": "lecture"
+    },
+    {
+      "name": "Reproductive Variance",
+      "definition": "Degree of disparity in reproductive success among individuals of the same sex.",
+      "explanation": "Highest among males in polygynous systems with female care (e.g., bowerbirds), highest among females in polyandrous systems with male care, and equal under biparental care.",
+      "importance": "Core predictor of sexual selection intensity.",
+      "relatedConcepts": ["Operational Sex Ratio", "Polygyny", "Polyandry"],
+      "source": "lecture"
+    },
+    {
+      "name": "Operational Sex Ratio (OSR)",
+      "definition": "The ratio of sexually active males to receptive females in a population.",
+      "explanation": "When females provide care and are tied up, active males outnumber receptive females (skewed OSR). Biparental care tends to maintain a balanced 1:1 OSR.",
+      "importance": "Explains which sex competes more intensely for mates.",
+      "relatedConcepts": ["Reproductive Variance", "Parental Care"],
+      "source": "lecture"
+    },
+    {
+      "name": "Anisogamy & Nuptial Gifts",
+      "definition": "Gamete size/cost asymmetry between costly female eggs and cheap male sperm.",
+      "explanation": "Because female gametes are far more costly, males frequently invest in courtship traits or nuptial gifts (e.g., crickets/insects) to secure matings.",
+      "importance": "Foundational evolutionary reason for sex-role differences in mating behaviour.",
+      "relatedConcepts": ["Sexual Selection", "Mate Choice"],
+      "source": "lecture"
+    },
+    {
+      "name": "Indirect Selection (Kin Selection)",
+      "definition": "Selection acting on an individual's genes through the reproductive success of genetic relatives.",
+      "explanation": "Complements direct fitness (own offspring) by capturing fitness gained through helping kin, explaining traits like alarm calls and cooperative care.",
+      "importance": "Direct link between behaviour and inclusive fitness.",
+      "relatedConcepts": ["Direct Fitness", "Indirect Fitness", "Green-Beard Effect"],
+      "source": "lecture"
+    },
+    {
+      "name": "Taxonomic Inflation",
+      "definition": "Artificial increase in species counts caused by elevating subspecies or local populations to full species status.",
+      "explanation": "Highlighted when contrasting the biological species concept (reproductive isolation) with molecular/phylogenetic species concepts that may separate regional populations.",
+      "importance": "Tested in speciation and systematics conceptual questions.",
+      "relatedConcepts": ["Biological Species Concept", "Phylogenetic Species Concept"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Evolution of Behaviour Part 1 (qLQQpzKtU9g)\n## 1. Investment & Trade-Offs\n- High maternal investment\n  - Fewer reproductive events\n  - Lower lifetime fecundity\n- Drone honeybee: dies after single mating\n- Anisogamy: costly eggs vs. cheap sperm\n  - Nuptial gifts (crickets/insects)\n## 2. Game Theory & Cost–Benefit\n- Hawk–Dove Model (C > V)\n  - Hawk vs. Dove: V vs. 0\n  - Dove vs. Dove: V/2 each\n  - Hawk vs. Hawk: (V − C)/2\n- Alarm-call loudness: favors highest net benefit\n## 3. Mating Systems & Variance\n- Polygyny (female care, bowerbird)\n  - High reproductive variance in MALES\n- Polyandry (male care)\n  - High reproductive variance in FEMALES\n- Biparental care (OSR ~1:1)\n  - Equal variance\n## 4. Kin Selection & Species Concepts\n- Green-beard effect: visible recognition trait\n- Indirect selection = kin association\n- Direct vs. indirect fitness\n- Taxonomic inflation: over-splitting populations",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "In the Hawk–Dove game, what is the net payoff to a Hawk encountering another Hawk when resource value is V and fighting injury cost is C?",
+      "options": ["V", "V / 2", "(V − C) / 2", "0"],
+      "answerIndex": 2,
+      "explanation": "As derived at 23:08, two Hawks fight and split the winning value minus fighting injury cost, giving an average net payoff of (V − C)/2."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In a polygynous species where only females provide parental care (such as the bowerbird), which sex experiences higher reproductive variance?",
+      "options": ["Females", "Males", "Both sexes equally", "Neither sex shows variance"],
+      "answerIndex": 1,
+      "explanation": "A few dominant/attractive males monopolize most matings while many males gain few or none, producing much higher reproductive variance among males (33:58–37:31, 50:18)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which option best describes 'indirect selection' in an evolutionary population?",
+      "options": ["Selection via deleterious mutations", "Selection via kin association", "Selection caused solely by random drift", "Selection eliminating all parental care"],
+      "answerIndex": 1,
+      "explanation": "Indirect selection refers to kin selection—selection acting via association with and assistance to genetic relatives (1:09:15–1:11:02)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "When maternal investment per offspring is very high, what is the typical consequence for the mother?",
+      "options": ["Many reproductive events and very high fecundity", "Few reproductive events and low maternal fecundity", "Zero cost of reproduction", "Immediate switch to polyandry"],
+      "answerIndex": 1,
+      "explanation": "Allocating large energy and time to individual offspring lowers lifetime fecundity and reduces the number of reproductive events (02:58–06:08)."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Explain how anisogamy influences mating behaviour and male investment such as nuptial gifts.",
+      "modelAnswer": "Anisogamy creates a cost asymmetry: females produce large, energetically expensive eggs, whereas males produce small, inexpensive sperm. Because females invest more per gamete, males often compete for access to females using displays or additional investments like nuptial gifts (e.g., in crickets).",
+      "explanation": "Connects gamete cost asymmetry directly to sex-specific mating strategies (40:33, 1:11:02–1:14:15)."
+    },
+    {
+      "type": "definition",
+      "difficulty": "easy",
+      "question": "What is taxonomic inflation?",
+      "modelAnswer": "Taxonomic inflation is the artificial increase in the recognized number of species caused by elevating subspecies or separate regional populations to full species status—for example, when strict molecular/phylogenetic species criteria split groups that the biological species concept keeps together.",
+      "explanation": "Directly defined at 1:28:58–1:30:33 of the lecture."
+    }
+  ]
+}

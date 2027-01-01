@@ -329,7 +329,7 @@ export function VideoWatchPage({
                   ) : uploadedTx ? (
                     <span className="pill pill-info">Transcript Uploaded</span>
                   ) : (
-                    <span className="pill pill-warning">Transcript Pending</span>
+                    <span className="pill pill-warning">Studio Pending</span>
                   )}
                 </div>
                 <h1 className="watch-video-title">

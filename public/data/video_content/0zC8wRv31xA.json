@@ -1,0 +1,465 @@
+{
+  "video_id": "0zC8wRv31xA",
+  "playlist_id": "youtube-PLdrssI0Y3cR4",
+  "subject_id": "plant-physiology",
+  "title": "Molecular Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences | CSIR NET One shot Class",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This JSON is grounded in a 61-block evenly sampled transcript digest covering 00:05 to 7:14:15 (61/774 30-second blocks); topics falling strictly between sampled windows are omitted rather than guessed.",
+    "At 00:39:57, auto-captions transcribed 'Jacob, Monod, and Lwoff' as 'जैकोब, मोनार्ड और लॉफ'; at 00:47:09, 'IPTG' as 'आईपिटीजी'.",
+    "At 01:23:52, the lecturer corrected herself on screen from 'lacD-' to 'lacI-d' (dominant-negative lacI mutation).",
+    "At 02:13:02, auto-captions initially rendered 'arabinose' as the activator/repressor; at 02:21:04 the speaker specifies AraC as the dual activator/repressor.",
+    "At 04:40:02, auto-captions dropped the scientist and plant names before 'Ac' (standard molecular biology: Barbara McClintock discovering Ac/Ds elements in maize; flagged for slide verification).",
+    "At 05:50:01, the transcript discusses ORC binding domains A/B1 and melting at B2 (with B3 noted)—these are classic yeast ARS (autonomously replicating sequence) element domains.",
+    "At 06:50:30, auto-captions wrote '56 साइक्लो ब्यूटिन स्ट्रक्चर', referring to the 5,6-cyclobutane pyrimidine dimer (CPD) cross-link formed between adjacent thymines."
+  ],
+  "summary": {
+    "overview": "A 7.2-hour Molecular Biology one-shot marathon by Dr. Ankita Tripathi for the merged CSIR-DBT Dec 2026 Life Sciences exam, systematically pairing high-yield concepts with worked numerical and mutant-analysis questions. It spans gene concepts and DNA supercoiling, prokaryotic operons (lac, arabinose, riboswitches), chromatin architecture and epigenetics, transposable elements, DNA replication (prokaryotic & eukaryotic), mutations, P–M hybrid dysgenesis, and DNA repair (BER and NER).",
+    "mainTopics": [
+      "Gene hypotheses (Beadle & Tatum) and DNA supercoiling / linking number calculations (σ = ΔLk / Lk0)",
+      "Lac operon regulation: induction (allolactose, IPTG), CAP/cAMP, catabolite repression (EIIA^Glc), diauxic growth, and mutant/merodiploid analysis (lacI^S, lacI^-d, O^C)",
+      "Arabinose operon (AraC dual activator/repressor) and riboswitches (FMN synthesis example)",
+      "Genome organization: histones (basic amino acids), 147 bp nucleosome, 30 nm fiber (solenoid/zigzag), cohesins, bromodomain, telomeres, polytene chromosomes, constitutive vs facultative heterochromatin",
+      "Transposable elements: Ac/Ds elements, retrotransposons (ORF1/ORF2, reverse transcription), IS elements, transposase, and composite transposons (tetracycline resistance)",
+      "DNA replication: Meselson–Stahl experiment, ORC/ARS binding domains (A, B1, B2, B3), DNA gyrase, 5'→3' polymerization & 3'→5' proofreading, Geminin, Okazaki fragments, replication termination traps",
+      "Mutations (nonsense vs missense), P–M hybrid dysgenesis, UV-induced pyrimidine dimers, and Base Excision Repair (short-patch vs long-patch BER) vs NER"
+    ],
+    "importantExplanations": [
+      "The one gene–one enzyme/polypeptide hypothesis (Beadle & Tatum) was superseded because post-transcriptional modifications (and alternative splicing) allow ~25,000 genes to generate far more protein species.",
+      "IPTG acts as a gratuitous inducer of the lac operon: like allolactose it binds LacI, but unlike lactose it is not metabolized into glucose and galactose for energy.",
+      "In lac operon genetics, lacI^S (super-repressor) stays tightly bound to the operator causing an uninducible phenotype, while lacI^-d is dominant-negative (constitutive) because mutant subunits poison functional tetramers.",
+      "During glucose uptake, dephosphorylated EIIA^Glc accumulates inside the cell, driving catabolite repression; diauxic growth curves display a characteristic biphasic growth pattern reflecting preferred glucose consumption before lactose.",
+      "Constitutive heterochromatin (centromeres, telomeres) stays permanently condensed, whereas facultative heterochromatin (inactive X / Barr body) can switch states.",
+      "In Base Excision Repair (BER), glycosylase cleaves the glycosidic bond to leave an AP site, AP endonuclease breaks the phosphodiester backbone, and DNA Pol I + ligase fill and seal the gap (via short-patch or long-patch pathways)."
+    ],
+    "keyTakeaways": [
+      "Superhelical density example worked in lecture: ΔLk = −4 over Lk0 = 400 yields σ = −0.01.",
+      "Core nucleosome wraps ~147 bp of DNA; 30 nm fiber forms via solenoid or zigzag models; bromodomains recognize acetylated lysines.",
+      "Composite transposons carry a central selectable gene (e.g., tetracycline resistance) flanked on both sides by IS elements.",
+      "DNA polymerization always proceeds 5' → 3'; proofreading exonuclease activity operates 3' → 5'.",
+      "In P–M hybrid dysgenesis, crosses involving a P-type female and M-type male yield normal progeny because maternal P-element repression prevents transposition."
+    ],
+    "finalSummary": "From linking-number math and merodiploid lac operon genetics to nucleosome remodeling, transposition mechanisms, Meselson–Stahl replication, and short-/long-patch BER, this marathon builds exam-ready mastery of core CSIR-DBT Molecular Biology—with the lecturer noting that remaining topics will continue in her next one-shot session."
+  },
+  "timestamps": [
+    {
+      "time": "00:05",
+      "seconds": 5,
+      "title": "Session Introduction",
+      "description": "Welcome to the Molecular Biology one-shot marathon aligned to the merged CSIR-DBT syllabus."
+    },
+    {
+      "time": "09:25",
+      "seconds": 565,
+      "title": "Beadle & Tatum Hypothesis",
+      "description": "Explains one gene–one enzyme/polypeptide hypothesis and why post-transcriptional modification broke the 1:1 rule."
+    },
+    {
+      "time": "24:21",
+      "seconds": 1461,
+      "title": "DNA Supercoiling & Linking Number",
+      "description": "Introduces expressing DNA supercoiling mathematically via linking number."
+    },
+    {
+      "time": "32:41",
+      "seconds": 1961,
+      "title": "Superhelical Density Numerical (-0.01)",
+      "description": "Works through -4 / 400 = -0.01 in the context of DNA gyrase."
+    },
+    {
+      "time": "39:57",
+      "seconds": 2397,
+      "title": "Operon Concept (Jacob, Monod & Lwoff)",
+      "description": "Foundational prokaryotic operon concept and general exam rule on exceptions."
+    },
+    {
+      "time": "47:09",
+      "seconds": 2829,
+      "title": "IPTG Gratuitous Inducer",
+      "description": "Contrasts non-metabolized IPTG with lactose (hydrolyzed into glucose and galactose)."
+    },
+    {
+      "time": "54:30",
+      "seconds": 3270,
+      "title": "Allolactose & LacI Repressor",
+      "description": "Allolactose binds the allosteric site of LacI to release operator repression."
+    },
+    {
+      "time": "1:02:21",
+      "seconds": 3741,
+      "title": "CAP Binding Region",
+      "description": "Second level of lac operon control mediated by the CAP binding site upstream of the promoter."
+    },
+    {
+      "time": "1:09:29",
+      "seconds": 4169,
+      "title": "Catabolite Repression Key Note",
+      "description": "Highlights key regulatory chart note on glucose-mediated catabolite repression."
+    },
+    {
+      "time": "1:16:37",
+      "seconds": 4597,
+      "title": "Dephosphorylated EIIA^Glc",
+      "description": "Explains accumulation of dephosphorylated EIIA^Glc after phosphate transfer to glucose."
+    },
+    {
+      "time": "1:23:52",
+      "seconds": 5032,
+      "title": "Uninducible & lacI^-d Mutations",
+      "description": "Distinguishes uninducible mutations and introduces the dominant-negative lacI^-d mutant."
+    },
+    {
+      "time": "1:39:51",
+      "seconds": 5991,
+      "title": "lacI^S Super-Repressor",
+      "description": "Explains why lacI^S remains bound to the operator and produces an uninducible phenotype."
+    },
+    {
+      "time": "1:48:21",
+      "seconds": 6501,
+      "title": "Diauxic Growth Curve",
+      "description": "Interprets a subtle diauxic growth graph representing sequential sugar utilization."
+    },
+    {
+      "time": "2:04:14",
+      "seconds": 7454,
+      "title": "Merodiploid Lac Operon Practice",
+      "description": "Solves partial diploid combinations (e.g., I+ Oc Z+ Y- / Is O+ Z- Y+)."
+    },
+    {
+      "time": "2:13:02",
+      "seconds": 7982,
+      "title": "Arabinose Operon Dual Control",
+      "description": "Introduces the arabinose operon system acting via both activation and repression (AraC clarified at 2:21:04)."
+    },
+    {
+      "time": "2:28:30",
+      "seconds": 8910,
+      "title": "Riboswitch Example (FMN Synthesis)",
+      "description": "Connects FMN biosynthesis regulation to RNA riboswitches."
+    },
+    {
+      "time": "2:47:56",
+      "seconds": 10076,
+      "title": "Intron Splicing & mRNA Hybridization",
+      "description": "Explains why mature mRNA lacks spliced-out introns during complementary DNA pairing."
+    },
+    {
+      "time": "2:55:10",
+      "seconds": 10510,
+      "title": "Histones & Basic Amino Acids",
+      "description": "Histones carry basic amino acids that confer positive charge."
+    },
+    {
+      "time": "3:03:33",
+      "seconds": 11013,
+      "title": "Consensus vs Conserved Sequences",
+      "description": "Distinguishes nearly identical (consensus) vs strictly identical (conserved) motifs using TATA box."
+    },
+    {
+      "time": "3:11:03",
+      "seconds": 11463,
+      "title": "Nucleosome Core (147 bp)",
+      "description": "Describes wrapping of 147 bp DNA around the histone core to form chromatin beads."
+    },
+    {
+      "time": "3:18:40",
+      "seconds": 11920,
+      "title": "30 nm Fiber Models",
+      "description": "Second level of chromatin compaction: solenoid and zigzag arrangements."
+    },
+    {
+      "time": "3:25:57",
+      "seconds": 12357,
+      "title": "Cohesins & Sister Chromatids",
+      "description": "Explains how cohesin rings hold sister chromatids together."
+    },
+    {
+      "time": "3:33:38",
+      "seconds": 12818,
+      "title": "Bromodomain & Acetylation",
+      "description": "Reader proteins bind acetylated histones via bromodomains."
+    },
+    {
+      "time": "3:40:56",
+      "seconds": 13256,
+      "title": "Telomeric DNA Sequences",
+      "description": "Describes telomeres protecting both linear chromosome ends."
+    },
+    {
+      "time": "4:02:38",
+      "seconds": 14558,
+      "title": "Polytene Chromosomes",
+      "description": "Distinguishes bands and interbands in polytene chromosomes."
+    },
+    {
+      "time": "4:32:17",
+      "seconds": 16337,
+      "title": "Constitutive vs Facultative Heterochromatin",
+      "description": "Centromeres/telomeres (constitutive) vs inactive X / Barr body (facultative)."
+    },
+    {
+      "time": "4:40:02",
+      "seconds": 16802,
+      "title": "Ac/Ds Transposons",
+      "description": "Copy-and-paste vs cut-and-paste transposition overview introducing Ac elements."
+    },
+    {
+      "time": "4:47:29",
+      "seconds": 17249,
+      "title": "Retrotransposons & Reverse Transcription",
+      "description": "Explains why retrotransposons carry the name 'retro'."
+    },
+    {
+      "time": "4:54:39",
+      "seconds": 17679,
+      "title": "Retrotransposon ORF1 & ORF2",
+      "description": "Defines open reading frames (ORF1, ORF2) coding for transposition enzymes/proteins."
+    },
+    {
+      "time": "5:09:39",
+      "seconds": 18579,
+      "title": "Transposase Cleavage of IS Elements",
+      "description": "Transposase cuts both the IS element ends and the target DNA site."
+    },
+    {
+      "time": "5:16:55",
+      "seconds": 19015,
+      "title": "Composite Transposons",
+      "description": "IS elements flanking a central tetracycline resistance gene."
+    },
+    {
+      "time": "5:42:54",
+      "seconds": 20574,
+      "title": "Meselson–Stahl Experiment",
+      "description": "Shows N14/N14 light band and N15/N14 hybrid band confirming semiconservative replication."
+    },
+    {
+      "time": "5:50:01",
+      "seconds": 21001,
+      "title": "Eukaryotic Origin (ORC/ARS Domains)",
+      "description": "Covers A, B1, B2 (12–20 bp local melting), and B3 domains."
+    },
+    {
+      "time": "5:57:21",
+      "seconds": 21441,
+      "title": "DNA Gyrase Ahead of Fork",
+      "description": "Relieves positive supercoiling accumulating ahead of the advancing replication fork."
+    },
+    {
+      "time": "6:04:35",
+      "seconds": 21875,
+      "title": "5'→3' DNA Polymerization",
+      "description": "Confirms DNA synthesis/polymerization polarity is strictly 5' to 3'."
+    },
+    {
+      "time": "6:11:55",
+      "seconds": 22315,
+      "title": "Gap Filling & Proofreading",
+      "description": "Contrasts 5'→3' polymerization for gap filling with 3'→5' exonuclease proofreading."
+    },
+    {
+      "time": "6:19:41",
+      "seconds": 22781,
+      "title": "Geminin & Okazaki Fragments",
+      "description": "Mentions Geminin licensing control and bidirectional continuous vs lagging Okazaki synthesis."
+    },
+    {
+      "time": "6:26:52",
+      "seconds": 23212,
+      "title": "Replication Termination Trap",
+      "description": "Trap arrests incoming replication fork to terminate DNA synthesis."
+    },
+    {
+      "time": "6:35:39",
+      "seconds": 23739,
+      "title": "Nonsense vs Missense Mutation MCQ",
+      "description": "Distinguishes premature stop (nonsense) from amino acid substitution (missense)."
+    },
+    {
+      "time": "6:43:11",
+      "seconds": 24191,
+      "title": "P–M Hybrid Dysgenesis",
+      "description": "Normal progeny arise when female is P-type and male is M-type."
+    },
+    {
+      "time": "6:50:30",
+      "seconds": 24630,
+      "title": "Cyclobutane Pyrimidine Dimer",
+      "description": "UV-induced 5,6-cyclobutane ring cross-linking adjacent thymine bases."
+    },
+    {
+      "time": "6:58:13",
+      "seconds": 25093,
+      "title": "BER vs NER Overview",
+      "description": "Defines excision repair mechanisms: base excision vs nucleotide excision."
+    },
+    {
+      "time": "7:05:25",
+      "seconds": 25525,
+      "title": "Base Excision Repair Steps",
+      "description": "Glycosidic bond cleavage → AP site → AP endonuclease → DNA Pol I & ligase."
+    },
+    {
+      "time": "7:12:54",
+      "seconds": 25974,
+      "title": "Short-Patch vs Long-Patch BER",
+      "description": "Compares short-patch and long-patch BER before wrapping up the session."
+    }
+  ],
+  "study_notes": "## 1. Gene Concept & DNA Supercoiling\n\n- **Beadle & Tatum:** Proposed the *one gene–one enzyme / one gene–one polypeptide* hypothesis. Later revised because post-transcriptional modifications allow ~25,000 human genes to encode far more than 25,000 proteins.\n- **Supercoiling via Linking Number:**\n\n$$\\sigma = \\frac{\\Delta Lk}{Lk_0}$$\n\n- **Worked Lecture Example (00:32:41):** For $\\Delta Lk = -4$ and $Lk_0 = 400$:\n\n$$\\sigma = \\frac{-4}{400} = \\mathbf{-0.01}$$\n\n---\n\n## 2. Prokaryotic Gene Regulation: Operons & Riboswitches\n\n### *lac* Operon Architecture & Dual Control\n- **Classic discovery:** Jacob, Monod, and Lwoff (operons are predominantly prokaryotic).\n- **Inducer vs. Gratuitous Inducer:** **Allolactose** binds the allosteric site of `LacI` to release repression. **IPTG** is a *gratuitous inducer*—it mimics inducer binding **without being cleaved** into glucose and galactose.\n- **Second-level control (Positive Regulation / Catabolite Repression):** Upstream **CAP binding site** drives maximal transcription when glucose is low. When glucose enters, **dephosphorylated `EIIA^{Glc}`** accumulates inside the cell, triggering catabolite repression.\n- **Diauxic Growth:** Characteristic two-phase growth curve reflecting sequential consumption of glucose first, then lactose.\n\n### Key *lac* Operon Mutants\n| Genotype | Behavior | Mechanism |\n| :--- | :--- | :--- |\n| **`lacI^S`** | **Uninducible** | Super-repressor stays locked onto the operator even when inducer is present |\n| **`lacI^{-d}`** | **Constitutive (dominant-negative)** | Mutant subunits cannot be countered by wild-type subunits in merodiploids |\n\n### Arabinose Operon & Riboswitches\n- **`AraC` protein:** Acts as **both activator and repressor** in the arabinose operon depending on arabinose binding.\n- **Riboswitches:** Lecture highlights **FMN biosynthesis** regulation as a classic riboswitch exam question.\n\n---\n\n## 3. Chromatin Organization, Heterochromatin & Epigenetics\n\n- **Consensus vs. Conserved Sequences:** *Conserved* = strictly identical sequence across comparisons; *consensus* = nearly identical / most common base at each position (e.g., TATA box variants).\n- **Nucleosome Core:** **147 bp** of DNA wrapped around positively charged **histones** (rich in basic amino acids).\n- **30 nm Fiber:** Second level of compaction modeled as **solenoid** or **zigzag** patterns.\n- **Cohesins:** Ring-like complexes holding **sister chromatids** together.\n- **Histone Modification Reader:** **Bromodomains** recognize **protein acetylation**.\n- **Chromosome Landmarks:** **Telomeres** cap linear chromosome ends; **polytene chromosomes** exhibit distinct **bands and interbands**.\n\n| Heterochromatin Type | Examples | State |\n| :--- | :--- | :--- |\n| **Constitutive** | Centromeres, telomeres | Permanently condensed |\n| **Facultative** | Inactive X chromosome (**Barr body**) | Conditionally condensed |\n\n---\n\n## 4. Transposable Elements\n\n- **Ac/Ds System:** Classic cut-and-paste / DNA transposon paradigm *(Barbara McClintock, maize — verify slide)*.\n- **Retrotransposons:** Named *retro* because they transpose via **reverse transcription**. Contain open reading frames (**`ORF1`**, **`ORF2`**) encoding transposition proteins/enzymes.\n- **IS Elements & Transposase:** **Transposase** cuts **both** the IS element ends and the target DNA site.\n- **Composite Transposons:** A central functional gene (lecture example: **tetracycline resistance**) flanked on both sides by **IS elements**.\n\n---\n\n## 5. DNA Replication & Genome Integrity\n\n- **Meselson–Stahl Experiment:** Yielded an intermediate hybrid band ($^{15}\\text{N}/^{14}\\text{N}$) and a light band ($^{14}\\text{N}/^{14}\\text{N}$), confirming semiconservative replication.\n- **Eukaryotic Origin Domains:** A, B1, B3, and **B2** (site of **12–20 bp local melting**).\n- **DNA Gyrase:** Relieves **positive supercoiling** ahead of the moving replication fork.\n- **Polarity & Proofreading:**\n  - **DNA polymerization / gap filling:** Strictly **$5' \\to 3'$**.\n  - **Proofreading exonuclease:** **$3' \\to 5'$**.\n- **Eukaryotic Controls & Termination:** **Geminin** regulates replication licensing; lagging strand forms **Okazaki fragments**; replication termination traps arrest advancing forks.\n\n---\n\n## 6. Mutations, Hybrid Dysgenesis & DNA Repair\n\n- **Mutations:** **Nonsense** creates a premature stop codon; **missense** alters an encoded amino acid.\n- **P–M Hybrid Dysgenesis:** Cross of **P-type female × M-type male** produces **normal progeny**.\n- **UV Damage:** Adjacent thymines cross-link into a **5,6-cyclobutane pyrimidine dimer (CPD)**.\n- **Base Excision Repair (BER) vs. Nucleotide Excision Repair (NER):**\n  1. **DNA glycosylase** cleaves the **glycosidic bond** $\\to$ creates an **AP site**.\n  2. **AP endonuclease** cleaves the **phosphodiester backbone**.\n  3. **DNA Pol I** fills the gap (via **short-patch** or **long-patch** BER) and **DNA ligase** seals the nick.\n\n---\n\n## 7. Quick Exam Checklist\n1. $\\sigma = \\Delta Lk / Lk_0$ (negative for underwinding; $-4/400 = -0.01$).\n2. **IPTG** = gratuitous inducer (induces *lac*, **not metabolized**).\n3. **`lacI^S`** = uninducible; **`lacI^{-d}`** = dominant-negative constitutive.\n4. **Bromodomain** $\\leftrightarrow$ **acetylation**.\n5. **BER sequence:** glycosidic bond cut $\\to$ AP site $\\to$ AP endonuclease (phosphodiester cut) $\\to$ Pol I $\\to$ ligase.",
+  "key_concepts": [
+    {
+      "name": "Superhelical Density (σ)",
+      "definition": "Normalized measure of DNA supercoiling calculated as ΔLk / Lk0.",
+      "explanation": "Quantifies linking-number deviation relative to relaxed DNA. For example, ΔLk = -4 over Lk0 = 400 yields σ = -0.01.",
+      "importance": "Common Part B/C quantitative problem in CSIR NET Molecular Biology.",
+      "relatedConcepts": [
+        "DNA Gyrase",
+        "Linking Number"
+      ],
+      "source": "lecture"
+    },
+    {
+      "name": "IPTG (Gratuitous Inducer)",
+      "definition": "Synthetic lactose analog that induces the lac operon without being metabolized.",
+      "explanation": "Mimics allolactose binding to LacI to switch the operon on, but unlike lactose it is not cleaved into glucose and galactose for energy.",
+      "importance": "Frequently contrasted with allolactose and lactose in conceptual MCQs.",
+      "relatedConcepts": [
+        "Allolactose",
+        "LacI Repressor"
+      ],
+      "source": "lecture"
+    },
+    {
+      "name": "lacI^S vs lacI^-d Mutations",
+      "definition": "Two classic trans-acting LacI repressor mutations producing opposite phenotypes.",
+      "explanation": "lacI^S (super-repressor) stays bound to the operator causing an uninducible state. lacI^-d is dominant-negative and causes constitutive expression even in merodiploids with wild-type lacI+.",
+      "importance": "Cornerstone of CSIR NET partial-diploid (merodiploid) genetics problems.",
+      "relatedConcepts": [
+        "Merodiploid Analysis",
+        "Operator Constitutive (Oc)"
+      ],
+      "source": "lecture"
+    },
+    {
+      "name": "Bromodomain",
+      "definition": "Protein interaction domain that specifically recognizes acetylated lysine residues.",
+      "explanation": "Recruits regulatory complexes to acetylated chromatin sites to facilitate transcriptional modulation.",
+      "importance": "Classic epigenetics matching question (bromodomain = acetylation).",
+      "relatedConcepts": [
+        "Histones",
+        "Nucleosome"
+      ],
+      "source": "lecture"
+    },
+    {
+      "name": "Constitutive vs Facultative Heterochromatin",
+      "definition": "Two distinct condensed chromatin classes based on permanence of compaction.",
+      "explanation": "Constitutive heterochromatin (centromeres, telomeres) stays permanently condensed; facultative heterochromatin (inactive X / Barr body) is conditionally silenced.",
+      "importance": "High-yield classification topic in genome organization.",
+      "relatedConcepts": [
+        "Telomeres",
+        "Centromere",
+        "Barr Body"
+      ],
+      "source": "lecture"
+    },
+    {
+      "name": "Composite Transposon",
+      "definition": "Mobile genetic element consisting of a central functional gene flanked by two IS elements.",
+      "explanation": "For instance, a tetracycline resistance gene flanked on both sides by IS elements can mobilize together as a single unit via transposase activity.",
+      "importance": "Explains horizontal spread of antibiotic resistance.",
+      "relatedConcepts": [
+        "IS Elements",
+        "Transposase",
+        "Retrotransposons"
+      ],
+      "source": "lecture"
+    },
+    {
+      "name": "Base Excision Repair (BER)",
+      "definition": "DNA repair pathway correcting damaged bases via AP-site formation.",
+      "explanation": "Begins with glycosidic bond cleavage producing an AP site, followed by AP endonuclease nicking the phosphodiester bond, DNA Pol I gap filling (short-patch or long-patch), and ligation.",
+      "importance": "Core Unit 3 DNA repair mechanism frequently tested alongside NER.",
+      "relatedConcepts": [
+        "AP Endonuclease",
+        "DNA Pol I",
+        "NER"
+      ],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Molecular Biology One Shot (0zC8wRv31xA)\n## 1. Gene Concept & DNA Topology\n- Beadle & Tatum (revised by PTM/splicing)\n- Supercoiling: σ = ΔLk / Lk0\n  - Example: -4 / 400 = -0.01\n## 2. Operons & Riboswitches\n- Lac Operon\n  - IPTG = gratuitous inducer (not cleaved)\n  - Allolactose binds LacI allosteric site\n  - CAP site & catabolite repression (dephospho-EIIA^Glc)\n  - Diauxic growth curve\n  - Mutants: lacI^S (uninducible), lacI^-d (dominant-negative constitutive)\n- Arabinose Operon: AraC (activator + repressor)\n- Riboswitches: FMN synthesis\n## 3. Chromatin & Epigenetics\n- Histones (basic AAs) + 147 bp DNA = nucleosome\n- 30 nm fiber: solenoid / zigzag\n- Cohesins hold sister chromatids\n- Bromodomain reads acetylation\n- Heterochromatin\n  - Constitutive: centromere, telomere\n  - Facultative: Barr body\n- Polytene chromosomes: bands & interbands\n## 4. Transposons\n- Ac/Ds cut-and-paste / copy-and-paste\n- Retrotransposons: reverse transcription, ORF1/ORF2\n- IS elements + transposase\n- Composite transposon: IS – Tet^R – IS\n## 5. DNA Replication\n- Meselson–Stahl: N15/N14 hybrid + N14/N14\n- Origin domains: A, B1, B2 (melting), B3\n- DNA gyrase removes positive supercoils\n- Synthesis: 5' → 3' | Proofreading: 3' → 5'\n- Geminin, Okazaki fragments, termination trap\n## 6. Mutations & DNA Repair\n- Nonsense vs missense\n- P–M hybrid dysgenesis: P female × M male = normal\n- UV 5,6-cyclobutane pyrimidine dimer\n- BER: glycosidic cut → AP site → AP endonuclease → Pol I → ligase (short/long patch)",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "If a circular DNA molecule with Lk0 = 400 experiences a linking number change (ΔLk) of −4, what is its superhelical density (σ)?",
+      "options": [
+        "−0.1",
+        "−0.01",
+        "+0.01",
+        "−0.004"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 00:32:41, the lecturer demonstrates σ = ΔLk / Lk0 = −4 / 400 = −0.01."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which protein domain specifically recognizes acetylated histone tails?",
+      "options": [
+        "Chromodomain",
+        "Bromodomain",
+        "Homeodomain",
+        "PHR domain"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 03:33:38, the lecture states that proteins interacting due to lysine acetylation carry a bromodomain."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which type of heterochromatin is represented by the inactive X chromosome (Barr body)?",
+      "options": [
+        "Constitutive heterochromatin",
+        "Euchromatin",
+        "Facultative heterochromatin",
+        "Polytene interband"
+      ],
+      "answerIndex": 2,
+      "explanation": "At 04:32:17, the lecturer classifies centromeres and telomeres as constitutive heterochromatin, and the Barr body (inactive X) as facultative heterochromatin."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which enzyme in Base Excision Repair (BER) recognizes the AP site and cleaves the phosphodiester bond?",
+      "options": [
+        "DNA gyrase",
+        "Transposase",
+        "AP endonuclease",
+        "RNA primase"
+      ],
+      "answerIndex": 2,
+      "explanation": "At 07:05:25, the sequence is detailed: glycosidic bond cleavage forms the AP site, AP endonuclease breaks the phosphodiester bond, and DNA Pol I/ligase fill and seal the gap."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Contrast the phenotypes and molecular causes of lacI^S and lacI^-d mutations in the lac operon.",
+      "modelAnswer": "lacI^S is a super-repressor mutation that remains bound to the operator regardless of inducer presence, resulting in an uninducible operon. lacI^-d is a dominant-negative mutation that prevents proper repression and cannot be rescued by wild-type subunits, yielding a constitutive phenotype.",
+      "explanation": "Directly synthesizes the mutation analysis discussed at 01:23:52, 01:31:06, and 01:39:51."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "easy",
+      "question": "Why is IPTG referred to as a 'gratuitous inducer' of the lac operon?",
+      "modelAnswer": "IPTG mimics natural inducers by binding the LacI repressor to turn on lac operon transcription, but unlike lactose it is not broken down into glucose and galactose by the cell for energy.",
+      "explanation": "Directly reflects the distinction taught at 00:47:09."
+    }
+  ]
+}

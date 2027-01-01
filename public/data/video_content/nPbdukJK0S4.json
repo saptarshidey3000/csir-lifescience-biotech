@@ -1,0 +1,200 @@
+{
+  "video_id": "nPbdukJK0S4",
+  "playlist_id": "youtube-PLdrssI0Y3cR4",
+  "subject_id": "plant-physiology",
+  "title": "CSIR NET Question practice Part 5 | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This JSON is grounded in 61 evenly sampled 30-second blocks out of 146 total blocks across 1:42:25; missing intervening question stems are not reconstructed.",
+    "At 04:11, auto-captions rendered stop codons UAA, UAG, UGA phonetically as 'उवा, उवाक और उगा'.",
+    "At 12:19, auto-captions transcribed '61' sense codons as '21 अमाइनो एसिड के कॉम्बिनेशंस' ('64 - 3 = 61'); the standard genetic code has 61 sense codons encoding 20 standard amino acids (check slide wording for the 4-letter codon calculation).",
+    "At 18:21–20:58, 'catabolite repression' appeared as 'कैटाबोलाइट रिग्रेशन', 'adenylyl cyclase' as 'एडिनाइनाइल साइक्लस', and 'Monod effect' as 'मोनार्ड इफेक्ट'.",
+    "At 43:57–44:59, 'pseudouridine' appeared as 'सूडो यूरडीन' and 'dihydrouridine' as 'डाईहाइड्रो यूरडीन'.",
+    "At 1:03:05, 'SEPALLATA' appeared as 'सेपलाटा'.",
+    "At 1:09:05–1:10:08, 'phytochrome far-red (Pfr)' appeared as 'पीएफआर / फ्रेड'.",
+    "At 1:32:58, 'GA2-oxidase' appeared as 'Ga2 ऑक्सीडाइज'; the sampled block stops before explaining its exact inactivation product, so notes stick strictly to what is stated.",
+    "At 1:36:07, 'pericycle' appeared as 'पेरिस' — biologically lateral roots initiate from the pericycle."
+  ],
+  "summary": {
+    "overview": "Part 5 of the 60-day CSIR NET challenge practices DBT- and CSIR-level MCQs spanning molecular genetics (nonsense & reverse mutations, hypothetical 4-letter codon math, lac operon catabolite repression, restriction–modification methylation, DNA helicase/topoisomerase, nucleic acid modifications, reverse transcriptase, prokaryotic promoter boxes) and plant biology (ABCDE SEPALLATA, phytochrome Pr/Pfr photoperiodism, virus-free SAM culture, climacteric vs non-climacteric fruits, gibberellins, secondary metabolites, lateral root origin, and skotomorphogenesis).",
+    "mainTopics": [
+      "Nonsense mutations (UAA, UAG, UGA), reversion, and collagen proline/lysine hydroxylation",
+      "Hypothetical 4-letter genetic code combinatorics (4^4 = 256) and lac operon catabolite repression",
+      "Bacterial methylation (MMR & phage protection), helicase unwinding, fMet initiation, and topoisomerase vs PCR",
+      "Modified nucleotides: DNA (5-methylcytosine), tRNA (pseudouridine/dihydrouridine), mRNA (7-methylguanosine cap)",
+      "Prokaryotic promoter consensus (-10 Pribnow, -35 boxes) and reverse transcriptase (RNA-dependent DNA pol)",
+      "Plant development: SEPALLATA (Class E) in all 4 whorls, phytochrome Pr ↔ Pfr night-break, and SAM virus-free culture",
+      "Climacteric vs non-climacteric fruits, exogenous GA effect on dwarf plants, and secondary metabolite classes",
+      "Lateral root initiation from pericycle and skotomorphogenesis vs photomorphogenesis traits"
+    ],
+    "importantExplanations": [
+      "In lac operon catabolite repression (Monod effect), glucose inhibits adenylyl cyclase, lowering cAMP levels so the activator fails to initiate lac transcription—switching the operon off.",
+      "During prokaryotic translation initiation, transformylase attaches a formyl (CHO) group to methionine on the initiator tRNA, producing formyl-methionine (fMet).",
+      "In vivo DNA replication relies on topoisomerases to relieve supercoiling ahead of a gradually opening fork, whereas PCR relies on thermal denaturation to separate the entire duplex at once.",
+      "Red light converts Pr to Pfr, while far-red light converts Pfr back to Pr; interrupting darkness with red light leaves Pfr present and suppresses flowering in SDPs, whereas a subsequent far-red flash returns phytochrome to Pr, allowing SDPs to flower.",
+      "Shoot apical meristem (SAM) culture yields virus-free plants because meristematic cells lack vascular connections (preventing viral spread) and divide actively.",
+      "Skotomorphogenesis (dark-grown seedling morphology) features elongated hypocotyls, tight apical hooks protecting the SAM, closed cotyledons, and yellowing (low chlorophyll)—whereas expanded leaves characterize photomorphogenesis."
+    ],
+    "keyTakeaways": [
+      "Nonsense mutations introduce one of the three stop codons: UAA, UAG, or UGA.",
+      "DNA is unwound by helicase—NOT DNA polymerase—and nucleic acid synthesis always proceeds 5'→3'.",
+      "A single-stranded DNA percentage problem cannot be solved for the complementary base unless the fraction of its partner on the same strand is specified.",
+      "SEPALLATA (Class E) is required in all four whorls: sepal, petal, stamen, and carpel.",
+      "Grapes and citrus are classic non-climacteric fruits (do not ripen after unripe harvest); lateral roots initiate from the pericycle."
+    ],
+    "finalSummary": "This high-pace question-practice session pairs classic molecular genetics calculations and dogma traps (catabolite repression, fMet, topoisomerase, RNA/DNA modifications, -10/-35 boxes) with core plant biology facts (phytochrome reversibility, SEPALLATA, SAM virus-free culture, non-climacteric fruits, secondary metabolites, pericycle, skotomorphogenesis), modeling the option-by-option revision technique recommended for rapid CSIR NET preparation."
+  },
+  "timestamps": [
+    { "time": "04:11", "seconds": 251, "title": "Nonsense Mutations & Reversion", "description": "Stop codons (UAA, UAG, UGA) and reverse mutation / true reversion concepts." },
+    { "time": "07:54", "seconds": 474, "title": "Collagen Hydroxylation", "description": "Hydroxylation of proline (and lysine) residues in collagen." },
+    { "time": "11:17", "seconds": 677, "title": "4-Letter Genetic Code Calculation", "description": "4^4 = 256 possible codons assuming only 1 stop codon (minus 1) vs standard 4^3 = 64." },
+    { "time": "18:21", "seconds": 1101, "title": "Catabolite Repression of lac Operon", "description": "Glucose inhibits adenylyl cyclase → decreased cAMP → lac operon switched off (Monod effect)." },
+    { "time": "24:12", "seconds": 1452, "title": "Methylation & Bacterial Defense", "description": "Methylation protects host DNA and distinguishes parental vs daughter strands in MMR." },
+    { "time": "27:56", "seconds": 1676, "title": "Helicase vs DNA Polymerase", "description": "DNA unwinding requires helicase (not polymerase); synthesis is always 5'→3'." },
+    { "time": "32:12", "seconds": 1932, "title": "Formyl-Methionine (fMet) Initiation", "description": "Transformylase adds a formyl (CHO) group to initiator methionine in prokaryotes." },
+    { "time": "34:56", "seconds": 2096, "title": "Topoisomerase In Vivo vs PCR", "description": "Topoisomerase relieves fork supercoiling in vivo; PCR uses denaturation to separate full strands." },
+    { "time": "41:16", "seconds": 2476, "title": "Single-Strand Base Frequency Trap", "description": "Cannot calculate unknown base fraction in ssDNA without the paired base frequency." },
+    { "time": "43:57", "seconds": 2637, "title": "Nucleic Acid Modifications Match", "description": "DNA: 5-methylcytosine; tRNA: pseudouridine (D-arm: dihydrouridine); mRNA: 7-methylguanosine cap." },
+    { "time": "53:58", "seconds": 3238, "title": "Prokaryotic Promoters (-10 & -35)", "description": "Pribnow box (-10) and -35 box characterize prokaryotic promoters." },
+    { "time": "56:41", "seconds": 3401, "title": "Reverse Transcriptase", "description": "RNA-dependent DNA polymerases synthesize DNA from an RNA template." },
+    { "time": "1:03:05", "seconds": 3785, "title": "Class E (SEPALLATA) in All Whorls", "description": "SEPALLATA is required for sepal, petal, stamen, and carpel formation." },
+    { "time": "1:09:05", "seconds": 4145, "title": "Phytochrome Pr ↔ Pfr Reversibility", "description": "Red converts Pr→Pfr; far-red converts Pfr→Pr, controlling SDP vs LDP flowering." },
+    { "time": "1:13:09", "seconds": 4389, "title": "Virus-Free Plants via SAM Culture", "description": "Shoot apical meristems lack vascular connections and divide actively, preventing viral spread." },
+    { "time": "1:16:04", "seconds": 4564, "title": "Climacteric vs Non-Climacteric Fruits", "description": "Non-climacteric fruits (e.g., grapes, citrus) do not ripen once harvested unripe." },
+    { "time": "1:21:31", "seconds": 4891, "title": "Gibberellins & Dwarf Plants", "description": "Exogenous GA application restores stem elongation/height in dwarf plants." },
+    { "time": "1:24:15", "seconds": 5055, "title": "Secondary Metabolite Families", "description": "Terpenes (largest), phenolics/flavonoids, and alkaloids (morphine, nicotine, caffeine)." },
+    { "time": "1:36:07", "seconds": 5767, "title": "Lateral Root Origin (Pericycle)", "description": "Lateral roots initiate directly from the pericycle." },
+    { "time": "1:38:29", "seconds": 5909, "title": "Skotomorphogenesis Features", "description": "Long hypocotyl, apical hook tightening, closed cotyledons, yellowing; NOT expanded leaves." }
+  ],
+  "study_notes": "## 1. Molecular Genetics & Dogma Quick Hits\n\n- **Nonsense Mutations & Reversion:** Introduce stop codons (**`UAA`**, **`UAG`**, **`UGA`**); a second mutation restoring the original effect is termed a reverse mutation / true reversion.\n- **Collagen Modification:** Characterized by **hydroxylation of proline** (and lysine).\n- **Hypothetical 4-Letter Code:**\n\n$$\\text{Standard triplet code: } 4^3 = 64 \\text{ codons} \\qquad \\text{Quadruplet code: } 4^4 = 256 \\text{ codons}$$\n\n  - Assuming **only 1 stop codon** leaves $256 - 1 = 255$ sense codons (*supplementary arithmetic applying the lecturer's stated rule*).\n- **Catabolite Repression (*lac* Operon / Monod Effect):** **Glucose** inhibits **adenylyl cyclase** $\\rightarrow$ **↓ cAMP** $\\rightarrow$ activator fails to signal initiation $\\rightarrow$ *lac* operon **OFF**.\n- **Methylation:** Protects bacterial DNA from restriction enzymes and marks parental vs daughter strands in **mismatch repair (MMR)**.\n- **Replication Enzymes:** **Helicase** unwinds DNA (NOT DNA polymerase); synthesis always runs **`5' → 3'`**; **topoisomerase** relieves supercoiling during *in vivo* fork progression (distinct from full heat denaturation in PCR).\n- **Prokaryotic Translation Initiation:** **Transformylase** attaches a **formyl (`–CHO`)** group to initiator methionine $\\rightarrow$ **formyl-methionine (`fMet`)**.\n- **Prokaryotic Promoters:** **`-10` (Pribnow box)** and **`-35` box**.\n- **Reverse Transcriptase:** **RNA-dependent DNA polymerase**.\n\n### Nucleic Acid Modifications Summary\n\n| Molecule | Signature Modification |\n| :--- | :--- |\n| **DNA** | **5-methylcytosine** |\n| **tRNA** | **Pseudouridine** *(D-arm: dihydrouridine)* |\n| **mRNA** | **7-methylguanosine (`m7G`) cap** |\n\n---\n\n## 2. Plant Physiology, Development & Tissue Culture\n\n- **ABCDE Model Reminder:** **Class E (`SEPALLATA`)** must be present in **all four whorls** (sepal, petal, stamen, carpel).\n- **Phytochrome Photoreversibility (`Pr` $\\leftrightarrow$ `Pfr`):**\n  - **Red light:** converts **`Pr` $\\rightarrow$ `Pfr`**.\n  - **Far-red light:** converts **`Pfr` $\\rightarrow$ `Pr`**.\n  - When red light is followed by far-red light, phytochrome returns to **`Pr`**, permitting **short-day plants (SDPs)** to flower.\n- **Virus-Free Plants:** Produced via **Shoot Apical Meristem (SAM)** culture because meristems **lack vascular connections** (blocking systemic pathogen spread) and are **actively dividing**.\n- **Fruit Ripening:** **Non-climacteric fruits** (do *not* ripen after unripe harvest) include **grapes** and **citrus**.\n- **Gibberellins (GA):** Exogenous GA promotes stem elongation/height in **dwarf plants** *(GA2-oxidase note briefly introduced at 1:32:58)*.\n- **Secondary Metabolites:** **Terpenes** (largest family), **phenolics** (including flavonoids), and **nitrogen-containing alkaloids** (e.g., **morphine, nicotine, caffeine** stored in vacuoles/organelles acting as anti-herbivory defenses).\n- **Lateral Root Origin:** Initiates from the **pericycle**.\n\n### Skotomorphogenesis vs. Photomorphogenesis\n\n| Feature | Skotomorphogenesis (Dark) | Photomorphogenesis (Light) |\n| :--- | :--- | :--- |\n| **Hypocotyl** | Long / elongated | Short *(contrast)* |\n| **Apical hook** | Tightened (protects SAM) | Unfolded *(contrast)* |\n| **Cotyledons / Leaves** | **Closed**, yellowed (low chlorophyll) | **Expanded leaves** |\n\n---\n\n## 3. High-Yield Exam Caution\n- In **single-stranded DNA** problems, base percentages of complementary bases **cannot be calculated** unless the fraction of the paired base on that specific strand is given.",
+  "key_concepts": [
+    {
+      "name": "Catabolite Repression (lac Operon)",
+      "definition": "Glucose-mediated shutdown of the lac operon via reduced cAMP synthesis.",
+      "explanation": "Glucose inhibits adenylyl cyclase, lowering intracellular cAMP. Without sufficient cAMP, the co-activator cannot signal transcription initiation, keeping the lac operon off (Monod effect).",
+      "importance": "Core prokaryotic gene regulation mechanism frequently tested in CSIR NET.",
+      "relatedConcepts": ["Adenylyl Cyclase", "cAMP", "Monod Effect"],
+      "source": "lecture"
+    },
+    {
+      "name": "Nucleic Acid Chemical Modifications",
+      "definition": "Diagnostic modified bases distinguishing DNA, tRNA, and mRNA.",
+      "explanation": "DNA carries 5-methylcytosine, tRNA carries pseudouridine (and dihydrouridine in the D-arm), and mature eukaryotic mRNA carries a 7-methylguanosine cap.",
+      "importance": "Classic match-the-following exam favorite.",
+      "relatedConcepts": ["5-Methylcytosine", "Pseudouridine", "7-Methylguanosine Cap"],
+      "source": "lecture"
+    },
+    {
+      "name": "Prokaryotic fMet Initiation & Promoters",
+      "definition": "Bacterial hallmarks for initiating transcription (-10/-35) and translation (fMet).",
+      "explanation": "Prokaryotic promoters carry -10 (Pribnow) and -35 boxes, while translation initiates with methionine modified by transformylase to carry a formyl (CHO) group.",
+      "importance": "Fast-recall contrast against eukaryotic gene expression.",
+      "relatedConcepts": ["Pribnow Box", "Transformylase", "Reverse Transcriptase"],
+      "source": "lecture"
+    },
+    {
+      "name": "Phytochrome Pr ↔ Pfr Photoreversibility",
+      "definition": "Light-driven interconversion of red- and far-red-absorbing phytochrome states.",
+      "explanation": "Red light converts Pr to Pfr; far-red light drives Pfr back to Pr. Following a red flash with far-red leaves Pr predominant, allowing short-day plants to flower.",
+      "importance": "Essential rule for solving flash-sequence photoperiodism questions.",
+      "relatedConcepts": ["Short-Day Plants", "Long-Day Plants", "Red Light"],
+      "source": "lecture"
+    },
+    {
+      "name": "Virus-Free Shoot Apical Meristem (SAM) Culture",
+      "definition": "Plant tissue culture technique exploiting pathogen-free meristematic domes.",
+      "explanation": "SAM cells divide rapidly and lack vascular connections, preventing systemic viral movement into the apical tip.",
+      "importance": "High-yield applied biotechnology and Plant Physiology concept.",
+      "relatedConcepts": ["Explant", "Vascular Connections", "Plant Tissue Culture"],
+      "source": "lecture"
+    },
+    {
+      "name": "Skotomorphogenesis",
+      "definition": "Dark-grown seedling developmental program conserving energy to reach light.",
+      "explanation": "Defined by elongated hypocotyls, tightened apical hooks (protecting the SAM), closed cotyledons, and yellowing from lack of chlorophyll. Expanded leaves belong to photomorphogenesis.",
+      "importance": "Common Part B/C MCQ trap contrasting dark vs light traits.",
+      "relatedConcepts": ["Photomorphogenesis", "Apical Hook", "Hypocotyl"],
+      "source": "lecture"
+    },
+    {
+      "name": "Non-Climacteric Fruits & Lateral Root Origin",
+      "definition": "Post-harvest ripening class and anatomical site of lateral root initiation.",
+      "explanation": "Non-climacteric fruits (such as grapes and citrus) fail to ripen once picked unripe. Lateral roots initiate directly from the pericycle.",
+      "importance": "Direct memory-based Part B exam facts.",
+      "relatedConcepts": ["Pericycle", "Grapes", "Citrus"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# CSIR NET Question Practice Part 5 (nPbdukJK0S4)\n## 1. Molecular Genetics\n- Stop codons: UAA, UAG, UGA (nonsense mutation)\n- Quadruplet code: 4^4 = 256 codons\n- lac operon catabolite repression: glucose → ↓ cAMP → OFF\n- Helicase unwinds (5'→3' synthesis); topoisomerase relieves supercoiling\n- fMet via transformylase; promoters -10 (Pribnow) & -35\n- Modifications\n  - DNA: 5-methylcytosine\n  - tRNA: pseudouridine / dihydrouridine\n  - mRNA: 7-methylguanosine cap\n- Reverse transcriptase: RNA-dependent DNA pol\n## 2. Plant Physiology & Development\n- SEPALLATA (Class E) required in all 4 whorls\n- Phytochrome: Pr —(Red)→ Pfr —(Far-Red)→ Pr\n- Virus-free plants: SAM culture (no vascular connection)\n- Non-climacteric fruits: grapes, citrus\n- Exogenous GA elongates dwarf plants\n- Secondary metabolites: terpenes, phenolics, alkaloids (morphine, nicotine, caffeine)\n- Lateral roots originate from pericycle\n- Skotomorphogenesis: long hypocotyl, apical hook, closed yellowed cotyledons",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "How does glucose cause catabolite repression of the lac operon in bacteria?",
+      "options": [
+        "By directly degrading beta-galactosidase mRNA",
+        "By inhibiting adenylyl cyclase and decreasing cAMP levels",
+        "By methylating the -35 promoter box",
+        "By activating reverse transcriptase"
+      ],
+      "answerIndex": 1,
+      "explanation": "Explained at 18:21–20:58: glucose inhibits adenylyl cyclase, lowering cAMP so the activator cannot initiate lac operon transcription."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which pairing of nucleic acid and signature chemical modification matches the lecture?",
+      "options": [
+        "DNA: 7-methylguanosine cap | tRNA: 5-methylcytosine",
+        "DNA: 5-methylcytosine | tRNA: pseudouridine | mRNA: 7-methylguanosine cap",
+        "mRNA: pseudouridine | tRNA: 7-methylguanosine cap",
+        "DNA: dihydrouridine | mRNA: 5-methylcytosine"
+      ],
+      "answerIndex": 1,
+      "explanation": "Matches the answer breakdown at 43:57–44:59: DNA (5-methylcytosine), tRNA (pseudouridine; D-arm dihydrouridine), and mRNA (7-methylguanosine cap)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Why is the shoot apical meristem (SAM) the preferred explant for producing virus-free plants?",
+      "options": [
+        "It stores high concentrations of alkaloids",
+        "It lacks vascular connections and actively divides",
+        "It contains non-climacteric hormones",
+        "It initiates lateral roots from the pericycle"
+      ],
+      "answerIndex": 1,
+      "explanation": "Covered at 1:13:09–1:14:11: SAM cells lack vascular connections (blocking viral spread) and are actively engaged in cell division."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which trait is NOT a characteristic of skotomorphogenesis?",
+      "options": [
+        "Elongated hypocotyl",
+        "Apical hook tightening",
+        "Closed, yellowed cotyledons",
+        "Expanded green leaves"
+      ],
+      "answerIndex": 3,
+      "explanation": "At 1:38:29–1:39:30, expanded leaves are identified as a hallmark of photomorphogenesis, not skotomorphogenesis."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "In a hypothetical genetic code where codons are 4 nucleotides long instead of 3 and only 1 stop codon exists, how many total codons and sense codons are possible?",
+      "modelAnswer": "Total possible codons = 4^4 = 256. Subtracting the single stop codon leaves 255 sense codons.",
+      "explanation": "Applies the exact rule stated at 11:17–12:19 and 15:03."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "easy",
+      "question": "From which tissue do lateral roots initiate, and give two examples of non-climacteric fruits mentioned in the lecture.",
+      "modelAnswer": "Lateral roots initiate from the pericycle. Non-climacteric fruit examples mentioned: grapes and citrus fruits.",
+      "explanation": "Directly grounded in 1:17:37 and 1:36:07."
+    }
+  ]
+}

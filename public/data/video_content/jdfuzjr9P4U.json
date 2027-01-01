@@ -1,0 +1,168 @@
+{
+  "video_id": "jdfuzjr9P4U",
+  "playlist_id": "youtube-PLVcfKAZOewNk",
+  "subject_id": "cell-biology",
+  "title": "Cell Biology Ultimate Revision Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This digest samples 61 of 121 30-second blocks evenly across a practice-based revision lecture covering DBT/CSIR-style Cell Biology concepts.",
+    "At 09:49, auto-captions transcribed the Arp2/3 inhibitor 'CK-666' as 'सीके6' and 'lamellipodia' as 'लेमेलोपोडिया'.",
+    "At 30:03, the lecturer explains CFTR Cl⁻ transport in respiratory airways (saying 'regulatory protein'); standard full name is Cystic Fibrosis Transmembrane Conductance Regulator.",
+    "At 35:04, 'myelin sheath' appeared as 'मलीन शीत/मलीन शीट्स'.",
+    "At 1:05:46, the motor protein moving center→periphery (minus→plus) along microtubules is truncated to 'काइनेस...' (kinesin).",
+    "At 1:20:08, the lecturer refers to Wee1 checking cell size in G1 phase; in standard cell-cycle biology (e.g., S. pombe), Wee1 primarily inhibits Cdk1 at the G2/M transition — verify slide context.",
+    "At 1:22:38, 'Sic1' appeared as 'सिक वन' and 'SCF' as 'एससीएफ'.",
+    "At 1:24:55, 'phosphatidylserine' appeared as 'फास्फाटिडाइसीन' and 'eat-me signal' as 'एटमी सिग्नल'.",
+    "At 1:27:51–1:33:02, 'flippases', 'floppases', and 'scramblases' appeared as 'फ्लिपेज़िस', 'फ्लोपेसिस', and 'क्रमबेलेज़'."
+  ],
+  "summary": {
+    "overview": "Part 2 of the Cell Biology Ultimate Revision (60 Days Challenge) walks through active practice questions spanning chaperones, membrane fluidity and lipid asymmetry (PS 'eat-me' signal, Annexin V, flippase/floppase/scramblase), cytoskeleton (Arp2/3 inhibitor CK-666, colchicine, kinesin, migrating-cell polarity), membrane transport (V-/F-/P-type pumps, ABC transporters CFTR & MDR, facilitated diffusion, pH antiporters, ORS), organelles (peroxisomes, mitochondrial cardiolipin), SRP targeting, electrophysiology (absolute vs. relative refractory periods), and cell cycle (S×G2 fusion, Wee1, Sic1/p27 SCF ubiquitination).",
+    "mainTopics": [
+      "Chaperones (folding/unfolding control) and membrane fluidity (saturated tails, cholesterol, integral protein barriers)",
+      "Cytoskeleton & migration: Arp2/3 inhibitor CK-666 (reduced branching/lamellipodia), colchicine (microtubule inhibition), kinesin (minus→plus), and Golgi/nucleus polarity",
+      "Electrophysiology: absolute (inactivated Na⁺ channels) vs. relative (closed Na⁺ channels) refractory periods during repolarization",
+      "Membrane pumps & transporters: V-type vs. F-type, P-type, ABC transporters (CFTR, MDR/P-glycoprotein), facilitated diffusion, intracellular pH antiporters, and ORS SGLT symport",
+      "Organelles & targeting: single-membrane peroxisomes, mitochondrial cardiolipin (vs. sphingomyelin in myelin), and cytosolic SRP docking at ER",
+      "Cell-cycle regulation: S-phase × G2-phase fusion experiment, Wee1 loss-of-function, and SCF-mediated ubiquitination of Sic1/p27",
+      "Membrane asymmetry: phosphatidylserine (PS) cytosolic leaflet → outer 'eat-me' exposure, Annexin V, and flippases/floppases/scramblases"
+    ],
+    "importantExplanations": [
+      "V-type and F-type pumps share a structurally similar turbine-like architecture but differ functionally: V-type pumps are ATPases (hydrolyzing ATP), whereas F-type pumps act as ATP synthases.",
+      "CFTR (an ABC transporter) transports Cl⁻ ions in respiratory airways (preventing thick mucus buildup), while MDR/P-glycoprotein pumps out antibiotics/toxins.",
+      "During the absolute refractory period, voltage-gated Na⁺ channels are inactivated so no stimulus can trigger a new action potential; during the relative refractory period, Na⁺ channels are closed so a stronger-than-normal stimulus can reopen them.",
+      "In an S-phase × G2-phase mammalian cell fusion experiment, the G2 nucleus does NOT re-enter S phase (DNA replicates only once per cycle); the S-phase nucleus must finish DNA replication before advancing.",
+      "Intracellular pH regulation uses secondary active antiporters (e.g., Na⁺-driven Cl⁻/HCO₃⁻ exchanger) that couple passive Na⁺ influx to active movement of Cl⁻/HCO₃⁻ or H⁺ without direct ATP hydrolysis.",
+      "Phosphatidylserine (PS) resides predominantly in the inner (cytosolic) leaflet and flips to the outer leaflet as an apoptotic 'eat-me' signal; flippases (P-type ATPases) move lipids outer→inner, floppases (ABC transporters) move inner→outer, and scramblases (Ca²⁺-activated, ATP-independent) equilibrate lipids down their gradient."
+    ],
+    "keyTakeaways": [
+      "CK-666 inhibits Arp2/3 → reduced actin branching and lamellipodia; colchicine inhibits microtubule polymerization → blocks mitotic spindle.",
+      "Cardiolipin = signature mitochondrial lipid; sphingomyelin = myelin sheath (not cardiolipin).",
+      "Peroxisomes have a SINGLE membrane (unlike double-membraned mitochondria and chloroplasts).",
+      "SRP is cytosolic (not an integral membrane protein) and docks with its receptor on the ER surface.",
+      "SCF ubiquitinates Sic1/p27 to permit DNA replication initiation; without degradation, replication cannot start.",
+      "Flippase = P-type (outer→inner) | Floppase = ABC (inner→outer) | Scramblase = Ca²⁺-activated, ATP-independent."
+    ],
+    "finalSummary": "Through targeted DBT/CSIR-style practice problems, this lecture reinforces key mechanistic distinctions across Cell Biology: V-type vs. F-type ATPases, absolute vs. relative refractory periods, single vs. double organellar membranes, directed migration polarity (Golgi ahead, nucleus behind), S×G2 fusion logic, and the exact enzymatic division between flippases, floppases, and scramblases."
+  },
+  "timestamps": [
+    { "time": "00:26", "seconds": 26, "title": "Session Introduction", "description": "Opens Part 2 of the Cell Biology Ultimate Revision under the 60 Days Challenge." },
+    { "time": "04:25", "seconds": 265, "title": "Chaperones & Membrane Fluidity", "description": "Notes dual folding/unfolding-maintenance roles of chaperones and effects of saturation, cholesterol, and integral protein barriers (05:41–06:43)." },
+    { "time": "09:49", "seconds": 589, "title": "Arp2/3 Inhibitor (CK-666) & Actin", "description": "Explains how inhibiting Arp2/3 reduces actin branching and lamellipodia formation." },
+    { "time": "12:34", "seconds": 754, "title": "Cell Cycle Phases & Colchicine", "description": "Matches S phase (DNA replication) and G2 (protein synthesis), then explains colchicine blocking microtubule polymerization (14:20)." },
+    { "time": "17:10", "seconds": 1030, "title": "Absolute vs. Relative Refractory Periods", "description": "Uses an accident/bed-rest analogy to contrast inactivated Na⁺ channels (absolute) vs. closed Na⁺ channels (relative)." },
+    { "time": "25:24", "seconds": 1524, "title": "V-type, F-type, P-type & ABC Transporters", "description": "Contrasts turbine-like V-type ATPases vs. F-type ATP synthases, P-type pumps, and ABC transporters CFTR (Cl⁻) & MDR (28:48–31:07)." },
+    { "time": "32:56", "seconds": 1976, "title": "Peroxisomes & Mitochondrial Cardiolipin", "description": "Distinguishes single-membrane peroxisomes from mitochondria/chloroplasts and assigns cardiolipin to mitochondria vs. sphingomyelin to myelin (35:04)." },
+    { "time": "38:51", "seconds": 2331, "title": "Intracellular pH Regulation (Antiporters)", "description": "Covers Na⁺-driven Cl⁻/HCO₃⁻ exchanger and secondary active antiport (no direct ATP hydrolysis)." },
+    { "time": "46:03", "seconds": 2763, "title": "Cytosolic SRP & ER Receptor Docking", "description": "Confirms SRP is cytosolic (not integral membrane) and docks at the ER surface receptor." },
+    { "time": "48:30", "seconds": 2910, "title": "Directed Cell Migration & Polarity", "description": "Discusses leading edge vs. rear end, mitochondrial ATP demand, and Golgi (front) vs. nucleus (rear) positioning (1:11:11)." },
+    { "time": "55:03", "seconds": 3303, "title": "Cell Fusion: S Phase × G2 Phase", "description": "Explains why a G2 nucleus cannot re-replicate DNA in S phase while the S-phase nucleus must finish replication." },
+    { "time": "1:00:15", "seconds": 3615, "title": "Facilitated Diffusion Properties", "description": "Contrasts higher rate than simple diffusion, saturability, and irrelevance of oil–water partition coefficient." },
+    { "time": "1:05:46", "seconds": 3946, "title": "Microtubule Polarity & Kinesin", "description": "Traces cargo delivery from cell center (− end) to periphery (+ end) via kinesin." },
+    { "time": "1:08:18", "seconds": 4098, "title": "Annexin V & Health/Apoptosis Localization", "description": "Explains Annexin V as a protein residing in the cytoplasm of healthy cells." },
+    { "time": "1:14:07", "seconds": 4447, "title": "ORS Mechanism (Na⁺–Glucose Symport)", "description": "Shows how apical SGLT symporters pull Na⁺ and glucose into intestinal epithelial cells to drive water reabsorption." },
+    { "time": "1:20:08", "seconds": 4808, "title": "Wee1 Kinase & Sic1/p27 SCF Ubiquitination", "description": "Covers Wee1 cell-size checkpoint loss-of-function and SCF-mediated ubiquitination/degradation of Sic1/p27 (1:22:38)." },
+    { "time": "1:24:55", "seconds": 5095, "title": "PS Asymmetry & Flippase/Floppase/Scramblase", "description": "Explains PS as cytosolic-leaflet lipid becoming an outer 'eat-me' signal and classifies P-type flippases, ABC floppases, and Ca²⁺-activated scramblases (1:27:51–1:33:02)." }
+  ],
+  "study_notes": "## 1. Membrane Biophysics, Asymmetry & Translocases\n\n- **Fluidity Factors:** Saturated fatty acids **decrease** fluidity; cholesterol modulates fluidity; integral membrane proteins act as lateral **barriers** (removing them allows freer movement).\n- **Phosphatidylserine (PS) Asymmetry:** Predominantly on the **cytosolic (inner) leaflet** of healthy erythrocytes; flips to the **outer leaflet** as an apoptotic **\"eat-me\" signal**.\n- **Annexin V:** Present in the cytoplasm of healthy cells *(supplementary context: externally added Annexin V is widely used to detect exposed PS on apoptotic cells)*.\n\n| Enzyme | Transporter Class | Direction | ATP Requirement |\n| :--- | :--- | :--- | :--- |\n| **Flippase** | **P-type ATPase** | Outer → Inner leaflet | **ATP-dependent** |\n| **Floppase** | **ABC transporter** | Inner → Outer leaflet | **ATP-dependent** |\n| **Scramblase** | **Ca²⁺-activated** | Along concentration gradient | **ATP-independent** |\n\n---\n\n## 2. Membrane Pumps, Transport & Electrophysiology\n\n| System | Mechanism / Key Fact from Lecture |\n| :--- | :--- |\n| **V-type vs. F-type** | Structurally similar turbine architecture; **V-type = ATPase** (breaks ATP), **F-type = ATP synthase** (makes ATP) |\n| **P-type Pump** | Hydrolyzes ATP and undergoes phosphorylation during solute transport |\n| **CFTR (ABC transporter)** | **Cl⁻** transport in respiratory airways; defective mucus clearance if impaired |\n| **MDR / P-glycoprotein (ABC)** | Effluxes/flushes out **antibiotics** and toxins from cells |\n| **Facilitated Diffusion** | Passive, **faster than simple diffusion**, **saturable**; oil–water partition coefficient is **irrelevant** |\n| **pH Antiporters** | **Na⁺-driven Cl⁻/HCO₃⁻ exchanger** uses passive Na⁺ gradient to drive active Cl⁻/HCO₃⁻ exchange (**no direct ATP** → coupled antiport) |\n| **ORS (Oral Rehydration)** | Apical **Na⁺–glucose symporter** pulls solutes into intestinal epithelial cells, driving **water uptake** to rehydrate the body |\n\n### Refractory Periods (Na⁺ Channels)\n- **Absolute Refractory Period:** Voltage-gated **Na⁺ channels are inactivated** → *no* stimulus (however strong) can fire a new action potential.\n- **Relative Refractory Period:** **Na⁺ channels are closed** → a *stronger* stimulus can open them and initiate an action potential.\n\n---\n\n## 3. Cytoskeleton, Polarity & Organelles\n\n- **CK-666 (Arp2/3 Inhibitor):** Reduces actin **branching** and impairs **lamellipodia** formation.\n- **Colchicine:** Inhibits **microtubule polymerization** → disrupts mitotic spindle.\n- **Microtubule Polarity:** Minus (−) end at cell center, plus (+) end at periphery → **kinesin** delivers cargo center → periphery.\n- **Migrating Cell Polarity:** **Golgi** faces the **leading (front) edge**; **nucleus** sits toward the **rear end**.\n- **Peroxisomes:** Surrounded by a **single membrane** (unlike double-membraned mitochondria and chloroplasts).\n- **Cardiolipin:** Characteristic of **mitochondria** (myelin sheath relies on **sphingomyelin**, NOT cardiolipin).\n- **SRP:** Strictly **cytosolic** (not an integral membrane protein); docks with its receptor on the **ER surface**.\n\n---\n\n## 4. Cell Cycle & Fusion Logic\n\n- **S-phase × G2-phase Fusion:** DNA replicates only once per cycle, so the **G2 nucleus does NOT re-enter S phase**; the S-phase nucleus must complete DNA replication before progressing.\n- **Wee1 Kinase:** Checks cell size *(verify slide: primary role in fission yeast is G2/M inhibition of Cdk1)*.\n- **Sic1 / p27 & SCF:** **Sic1/p27** blocks DNA replication initiation until **SCF** ubiquitinates it for degradation.\n\n---\n\n## 5. Examination-Oriented Summary\n1. **Flippase = P-type (Out→In)**, **Floppase = ABC (In→Out)**, **Scramblase = Ca²⁺-activated (ATP-free)**.\n2. **Absolute = inactivated Na⁺ channels**; **Relative = closed Na⁺ channels**.\n3. **V-type = ATPase** vs. **F-type = ATP synthase** (same turbine fold, opposite role).\n4. **Cardiolipin = mitochondria**; **Sphingomyelin = myelin sheath**.\n5. **Migrating cell**: **Golgi = leading edge**, **Nucleus = rear end**.",
+  "key_concepts": [
+    {
+      "name": "Flippases, Floppases & Scramblases",
+      "definition": "Three classes of membrane enzymes controlling transbilayer phospholipid asymmetry.",
+      "explanation": "Flippases (P-type ATPases) move lipids outer→inner, floppases (ABC transporters) move lipids inner→outer, and Ca²⁺-activated scramblases equilibrate lipids down their gradient without ATP.",
+      "importance": "High-yield classification table frequently tested with PS 'eat-me' signaling.",
+      "relatedConcepts": ["Phosphatidylserine", "P-type ATPase", "ABC Transporter"],
+      "source": "lecture"
+    },
+    {
+      "name": "V-type vs. F-type Pumps",
+      "definition": "Structurally homologous turbine-like proton pumps with opposite catalytic roles.",
+      "explanation": "V-type pumps act as ATPases that hydrolyze ATP to acidify organelles/vacuoles, whereas F-type pumps operate as ATP synthases generating ATP.",
+      "importance": "Classic structural-similarity vs. functional-difference MCQ.",
+      "relatedConcepts": ["P-type Pump", "ABC Transporters"],
+      "source": "lecture"
+    },
+    {
+      "name": "Absolute vs. Relative Refractory Period",
+      "definition": "Sequential post-action-potential intervals determined by voltage-gated Na⁺ channel states.",
+      "explanation": "Inactivated Na⁺ channels prevent any new action potential during the absolute refractory period; closed Na⁺ channels allow a stronger stimulus to fire during the relative refractory period.",
+      "importance": "Core neurobiology/electrophysiology concept in Unit 2 & Unit 7.",
+      "relatedConcepts": ["Action Potential", "Repolarization", "K+ Channels"],
+      "source": "lecture"
+    },
+    {
+      "name": "ABC Transporters (CFTR & MDR)",
+      "definition": "ATP-binding cassette transporters driving regulated ion transport and drug efflux.",
+      "explanation": "CFTR conducts Cl⁻ ions across respiratory airway epithelia, while MDR (P-glycoprotein) pumps antibiotics/toxins out of cells.",
+      "importance": "Links membrane transport classes directly to human disease and drug resistance.",
+      "relatedConcepts": ["Floppase", "ATP Hydrolysis"],
+      "source": "lecture"
+    },
+    {
+      "name": "Directed Cell Migration Polarity",
+      "definition": "Asymmetric positioning of organelles and actin networks during directional eukaryotic migration.",
+      "explanation": "Arp2/3 drives branched actin/lamellipodia at the leading edge (inhibited by CK-666), with the Golgi positioned toward the leading edge and the nucleus toward the rear end.",
+      "importance": "Tests cytoskeletal + organellar integration in Part C questions.",
+      "relatedConcepts": ["CK-666", "Arp2/3", "Lamellipodia"],
+      "source": "lecture"
+    },
+    {
+      "name": "Sic1/p27 Degradation by SCF",
+      "definition": "Ubiquitin-dependent removal of CDK inhibitors required to initiate S-phase DNA replication.",
+      "explanation": "Sic1/p27 blocks DNA replication until SCF ubiquitinates it for proteasomal degradation, unlocking replication initiation.",
+      "importance": "Frequently tested G1/S cell-cycle control mechanism.",
+      "relatedConcepts": ["S-phase × G2 Fusion", "Wee1 Kinase"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Cell Biology Ultimate Revision Part 2 (jdfuzjr9P4U)\n## 1. Membranes & Lipid Asymmetry\n- Chaperones: folding & maintaining unfolded state\n- PS on inner leaflet → outer 'eat-me' signal\n- Flippase (P-type, out→in), Floppase (ABC, in→out), Scramblase (Ca²⁺, ATP-free)\n## 2. Transport & Electrophysiology\n- V-type (ATPase) vs. F-type (ATP synthase)\n- ABC: CFTR (Cl⁻), MDR/P-gp (antibiotic efflux)\n- Facilitated diffusion: saturable, no oil/water partition\n- pH: Na⁺-driven Cl⁻/HCO₃⁻ antiporter\n- ORS: apical Na⁺–glucose symporter → water uptake\n- Refractory: Absolute (inactivated Na⁺) vs. Relative (closed Na⁺)\n## 3. Cytoskeleton & Organelles\n- CK-666 inhibits Arp2/3 → ↓branching & lamellipodia\n- Colchicine inhibits microtubule polymerization\n- Kinesin: center (−) → periphery (+)\n- Migrating cell: Golgi = front, Nucleus = rear\n- Peroxisome: single membrane | Cardiolipin: mitochondria\n- SRP: cytosolic, docks at ER receptor\n## 4. Cell Cycle\n- S × G2 fusion: G2 does NOT re-enter S\n- Wee1 loss-of-function & Sic1/p27 ubiquitination by SCF",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which enzyme class moves phospholipids from the inner leaflet to the outer leaflet in an ATP-dependent manner?",
+      "options": ["Flippase (P-type ATPase)", "Floppase (ABC transporter)", "Scramblase (Ca²⁺-activated)", "Arp2/3 complex"],
+      "answerIndex": 1,
+      "explanation": "As summarized at 1:27:51–1:33:02, floppases are ABC transporters moving lipids inner→outer, flippases are P-type ATPases moving outer→inner, and scramblases are Ca²⁺-activated and ATP-independent."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Why does an absolute refractory period prevent any new action potential regardless of stimulus strength?",
+      "options": ["Voltage-gated Na⁺ channels are completely absent from the axon", "Voltage-gated Na⁺ channels are in an inactivated state", "CFTR blocks all Cl⁻ flow", "V-type ATPases reverse into F-type synthases"],
+      "answerIndex": 1,
+      "explanation": "At 17:10–20:20, the lecture differentiates inactivated Na⁺ channels (absolute refractory period: cannot reopen) from closed Na⁺ channels (relative refractory period: stronger stimulus can open)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which lipid is a characteristic component of mitochondrial membranes rather than myelin sheaths?",
+      "options": ["Cardiolipin", "Sphingomyelin", "Cholesterol", "Phosphatidylserine"],
+      "answerIndex": 0,
+      "explanation": "At 35:04, the lecturer stresses that cardiolipin characterizes mitochondria, while sphingomyelin characterizes myelin sheaths."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "In a mammalian cell fusion experiment between an S-phase cell and a G2-phase cell, why does the G2 nucleus fail to re-enter S phase?",
+      "modelAnswer": "The G2 nucleus has already completed DNA replication once in that cell cycle. Because DNA replicates only once per cycle, it will not re-enter S phase to re-replicate DNA; meanwhile, the S-phase nucleus must finish its DNA replication before entering G2/M.",
+      "explanation": "Matches the cell-fusion reasoning presented at 55:03–57:04."
+    },
+    {
+      "type": "definition",
+      "difficulty": "easy",
+      "question": "Explain the structural similarity and functional difference between V-type and F-type pumps.",
+      "modelAnswer": "V-type and F-type pumps share a structurally similar turbine-like architecture. Functionally, V-type pumps act as ATPases (hydrolyzing ATP to pump protons), whereas F-type pumps operate as ATP synthases (synthesizing ATP).",
+      "explanation": "Reflects the comparison taught at 25:24–26:25."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "Cultured migrating cells are treated with CK-666 (an Arp2/3 inhibitor). Predict the effect on actin branching and lamellipodia, and name the two organelles whose relative positions define front-rear migration polarity.",
+      "modelAnswer": "CK-666 inhibits Arp2/3, causing reduced actin branching and diminished lamellipodia formation at the leading edge. In a directionally migrating cell, the Golgi is positioned toward the leading (front) edge while the nucleus is toward the rear end.",
+      "explanation": "Combines the Arp2/3 inhibitor question (09:49) with the migration-polarity review (1:11:11)."
+    }
+  ]
+}

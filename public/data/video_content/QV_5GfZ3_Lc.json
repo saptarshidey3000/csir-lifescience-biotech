@@ -1,0 +1,189 @@
+{
+  "video_id": "QV_5GfZ3_Lc",
+  "playlist_id": "youtube-PLO9m41W-wvDE",
+  "subject_id": "methods-in-biology",
+  "title": "Biochemical Engineering Practice Session | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Generated from the evenly sampled transcript digest (61 of 203 30-second blocks across 2:05:18); intermediate steps of some numerical problems are abridged in the digest.",
+    "At 32:06, auto-captions transcribed the acetic-acid bacterium as 'एसीटोबक्ट एरोजींस' (likely Acetobacter aceti / Acetobacter species — captions garbled 'aceti' as 'aerogenes'); verify exact species name against lecture slides.",
+    "At 1:11:26–1:13:27, auto-captions rendered 'Reynolds number' as 'रेनाल्स नंबर' and impeller diameter/speed notation as 'ाई NI DI' (standard formula: π N_i D_i).",
+    "At 1:29:09, auto-captions transcribed 'stoichiometric equation' as 'सोशियोमेट्रिक इक्वेशन' (standard term: stoichiometric equation).",
+    "At 1:43:05, auto-captions transcribed 'heat sterilization' feed/medium word as 'पीट' (possibly 'feed' or 'media'); cross-check the exact question prompt on the video slide.",
+    "At 1:50:27, auto-captions wrote 'बायो ब्यूटेन ब्यूटेन डायल' (likely 2,3-butanediol / biobutanol product term).",
+    "At 1:15:00–1:19:28, the digest omits the exact substrate formula in the degree-of-reduction example whose final answer is 6 (consistent with e.g. ethanol, C2H5OH: (2×4 + 6×1 - 1×2)/2 = 6, verify on slide)."
+  ],
+  "summary": {
+    "overview": "A 2-hour biochemical engineering practice session by Dr. Priyanka Pandey focusing on high-frequency numerical and conceptual problem types from recent exams. Major themes include sterilization kinetics (D-value, F0, probability of spoilage), bioreactor sensors and control, batch/chemostat growth dynamics (post-exponential pH shift, critical dilution rate and washout), downstream flocculation, scale-up criteria, degree of reduction, stoichiometry, productivity/yield calculations, and Monod-based continuous reactor problems.",
+    "mainTopics": [
+      "Decimal reduction time (D-value), sterilization time calculations, and probability of spoilage (N_T)",
+      "F0 value concept in food processing and wet-heat vs dry-heat sterilization for heat-labile media",
+      "Industrial microbes (ethanol to acetic acid/vinegar) and bioreactor instrumentation (diaphragm pressure gauge, RTD)",
+      "Batch growth curve phases, post-exponential pH rise, and continuous reactor critical dilution rate (D_crit) / washout",
+      "Downstream processing: flocculation via charge neutralization and effect of high-speed vortexing",
+      "Bioreactor scale-up parameters (constant impeller tip speed πN_iD_i, Reynolds number) and working volume",
+      "Degree of reduction (γ), stoichiometric balancing (butane oxidation to CO2 + H2O), productivity vs volumetric productivity, and yield",
+      "Steady-state continuous bioreactor calculation linking specific growth rate (μ) to dilution rate (D)"
+    ],
+    "importantExplanations": [
+      "Decimal reduction time (D-value) is the time required to reduce the viable microbial population by 90% (one log10 cycle); when probability of spoilage (e.g., 10^-3) is given, treat it directly as the final viable cell count N_T in sterilization kinetics.",
+      "When two contaminants have different initial counts and D-values (e.g., Organism A taking 12.7 min and Organism B taking 7.9 min), the required sterilization time is governed by the larger time (12.7 min) so both meet the spoilage target.",
+      "In batch culture, a pH drop reflects organic acid formation from excess glucose, whereas a post-exponential pH rise indicates low residual glucose and accumulation of basic ammonia/ammonium ions.",
+      "Dilution rate is D = F/V. As D approaches the critical dilution rate (D_crit), microbial cell density approaches zero (washout), causing substrate consumption to drop and residual substrate concentration inside the reactor to increase.",
+      "Flocculation aggregates suspended colloidal particles into larger settleable flocs by neutralizing like electrostatic charges; high-speed vortexing disrupts clumps rather than promoting flocculation.",
+      "Volumetric productivity divides product concentration by both time and volume (mass·volume^-1·time^-1), whereas plain productivity divides product concentration by time; yield measures product formed per substrate consumed."
+    ],
+    "keyTakeaways": [
+      "Use t = D · log10(N_0 / N_T) for decimal-reduction sterilization time problems; use natural log with k_d when first-order thermal death rate constant is applied.",
+      "In continuous steady-state reactors (chemostats), μ = D = F/V; approaching D_crit triggers washout and increases residual substrate.",
+      "Keep scale-up criteria clear: constant impeller tip speed = π N_i D_i (where N_i is rotational speed and D_i is impeller diameter) and Reynolds number.",
+      "Degree of reduction (γ) counts available electrons per carbon atom using elemental valencies; complete oxidation of hydrocarbons yields CO2 and H2O.",
+      "Dry/dehydrated conditions increase heat resistance in spores/microbes, while heat-labile media components are still affected by high-temperature sterilization even over short durations."
+    ],
+    "finalSummary": "This practice session reinforces formula-driven mastery of biochemical engineering by walking step-by-step through sterilization kinetics, reactor operation, sensors, scale-up, stoichiometry, and productivity calculations. Accurate unit handling, clear interpretation of probability of spoilage (as N_T), and linking physical intuition (washout, ammonia accumulation, charge neutralization, heat resistance) to equations are emphasized throughout."
+  },
+  "timestamps": [
+    { "time": "00:18", "seconds": 18, "title": "Session Introduction", "description": "Dr. Priyanka Pandey introduces the biochemical engineering question-practice series following earlier bioinformatics sessions." },
+    { "time": "06:32", "seconds": 392, "title": "Decimal Reduction Time (D-value)", "description": "Definition of D-value as the sterilization time needed to reduce microbial population by 90% (one log cycle)." },
+    { "time": "10:07", "seconds": 607, "title": "Probability of Spoilage as N_T", "description": "Trick for sterilization kinetics: treat probability of spoilage (contamination risk per batches run) as the remaining viable cell count N_T." },
+    { "time": "15:47", "seconds": 947, "title": "Multi-Component Sterilization Time", "description": "Worked log10 calculation comparing two organisms with different D-values (12.7 min vs 7.9 min); maximum time governs sterilization." },
+    { "time": "24:53", "seconds": 1493, "title": "F0 Value & D-value Practice Problem", "description": "Explains F0 as the required sterilization time in food processing and sets up a second D-value numerical with 10^-5 spoilage target." },
+    { "time": "30:34", "seconds": 1834, "title": "Industrial Microbes & Acetic Acid", "description": "Highlights matching industrial hosts to products, including ethanol oxidation to acetic acid (vinegar) by Acetobacter." },
+    { "time": "35:20", "seconds": 2120, "title": "Diaphragm Pressure Gauge Sensor", "description": "Explains how vessel pressure deflects a flexible diaphragm, translating mechanical movement to a gauge reading." },
+    { "time": "36:54", "seconds": 2214, "title": "Resistance Temperature Detectors (RTDs)", "description": "Rising temperature increases thermal vibrations in metal atoms, raising electrical resistance used to measure reactor temperature." },
+    { "time": "44:10", "seconds": 2650, "title": "Batch Growth & Post-Exponential pH Rise", "description": "Distinguishes glucose-driven organic acid pH drop from post-exponential pH rise caused by low residual glucose and ammonia/ammonium accumulation." },
+    { "time": "51:42", "seconds": 3102, "title": "Critical Dilution Rate & Washout", "description": "Defines D = F/V and D_crit; approaching D_crit drops cell density toward zero (washout) and raises residual substrate concentration." },
+    { "time": "1:02:43", "seconds": 3763, "title": "Flocculation & Vortexing Caveat", "description": "Neutralizing like electrostatic charges allows colloids to aggregate into settleable flocs; high-speed vortexing breaks clumps apart." },
+    { "time": "1:11:26", "seconds": 4286, "title": "Bioreactor Scale-Up Criteria", "description": "Scaling from lab to pilot to industrial scale using constant impeller tip speed (π N_i D_i) and Reynolds number." },
+    { "time": "1:15:00", "seconds": 4500, "title": "Degree of Reduction (γ)", "description": "Defines degree of reduction as available electrons per carbon atom calculated from elemental valencies." },
+    { "time": "1:22:42", "seconds": 4962, "title": "Working Volume Calculation", "description": "Calculates reactor working volume (12.5 kL) from production rate (120 kg/day) and volumetric productivity." },
+    { "time": "1:26:40", "seconds": 5200, "title": "Microbial Growth Curve Phases", "description": "Orders the four classic batch growth phases: lag, log (exponential), stationary, and death." },
+    { "time": "1:29:09", "seconds": 5349, "title": "Stoichiometric Mass Calculation", "description": "Balances complete butane oxidation to CO2 and H2O (116 g butane yielding 352 g CO2) to scale product formation per 100 g butane." },
+    { "time": "1:37:04", "seconds": 5824, "title": "Productivity vs Volumetric Productivity & Yield", "description": "Contrasts plain productivity (concentration/time), volumetric productivity (per volume and time), and yield (product/substrate)." },
+    { "time": "1:43:05", "seconds": 6185, "title": "Wet-Heat Sterilization & Heat Resistance", "description": "Discusses how water movement out of cells under dry conditions raises microbial/spore heat resistance and affects D-value." },
+    { "time": "1:46:44", "seconds": 6404, "title": "Heat-Labile Media Considerations", "description": "Notes that even short-duration heating affects thermolabile/heat-sensitive media components, making thermal sterilization non-ideal for them." },
+    { "time": "1:52:32", "seconds": 6752, "title": "Contamination Risk Using Natural Log", "description": "Computes sterilization parameter using ln(N_0 / N_T) with spoilage probability N_T = 10^-3 (giving ln(10^14) = 14 ln 10)." },
+    { "time": "1:58:03", "seconds": 7083, "title": "Continuous Bioreactor Steady-State Numerical", "description": "Uses reactor volume, inlet substrate, saturation constant, and μ = D to compute steady-state substrate and dilution rate." }
+  ],
+  "study_notes": "## 1. Sterilization Kinetics & D-Value Problems\n\n### Decimal Reduction Time ($D$-value)\n- **$D$-value** is the time required at a given temperature to reduce the viable microbial population by **90%** (i.e., a **10-fold** or $1\\text{-log}_{10}$ reduction, e.g., $10^6 \\rightarrow 10^5$).\n- **Core formula:**\n\n$$t = D \\cdot \\log_{10}\\!\\left(\\frac{N_0}{N_T}\\right)$$\n\n- **Alternative natural-log form** (using thermal death rate constant $k_d$, where $N_0/N_T = 10^{14} \\implies \\ln(10^{14}) = 14 \\ln 10$):\n\n$$k_d \\cdot t = \\ln\\!\\left(\\frac{N_0}{N_T}\\right)$$\n\n### Probability of Spoilage ($N_T$)\n- When a question states a **probability of spoilage** (e.g., $10^{-3}$ or $10^{-5}$, meaning 1 non-sterile batch permitted per $10^3$ or $10^5$ runs), substitute that probability directly as **$N_T$**.\n- **Multi-organism rule:** If Organism A requires **$12.7\\text{ min}$** and Organism B requires **$7.9\\text{ min}$** to reach the target spoilage probability, choose the **maximum time ($12.7\\text{ min}$)** so that *both* organisms are adequately reduced.\n- **$F_0$ value:** Used in food processing to denote the **equivalent required sterilization time**.\n\n### Wet-Heat vs. Dry-Heat & Thermolabile Media\n- Water exiting cells under dry conditions promotes **heat resistance** in spores/microorganisms, affecting the **$D$-value**.\n- For media containing **heat-labile (thermosensitive)** components, even short-duration heating still causes degradation, so thermal sterilization is not ideal.\n\n---\n\n## 2. Bioreactor Sensors & Industrial Microorganisms\n\n| Topic | Mechanism / Role Covered in Lecture |\n| :--- | :--- |\n| **Acetic acid (vinegar)** | Oxidation of ethanol to acetic acid *(auto-caption garbled species as 'Acetobacter aerogenes'; verify species on slides)* |\n| **Diaphragm pressure gauge** | Vessel pressure bends/deflects a flexible diaphragm; displacement is read on a gauge |\n| **RTD (Temperature sensor)** | Higher temperature increases thermal vibrations of metal atoms $\\rightarrow$ higher electrical resistance |\n\n---\n\n## 3. Microbial Growth, Batch pH Shifts & Continuous Culture\n\n### Growth Curve Phase Order (Batch Reactor)\n1. **Lag phase** $\\rightarrow$ 2. **Log (exponential) phase** $\\rightarrow$ 3. **Stationary phase** $\\rightarrow$ 4. **Death phase**\n\n### Post-Exponential pH Shift in Batch Culture\n- **High residual glucose** $\\rightarrow$ organic acid production $\\rightarrow$ **pH decreases**.\n- **Post-exponential pH increase** $\\rightarrow$ caused by **low residual glucose** and accumulation of basic **ammonia / ammonium ions**.\n\n### Dilution Rate ($D$) & Critical Dilution Rate ($D_{\\text{crit}}$)\n$$D = \\frac{F}{V}$$\n- $F$ = volumetric feed flow rate, $V$ = reactor liquid volume.\n- At steady state in a continuous reactor (chemostat): **$\\mu = D$**.\n- **$D_{\\text{crit}}$:** Maximum operating dilution rate before cell washout occurs.\n- As $D \\rightarrow D_{\\text{crit}}$:\n  - Microbial **cell density approaches zero** (**washout**).\n  - Substrate consumption falls $\\rightarrow$ **residual substrate concentration inside the reactor INCREASES** *(note: lecturer corrected a typo in the slide option that said 'decrease')*.\n\n---\n\n## 4. Downstream Processing & Scale-Up\n\n### Flocculation\n- Suspended colloidal particles carry **like surface charges** and repel each other electrostatically.\n- Neutralizing surface charges removes repulsion so particles aggregate into larger **flocs** that settle more easily.\n- **High-speed vortexing** breaks aggregates apart (used for mixing, *not* flocculation).\n\n### Bioreactor Scale-Up\nScaling from **lab $\\rightarrow$ pilot $\\rightarrow$ industrial scale** maintains key dimensionless/geometric factors constant:\n- **Constant impeller tip speed:**\n\n$$v_{\\text{tip}} = \\pi N_i D_i$$\n\n  where $N_i$ = impeller rotational speed and $D_i$ = impeller diameter.\n- **Reynolds number ($\\text{Re}$):** Another key scale-up criterion noted in the session.\n\n---\n\n## 5. Stoichiometry, Degree of Reduction & Productivity\n\n### Degree of Reduction ($\\gamma$)\n- Defined as the **number of available electrons per carbon atom** in an organic molecule, computed from elemental valencies.\n- Worked lecture check yielded $\\gamma = 6$ for a 2-carbon compound *(exact formula abridged in digest; supplementary check: $\\text{C}_2\\text{H}_5\\text{OH}$ gives $(2\\times4 + 6\\times1 - 1\\times2)/2 = 6$)*.\n\n### Complete Oxidation Stoichiometry (Butane Example)\n- Write and balance the stoichiometric equation first (atomic weights: $\\text{C}=12$, $\\text{H}=1$, $\\text{O}=16$).\n- Complete oxidation produces **$\\text{CO}_2 + \\text{H}_2\\text{O}$** (partial oxidation yields intermediate compounds instead).\n- Example ratio from lecture: **$116\\text{ g}$ butane $\\rightarrow 352\\text{ g}$ $\\text{CO}_2$** (scale proportionally for $100\\text{ g}$ butane).\n\n### Productivity, Volumetric Productivity & Yield\n| Metric | Definition / Formula | Notes |\n| :--- | :--- | :--- |\n| **Productivity** | $\\dfrac{\\text{Product concentration}}{\\text{Time}}$ | Omits reactor volume term |\n| **Volumetric productivity** | $\\dfrac{\\text{Production rate}}{\\text{Working volume}}$ | Example: $120\\text{ kg/day}$ gave $12.5\\text{ kL}$ working volume |\n| **Yield ($Y$)** | $\\dfrac{\\text{Product formed}}{\\text{Substrate consumed}}$ | Dimensionless or $\\text{g/g}$ depending on basis |\n\n---\n\n## 6. Exam-Oriented Takeaways\n1. Always read whether a sterilization problem gives **$D$-value** ($\\log_{10}$) or **$k_d$** ($\\ln$) — never mix base-10 and natural logs.\n2. Treat **probability of spoilage** directly as **$N_T$**, and take the **longest required time** across multiple contaminating species.\n3. Double-check causal logic for washout: fewer cells $\\implies$ less substrate eaten $\\implies$ **higher** residual substrate.\n4. Watch units carefully when converting **liters (L)** to **kiloliters (kL)** ($1\\text{ kL} = 1000\\text{ L}$) and distinguishing **productivity** from **volumetric productivity**.",
+  "key_concepts": [
+    {
+      "name": "Decimal Reduction Time (D-value)",
+      "definition": "Time required to reduce a viable microbial population by 90% (one log10 cycle) under defined sterilization conditions.",
+      "explanation": "Calculated via t = D·log10(N0/NT). In food processing, equivalent required sterilization time is denoted F0. For mixed contaminants, the highest calculated sterilization time governs.",
+      "importance": "Repeatedly tested numerical concept across sterilization kinetics problems.",
+      "relatedConcepts": ["Probability of Spoilage (NT)", "F0 Value", "Thermal Death Constant (kd)"],
+      "source": "lecture"
+    },
+    {
+      "name": "Probability of Spoilage (NT)",
+      "definition": "Target residual viable cell count after sterilization representing allowable contamination risk across batches.",
+      "explanation": "If a problem specifies 1 contaminated batch allowed in 10^3 or 10^5 runs, NT is set to 10^-3 or 10^-5 in log10(N0/NT) or ln(N0/NT).",
+      "importance": "Essential problem-solving shortcut to avoid missing the final count variable.",
+      "relatedConcepts": ["D-value", "Batch Sterilization"],
+      "source": "lecture"
+    },
+    {
+      "name": "Critical Dilution Rate (D_crit) & Washout",
+      "definition": "Maximum dilution rate (D = F/V) at which a continuous bioreactor can sustain microbial biomass without washout.",
+      "explanation": "At steady state, μ = D. As D approaches D_crit, cell density falls toward zero and residual substrate concentration inside the reactor rises because consumption drops.",
+      "importance": "Core chemostat behavior tested in both conceptual and numerical questions.",
+      "relatedConcepts": ["Specific Growth Rate (μ)", "Dilution Rate (F/V)", "Residual Substrate"],
+      "source": "lecture"
+    },
+    {
+      "name": "Post-Exponential pH Shift",
+      "definition": "Change in culture broth pH after the exponential growth phase depending on nutrient depletion and byproducts.",
+      "explanation": "Organic acid formation from high residual glucose lowers pH, whereas depletion of glucose with accumulation of ammonia/ammonium ions raises pH after exponential phase.",
+      "importance": "Connects microbial metabolism directly to bioreactor monitoring parameters.",
+      "relatedConcepts": ["Batch Reactor", "Organic Acids", "Ammonia Accumulation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Flocculation",
+      "definition": "Aggregation of suspended colloidal particles into larger settleable flocs by overcoming electrostatic repulsion.",
+      "explanation": "Neutralizing like charges allows colloids to approach and clump. High-speed vortexing breaks flocs apart rather than inducing aggregation.",
+      "importance": "Key downstream cell-harvesting and clarification mechanism.",
+      "relatedConcepts": ["Charge Neutralization", "Vortexing", "Downstream Processing"],
+      "source": "lecture"
+    },
+    {
+      "name": "Impeller Tip Speed (π N_i D_i)",
+      "definition": "Linear speed at the outer edge of a rotating bioreactor impeller, used as a scale-up criterion.",
+      "explanation": "When scaling up from lab to pilot to industrial fermenters, keeping tip speed (π N_i D_i) and Reynolds number controlled helps maintain comparable shear and mixing.",
+      "importance": "Frequently cited dimensionless/operational parameter in bioreactor scale-up.",
+      "relatedConcepts": ["Scale-Up", "Reynolds Number"],
+      "source": "lecture"
+    },
+    {
+      "name": "Degree of Reduction (γ)",
+      "definition": "Number of available electrons per carbon atom in an organic molecule determined from elemental valencies.",
+      "explanation": "Quantifies how reduced a substrate or product is; normalized per carbon atom when multiple carbon atoms are present.",
+      "importance": "Links molecular formula to oxygen demand and electron balancing.",
+      "relatedConcepts": ["Stoichiometry", "Complete Oxidation"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Biochemical Engineering Practice Session (QV_5GfZ3_Lc)\n## 1. Sterilization Kinetics\n- D-value: 90% (1 log10) microbial reduction\n- t = D * log10(N0 / NT)\n- Spoilage probability = NT (e.g., 10^-3)\n- Multi-organism: use MAX time (12.7 vs 7.9 min)\n- F0 value (food processing)\n- Natural log form with kd: ln(N0 / NT)\n- Dry heat resistance vs thermolabile media\n## 2. Sensors & Industrial Hosts\n- Acetic acid / vinegar from ethanol\n- Diaphragm pressure gauge\n- RTD temperature detector (thermal vibration → resistance)\n## 3. Growth & Reactor Dynamics\n- Batch order: Lag → Log → Stationary → Death\n- Post-exponential pH rise: low glucose + NH3/NH4+\n- Continuous culture: D = F/V, steady-state μ = D\n- Approaching D_crit: washout, X → 0, residual S increases\n## 4. Downstream & Scale-Up\n- Flocculation: neutralize like charges → flocs\n- High-speed vortexing breaks clumps\n- Scale-up: Lab → Pilot → Industrial\n  - Tip speed = π * Ni * Di\n  - Reynolds number\n## 5. Stoichiometry & Metrics\n- Degree of reduction (γ): available e- per C atom\n- Complete oxidation: CO2 + H2O (e.g., butane)\n- Productivity = C_p / t\n- Volumetric productivity = rate / volume\n- Yield = product formed / substrate consumed",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "A medium contains two contaminating organisms. To achieve the target spoilage probability, Organism A requires 12.7 min and Organism B requires 7.9 min of sterilization. What minimum holding time should be used?",
+      "options": ["7.9 min", "10.3 min", "12.7 min", "20.6 min"],
+      "answerIndex": 2,
+      "explanation": "As demonstrated at 19:30 of the lecture, the maximum required time (12.7 min) governs the process so that both organisms reach or pass their target residual probability."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "When the dilution rate (D) of a continuous bioreactor approaches the critical dilution rate (D_crit), what happens inside the reactor?",
+      "options": [
+        "Cell density increases and residual substrate decreases",
+        "Cell density approaches zero and residual substrate increases",
+        "Cell density and residual substrate both decrease",
+        "Cell density stays constant and residual substrate drops to zero"
+      ],
+      "answerIndex": 1,
+      "explanation": "Approaching D_crit triggers washout (cell density drops toward zero). With fewer cells consuming substrate, residual substrate concentration rises inside the reactor."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which physical property changes in a metal Resistance Temperature Detector (RTD) as bioreactor temperature rises?",
+      "options": ["Diaphragm deflection", "Electrical resistance increases due to thermal vibrations", "Fluorescence intensity", "Electrostatic charge neutralization"],
+      "answerIndex": 1,
+      "explanation": "Higher temperature increases thermal vibrations of metal atoms, increasing electrical resistance measured by the RTD (36:54)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT effective for promoting flocculation of suspended colloidal particles?",
+      "options": [
+        "Neutralizing like surface charges",
+        "Allowing aggregate (floc) formation",
+        "High-speed vortexing",
+        "Reducing electrostatic repulsion"
+      ],
+      "answerIndex": 2,
+      "explanation": "High-speed vortexing generates disruptive shear that breaks apart clumps/aggregates rather than forming settleable flocs (1:06:47)."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Why does broth pH rise after the exponential phase in certain batch fermentations instead of falling?",
+      "modelAnswer": "During excess-glucose growth, microbes produce organic acids that lower broth pH. After the exponential phase, when residual glucose becomes low, basic nitrogenous byproducts such as ammonia/ammonium ions accumulate, causing the pH to rise.",
+      "explanation": "Directly contrasts organic acid accumulation (acidification) with post-exponential ammonia/ammonium accumulation (alkalinization) discussed at 45:40–47:41."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "medium",
+      "question": "Distinguish between productivity, volumetric productivity, and yield as explained in the lecture, and write the formula for impeller tip speed.",
+      "modelAnswer": "Productivity = product concentration / time; Volumetric productivity = production rate / working volume (or product concentration / (volume × time) as stated in the session); Yield = product formed / substrate consumed. Impeller tip speed = π × N_i × D_i (where N_i is rotational speed and D_i is impeller diameter).",
+      "explanation": "Consolidates key formulas reviewed at 1:13:27 and 1:37:04–1:39:09."
+    }
+  ]
+}

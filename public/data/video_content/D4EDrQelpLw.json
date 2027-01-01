@@ -1,0 +1,196 @@
+{
+  "video_id": "D4EDrQelpLw",
+  "playlist_id": "youtube-PLdrssI0Y3cR4",
+  "subject_id": "plant-physiology",
+  "title": "CSIR-DBT Merged Dec 2026 Life Sciences Maha Marathon #5 | 60 Hours Non-Stop",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "CRITICAL SAMPLING NOTE: This is an 11:18:03 multi-faculty marathon (1,072 blocks). The digest contains 61 evenly sampled 30-second blocks across the full duration, so these notes document ONLY the segments visible in those sampled blocks and do not claim exhaustive coverage of intervening sections.",
+    "At 56:26 and 1:10:44, auto-captions rendered 'competitive inhibitor' as 'कंपेरेटिव इनबिटर' and 'inhibitor' as 'इनबिबिटर'.",
+    "At 1:35:35, 'pH < pI' / 'pH > pI' appeared as 'पीए लेस pi' / 'पीए इज़ मोर'; protonation and net charge rules match standard biochemistry.",
+    "At 2:18:55 and 3:16:43, 'MHC' appeared as 'एमएसी'.",
+    "At 4:21:30, 'dove' in the Hawk–Dove game appeared as 'डव/डऊ'. At 4:32:26–4:44:28, 'allele' / 'heterozygous' appeared as 'एललील' / 'हेटेरजाइगस'.",
+    "At 7:15:36, 'DPPC' (dipalmitoylphosphatidylcholine) appeared alongside 'फास्फोटेटाइल, ग्लिसरॉल, फास्फेटाइल कोलिंस'.",
+    "At 9:09:12, 'MutS' appeared as 'म्यूट एस'; at 9:19:37, 'translesion polymerase' appeared clearly; at 9:50:25, 'puromycin' appeared as 'प्यूरोमाइसिन' and 'mupirocin' as 'म्यूपीरोसिन'.",
+    "At 10:34:38, 'LINEs' / 'SINEs' appeared as 'लाइंस' / 'साइन' (note context on adenosine-rich sequences and ORF1/ORF2).",
+    "At 10:45:00, 'WUSCHEL' appeared as 'वशल' and 'SAM' as 'सैम'; verify exact upstream inhibitor name (e.g., CLAVATA pathway) from the lecture slides since the sampled block starts mid-sentence."
+  ],
+  "summary": {
+    "overview": "Final day (11h 18m) of a 60-hour non-stop multi-faculty CSIR–DBT merged Life Sciences Maha Marathon featuring exam-day mindset advice and rapid revision across biochemistry/enzymology, immunology, genetics, ecology & population genetics, bioprocess engineering, plant tissue culture, DNA repair, RNA splicing, translation antibiotics, lambda phage biology, transposons, shoot apical meristem regulation, and plant secondary metabolites.",
+    "mainTopics": [
+      "Allosteric T/R equilibrium, competitive inhibition (Ki), and pH vs pI net charge / Km effects",
+      "Immunology: MHC antigen presentation after paraformaldehyde fixation and TCR/MHC + CD28/B7 co-stimulation",
+      "Genetics: allelism, linkage analysis, and three-point gene-order comparison",
+      "Evolution & population genetics: Hardy–Weinberg equilibrium (p, q, 2pq), allopatric speciation, and Red Queen hypothesis",
+      "Membrane lipids (DPPC), continuous culture dilution rate (D < mu_max), non-Newtonian power-law model, and protoplast fusion",
+      "DNA repair (short-patch repair, MutS mismatch repair, translesion polymerase) & U2/U6 spliceosome catalytic core",
+      "Chromatin bromodomains, translation inhibitors (puromycin mimicking 3' end), and lambda phage lytic vs lysogenic switch",
+      "Transposons (LINEs with ORF1/ORF2 vs SINEs), SAM/WUSCHEL inhibition, and terpene/cyanogenic glycoside secondary metabolites"
+    ],
+    "importantExplanations": [
+      "When pH < pI, ionizable groups remain protonated giving a net positive charge; when pH > pI, deprotonation yields a net negative charge. In the enzymology example discussed, Km remained constant across pH changes, showing pH affected catalysis rather than substrate binding affinity.",
+      "Effective T-cell activation requires both TCR–MHC/antigen recognition and co-stimulation via CD28 on T cells binding B7 on antigen-presenting/B cells.",
+      "In Hardy–Weinberg equilibrium problems (e.g., p = 0.7, q = 0.3 in N = 250), expected heterozygotes are calculated via 2pq × N. Allopatric speciation involves geographic barriers (such as a river separating cricket populations) plus reproductive isolation.",
+      "The Red Queen hypothesis describes a continuous co-evolutionary arms race between host and parasite: any lineage that stops evolving loses the race and risks extinction.",
+      "In continuous bioprocess culture, optimal dilution rate maximizes cell productivity and always stays below mu_max; for non-Newtonian fluids, shear stress follows the power-law model.",
+      "In bacterial mismatch repair, MutS scans DNA using its ATP-binding pocket to flag mismatches; in pre-mRNA splicing, U2 (at the branch point) and U6 (at the 5' splice site) form the catalytic core with U5; puromycin mimics the 3' end of aminoacyl-tRNA, causing premature polypeptide release."
+    ],
+    "keyTakeaways": [
+      "Exam strategy emphasized across multiple faculty segments: protect health and sleep before the 3–6 PM exam, start strategically (e.g., Part B or Part C per comfort), and skip time-sink questions to capture the ~25 easier marks.",
+      "In lambda phage, UV irradiation damages the host and triggers switching toward the lytic cycle; anti-terminator protein N keeps lytic genes transcribing.",
+      "LINEs carry ORF1 and ORF2 in their central region (distinct from SINEs in adenosine-rich tail characteristics).",
+      "For plant secondary metabolites at the close of the marathon: IPP and DMAPP (5C hemiterpenes) condense into geranyl pyrophosphate (10C), while cyanogenic glycosides break down to release toxic cyanide that blocks respiratory electron flow."
+    ],
+    "finalSummary": "Though sampled from 61 blocks across an 11-hour marathon, the transcript captures an intense cross-unit synthesis targeting CSIR–DBT merged exam readiness: quantitative enzymology and Hardy–Weinberg problems, core molecular biology mechanisms (MutS MMR, U2/U6 splicing, bromodomains, puromycin, lambda phage), bioprocess engineering equations, and plant development/secondary-metabolite highlights—paired with practical time- and stress-management guidance."
+  },
+  "timestamps": [
+    { "time": "00:11", "seconds": 11, "title": "Final-Day Marathon Opening", "description": "Opening advice on health, positive mindset, and managing pressure during the 3-hour exam." },
+    { "time": "35:49", "seconds": 2149, "title": "Allosteric T/R Equilibrium", "description": "Numerical problem shifting the allosteric constant L (T/R ratio) from 180 to 1200." },
+    { "time": "56:26", "seconds": 3386, "title": "Competitive Inhibition & Ki", "description": "Start of competitive inhibitor kinetics discussion (followed by Ki calculation examples)." },
+    { "time": "1:35:35", "seconds": 5735, "title": "pH vs pI Net Charge Rule", "description": "Protonated positive charge at pH < pI and deprotonated negative charge at pH > pI." },
+    { "time": "1:53:14", "seconds": 6794, "title": "pH Effect on Km vs Catalysis", "description": "Constant Km across pH changes indicates general-base catalysis effect rather than binding affinity." },
+    { "time": "2:18:55", "seconds": 8335, "title": "MHC Fixation & Antigen Presentation", "description": "Antigen already displayed on the cell surface via MHC prior to paraformaldehyde fixation." },
+    { "time": "3:16:43", "seconds": 11803, "title": "T-Cell Co-Stimulation (CD28–B7)", "description": "Dual signaling via TCR–MHC/antigen and CD28 (T cell) binding B7 (B cell)." },
+    { "time": "4:32:26", "seconds": 16346, "title": "Hardy–Weinberg Genotype Frequencies", "description": "Calculating next-generation genotype frequencies from allele frequencies (and 2pq heterozygotes at 4:44:28)." },
+    { "time": "5:19:16", "seconds": 19156, "title": "Allopatric Speciation (River Barrier)", "description": "Cricket populations separated by a river with divergent reproductive call frequencies." },
+    { "time": "6:30:46", "seconds": 23446, "title": "Red Queen Hypothesis", "description": "Host–parasite co-evolutionary arms race; halting evolution leads to extinction." },
+    { "time": "7:15:36", "seconds": 26136, "title": "DPPC Membrane Phospholipid", "description": "Rapid recall of dipalmitoylphosphatidylcholine (DPPC) among abundant phospholipids." },
+    { "time": "8:04:47", "seconds": 29087, "title": "Continuous Culture Dilution Rate", "description": "Optimum dilution rate maximizing cell productivity always stays below mu_max." },
+    { "time": "8:26:40", "seconds": 30400, "title": "Protoplast Fusion & Somatic Hybridization", "description": "Somatic hybridization via protoplast fusion first performed in Nicotiana species." },
+    { "time": "8:38:18", "seconds": 31098, "title": "Non-Newtonian Power-Law Model", "description": "Shear-stress modeling for non-Newtonian fluids using the power-law equation." },
+    { "time": "9:09:12", "seconds": 32952, "title": "Mismatch Repair (MutS)", "description": "MutS scans DNA using its ATP-binding pocket to recognize and signal mismatches." },
+    { "time": "9:19:37", "seconds": 33577, "title": "Translesion (Error-Prone) Polymerase", "description": "Identification of translesion/error-prone DNA polymerase activity." },
+    { "time": "9:29:58", "seconds": 34198, "title": "Spliceosome Catalytic Core (U2 & U6)", "description": "U2 binds the branch point and U6 binds the 5' splice site, cooperating with U5 during catalysis." },
+    { "time": "9:40:15", "seconds": 34815, "title": "Bromodomain & Lysine Acetylation", "description": "Bromodomains specifically recognize acetylated lysine residues." },
+    { "time": "9:50:25", "seconds": 35425, "title": "Puromycin Mechanism", "description": "Puromycin mimics the 3' end of aminoacyl-tRNA, triggering premature protein release." },
+    { "time": "10:00:46", "seconds": 36046, "title": "Lambda Phage Lytic vs Lysogenic Switch", "description": "Overview of host lysis vs lysogeny, anti-terminator N (10:11:05), and UV induction (10:20:46)." },
+    { "time": "10:34:38", "seconds": 38078, "title": "LINEs vs SINEs Structure", "description": "LINEs carry ORF1 and ORF2 in the central region; distinction regarding adenosine-rich sequences." },
+    { "time": "10:45:00", "seconds": 38700, "title": "SAM & WUSCHEL Inhibition", "description": "Inhibition of WUSCHEL affects shoot apical meristem (SAM) size." },
+    { "time": "11:06:26", "seconds": 39986, "title": "Hemiterpenes & Geranyl Pyrophosphate", "description": "Two 5C units condense to form geranyl pyrophosphate (10C)." },
+    { "time": "11:16:44", "seconds": 40604, "title": "Cyanogenic Glycosides & Closing Wish", "description": "Breakdown releases toxic cyanide inhibiting respiratory electron flow; faculty best-wishes wrap-up." }
+  ],
+  "study_notes": "## 1. Scope & Sampling Note\n\nThis JSON covers the **final day (11:18:03)** of a 60-hour non-stop CSIR–DBT merged Life Sciences marathon featuring multiple faculty. Because the transcript digest consists of **61 evenly sampled 30-second blocks** out of 1,072 total blocks, the notes below faithfully document the concepts captured in those sampled windows.\n\n---\n\n## 2. Biochemistry & Enzymology\n\n- **Allosteric `T/R` Equilibrium:** The ratio $L = [T]/[R]$ tracks conformational balance (example problem shifted $L$ from `180` $\\rightarrow$ `1200`).\n- **Competitive Inhibition:** Quick kinetics review defining inhibitor dissociation constant **`K_i`** across changing inhibitor concentrations (e.g., `2 mM` vs `6 mM`).\n- **Net Charge Rule (`pH` vs `pI`):**\n  - $\\text{pH} < \\text{pI} \\Rightarrow$ **protonated** state $\\Rightarrow$ net **positive (`+`) charge**.\n  - $\\text{pH} > \\text{pI} \\Rightarrow$ **deprotonated** state $\\Rightarrow$ net **negative (`-`) charge**.\n- **Effect of `pH` on `K_m`:** If **`K_m` stays constant** as pH shifts, pH has **no influence on substrate binding affinity**—instead, it affects catalytic residues (e.g., general-base catalysis).\n- **Membrane Lipid Recall:** **DPPC** (dipalmitoylphosphatidylcholine) highlighted among major phospholipids.\n\n---\n\n## 3. Immunology, Genetics & Evolution\n\n### Immunology\n- **Surface MHC Presentation:** Once antigen is already displayed on the cell surface via **MHC**, subsequent **paraformaldehyde fixation** preserves that surface complex.\n- **Two-Signal T-Cell Activation:**\n  1. **Signal 1:** T-cell receptor (**TCR**) binds **MHC–antigen** complex.\n  2. **Signal 2 (Co-stimulation):** **CD28** (on T cell) binds **B7** (on B cell / APC).\n\n### Genetics & Population Genetics\n- **Allelism & Gene Order:** Compare flanking vs changing markers in three-point mapping crosses—the marker that switches relative to the conserved pair lies in the **middle**.\n- **Hardy–Weinberg Equilibrium:**\n\n$$p + q = 1, \\qquad p^2 + 2pq + q^2 = 1$$\n\n  - Worked snapshot (`p = 0.7`, `q = 0.3`, `N = 250`): heterozygote frequency $= 2pq = 2(0.7)(0.3) = 0.42$ (*supplementary arithmetic completing the sampled calculation* $\\Rightarrow 0.42 \\times 250 = 105$ individuals).\n- **Allopatric Speciation:** Geographic separation (e.g., a river dividing cricket populations with different reproductive call frequencies) creates the barrier; speciation completes when **reproductive isolation** is established.\n- **Red Queen Hypothesis:** Continuous host–parasite **co-evolutionary arms race**—the lineage that stops evolving is wiped out.\n\n---\n\n## 4. Bioprocess Engineering & Plant Tissue Culture\n\n- **Continuous Culture:** The **optimum dilution rate** maximizing cell productivity is always **less than $\\mu_{\\max}$** ($D_{\\text{opt}} < \\mu_{\\max}$).\n- **Non-Newtonian Rheology:** Shear stress follows the **power-law model**.\n- **Somatic Hybridization:** Performed via **protoplast fusion** (first achieved in ***Nicotiana*** species).\n\n---\n\n## 5. Molecular Biology, Repair & Phage Genetics\n\n| Topic | High-Yield Fact from Marathon |\n| :--- | :--- |\n| **Mismatch Repair (MMR)** | **`MutS`** scans DNA using its **ATP-binding pocket**; ATP hydrolysis signals the mismatch site |\n| **Translesion Synthesis** | Catalyzed by **translesion / error-prone DNA polymerases** |\n| **Pre-mRNA Splicing** | **`U2`** (branch point) and **`U6`** (5' splice site) form the **catalytic core** alongside **`U5`** |\n| **Epigenetic Readers** | **Bromodomains** recognize **acetylated lysine** residues |\n| **Puromycin** | Mimics the **3' end of aminoacyl-tRNA**, causing **premature polypeptide release** (frequent repeat PYQ) |\n| **Lambda Phage Switch** | **Lytic cycle** lyses *E. coli* host (supported by **anti-terminator `N`**); **heavy UV irradiation** triggers prophage induction toward lysis |\n| **Retrotransposons** | **LINEs** contain **`ORF1`** and **`ORF2`** in their central region (distinct from **SINEs** in adenosine-rich tail properties) |\n\n---\n\n## 6. Plant Development & Secondary Metabolites\n\n- **SAM Regulation:** Inhibition of **`WUSCHEL`** directly alters **Shoot Apical Meristem (SAM)** size.\n- **Terpenes:** Individual 5-carbon units (**IPP / DMAPP**) act as **hemiterpenes**; combining two 5C units forms **geranyl pyrophosphate (`C10`)**.\n- **Cyanogenic Glycosides:** Enzymatic breakdown releases toxic **cyanide**, which **inhibits the respiratory electron transport chain**, harming herbivores.\n\n---\n\n## 7. Exam-Day Strategy Highlights\n1. Protect **sleep, health, and calm focus** before the afternoon exam window (3:00–6:00 PM).\n2. Do not stubbornly burn time on single hard items—learn to **skip** and harvest easy marks systematically.",
+  "key_concepts": [
+    {
+      "name": "pH vs. pI Charge & Km Rule",
+      "definition": "Electrostatic and kinetic criteria for interpreting enzyme behavior across pH.",
+      "explanation": "Below the isoelectric point (pH < pI), groups stay protonated and positively charged; above it (pH > pI), groups deprotonate and carry negative charge. Unchanged Km across pH demonstrates that substrate binding is unaffected while catalysis (e.g., general-base catalysis) changes.",
+      "importance": "High-yield quantitative biochemistry rule for Part B/C enzyme questions.",
+      "relatedConcepts": ["Isoelectric Point (pI)", "Km", "General Base Catalysis"],
+      "source": "lecture"
+    },
+    {
+      "name": "T-Cell Two-Signal Activation (CD28–B7)",
+      "definition": "Dual receptor–ligand interaction needed for productive T-cell activation.",
+      "explanation": "Signal 1 engages the TCR with the MHC–antigen complex, while Signal 2 provides co-stimulation through CD28 on T cells binding B7 on B cells/APCs.",
+      "importance": "Core immunology checkpoint repeatedly tested in CSIR NET.",
+      "relatedConcepts": ["MHC Antigen Presentation", "T-Cell Receptor", "Co-stimulation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Red Queen Hypothesis",
+      "definition": "Evolutionary model describing an ongoing host–parasite co-evolutionary race.",
+      "explanation": "Both host and parasite must continually adapt; whichever species stops evolving gets eliminated from the population.",
+      "importance": "Classic short conceptual question in CSIR NET Ecology & Evolution.",
+      "relatedConcepts": ["Co-evolution", "Allopatric Speciation", "Hardy–Weinberg Equilibrium"],
+      "source": "lecture"
+    },
+    {
+      "name": "MutS Mismatch Repair Initiation",
+      "definition": "ATP-dependent mismatch recognition step in DNA mismatch repair.",
+      "explanation": "MutS scans newly replicated DNA, detects mismatches, and hydrolyzes ATP via its ATP-binding pocket to signal downstream repair recruitment.",
+      "importance": "First committed step in MMR pathways.",
+      "relatedConcepts": ["ATP Hydrolysis", "Translesion Polymerase", "Short-Patch Repair"],
+      "source": "lecture"
+    },
+    {
+      "name": "Spliceosome Catalytic Core (U2 & U6)",
+      "definition": "snRNP active-site complex driving intron removal during pre-mRNA splicing.",
+      "explanation": "U2 binds the branch point while U6 sits at the 5' splice site; working with U5, U2 and U6 form the catalytic core.",
+      "importance": "Distinguishes structural recognition snRNPs from the catalytic core.",
+      "relatedConcepts": ["U5 snRNP", "Branch Point", "5' Splice Site"],
+      "source": "lecture"
+    },
+    {
+      "name": "Puromycin Premature Termination",
+      "definition": "Translation antibiotic that mimics the 3' end of aminoacyl-tRNA.",
+      "explanation": "By mimicking the 3' end, puromycin causes premature release of the nascent polypeptide chain from the ribosome.",
+      "importance": "Explicitly flagged in the marathon as a repeatedly asked CSIR NET question.",
+      "relatedConcepts": ["Translation Inhibition", "Bromodomain", "Aminoacyl-tRNA"],
+      "source": "lecture"
+    },
+    {
+      "name": "Lambda Phage Lytic vs. Lysogenic Switch",
+      "definition": "Developmental decision between host lysis and prophage maintenance in E. coli.",
+      "explanation": "Anti-terminator protein N drives transcription of lytic genes. Heavy UV irradiation induces lysogenic prophage toward the lytic cycle, ultimately lysing the host cell.",
+      "importance": "Foundational prokaryotic gene regulation model.",
+      "relatedConcepts": ["Anti-terminator N", "UV Induction", "Prophage"],
+      "source": "lecture"
+    },
+    {
+      "name": "Cyanogenic Glycosides",
+      "definition": "Plant defense compounds that release toxic cyanide upon enzymatic breakdown.",
+      "explanation": "Released cyanide blocks respiratory electron flow in herbivores, deterring feeding and impairing energy production.",
+      "importance": "High-yield Plant Physiology secondary metabolite mechanism.",
+      "relatedConcepts": ["Hemiterpenes", "Geranyl Pyrophosphate", "Herbivory Defense"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# CSIR–DBT Maha Marathon #5 (D4EDrQelpLw)\n## 1. Biochemistry & Enzymology\n- Allosteric T/R equilibrium (L = T/R)\n- Competitive inhibition (Ki)\n- pH < pI (+) vs pH > pI (-)\n- Constant Km → catalysis effect, not binding\n- DPPC phospholipid\n## 2. Immunology & Genetics\n- MHC–TCR + CD28–B7 co-stimulation\n- Three-point gene order (switching marker in middle)\n- Hardy–Weinberg (p, q, 2pq)\n- Allopatric speciation & Red Queen hypothesis\n## 3. Bioprocess & Tissue Culture\n- Continuous culture: optimum D < mu_max\n- Non-Newtonian power-law model\n- Protoplast fusion / somatic hybridization (Nicotiana)\n## 4. Molecular Biology & Phage\n- MutS mismatch repair (ATP-binding pocket)\n- Translesion (error-prone) DNA polymerase\n- U2 (branch point) + U6 (5' splice site) catalytic core\n- Bromodomain reads acetylated lysine\n- Puromycin mimics 3' end → premature release\n- Lambda phage: lytic vs lysogenic, N anti-terminator, UV induction\n- LINEs (ORF1/ORF2) vs SINEs\n## 5. Plants & Defense\n- WUSCHEL inhibition → SAM size\n- 5C hemiterpenes → C10 geranyl pyrophosphate\n- Cyanogenic glycosides → cyanide blocks respiratory ETC",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which antibiotic causes premature release of the nascent polypeptide chain by mimicking the 3' end of aminoacyl-tRNA?",
+      "options": ["Mupirocin", "Puromycin", "Penicillin", "Rifampicin"],
+      "answerIndex": 1,
+      "explanation": "As highlighted at 9:50:25, puromycin mimics the 3' end of aminoacyl-tRNA and causes premature protein release—noted as a frequently repeated exam concept."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In the spliceosome catalytic core, which two snRNAs sit at the branch point and the 5' splice site, respectively?",
+      "options": ["U1 and U4", "U2 and U6", "U4 and U5", "U1 and U2"],
+      "answerIndex": 1,
+      "explanation": "At 9:29:58, the lecturer specifies that U2 sits at the branch point and U6 sits at the 5' splice site, forming the catalytic core alongside U5."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In a continuous bioprocess culture, how does the optimum dilution rate (maximizing cell productivity) compare to mu_max?",
+      "options": [
+        "Always greater than mu_max",
+        "Always equal to 2 × mu_max",
+        "Always less than mu_max",
+        "Independent of mu_max"
+      ],
+      "answerIndex": 2,
+      "explanation": "At 8:04:47, the marathon emphasizes that the optimum dilution rate yielding maximum cell productivity is always less than mu_max."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which protein domain specifically recognizes acetylated lysine residues on histones?",
+      "options": ["Bromodomain", "Homeodomain", "SH2 domain", "WD40 repeat"],
+      "answerIndex": 0,
+      "explanation": "Stated directly at 9:40:15: bromodomains are associated with lysine acetylation."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "An enzyme shows the same Km across acidic and alkaline pH values, even though reaction velocity changes sharply. What does this tell you about the role of pH?",
+      "modelAnswer": "Because Km remains unchanged across pH shifts, pH has no significant effect on substrate binding affinity. Instead, pH is altering the ionization state of catalytic residues (for example, a general base in catalysis).",
+      "explanation": "Directly derived from the kinetics explanation at 1:53:14."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "How do cyanogenic glycosides protect plants against herbivores at the cellular bioenergetics level?",
+      "modelAnswer": "When plant tissue is damaged, cyanogenic glycosides break down to release toxic cyanide. Cyanide inhibits respiratory electron transport flow in the herbivore, disrupting ATP/energy generation and deterring feeding.",
+      "explanation": "Grounded in the closing plant-defense segment at 11:16:44."
+    }
+  ]
+}

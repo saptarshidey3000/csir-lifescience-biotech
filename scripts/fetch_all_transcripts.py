@@ -71,7 +71,7 @@ def fetch_one(api, video_id: str) -> tuple[str, str, list[dict]]:
 
     lang = getattr(chosen, "language", "Unknown")
     is_gen = bool(getattr(chosen, "is_generated", False))
-    lang_label = f"{lang} (auto-generated)" if is_gen else lang
+    lang_label = lang if "(auto-generated)" in lang.lower() else (f"{lang} (auto-generated)" if is_gen else lang)
     return ("available", lang_label, segments)
 
 

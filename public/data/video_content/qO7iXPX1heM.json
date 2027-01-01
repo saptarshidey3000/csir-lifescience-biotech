@@ -1,0 +1,202 @@
+{
+  "video_id": "qO7iXPX1heM",
+  "playlist_id": "youtube-PLdVcSkFn3rbI",
+  "subject_id": "development-biology",
+  "title": "Tool Kit Development Biology Part 2 One Shot | CSIR-DBT Merged Dec 2026 Life Sciences",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "At 46:58, auto-captions rendered germline regulator 'PIE-1' as 'पाई वन' (Pie-1); verify slide spelling against lecture visuals.",
+    "At 2:53:47, captions rendered 'delta-crystallin', 'Six3', 'Chx10/Vsx2' fragments as 'डेल्टा क्रिस्टिन', 'सिक्स थ्री', 'सी एच एक्स एमआईटीएफ' — standard vertebrate eye gene names are used cleanly here.",
+    "At 2:59:46, captions rendered 'Dickkopf' (DKK1) as 'डिकॉफ'/'डिकॉक'; standard Wnt antagonist name Dickkopf is used.",
+    "At 4:09:12, captions rendered 'zeugopod' as 'ज़ुगपोड'; standard tetrapod limb term zeugopod is used.",
+    "At 5:11:11, captions rendered 'Gremlin' as 'जर्मलिन'; standard BMP antagonist Gremlin (GREM1) is used.",
+    "At 5:23:06, captions briefly self-corrected 'LMX1B' from 'एलएमएक्स वन बीटा' to 'एलएमएक्स वन बी' — rendered as LMX1B.",
+    "At 01:51 and 2:09:04, the lecturer noted brief audio dropouts earlier in the livestream, so some transitional remarks were lost; content here is strictly grounded in audible digest segments."
+  ],
+  "summary": {
+    "overview": "A 5.5-hour comprehensive marathon revision (Part 2) covering three high-yield CSIR NET Developmental Biology systems: Caenorhabditis elegans development (embryonic lineage, maternal regulators SKN-1/POP-1/PIE-1/PAL-1/MEX-3, vulval induction, and CED-9/BCL-2 apoptosis), vertebrate eye development (eye field specification via Pax6 and SHH, lens induction, Dickkopf/Wnt antagonism, and MITF), and tetrapod limb development (Hox patterning, limb initiation via RA/TBX5/WNT2B/FGF10, AER/ZPA signaling, Gremlin-BMP-FGF8-SHH feedback, and WNT7A/LMX1B dorsal-ventral patterning).",
+    "mainTopics": [
+      "C. elegans embryonic cleavage planes and ABa vs ABp cell fate specification",
+      "Maternal determinants in C. elegans: POP-1, SKN-1, PIE-1, PAL-1, MEX-3, and END-1",
+      "C. elegans anchor cell specification (LAG-2/LIN-12) and vulval development (LIN-3, VPCs)",
+      "Programmed cell death regulation: C. elegans CED-9 versus mammalian BCL-2 orthologs",
+      "Vertebrate eye field specification (Pax6, SHH, Otx2), optic vesicle lens induction, and Dickkopf/Wnt antagonism",
+      "Tetrapod limb axes and nested Hox9–13 specification of stylopod, zeugopod, and autopod",
+      "Limb initiation and outgrowth loops: RA, FGF8, TBX5, WNT2B, FGF10, MEIS1/2, AER, Gremlin, and SHH",
+      "Dorsal-ventral limb patterning via WNT7A and LMX1B"
+    ],
+    "importantExplanations": [
+      "In C. elegans, ABa gives rise to hypodermis, neurons, and pharynx whereas ABp normally yields only hypodermis and neurons unless cell-cell signaling is disrupted, causing ABp to adopt an ABa-like fate.",
+      "SKN-1 controls EMS blastomere fate (endoderm and pharyngeal mesoderm), POP-1 represses END-1 endodermal transcription factor where active, PIE-1 preserves germline identity, and MEX-3 restricts PAL-1 expression away from anterior blastomeres.",
+      "During C. elegans vulval induction, two equipotent gonadal cells compete via LAG-2/LIN-12 lateral inhibition; the future anchor cell loses LIN-12, secretes LIN-3 paracrine signal to specify primary and secondary vulval precursor cells (VPCs), while P3.p, P4.p, and P8.p adopt the default hypodermal fate.",
+      "Vertebrate eye field identity depends on Pax6 expression; Sonic hedgehog (SHH) from the notochord splits the eye field by repressing Pax6 medially, so excess SHH suppresses Pax6 broadly and eliminates the eye field.",
+      "During limb bud initiation, TBX5 and WNT2B cooperate to induce FGF10 in the lateral plate mesenchyme, and FGF10 reciprocally maintains TBX5 and WNT2B expression; proximal identity is promoted by retinoic acid activating MEIS1/MEIS2.",
+      "In the posterior limb bud, Gremlin inhibits BMP, allowing FGF8 from the AER to repress SHH inhibitors (Etv4/5) and maintain SHH expression; dorsally, WNT7A induces LMX1B to specify dorsal limb fate."
+    ],
+    "keyTakeaways": [
+      "Loss of SKN-1 in a C. elegans mother eliminates EMS-derived pharyngeal mesoderm and endoderm; loss of P2-derived somatic signals affects C and D blastomere derivatives.",
+      "C. elegans CED-9 and mammalian BCL-2 act as anti-apoptotic regulator proteins acting on adaptor proteins and are functionally conserved orthologs (overexpression of BCL-2 is linked to B-cell lymphoma).",
+      "Optic vesicle induces the surface ectoderm to form the lens placode (delta-crystallin); loss of Dickkopf allows Wnt/beta-catenin activity, converting presumptive neural/anterior tissue toward surface/head ectoderm.",
+      "Nested Hox expression maps proximodistally: Hox9/10 → stylopod (femur/humerus), Hox11 → zeugopod, Hox12/13 → autopod (digits).",
+      "Tetrapod limb axes follow clear molecular signatures: Proximal (RA → MEIS1/2), Outgrowth (TBX5/WNT2B ↔ FGF10, AER), Posterior (Gremlin ⊣ BMP ⊣ FGF8 → SHH), Dorsal (WNT7A → LMX1B)."
+    ],
+    "finalSummary": "This Part 2 marathon consolidates three cornerstone model-system pathways for CSIR NET Developmental Biology: lineage-and-induction rules in C. elegans (embryonic axes, anchor cell/vulva, and conserved apoptosis), reciprocal inductive interactions during vertebrate eye morphogenesis (Pax6/SHH/Otx2/Dickkopf), and integrated three-axis patterning of the tetrapod limb (Hox9–13, RA–FGF10–TBX5 loops, Gremlin–SHH signaling, and WNT7A–LMX1B). The session concludes with a preview of upcoming marathons covering Evolution and Animal Physiology questions."
+  },
+  "timestamps": [
+    { "time": "00:16", "seconds": 16, "title": "Session Introduction", "description": "Greeting and overview before recapping prior topics (Drosophila, sea urchin, mammals, morphogen gradients)." },
+    { "time": "02:53", "seconds": 173, "title": "Part 2 Topic Roadmap", "description": "Outlines the three main topics: C. elegans development, tetrapod limb development, and vertebrate eye development." },
+    { "time": "13:42", "seconds": 822, "title": "C. elegans Cleavage Planes", "description": "Meridional and equatorial division planes of founder cells versus asymmetric stem cell division." },
+    { "time": "19:25", "seconds": 1165, "title": "ABa vs ABp Fate Differences", "description": "Contrasts ABa (hypodermis, neuron, pharynx) with ABp (hypodermis and neuron)." },
+    { "time": "30:16", "seconds": 1816, "title": "POP-1 Deficient Mother Scenario", "description": "Analyzes embryonic fate consequences when maternal POP-1 is absent or mutated." },
+    { "time": "36:00", "seconds": 2160, "title": "SKN-1 & EMS Blastomere Fate", "description": "Explains maternal SKN-1 control of EMS blastomere-derived tissues." },
+    { "time": "46:58", "seconds": 2818, "title": "PIE-1 & Germline Identity", "description": "Expression of PIE-1 specifically required for germline lineage maintenance." },
+    { "time": "52:51", "seconds": 3171, "title": "MEX-3 & PAL-1 Spatial Regulation", "description": "How MEX-3 restricts PAL-1 expression across early blastomeres." },
+    { "time": "58:38", "seconds": 3518, "title": "POP-1 Repression of END-1", "description": "Downstream mechanism where POP-1 inhibits endodermal transcription factor END-1." },
+    { "time": "1:04:17", "seconds": 3857, "title": "Anchor Cell Equivalence", "description": "Two neighboring gonadal cells share equal potential to become the anchor cell." },
+    { "time": "1:09:29", "seconds": 4169, "title": "LAG-2 / LIN-12 Lateral Inhibition", "description": "Decreased LAG-2 and increased LIN-12 specifies the uterine tissue precursor." },
+    { "time": "1:15:19", "seconds": 4519, "title": "Vulval Induction via LIN-3", "description": "Anchor cell secretes the paracrine factor LIN-3 to initiate vulva formation." },
+    { "time": "1:21:02", "seconds": 4862, "title": "Secondary VPCs & Default Hypodermis", "description": "Three VPCs form the vulva while P3, P4, and P8 adopt their natural hypodermal fate." },
+    { "time": "1:42:55", "seconds": 6175, "title": "CED-9 & BCL-2 Cross-Species Swap", "description": "Conservation of anti-apoptotic proteins CED-9 (C. elegans) and BCL-2 (mammals)." },
+    { "time": "1:48:43", "seconds": 6523, "title": "Apoptosis Regulator vs Adaptor Roles", "description": "Anti-apoptotic regulator proteins inhibit adaptor proteins in the cell death pathway." },
+    { "time": "2:09:04", "seconds": 7744, "title": "Vertebrate Eye Development Start", "description": "Eye development timing during/after neurulation (following brief audio recovery)." },
+    { "time": "2:25:30", "seconds": 8730, "title": "Secondary Neurulation Overview", "description": "Tail/sacral secondary neurulation in fish, amphibians, and vertebrates." },
+    { "time": "2:36:52", "seconds": 9412, "title": "Eye Field & Pax6 Expression", "description": "Pax6 marks the presumptive eye field region." },
+    { "time": "2:42:03", "seconds": 9723, "title": "SHH Inhibition of Pax6", "description": "Notochord-derived SHH suppresses Pax6; excess SHH abolishes the eye field." },
+    { "time": "2:47:47", "seconds": 10067, "title": "Optic Vesicle & Lens Placode", "description": "Reciprocal induction between the optic vesicle and surface ectoderm forming the lens placode." },
+    { "time": "2:53:47", "seconds": 10427, "title": "Lens Crystallin & Eye Regulators", "description": "Discussion of delta-crystallin, Six3, Chx10, and MITF." },
+    { "time": "2:59:46", "seconds": 10786, "title": "Dickkopf / Wnt Antagonism", "description": "Loss of Dickkopf lifts Wnt/beta-catenin inhibition, driving surface/head ectoderm fate." },
+    { "time": "3:16:32", "seconds": 11792, "title": "No Eye Field & Otx2 Loss", "description": "Effects of elevated SHH levels and Otx2 loss-of-function mutations." },
+    { "time": "3:58:22", "seconds": 14302, "title": "Tetrapod Limb Axes", "description": "Orientation of anterior-posterior (thumb vs pinky) and dorsal-ventral (knuckle vs palm) axes." },
+    { "time": "4:09:12", "seconds": 14952, "title": "Hox9–13 Limb Segmentation", "description": "Hox9/10 specify stylopod, Hox11 zeugopod, and Hox12/13 autopod; polysyndactyly note." },
+    { "time": "4:25:42", "seconds": 15942, "title": "RA & FGF8 in Limb Initiation", "description": "Blocking retinoic acid or altering FGF8 gain-of-function causes loss of forelimb field." },
+    { "time": "4:37:20", "seconds": 16640, "title": "TBX5 Induces FGF10", "description": "TBX5 triggers FGF10 secretion in the lateral plate / progress zone mesenchyme." },
+    { "time": "4:43:11", "seconds": 16991, "title": "FGF10 Positive Feedback Loop", "description": "FGF10 maintains both WNT2B and TBX5 expression during limb bud initiation." },
+    { "time": "4:48:22", "seconds": 17302, "title": "RA/FGF8 Threshold & MEIS1/2", "description": "Retinoic acid activates proximal genes MEIS1 and MEIS2." },
+    { "time": "5:00:12", "seconds": 18012, "title": "AER Removal Experiment", "description": "Consequences of removing the Apical Ectodermal Ridge from a forelimb field." },
+    { "time": "5:11:11", "seconds": 18671, "title": "Gremlin, BMP, FGF8 & SHH", "description": "Posterior limb loop where Gremlin blocks BMP, allowing FGF8 to inhibit Etv4/5 and permit SHH." },
+    { "time": "5:23:06", "seconds": 19386, "title": "WNT7A & LMX1B Dorsal Identity", "description": "WNT7A induces LMX1B in dorsal mesenchyme to specify the dorsal-ventral limb axis." }
+  ],
+  "study_notes": "## 1. Session Scope\n\nThis Part 2 Developmental Biology marathon integrates three major CSIR NET topics:\n1. ***Caenorhabditis elegans* Development** (embryonic fate, maternal factors, anchor cell & vulval induction, apoptosis)\n2. **Vertebrate Eye Development** (eye field specification, Pax6/SHH/Otx2, lens placode induction, Dickkopf/Wnt antagonism)\n3. **Tetrapod Limb Development** (Hox9–13 patterning, limb initiation feedback loops, AER/ZPA signaling, WNT7A–LMX1B axis)\n\n---\n\n## 2. *Caenorhabditis elegans* Development\n\n### Early Lineage & Maternal Regulators\n- **Cleavage Planes:** Founder cells divide along meridional and equatorial planes, while germline stem cell divisions remain asymmetric.\n- **ABa vs ABp Fate:**\n  - **`ABa`:** Hypodermis + Neurons + Pharynx.\n  - **`ABp`:** Hypodermis + Neurons only *(if ABp loses normal signaling / transforms into ABa-like fate, it can also yield pharynx)*.\n\n| Maternal / Zygotic Gene | Primary Role in Lecture | Loss-of-Function / Effect |\n| :--- | :--- | :--- |\n| **`SKN-1`** | Controls **EMS** blastomere fate (endoderm & pharyngeal mesoderm) | Maternal loss eliminates EMS-derived pharyngeal mesoderm and endoderm |\n| **`POP-1`** | Represses endodermal transcription factor **`END-1`** | POP-1-deficient mothers alter endodermal/mesodermal lineage partitioning |\n| **`PIE-1`** | Expressed in germline cells; maintains germline identity | Required for germline specification |\n| **`MEX-3`** | Anterior RNA regulator restricting **`PAL-1`** | Loss lets `PAL-1` spread into other blastomeres |\n| **P2 somatic signal** | Required for `C` and `D` blastomere somatic derivatives | Loss eliminates `C` and `D` somatic cells |\n\n### Anchor Cell & Vulval Induction\n1. **Anchor Cell (AC) Choice:** Two neighboring equipotent gonadal cells compete via **`LAG-2` / `LIN-12`** lateral inhibition.\n   - The cell with **reduced `LAG-2` / increased `LIN-12`** differentiates into **uterine tissue**.\n   - The cell retaining high signal becomes the **Anchor Cell (AC)**.\n2. **Vulval Precursor Cell (VPC) Patterning:**\n   - The **Anchor Cell** secretes the paracrine factor **`LIN-3`**.\n   - Three central VPCs receive graded `LIN-3` + lateral `LIN-12` signaling (preventing adjacent secondary cells from becoming primary) and build the **vulva**.\n   - **`P3.p`, `P4.p`, and `P8.p`** adopt the default **hypodermal** fate.\n   - *Cell-ablation insight:* Destroying surrounding cells while leaving the anchor cell intact still drives vulva induction from remaining VPCs.\n\n### Conserved Programmed Cell Death (Apoptosis)\n- **`CED-9`** (*C. elegans*) and **`BCL-2`** (mammals) are functional **anti-apoptotic orthologs** acting as **regulator proteins** that inhibit **adaptor proteins**.\n- Overexpression of **`BCL-2`** in humans is associated with **B-cell lymphoma**.\n- Gain-of-function mutations in **`CED-9`** promote cell survival rather than death.\n\n---\n\n## 3. Vertebrate Eye Development\n\n### Eye Field Specification & Medial Splitting\n- **Timing:** Occurs during/after neurulation (lecture also briefly recaps secondary neurulation of tail/sacral neural tube in fish and amphibians).\n- **`Pax6`** defines the presumptive **eye field**.\n- **Sonic Hedgehog (`SHH`)** secreted from the **notochord** represses **`Pax6`** medially, splitting a single eye field into two lateral eyes.\n  - **Excess `SHH`** → represses `Pax6` across a wider zone → **no eye field**.\n- **`Otx2` loss-of-function** also impairs anterior head/eye field development.\n- **`Dickkopf` (`DKK`)** inhibits **`Wnt / β-catenin`** signaling anteriorly; loss of Dickkopf allows Wnt/β-catenin activity and converts tissue toward **surface/head ectoderm**.\n\n### Lens Induction & Key Markers\n- The **optic vesicle** contacts and induces the overlying **surface ectoderm** to form the **lens placode** (expresses **delta-crystallin**).\n- Key eye-patterning markers referenced: **`Pax6`**, **`Six3`**, **`Chx10`**, and **`MITF`**.\n- *Transplant logic:* Transplanting a wild-type optic vesicle beneath non-competent trunk epidermis fails to induce a lens; lens induction requires both an inductive optic vesicle and competent surface ectoderm.\n\n---\n\n## 4. Tetrapod Limb Development\n\n### Three Limb Axes\n- **Anterior–Posterior (A–P):** Thumb = Anterior; Little/Pinky finger = Posterior (*P for Pinky & Posterior*).\n- **Dorsal–Ventral (D–V):** Knuckles = Dorsal; Palm = Ventral.\n- **Proximal–Distal (P–D):** Controlled by nested **`Hox`** genes:\n\n| Hox Genes | Limb Segment | Example Bone(s) |\n| :--- | :--- | :--- |\n| **`Hox9`, `Hox10`** | **Stylopod** | Humerus / Femur |\n| **`Hox11`** | **Zeugopod** | Radius–Ulna / Tibia–Fibula *(supplementary)* |\n| **`Hox12`, `Hox13`** | **Autopod** | Digits *(mutation linked to polysyndactyly)* |\n\n### Limb Field Initiation & Feedback Loop\n- Non-limb flank regions do not normally initiate limb buds; parasitic trematode cysts disrupting limb buds in Pacific tree frog tadpoles produce extra limbs.\n- Blocking **Retinoic Acid (`RA`)** or inducing gain-of-function **`FGF8`** in the flank disrupts **forelimb field** initiation.\n- **Core Initiation Loop:**\n\n$$\\text{TBX5} + \\text{WNT2B} \\longrightarrow \\text{FGF10} \\longrightarrow \\text{maintains TBX5 \\& WNT2B}$$\n\n- **Proximal–Distal Threshold:** High **Retinoic Acid (`RA`)** activates proximal identity genes **`MEIS1` / `MEIS2`** in opposition to distal **`FGF8`** signaling.\n- **AER Removal:** Removing the **Apical Ectodermal Ridge (`AER`)** halts distal outgrowth in the forelimb field.\n\n### Posterior (A–P) & Dorsal–Ventral (D–V) Signaling\n- **Posterior ZPA / SHH Loop:**\n\n$$\\text{Gremlin} \\dashv \\text{BMP} \\dashv \\text{FGF8} \\dashv \\text{Etv4/5} \\dashv \\text{SHH}$$\n\n  Because **`Gremlin`** blocks **`BMP`** posteriorly, **`FGF8`** remains active and suppresses the `SHH` inhibitors (**`Etv4/5`**), sustaining **`SHH`** expression.\n- **Dorsal–Ventral Axis:** **`WNT7A`** marks the dorsal ectoderm and induces **`LMX1B`** in the underlying mesenchyme to specify **dorsal limb identity**; absence of `WNT7A` yields ventral identity.\n\n---\n\n## 5. Key Definitions\n- **Equivalence Group (C. elegans):** A set of cells (e.g., two gonadal cells for AC, six VPCs for vulva) possessing equal intrinsic potential whose fates are resolved by intercellular signaling.\n- **Stylopod / Zeugopod / Autopod:** The three proximodistal segments of a tetrapod limb specified by `Hox9–10`, `Hox11`, and `Hox12–13` respectively.\n- **Apical Ectodermal Ridge (AER):** Specialized distal ectodermal thickening required for continued proximodistal limb outgrowth.\n\n---\n\n## 6. Exam Takeaways\n1. Remember **`POP-1 ⊣ END-1`** in *C. elegans* endoderm regulation and **`PIE-1`** as the germline keeper.\n2. Remember **`CED-9 ≡ BCL-2`** (anti-apoptotic regulators acting upstream of adaptors).\n3. Remember **`SHH` represses `Pax6`** at the midline—excess `SHH` causes complete loss of the eye field.\n4. Remember **`TBX5` & `WNT2B` ↔ `FGF10`** for limb initiation, **`RA → MEIS1/2`** for proximal fate, **`Gremlin ⊣ BMP`** for posterior `SHH`, and **`WNT7A → LMX1B`** for dorsal identity.",
+  "key_concepts": [
+    {
+      "name": "SKN-1 & POP-1 (C. elegans Maternal Regulators)",
+      "definition": "Maternal transcription factors establishing early EMS, endodermal, and mesodermal fates in C. elegans.",
+      "explanation": "SKN-1 specifies EMS blastomere derivatives (pharyngeal mesoderm and endoderm), while POP-1 inhibits END-1 to restrict endodermal gene activation to the proper daughter cell.",
+      "importance": "High-frequency CSIR NET mutant-prediction topic in invertebrate developmental genetics.",
+      "relatedConcepts": ["END-1", "EMS Blastomere", "PIE-1"],
+      "source": "lecture"
+    },
+    {
+      "name": "PIE-1 & MEX-3",
+      "definition": "Lineage-restricting regulators separating germline and somatic fates in early C. elegans embryos.",
+      "explanation": "PIE-1 is specifically expressed in germline precursors to preserve their fate, whereas MEX-3 restricts PAL-1 so it is absent from anterior blastomeres.",
+      "importance": "Core example of autonomous cytoplasmic determinant localization.",
+      "relatedConcepts": ["PAL-1", "Germline Specification"],
+      "source": "lecture"
+    },
+    {
+      "name": "LAG-2 / LIN-12 & LIN-3 (Vulval Induction)",
+      "definition": "Lateral inhibition and paracrine signaling modules controlling anchor cell choice and vulva formation.",
+      "explanation": "Two equipotent gonadal cells compete via LAG-2/LIN-12; the anchor cell secretes LIN-3 to induce VPCs to form the vulva while lateral LIN-12 signaling specifies secondary fate and P3/P4/P8 stay hypodermal.",
+      "importance": "Classic model for equivalence groups and cell-ablation questions.",
+      "relatedConcepts": ["Anchor Cell", "VPC", "Lateral Inhibition"],
+      "source": "lecture"
+    },
+    {
+      "name": "CED-9 / BCL-2 Conservation",
+      "definition": "Evolutionarily conserved anti-apoptotic regulator proteins in C. elegans and mammals.",
+      "explanation": "CED-9 in C. elegans and BCL-2 in humans inhibit adaptor proteins in the cell death cascade; gain-of-function mutations promote survival and human BCL-2 overexpression is associated with B-cell lymphoma.",
+      "importance": "Tests cross-species genetic homology and apoptosis logic.",
+      "relatedConcepts": ["Apoptosis", "Adaptor Proteins"],
+      "source": "lecture"
+    },
+    {
+      "name": "Pax6 & SHH (Eye Field Specification)",
+      "definition": "Opposing transcriptional and morphogen regulators positioning the bilateral vertebrate eyes.",
+      "explanation": "Pax6 establishes the eye field, while notochord-derived SHH suppresses Pax6 medially. Excessive SHH expands repression into the eye field itself, abolishing eye formation.",
+      "importance": "Frequently tested mechanism explaining cyclopia vs anophthalmia phenotypes.",
+      "relatedConcepts": ["Otx2", "Dickkopf", "Optic Vesicle"],
+      "source": "lecture"
+    },
+    {
+      "name": "Hox9–13 Limb Patterning",
+      "definition": "Nested Hox transcription factors mapping the proximodistal segments of tetrapod limbs.",
+      "explanation": "Hox9/10 specify the stylopod (e.g., femur), Hox11 specifies the zeugopod, and Hox12/13 specify the autopod (digits), with defects linked to polysyndactyly.",
+      "importance": "Essential link between homeotic genes and vertebrate limb anatomy.",
+      "relatedConcepts": ["Stylopod", "Zeugopod", "Autopod"],
+      "source": "lecture"
+    },
+    {
+      "name": "TBX5 / WNT2B ↔ FGF10 Loop",
+      "definition": "Positive feedback signaling loop initiating and sustaining the tetrapod limb bud.",
+      "explanation": "TBX5 and WNT2B trigger FGF10 expression in progress zone mesenchyme, and FGF10 reciprocally maintains both TBX5 and WNT2B.",
+      "importance": "Explains forelimb vs hindlimb initiation and outgrowth maintenance.",
+      "relatedConcepts": ["RA", "FGF8", "MEIS1/MEIS2", "AER"],
+      "source": "lecture"
+    },
+    {
+      "name": "Gremlin–SHH & WNT7A–LMX1B Axes",
+      "definition": "Molecular modules establishing the posterior (A–P) and dorsal (D–V) limb axes.",
+      "explanation": "Posteriorly, Gremlin inhibits BMP so FGF8 suppresses SHH inhibitors (Etv4/5) and permits SHH. Dorsally, WNT7A induces LMX1B in mesenchyme to confer dorsal identity.",
+      "importance": "High-yield multi-axis integration tested in Part C questions.",
+      "relatedConcepts": ["BMP", "FGF8", "Etv4/5", "SHH"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Tool Kit Dev Bio Part 2 (qO7iXPX1heM)\n## 1. C. elegans Development\n- Early Cleavage & Lineages\n  - Meridional vs equatorial founder divisions\n  - ABa (hypodermis, neuron, pharynx) vs ABp (hypodermis, neuron)\n- Maternal / Zygotic Regulators\n  - SKN-1: EMS blastomere fate\n  - POP-1 inhibits END-1\n  - PIE-1: germline maintenance\n  - MEX-3 restricts PAL-1\n- Anchor Cell & Vulva\n  - LAG-2 / LIN-12 lateral inhibition\n  - AC secretes LIN-3 paracrine factor\n  - 3 VPCs form vulva; P3, P4, P8 → hypodermis\n- Apoptosis\n  - CED-9 (worm) ≡ BCL-2 (mammal)\n  - Regulator proteins inhibit adaptors\n## 2. Vertebrate Eye Development\n- Eye Field\n  - Pax6 marks eye field\n  - SHH represses Pax6 medially\n  - Excess SHH → no eye field\n  - Dickkopf inhibits Wnt/β-catenin\n- Lens & Markers\n  - Optic vesicle induces lens placode\n  - Delta-crystallin, Six3, Chx10, MITF\n## 3. Tetrapod Limb Development\n- Hox9–13 Segmentation\n  - Hox9/10: Stylopod\n  - Hox11: Zeugopod\n  - Hox12/13: Autopod\n- Initiation & P–D Axis\n  - RA → MEIS1/MEIS2 (proximal)\n  - TBX5 + WNT2B ↔ FGF10 feedback\n  - AER required for outgrowth\n- A–P & D–V Axes\n  - Gremlin ⊣ BMP ⊣ FGF8 ⊣ Etv4/5 ⊣ SHH\n  - WNT7A → LMX1B (dorsal fate)",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In C. elegans, which maternal factor is specifically required to maintain germline cell identity?",
+      "options": ["SKN-1", "POP-1", "PIE-1", "LIN-3"],
+      "answerIndex": 2,
+      "explanation": "As covered around 46:58, PIE-1 is expressed in the germline lineage and is necessary to preserve germline identity."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In the vertebrate eye field, what happens when Sonic hedgehog (SHH) levels are pathologically elevated?",
+      "options": [
+        "Pax6 is activated medially, producing duplicated lenses",
+        "SHH inhibits Pax6 across a wider region, preventing eye field formation",
+        "Dickkopf activates Wnt/beta-catenin in the optic vesicle",
+        "MITF converts the entire neural tube into delta-crystallin"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 2:42:03 and 3:16:32, the lecturer explains that SHH inhibits Pax6; excessive SHH expands into the presumptive eye field and results in no eye field."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which Hox gene pair primarily specifies the stylopod segment (e.g., femur) of the tetrapod limb?",
+      "options": ["Hox9 and Hox10", "Hox11 alone", "Hox12 and Hox13", "LMX1B and WNT7A"],
+      "answerIndex": 0,
+      "explanation": "At 4:04:02–4:09:12, the lecture maps Hox9/Hox10 to the stylopod, Hox11 to the zeugopod, and Hox12/Hox13 to the autopod."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "hard",
+      "question": "Explain the posterior limb bud signaling cascade linking Gremlin, BMP, FGF8, Etv4/5, and SHH.",
+      "modelAnswer": "In the posterior limb bud, Gremlin inhibits BMP. Because BMP normally inhibits FGF8, its suppression allows FGF8 to remain active. FGF8 then inhibits the SHH repressors (Etv4/5), permitting sustained SHH expression in the posterior zone.",
+      "explanation": "Directly reflects the lecture's posterior-vs-anterior signaling comparison around 5:11:11."
+    },
+    {
+      "type": "definition",
+      "difficulty": "easy",
+      "question": "What are the roles of CED-9 in C. elegans and its mammalian ortholog BCL-2?",
+      "modelAnswer": "CED-9 (C. elegans) and BCL-2 (mammals) are anti-apoptotic regulator proteins that inhibit adaptor proteins to promote cell survival. Overexpression of BCL-2 in humans is associated with B-cell lymphoma.",
+      "explanation": "Covers the cross-species homology emphasized around 1:42:55–1:48:43 and 3:36:49."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "Predict the consequence for ABp fate if signaling that distinguishes ABp from ABa is lost, and explain the normal fate difference between the two cells.",
+      "modelAnswer": "Normally, ABa produces hypodermis, neurons, and pharynx, whereas ABp produces only hypodermis and neurons. If ABp transforms into an ABa-like fate, ABp will also produce pharynx in addition to hypodermis and neurons.",
+      "explanation": "Summarizes the blastomere fate comparison explained across 19:25–25:06."
+    }
+  ]
+}

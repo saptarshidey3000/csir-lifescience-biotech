@@ -1,0 +1,192 @@
+{
+  "video_id": "FIPcXl_wU_Y",
+  "playlist_id": "youtube-PLVcfKAZOewNk",
+  "subject_id": "cell-biology",
+  "title": "Cell Biology Ultimate Revision Part 4 | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This transcript digest samples 61 of 148 30-second blocks across the 2:11:46 question-practice revision session.",
+    "At 00:03:00, auto-captions rendered 'Chlamydomonas' as 'क्ल क्लडोमनास' during a brief student Q&A on optogenetics.",
+    "At 00:07:21–00:08:54, 'adaptor protein' appeared as 'अप्टर प्रोटीन', 'clathrin' as 'क्लथरीन', and 'endosome' as 'एंडोजोम'.",
+    "At 00:39:25, 'mannose-6-phosphate' appeared as 'मेनो सिक्स फास्फेट' and 'amphipathic' as 'एफीपैथिक'.",
+    "At 00:43:59, 'anterograde' was transcribed phonetically as 'इंटेरोगेट' (auto-caption error for anterograde ER-to-Golgi transport via COPII vesicles, retrograde via COPI).",
+    "At 01:16:37, 'GLUT4' was rendered as 'ग्लूड फोर'; at 01:19:54, 'sphingomyelin' as 'स्फिंगोमाइलीन' and 'ester' as 'एस्टर'.",
+    "At 01:52:31–01:54:07, 'dioleoyl phosphatidylcholine' appeared as 'डाईऑलाइ फास्फाटिडाइल कोलिन' / 'डाईऑलाइल'.",
+    "At 02:06:53, the lecturer explicitly notes that the final few questions were additional practice questions, whereas official PYQs had 'CSIR NET' printed on the slides."
+  ],
+  "summary": {
+    "overview": "Part 4 of the Cell Biology Ultimate Revision series under the 60 Days Challenge uses problem-solving to revise protein trafficking, membrane structure and solubilization, cell-cycle checkpoints (APC/C and G1/S), active and facilitated transport (Na+/K+ ATPase, GLUT4, action potentials), bacterial diauxic growth, RBC ghost topology, phospholipid melting temperature (Tm), and cell-cycle pulse labeling.",
+    "mainTopics": [
+      "Vesicular trafficking: Arf-GTP, adaptor proteins, COPI/COPII (retrograde vs. anterograde), clathrin-coated endocytosis, and organellar sorting signals (M6P, mitochondrial amphipathic α-helix)",
+      "Co-translational ER targeting: SRP binding occurs after partial protein synthesis/mRNA loading begins",
+      "Membrane composition & topology: archaeal vs. bacterial phospholipids, ester (phosphoglycerides) vs. amide (sphingomyelin) bonds, outer-leaflet glycosylation, and RBC inside-out ghost antibody labeling",
+      "Membrane solubilization (salt/pH for peripheral vs. detergents for integral proteins) and FRAP graph analysis",
+      "Cell-cycle regulation: APC/C co-activators (Cdc20 vs. Cdh1 activated by Cdc14 phosphatase), securin/separase/cohesin, and G1/S Cyclin D–CDK4/Rb/E2F progression",
+      "Transport & electrophysiology: Na+/K+ ATPase phosphorylation-site mutation, GLUT4 insulin dependence, and squid giant axon action potential (overshoot/Na+ vs. undershoot/K+)",
+      "Fatty acid chain length/unsaturation effects on gel-to-liquid crystalline transition (Tm), diauxic growth curves, and thymidine labeling in G1 vs. G2"
+    ],
+    "importantExplanations": [
+      "During clathrin-mediated endocytosis, cargo moves from the plasma membrane to the endosome (and optionally to the Golgi), NOT plasma membrane → Golgi → endosome.",
+      "High salt and altered pH release peripheral membrane proteins, whereas detergents are required to solubilize integral transmembrane proteins (such as 7-α-helix proteins).",
+      "APC/C requires distinct co-activators: Cdc20 triggers securin degradation (releasing separase to cleave cohesin), whereas Cdc14 phosphatase dephosphorylates Cdh1 so Cdh1 binds APC/C to drive cyclin degradation.",
+      "In inside-out RBC ghosts, topological orientation flips (original N-terminal exterior faces inward, original C-terminal interior faces outward), making the C-terminal epitope accessible to membrane-impermeant antibodies.",
+      "In a giant squid axon, depolarization overshoot is driven by Na+ channel opening (approaching but not reaching Na+ equilibrium potential), while hyperpolarization undershoot is driven by K+ channel opening.",
+      "Longer saturated fatty acid chains (e.g., 18:0 stearate) yield the highest membrane transition temperature (Tm), whereas double bonds (e.g., dioleoyl phosphatidylcholine) increase fluidity and lower Tm."
+    ],
+    "keyTakeaways": [
+      "Read FRAP and multi-panel graphs systematically by plotting coordinates from one axis to the other before comparing curves.",
+      "COPII drives anterograde ER → Golgi transport; COPI drives retrograde Golgi → ER transport; clathrin drives endocytosis; M6P targets lysosomes.",
+      "GLUT4 (skeletal muscle, adipose, cardiac muscle) is insulin-dependent; small intestinal glucose uptake is coupled (secondary active), unlike facilitated muscle uptake.",
+      "Bacterial diauxic growth curves display two lag/exponential phases when two carbon sources are sequentially utilized.",
+      "Thymidine pulse labeling detects cells entering/performing DNA replication (e.g., G1 transitioning to S), not G2 cells that have already completed replication.",
+      "The speaker advises consolidating scattered question-based revision with a full structured weekend recap."
+    ],
+    "finalSummary": "Through targeted MCQs and graph-based problems, this session integrates the highest-yield Cell Biology pillars for CSIR NET: vesicular sorting and topology, membrane biophysics (solubilization, FRAP, lipids/Tm, inside-out ghosts), electrophysiology and GLUT4 transport, APC/C and Rb/E2F cell-cycle control, and experimental reasoning (diauxic curves, glycosylation tracking, thymidine labeling)."
+  },
+  "timestamps": [
+    { "time": "00:53", "seconds": 53, "title": "Session Start & Logistics", "description": "Welcome to Part 4 of Cell Biology Ultimate Revision in the 60 Days Challenge." },
+    { "time": "02:29", "seconds": 149, "title": "Brief Q&A: Optogenetics", "description": "Short student Q&A mentioning light-gated proteins from Chlamydomonas expressed in neurons." },
+    { "time": "07:21", "seconds": 441, "title": "Coat Protein Assembly & Sorting Signals", "description": "Order of recruitment: Arf-GTP, adaptor protein, and coat protein interacting with sorting signals." },
+    { "time": "08:54", "seconds": 534, "title": "Clathrin Endocytosis Directionality", "description": "Correct route is plasma membrane → endosome (then Golgi if needed), not PM → Golgi → endosome." },
+    { "time": "17:02", "seconds": 1022, "title": "SRP Binding Timing", "description": "SRP binds only after mRNA loading and partial polypeptide synthesis have already started." },
+    { "time": "21:00", "seconds": 1260, "title": "Bacterial vs. Archaeal Membranes", "description": "Bacterial membrane phospholipids contain D-glycerol linked to unbranched fatty acyl tails by ester bonds." },
+    { "time": "24:46", "seconds": 1486, "title": "FRAP Graph Interpretation Strategy", "description": "Stepwise axis-mapping strategy to compare mobile fractions and exchange rates (GFP-B vs. GFP-A)." },
+    { "time": "31:00", "seconds": 1860, "title": "APC/C Co-Activators: Cdc20 & Cdh1", "description": "APC/C partners with Cdc20 and Cdh1 (dephosphorylated by Cdc14 phosphatase) to regulate securin/cohesin and cyclins." },
+    { "time": "36:27", "seconds": 2187, "title": "Na+/K+ ATPase Phosphorylation Mutation", "description": "Mutating the intrinsic phosphorylation site prevents pump phosphorylation and blocks pump activity." },
+    { "time": "39:25", "seconds": 2365, "title": "Organellar Sorting Signals", "description": "Mannose-6-phosphate (lysosome) and N-terminal amphipathic α-helix (mitochondria)." },
+    { "time": "43:59", "seconds": 2639, "title": "Trafficking Recap (COPI, COPII, Clathrin)", "description": "Summary of anterograde ER-to-Golgi, retrograde, and endocytic vesicle coats." },
+    { "time": "48:48", "seconds": 2928, "title": "Membrane Protein Solubilization", "description": "7-α-helix integral protein analysis; salt/pH removes peripheral proteins while detergents solubilize integral proteins." },
+    { "time": "57:13", "seconds": 3433, "title": "G1/S Checkpoint: Cyclin D–CDK4, Rb & E2F", "description": "Phosphorylation of retinoblastoma (Rb) frees E2F to induce Cyclin E and A for G1→S progression." },
+    { "time": "1:02:34", "seconds": 3754, "title": "Asymmetry of Membrane Sugars", "description": "Carbohydrate moieties reside on the outer leaflet (cell exterior)." },
+    { "time": "1:08:59", "seconds": 4139, "title": "Tracing Glycosylated Plasma Membrane Protein", "description": "ER entry via signal peptide (cleavage drops MW) followed by glycosylation (raises MW)." },
+    { "time": "1:16:37", "seconds": 4597, "title": "GLUT4 Insulin-Dependent Transport", "description": "GLUT4 in skeletal muscle, adipose tissue, and cardiac muscle responds to insulin during high blood glucose." },
+    { "time": "1:19:54", "seconds": 4794, "title": "Phosphoglycerides vs. Sphingomyelin Bonds", "description": "Ester bonds attach fatty acid tails in phosphoglycerides, whereas amide bonds occur in sphingomyelin." },
+    { "time": "1:23:56", "seconds": 5036, "title": "Bacterial Diauxic Growth Curve", "description": "Sequential utilization of two carbon sources produces a diauxic curve with two lag/exponential phases." },
+    { "time": "1:31:34", "seconds": 5494, "title": "RBC Inside-Out Ghost Antibody Labeling", "description": "Membrane-impermeant antibodies cannot cross intact membranes; inside-out ghosts expose the C-terminal tail outward." },
+    { "time": "1:36:06", "seconds": 5766, "title": "Squid Axon Action Potential (Overshoot vs. Undershoot)", "description": "Resting −70 mV to +35 mV peak: Na+ channels drive overshoot; K+ channels drive hyperpolarization undershoot." },
+    { "time": "1:42:30", "seconds": 6150, "title": "Diabetes & Glucose Uptake Mechanisms", "description": "Facilitated uptake in muscles vs. coupled uptake in small intestine." },
+    { "time": "1:48:26", "seconds": 6506, "title": "Fatty Acid Carbon Count & Double Bonds", "description": "Reminder to memorize common fatty acid structures (e.g., palmitate 16:0)." },
+    { "time": "1:52:31", "seconds": 6751, "title": "Phosphatidylcholine Phase Transition (Tm)", "description": "Comparing fluidity and Tm: dioleoyl (unsaturated) has higher fluidity; saturated 18:0 has highest Tm." },
+    { "time": "1:59:27", "seconds": 7167, "title": "Thymidine Pulse Labeling & Secretory Vesicles", "description": "Thymidine marks DNA replication (G1→S, not G2); secretory vesicles bud after Golgi toward final destination." },
+    { "time": "2:06:53", "seconds": 7613, "title": "Question Source Clarification & Wrap-Up", "description": "Final few questions are additional practice (not PYQs); weekend recap advice before signing off." }
+  ],
+  "study_notes": "## 1. Protein Trafficking & Organellar Sorting\n\n### Vesicle Coat Recruitment & Pathways\n1. **Recruitment sequence:** **Arf-GTP** → **adaptor protein** → **coat protein** binding to sorting signals.\n2. **Clathrin-mediated endocytosis directionality:** Plasma membrane → **endosome** (and to Golgi only if required), *never* PM → Golgi → endosome.\n3. **Sorting signals table:**\n\n| Destination | Sorting Signal / Coat Highlighted |\n| :--- | :--- |\n| **Lysosome** | **Mannose-6-phosphate (M6P)** |\n| **Mitochondria** | **N-terminal amphipathic α-helix** |\n| **ER → Golgi (anterograde)** | **COPII** vesicles *(note: auto-caption said 'इंटेरोगेट')* |\n| **Golgi → ER (retrograde)** | **COPI** vesicles |\n| **Endocytosis (PM → endosome)** | **Clathrin-coated** vesicles |\n| **Post-Golgi secretion** | **Secretory vesicles** bud *after* Golgi toward final destination |\n\n### Co-Translational ER Targeting & Molecular Weight Tracking\n- **SRP timing:** **SRP** binds only *after* mRNA loading and partial polypeptide translation have already begun.\n- **Tracing a glycosylated PM protein:**\n  1. Enters ER via **signal peptide**.\n  2. **Signal peptide cleavage** → apparent **molecular weight decreases**.\n  3. **Glycosylation** → apparent **molecular weight increases**.\n\n---\n\n## 2. Membrane Structure, Solubilization & Biophysics\n\n### Lipid Composition & Asymmetry\n- **Bacterial membrane phospholipids:** **D-glycerol** linked to unbranched fatty acyl chains via **ester bonds**.\n- **Phosphoglycerides vs. sphingomyelin:** **Ester bond** in phosphoglycerides; **amide bond** in sphingomyelin.\n- **Glycosylation asymmetry:** Sugar chains face the **outer leaflet (cell exterior)**.\n\n### Solubilizing Membrane Proteins\n- **Integral proteins (e.g., 7 α-helices):** Require **detergents** for solubilization.\n- **Peripheral proteins:** Released by **high salt** or **pH buffer** (e.g., pH 5.5).\n\n### Fatty Acids, Fluidity & Transition Temperature ($T_m$)\n- **Palmitate:** **16:0** (16 carbons, no double bond) — lecturer urges memorizing fatty acid tables.\n- **Gel-to-liquid crystalline transition ($T_m$) in phosphatidylcholines:**\n  - **Unsaturated chains** (e.g., **dioleoyl**, two oleate chains; or 18-carbon chains with two double bonds) → **higher fluidity**, lower $T_m$.\n  - **Long saturated chains** (e.g., **18:0**, no double bonds) → tighter packing, **highest $T_m$**.\n\n### FRAP & RBC Ghost Topology\n- **FRAP analysis tip:** Always drop vertical/horizontal lines from the **x-axis** and **y-axis** rather than eyeballing curves. Faster exchange and higher mobile fraction indicate higher fluidity (e.g., GFP-B vs. GFP-A).\n- **RBC inside-out ghosts:**\n  - Antibodies are proteins and **cannot cross intact plasma membranes** (so a C-terminal cytoplasmic epitope cannot be labeled in intact RBCs).\n  - Flipping to **inside-out ghosts** exposes the intracellular **C-terminal tail** to the exterior while flipping the N-terminal tail inside.\n\n---\n\n## 3. Membrane Transport & Action Potentials\n\n- **Na⁺/K⁺ ATPase mutation:** Mutating the **intrinsic phosphorylation site** prevents phosphorylation and completely inactivates the pump.\n- **Glucose transport:**\n  - **GLUT4:** Present in **skeletal muscle, adipose tissue, and cardiac muscle**; **insulin-dependent**.\n  - **Small intestine vs. muscle:** Muscle uptake is **facilitated**, whereas small-intestinal absorption is **coupled** transport.\n- **Squid giant axon action potential:**\n  - Resting potential **−70 mV** reverses to **+35 mV** peak upon threshold stimulation.\n  - **Overshoot (depolarization):** Driven by **Na⁺ channel opening**; approaches (but does not reach) the Na⁺ equilibrium potential.\n  - **Undershoot (hyperpolarization):** Driven by **K⁺ channel opening**.\n\n---\n\n## 4. Cell-Cycle Regulation & Experimental Reasoning\n\n### APC/C & Cohesin\n- **APC/C + Cdc20:** Drives ubiquitination/degradation of securin and cyclins; releasing **separase** degrades **cohesin**.\n- **APC/C + Cdh1:** **Cdc14 phosphatase** dephosphorylates **Cdh1**, allowing it to bind APC/C and promote cyclin degradation.\n\n### G1/S Checkpoint\n$$\\text{Cyclin D–CDK4} \\xrightarrow{\\text{phosphorylates}} \\text{Rb} \\implies \\text{E2F released} \\implies \\text{Cyclin E \& A synthesis (G1} \\to \\text{S)}$$\n\n- Therefore, degrading **Rb** frees E2F and *promotes* (does not block) cell-cycle progression.\n\n### Diauxic Growth & Thymidine Labeling\n- **Diauxic curve (*E. coli* with two carbon sources):** Lag → exponential growth on source 1 → pause/lag → second exponential phase on source 2 → decline/stationary.\n- **Thymidine labeling:** Incorporated only during **DNA replication (S phase)**. Cells in **G1** entering S incorporate thymidine; cells already in **G2** have finished replication and do not need it.\n\n---\n\n## 5. Examination-Oriented Summary\n1. For **membrane solubilization** problems, first count α-helices (integral vs. peripheral), then match **salt/pH → peripheral** and **detergent → integral**.\n2. Remember **bond types**: bacterial/eukaryotic phosphoglycerides = **ester**; sphingomyelin = **amide**.\n3. Keep **APC/C co-activators** sharp: **Cdc20** vs. **Cdh1** (activated via **Cdc14 phosphatase** dephosphorylation).\n4. Distinguish **overshoot (Na⁺ influx)** from **undershoot (K⁺ efflux)** in neuronal action potentials.\n5. *Scope note:* The final few questions in the video were explicitly noted as **additional practice questions**, not official PYQs.",
+  "key_concepts": [
+    {
+      "name": "Membrane Solubilization Rules",
+      "definition": "Differential extraction of peripheral vs. integral membrane proteins using ionic/pH changes or detergents.",
+      "explanation": "High salt or altered pH (e.g., pH 5.5) dissociates peripheral membrane proteins, whereas integral proteins (such as 7-α-helix receptors) require detergents to disrupt hydrophobic membrane interactions.",
+      "importance": "Classic CSIR NET experimental-logic question type.",
+      "relatedConcepts": ["Integral Protein", "Peripheral Protein", "Detergents"],
+      "source": "lecture"
+    },
+    {
+      "name": "APC/C Co-Activators (Cdc20 & Cdh1)",
+      "definition": "Regulatory subunits directing the E3 ubiquitin ligase APC/C toward specific cell-cycle substrates.",
+      "explanation": "APC/C uses Cdc20 to target securin (allowing separase to cleave cohesin) and S/M cyclins, and uses Cdh1—activated via dephosphorylation by Cdc14 phosphatase—to continue cyclin degradation.",
+      "importance": "High-yield mitotic transition checkpoint tested repeatedly.",
+      "relatedConcepts": ["Securin", "Separase", "Cohesin", "Cdc14 Phosphatase"],
+      "source": "lecture"
+    },
+    {
+      "name": "G1/S Retinoblastoma (Rb)–E2F Switch",
+      "definition": "Transcriptional checkpoint controlling entry into S phase.",
+      "explanation": "Cyclin D–CDK4 phosphorylates Rb, causing release of the transcription factor E2F, which induces Cyclin E and Cyclin A synthesis to drive the G1→S transition.",
+      "importance": "Fundamental cell-cycle and tumor-suppressor mechanism.",
+      "relatedConcepts": ["Cyclin D-CDK4", "E2F", "Cyclin E"],
+      "source": "lecture"
+    },
+    {
+      "name": "Organellar Sorting Signals & Vesicle Coats",
+      "definition": "Molecular tags and coat complexes ensuring accurate intracellular protein delivery.",
+      "explanation": "Lysosomal enzymes carry mannose-6-phosphate (M6P), mitochondrial matrix proteins carry an N-terminal amphipathic α-helix, COPII drives anterograde ER→Golgi transport, COPI drives retrograde transport, and clathrin mediates PM→endosome endocytosis.",
+      "importance": "Core Unit 2 protein trafficking table frequently tested as match-the-following.",
+      "relatedConcepts": ["Arf-GTP", "M6P", "COPII", "COPI", "Clathrin"],
+      "source": "lecture"
+    },
+    {
+      "name": "Phospholipid Fluidity & Phase Transition (Tm)",
+      "definition": "Physical state shift of lipid bilayers between gel and liquid-crystalline phases determined by fatty acyl structure.",
+      "explanation": "Long saturated chains (e.g., 18:0) pack tightly and produce the highest Tm, while double bonds (e.g., dioleoyl phosphatidylcholine) increase fluidity and lower Tm.",
+      "importance": "High-yield membrane biophysics calculation/ranking concept.",
+      "relatedConcepts": ["Palmitate", "Unsaturation", "FRAP"],
+      "source": "lecture"
+    },
+    {
+      "name": "RBC Inside-Out Ghost Topology",
+      "definition": "Inverted red blood cell membrane vesicles exposing the cytoplasmic leaflet externally.",
+      "explanation": "Because antibodies cannot cross intact membranes, they only bind exposed epitopes. Flipping orientation turns the N-terminal exterior inward and the C-terminal interior outward, enabling anti-C-terminal labeling.",
+      "importance": "Standard experimental proof for transmembrane protein orientation.",
+      "relatedConcepts": ["Membrane Asymmetry", "Glycosylation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Action Potential Overshoot vs. Undershoot",
+      "definition": "Voltage phases of a neuronal impulse crossing zero (overshoot) and dropping below resting potential (undershoot).",
+      "explanation": "In a squid giant axon (−70 mV resting to +35 mV peak), Na+ channel opening produces the overshoot (approaching ENa), while K+ channel opening drives the hyperpolarizing undershoot.",
+      "importance": "Essential electrophysiological concept bridging cell biology and neurobiology.",
+      "relatedConcepts": ["Na+ Channels", "K+ Channels", "Equilibrium Potential"],
+      "source": "lecture"
+    },
+    {
+      "name": "Diauxic Growth Curve",
+      "definition": "Biphasic bacterial growth pattern when two carbon sources are consumed sequentially.",
+      "explanation": "Cells grow exponentially on the preferred carbon source, pause in a second lag phase when it depletes, then resume exponential growth on the secondary source.",
+      "importance": "Frequent graph-interpretation question in CSIR NET.",
+      "relatedConcepts": ["E. coli", "Carbon Source Switching"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Cell Biology Ultimate Revision Part 4 (FIPcXl_wU_Y)\n## 1. Protein Trafficking\n- Coat order: Arf-GTP → adaptor → coat protein\n- Clathrin endocytosis: PM → endosome → (Golgi)\n- Sorting: M6P (lysosome), N-term amphipathic α-helix (mitochondria)\n- COPII (anterograde ER→Golgi), COPI (retrograde)\n- SRP binds after partial synthesis; signal peptide cleavage drops MW, glycosylation raises MW\n## 2. Membrane Structure & Biophysics\n- Bonds: ester (phosphoglycerides) vs. amide (sphingomyelin)\n- Sugars strictly on outer leaflet\n- Solubilization: salt/pH (peripheral) vs. detergent (integral)\n- Fluidity & Tm: long saturated (18:0) = highest Tm; double bonds = higher fluidity\n- Inside-out RBC ghosts expose C-terminal tail externally\n- FRAP graphs: compare mobile fraction & exchange rate via axis mapping\n## 3. Transport & Electrophysiology\n- Na+/K+ ATPase: phosphorylation-site mutation stops pump\n- GLUT4: insulin-dependent (muscle, adipose, cardiac)\n- Small intestine (coupled) vs. muscle (facilitated) glucose uptake\n- Action potential (−70 to +35 mV): overshoot (Na+), undershoot (K+)\n## 4. Cell Cycle & Growth\n- APC/C co-activators: Cdc20 & Cdh1 (dephosphorylated by Cdc14)\n- Securin inhibition releases separase → degrades cohesin\n- G1/S: Cyclin D-CDK4 phosphorylates Rb → frees E2F → Cyclin E & A\n- Thymidine labeling detects DNA replication (G1→S, not G2)\n- Diauxic curve: two lag/exponential phases on two carbon sources",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which treatment is specifically required to extract a 7-α-helix integral membrane protein from a plasma membrane?",
+      "options": ["High salt buffer alone", "Mild pH shift to 5.5", "Detergent treatment", "Exogenous thymidine"],
+      "answerIndex": 2,
+      "explanation": "At 48:48–49:49, the lecture explains that high salt and pH changes release peripheral proteins, whereas integral transmembrane proteins (such as 7-α-helix proteins) require detergents."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which phosphatase dephosphorylates Cdh1 so that Cdh1 can bind and activate APC/C for cyclin degradation?",
+      "options": ["Cdc20", "Cdc14 phosphatase", "CDK4", "Separase"],
+      "answerIndex": 1,
+      "explanation": "At 32:34–33:36, the lecturer explicitly notes that Cdc14 phosphatase dephosphorylates Cdh1, enabling Cdh1 to associate with APC/C."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Comparing phosphatidylcholine bilayers with different fatty acyl chains, which composition yields the highest gel-to-liquid crystalline transition temperature (Tm)?",
+      "options": ["Dioleoyl (two monounsaturated chains)", "18-carbon chains with two double bonds", "18-carbon saturated chains with no double bonds", "Short unsaturated chains"],
+      "answerIndex": 2,
+      "explanation": "At 1:52:31–1:55:12, the session shows that more carbons combined with zero double bonds (18:0) yields the highest Tm, whereas double bonds raise fluidity and lower Tm."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "During a squid giant axon action potential, which ion channel opening produces the depolarizing overshoot and which produces the hyperpolarizing undershoot?",
+      "options": ["Overshoot: K+; Undershoot: Na+", "Overshoot: Na+; Undershoot: K+", "Overshoot: Ca2+; Undershoot: Cl−", "Both phases depend exclusively on Na+/K+ ATPase"],
+      "answerIndex": 1,
+      "explanation": "At 1:36:06–1:38:43, Na+ channels drive the overshoot (approaching Na+ equilibrium potential), while K+ channels drive the hyperpolarizing undershoot."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "An integral plasma membrane protein with a single-pass transmembrane domain has its N-terminus outside the cell and C-terminus in the cytosol. Predict whether a C-terminal-specific antibody binds intact RBCs versus inside-out RBC ghosts.",
+      "modelAnswer": "The antibody will NOT bind intact RBCs because antibodies are proteins that cannot cross the intact plasma membrane to reach the cytosolic C-terminus. It WILL bind inside-out RBC ghosts because the membrane orientation flips, exposing the C-terminal tail on the exterior surface (while moving the N-terminus inward).",
+      "explanation": "Matches the inside-out ghost topology problem analyzed at 1:31:34–1:32:36."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Why does an integral glycosylated plasma membrane protein show first a decrease and then an increase in molecular weight when traced from translation into the ER?",
+      "modelAnswer": "Entering the ER requires an N-terminal signal peptide, which is subsequently cleaved off inside the ER—decreasing the polypeptide's molecular weight. Following cleavage, carbohydrate chains are added via glycosylation, which increases the protein's molecular weight.",
+      "explanation": "Directly reflects the secretory pathway tracing question solved at 1:08:59–1:10:06."
+    }
+  ]
+}

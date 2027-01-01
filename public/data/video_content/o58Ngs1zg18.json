@@ -1,0 +1,197 @@
+{
+  "video_id": "o58Ngs1zg18",
+  "playlist_id": "youtube-PLVcfKAZOewNk",
+  "subject_id": "cell-biology",
+  "title": "Cell Signalling Revision | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Digest contains 61 evenly sampled 30-second blocks out of 159 across a 2:01:55 live session; some intermediate prompts/timer intervals are skipped.",
+    "Auto-caption phonetic renderings normalized: 'गैग्स/गैग' → GAGs (11:05), 'आइडोयुरोनिक एसिड' → iduronic acid (14:20), 'एग्रीकन' → aggrecan (14:20), 'पीआरआर' → PRR and 'पैम्स' → PAMPs (23:56), 'एयर' → AIRE (Autoimmune Regulator, 1:09:06), 'स्किड माईस' → SCID mice (1:38:31), 'मास सेल' → mast cell (1:54:08).",
+    "At 53:25, auto-captions print 'PDB' for the fourth signaling domain binding phosphorylated tyrosine; in cell signaling literature this domain is PTB (phosphotyrosine-binding) — verify against slide.",
+    "At 39:00, auto-captions say 'एक्सटेंशन ऑफ क्लोरोप्लास्ट नहीं ईआर' while discussing junctions between adjacent cells (likely plasmodesmata/desmotubule ER extension context).",
+    "At 1:07:34, the speaker has a brief slip saying 'सीडी एट पॉजिटिव' and immediately self-corrects to 'सीडी फोर पॉजिटिव टी सेल' for MHC-II recognition.",
+    "At 1:17:41–1:19:24, the lecturer flags an official answer-key discrepancy (options C and D) where T cells vs. B cells wording is nuanced."
+  ],
+  "summary": {
+    "overview": "A 2 hour 1 minute live revision lecture under the 60 Days Challenge combining Cell Signalling, Extracellular Matrix (ECM), Cell Junctions, and Immunology for CSIR NET Life Science Dec 2026. The session opens with practical exam-month prep advice (practicing both CSIR NET and DBT papers while normalizing anxiety) and progresses through analytical questions covering G-protein switching, signaling domains, GAGs/proteoglycans, innate vs. adaptive immunity, Ig class switching, thymic selection (AIRE), SCID mice, vaccines, and hypersensitivity types.",
+    "mainTopics": [
+      "Last-30-days preparation mindset: dual CSIR NET + DBT practice and careful question reading",
+      "G-protein signaling: plant heterotrimeric G-protein uniqueness & GAP-mediated GTP hydrolysis",
+      "Signaling interaction domains (SH2, SH3, PH, PTB/PDB) and intracellular vs. surface receptors",
+      "Extracellular matrix: glycosaminoglycans (GAGs), proteoglycans (aggrecan), and cell adhesion molecules (CAMs)",
+      "Innate vs. adaptive immunity: PRRs/PAMPs, antimicrobial peptides, inflammation, and NK missing-self logic",
+      "Immunoglobulin heavy-chain constant-region order & deletional class-switch recombination",
+      "Thymic T-cell development: TCRβ rearrangement, positive selection (MHC-I→CD8+, MHC-II→CD4+), and AIRE",
+      "Clinical/applied immunology: SCID mice, conjugate vaccines (Hib), Type II vs. Type IV hypersensitivity, and allergy/IgE"
+    ],
+    "importantExplanations": [
+      "GAGs are long chains of repeating disaccharides containing an amino sugar plus an acidic sugar (e.g., iduronic acid) with sulfate groups; their negative charges trap positive ions and water to create a gel-like ECM consistency, forming proteoglycans such as aggrecan when linked to proteins.",
+      "GAPs (GTPase-activating proteins) catalyze GTP hydrolysis on Gα subunits, converting the active Gα–GTP state into the inactive Gα–GDP state—they do NOT directly block ligand binding.",
+      "During Ig class switching, choosing a downstream heavy-chain constant region (e.g., γ1 for IgG1) irreversibly deletes all intervening constant-region genes located between VDJ and γ1.",
+      "Positive selection in the thymus tests whether αβ TCRs recognize self-MHC: MHC-I recognition yields CD8+ T cells, MHC-II recognition yields CD4+ T cells, and failure leads to apoptosis.",
+      "AIRE (Autoimmune Regulator) expressed in thymic epithelial and dendritic cells drives peripheral self-antigen presentation for central tolerance.",
+      "Type II hypersensitivity is antibody-mediated (e.g., IgG attacking fetal RBCs), whereas Type IV hypersensitivity is T-cell/cell-mediated (contact dermatitis, tuberculin lesions, graft rejection)."
+    ],
+    "keyTakeaways": [
+      "Read every word of long question stems carefully (e.g., 'uniquely present in plant lineage').",
+      "Know domain bindings cold: SH2 → pTyr, SH3 → proline-rich, PH → charged lipid/headgroups, PTB → pTyr.",
+      "Heavy-chain constant gene order: μ (IgM) → δ (IgD) → γ3 → γ1 → α1 → γ2 → γ4 → ε → α2.",
+      "Small hydrophobic ligands cross the plasma membrane to bind intracellular receptors.",
+      "Antihistamines treat allergies because IgE over-activates mast cells to degranulate histamine."
+    ],
+    "finalSummary": "This revision integrates Cell Signalling (G-proteins, GAPs, SH2/SH3/PH/PTB domains, intracellular vs. surface receptors, mechanoreceptors), ECM/junction biology (GAGs, proteoglycans, CAMs), and core Immunology (PRR/PAMP innate defense, Ig class switching, TCR thymic selection with AIRE, MHC-I/II restriction, SCID mice, Hib conjugate vaccine, and hypersensitivity). The overarching message emphasizes reading stems thoroughly, mastering molecular recognition rules, and testing understanding via both CSIR NET and DBT questions."
+  },
+  "timestamps": [
+    { "time": "00:26", "seconds": 26, "title": "Session Intro & Last-30-Days Strategy", "description": "Advises combining CSIR NET and DBT paper practice during the final month and accepting exam anxiety as normal." },
+    { "time": "05:56", "seconds": 356, "title": "Plant G-Protein Signalling Caveat", "description": "Highlights carefully reading stems asking for G-protein signaling components unique to plant lineages." },
+    { "time": "11:05", "seconds": 665, "title": "GAGs & Proteoglycan Structure", "description": "Repeating disaccharides (amino sugar + acidic sugar/iduronic acid) + sulfate trap cations/water; aggrecan example." },
+    { "time": "19:52", "seconds": 1192, "title": "Innate vs. Adaptive Immunity", "description": "Contrasts broad specificity (common features, PRRs recognizing PAMPs) with narrow antigen-specific adaptive immunity." },
+    { "time": "25:28", "seconds": 1528, "title": "Antimicrobial Peptides & Inflammation", "description": "First/second line innate defenses: pore-forming antimicrobial peptides and localized vasodilator/platelet clotting response." },
+    { "time": "32:27", "seconds": 1947, "title": "G-Protein Switch & GAP Inactivation", "description": "Active X–GTP vs. inactive X–GDP; GAP triggers GTP hydrolysis to inactivate Gα rather than blocking ligand binding." },
+    { "time": "39:00", "seconds": 2340, "title": "Cell Junctions & CAM Families", "description": "Quick revision of tight junctions, gap junctions (cytoplasmic coupling), and CAMs (selectin, integrin, IgSF, cadherin)." },
+    { "time": "45:11", "seconds": 2711, "title": "Ig Heavy-Chain Gene Order & Class Switching", "description": "Maps μ, δ, γ3, γ1, α1, γ2, γ4, ε, α2 downstream of VDJ and explains deletion of intervening segments upon switching." },
+    { "time": "53:25", "seconds": 3205, "title": "SH2, SH3, PH & PTB Domain Bindings", "description": "Matches signaling domains to phosphorylated tyrosine (SH2, PTB/PDB), proline-rich motifs (SH3), and charged groups (PH)." },
+    { "time": "59:33", "seconds": 3573, "title": "Memory B-Cell Assay & Viral CTLs", "description": "Notes why serum already holds pre-existing antibodies (use stimulated spleen cells instead) and viral antigens invoke cytotoxic T cells." },
+    { "time": "1:04:26", "seconds": 3866, "title": "Thymic Positive Selection of T Cells", "description": "Traces αβ TCRβ rearrangement first, self-MHC recognition (MHC-I → CD8+, MHC-II → CD4+), and apoptosis upon failure." },
+    { "time": "1:09:06", "seconds": 4146, "title": "AIRE Transcription Factor", "description": "Explains AIRE (Autoimmune Regulator) expression in thymic epithelial/dendritic cells for tolerance to peripheral self-antigens." },
+    { "time": "1:13:59", "seconds": 4439, "title": "MHC-I Downregulation in Infected Cells", "description": "Explains reduced surface MHC-I expression during intracellular infection." },
+    { "time": "1:17:41", "seconds": 4661, "title": "Answer-Key Caveat (MHC-I/II Presentation)", "description": "Notes one antigen presentation per time window and flags a nuance/discrepancy in the official key." },
+    { "time": "1:22:47", "seconds": 4967, "title": "Passive Serum vs. T-Cell Transfer Logic", "description": "Interprets variant-cross-protection experiment transferring serum into individual A and T cells into individual B." },
+    { "time": "1:31:37", "seconds": 5497, "title": "Mechanoreceptors (Auditory Example)", "description": "Eardrum vibration exerts mechanical force that opens nearby ion channels." },
+    { "time": "1:38:31", "seconds": 5911, "title": "SCID Mice Phenotype", "description": "Defines Severe Combined Immunodeficiency mice as lacking functional T, B, and NK cells." },
+    { "time": "1:44:07", "seconds": 6247, "title": "Conjugate Vaccine Example", "description": "Identifies Haemophilus influenzae type b as the classic case using a conjugate vaccine." },
+    { "time": "1:47:35", "seconds": 6455, "title": "Type II vs. Type IV Hypersensitivity", "description": "Type II: IgG attacking fetal RBCs; Type IV: T-cell-mediated dermatitis, tuberculin lesions, and graft rejection." },
+    { "time": "1:52:07", "seconds": 6727, "title": "Intracellular vs. Surface Receptors", "description": "Intracellular receptors require small hydrophobic ligands capable of crossing the plasma membrane." },
+    { "time": "1:54:08", "seconds": 6848, "title": "Allergy, IgE & Antihistamines", "description": "Explains elevated IgE/mast cell overactivation triggering granule release, managed with antihistamines." },
+    { "time": "1:56:59", "seconds": 7019, "title": "CD8+ T Cells & MHC Class I", "description": "Direct Section B recap: CD8+ cytotoxic T cells require MHC Class I." }
+  ],
+  "study_notes": "## 1. Lecture Overview\n\nThis **60 Days Challenge** session revises **Cell Signalling**, **ECM/Cell Junctions**, and **Immunology** through analytical questions and compact concept refreshes.\n\n---\n\n## 2. Cell Signalling Essentials\n\n### G-Protein Switch & GAPs\n$$\\text{G}\\alpha\\text{-GTP (Active)} \\xrightarrow{\\text{GAP (GTP hydrolysis)}} \\text{G}\\alpha\\text{-GDP (Inactive)}$$\n- `GAP` promotes **GTP hydrolysis** to **inactivate** `Gα`; it does **not** directly inhibit ligand binding.\n\n### Signaling Interaction Domains\n| Domain | Target Binding Motif |\n| :--- | :--- |\n| **`SH2`** | **Phosphorylated tyrosine (pTyr)** |\n| **`SH3`** | **Proline-rich sequence** |\n| **`PH`** | **Charged groups** *(e.g., phosphoinositide headgroups)* |\n| **`PTB`** *(auto-caption: 'PDB')* | **Phosphorylated tyrosine (pTyr)** |\n\n### Receptor Classes\n- **Intracellular receptors:** Activated by **small hydrophobic ligands** able to diffuse across the plasma membrane.\n- **Mechanoreceptors:** Physical force (e.g., eardrum vibration) directly opens neighboring ion channels.\n\n---\n\n## 3. ECM, GAGs & Cell Junctions\n\n### Glycosaminoglycans (GAGs) & Proteoglycans\n- **Building block:** Repeating **disaccharide** units consisting of an **amino sugar** + an **acidic sugar** (e.g., **iduronic acid**), modified with **sulfate groups**.\n- **Physical property:** Negative charges from acidic sugar + sulfate trap **positive ions** and **water**, creating a **gel-like ECM consistency**.\n- **Proteoglycans:** Formed when GAGs covalently attach to core proteins. **Aggrecan** is highlighted as a major abundant proteoglycan (containing chondroitin sulfate).\n\n### Cell Junctions & Adhesion Molecules (CAMs)\n- **Gap junctions:** Directly connect cytoplasm of adjacent cells.\n- **Adhesion junctions / CAMs:** **`Selectins`**, **`Integrins`**, **`Ig superfamily`**, and **`Cadherins`**.\n\n---\n\n## 4. Innate vs. Adaptive Immunity\n\n| Feature | Innate Immunity | Adaptive Immunity |\n| :--- | :--- | :--- |\n| **Timing** | Present **by birth** | Develops upon **antigen exposure** |\n| **Specificity** | **Broad** — recognizes common microbial features | **Narrow** — recognizes specific antigen details |\n| **Recognition** | **PRRs** detect **PAMPs** | Lymphocyte antigen receptors |\n\n- **Effectors:** Antimicrobial peptides create **pores** in microbial membranes; **inflammation** is a localized response releasing vasodilators to increase vascular permeability and recruit platelets/clotting to trap the pathogen.\n\n---\n\n## 5. Immunoglobulin Class Switching\n\nHeavy-chain constant-region gene order downstream of `VDJ`:\n$$\\mu\\text{ (IgM)} \\;\\rightarrow\\; \\delta\\text{ (IgD)} \\;\\rightarrow\\; \\gamma 3 \\;\\rightarrow\\; \\gamma 1 \\;\\rightarrow\\; \\alpha 1 \\;\\rightarrow\\; \\gamma 2 \\;\\rightarrow\\; \\gamma 4 \\;\\rightarrow\\; \\varepsilon \\;\\rightarrow\\; \\alpha 2$$\n\n- Switching to e.g. **`γ1` (`IgG1`)** brings `VDJ` adjacent to `γ1` and **deletes all intervening constant-region genes** (`μ`, `δ`, `γ3`).\n- Only downstream genes remain intact for any subsequent switching.\n- **Assay caveat:** Do not use unstimulated **serum** alone to measure new memory B-cell responses because serum already contains pre-existing antibodies.\n\n---\n\n## 6. T-Cell Development, MHC & Applied Immunology\n\n### Thymic Selection & AIRE\n- Most TCRs are **`αβ`** (minor population **`γδ`**); **`β`-chain rearranges first**.\n- **Positive selection:**\n  - Recognizes **self-MHC Class I** → **`CD8+` T cell**\n  - Recognizes **self-MHC Class II** → **`CD4+` T cell**\n  - Fails to recognize self-MHC → **apoptosis**\n- **`AIRE` (Autoimmune Regulator):** Transcription factor in thymic epithelial & dendritic cells enabling tolerance to peripheral self-antigens.\n- Infected cells often **downregulate surface `MHC-I`**.\n\n### High-Yield Clinical Facts\n- **`SCID` mice:** Severe Combined Immunodeficiency — lack **T cells, B cells, and NK cells**.\n- **Conjugate vaccine:** Classic example is ***Haemophilus influenzae* type b**.\n- **Type II hypersensitivity:** Antibody-mediated — e.g., **IgG attacking fetal RBCs**.\n- **Type IV hypersensitivity:** **T-cell / cell-mediated** — contact dermatitis, tuberculin lesions, graft rejection.\n- **Allergy:** Excess **`IgE`** / overactive **mast cell** degranulation → managed with **antihistamines**.\n\n---\n\n## 7. Examination-Oriented Summary\n1. Pair **both CSIR NET and DBT PYQs** during final-month revision.\n2. Memorize **`SH2/SH3/PH/PTB`**, **Ig heavy-chain gene order**, and **`Type II` vs. `Type IV` hypersensitivity**.\n3. Watch question wording carefully for traps such as *\"uniquely present in plants\"* or *\"already present in serum.\"*",
+  "key_concepts": [
+    {
+      "name": "GAGs & Aggrecan Proteoglycans",
+      "definition": "Negatively charged repeating disaccharide chains forming hydrated ECM gels.",
+      "explanation": "Composed of an amino sugar plus acidic sugar (such as iduronic acid) with sulfate groups. Negative charges trap cations and water. Attached to proteins, they form proteoglycans like aggrecan.",
+      "importance": "Core ECM structure-function relationship in Unit 4.",
+      "relatedConcepts": ["Iduronic Acid", "Chondroitin Sulfate", "CAMs"],
+      "source": "lecture"
+    },
+    {
+      "name": "GAP-Mediated G-Protein Inactivation",
+      "definition": "GTPase-activating protein driving Gα from active GTP-bound to inactive GDP-bound state.",
+      "explanation": "GAP stimulates GTP hydrolysis on Gα; it does not directly prevent ligand binding to the receptor.",
+      "importance": "Prevents classic trap options confusing GAP with receptor antagonists or GEFs.",
+      "relatedConcepts": ["Gα–GTP", "Gα–GDP", "GPCR"],
+      "source": "lecture"
+    },
+    {
+      "name": "Signaling Interaction Domains (SH2, SH3, PH, PTB)",
+      "definition": "Modular protein domains enabling specific phosphosignaling complex assembly.",
+      "explanation": "SH2 and PTB (auto-caption: PDB) bind phosphorylated tyrosine; SH3 binds proline-rich regions; PH binds charged groups.",
+      "importance": "Frequently tested matching question in CSIR NET Part B and C.",
+      "relatedConcepts": ["Phosphotyrosine", "RTK Signalling"],
+      "source": "lecture"
+    },
+    {
+      "name": "Innate vs. Adaptive Immunity (PRR / PAMP)",
+      "definition": "Broad germline-encoded early defense vs. narrow antigen-specific acquired immunity.",
+      "explanation": "Innate immunity exists from birth and uses PRRs to recognize common PAMPs across broad pathogen groups; adaptive immunity develops after exposure with fine detail.",
+      "importance": "Foundational immunology classification.",
+      "relatedConcepts": ["Antimicrobial Peptides", "Inflammation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Deletional Ig Class-Switch Recombination",
+      "definition": "Permanent DNA rearrangement exchanging the heavy-chain constant region downstream of VDJ.",
+      "explanation": "Constant genes follow the order μ, δ, γ3, γ1, α1, γ2, γ4, ε, α2. Switching to γ1 deletes all intervening segments while keeping downstream loci intact.",
+      "importance": "Determines which antibody isotypes remain possible after a switch event.",
+      "relatedConcepts": ["IgM / IgG1 / IgA", "Heavy Chain Locus"],
+      "source": "lecture"
+    },
+    {
+      "name": "Thymic Positive Selection & AIRE",
+      "definition": "Quality-control checkpoints shaping a self-MHC-restricted, self-tolerant T-cell repertoire.",
+      "explanation": "After TCRβ rearrangement, thymocytes binding MHC-I become CD8+, those binding MHC-II become CD4+, and non-binders undergo apoptosis. AIRE drives expression of peripheral tissue antigens in the thymus.",
+      "importance": "High-yield T-cell development mechanism.",
+      "relatedConcepts": ["MHC Class I / II", "Central Tolerance"],
+      "source": "lecture"
+    },
+    {
+      "name": "Type II vs. Type IV Hypersensitivity",
+      "definition": "Antibody-cytotoxic vs. delayed T-cell-mediated pathological immune reactions.",
+      "explanation": "Type II involves IgG attacking cell-surface antigens (e.g., fetal RBCs). Type IV is cell-mediated by T cells (dermatitis, tuberculin lesions, graft rejection).",
+      "importance": "Repeatedly tested clinical immunology distinction.",
+      "relatedConcepts": ["IgE Allergy", "Mast Cells", "Antihistamines"],
+      "source": "lecture"
+    },
+    {
+      "name": "SCID Mice & Conjugate Vaccines",
+      "definition": "Classic immunodeficiency animal model and polysaccharide-protein vaccine strategy.",
+      "explanation": "SCID (Severe Combined Immunodeficiency) mice lack T, B, and NK cells. Haemophilus influenzae type b is the classic pathogen targeted by a conjugate vaccine.",
+      "importance": "Direct Part B high-yield factual recall.",
+      "relatedConcepts": ["T Cells", "B Cells", "NK Cells"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Cell Signalling & Immunology Revision (o58Ngs1zg18)\n## 1. Cell Signalling & Receptors\n- Gα–GTP (active) → GAP hydrolysis → Gα–GDP (inactive)\n- Interaction Domains\n  - SH2 & PTB: pTyr\n  - SH3: Proline-rich motif\n  - PH: Charged groups\n- Intracellular receptors: small hydrophobic ligands\n- Mechanoreceptors: eardrum vibration → ion channels\n## 2. ECM & Cell Junctions\n- GAGs: amino sugar + acidic sugar (iduronic acid) + sulfate\n- Traps cations & water → gel-like matrix\n- Aggrecan: abundant proteoglycan\n- Gap junctions: direct cytoplasmic connection\n- CAMs: Selectin, Integrin, IgSF, Cadherin\n## 3. Innate vs. Adaptive Immunity\n- Innate: by birth, broad, PRRs detect PAMPs\n- Antimicrobial peptides: pore formation\n- Inflammation: vasodilators + platelet clotting\n- Adaptive: narrow antigen detail\n## 4. Immunoglobulin Switching\n- Order: μ → δ → γ3 → γ1 → α1 → γ2 → γ4 → ε → α2\n- Switching deletes intervening constant regions\n## 5. T Cells & Clinical Immunology\n- Thymus: β-chain first; MHC-I→CD8+, MHC-II→CD4+\n- AIRE: peripheral self-antigen tolerance\n- SCID mice: no T, B, or NK cells\n- Hib: conjugate vaccine\n- Type II: IgG vs. fetal RBCs\n- Type IV: T-cell mediated (dermatitis, graft rejection)\n- Allergy: IgE → mast cell degranulation → antihistamines",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which signaling protein domain specifically recognizes proline-rich sequences?",
+      "options": ["SH2 domain", "SH3 domain", "PH domain", "PTB domain"],
+      "answerIndex": 1,
+      "explanation": "As matched at 53:25, SH3 binds proline-rich sequences, SH2 and PTB bind phosphorylated tyrosine, and PH binds charged groups."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "When an IgM-expressing B cell switches to produce IgG1 (γ1 heavy chain), which of the following accurately describes the fate of intervening constant-region genes?",
+      "options": [
+        "They are permanently retained upstream of γ1",
+        "They are deleted from the DNA between VDJ and γ1",
+        "They move downstream of α2",
+        "They convert directly into light-chain genes"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 45:11–46:43, the lecture shows the heavy-chain gene order (μ, δ, γ3, γ1, α1, γ2, γ4, ε, α2) and explains that switching to γ1 deletes all intervening segments while keeping downstream loci."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which cell types are absent in SCID (Severe Combined Immunodeficiency) mice as described in the lecture?",
+      "options": [
+        "Only macrophages and neutrophils",
+        "T cells, B cells, and Natural Killer (NK) cells",
+        "Only red blood cells and platelets",
+        "Only dendritic cells and mast cells"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 1:38:31, SCID mice are defined as unable to generate T cells, B cells, and NK cells."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which hypersensitivity class is mediated by T cells and exemplified by contact dermatitis, tuberculin lesions, and graft rejection?",
+      "options": ["Type I", "Type II", "Type III", "Type IV"],
+      "answerIndex": 3,
+      "explanation": "At 1:47:35–1:49:08, the lecture contrasts Type II (IgG attacking fetal RBCs) with Type IV (T-cell/cell-mediated: dermatitis, tuberculin lesions, graft rejection)."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Why does unstimulated blood serum alone fail as a clean assay to prove that newly stimulated memory B cells secreted the detected antibodies?",
+      "modelAnswer": "Serum already contains pre-existing circulating antibodies, so measuring antibodies directly in serum cannot distinguish newly produced memory B-cell antibodies from antibodies that were already present prior to the assay.",
+      "explanation": "Directly grounded in the experimental critique at 59:33."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "medium",
+      "question": "Explain the structural basis for the gel-like consistency of glycosaminoglycans (GAGs) in the extracellular matrix.",
+      "modelAnswer": "GAGs are repeating disaccharide chains made of an amino sugar plus an acidic sugar (e.g., iduronic acid) with attached sulfate groups. The resulting dense negative charges trap positive ions and water molecules, creating a gel-like consistency.",
+      "explanation": "Summarizes the ECM explanation across 11:05–14:20."
+    }
+  ]
+}

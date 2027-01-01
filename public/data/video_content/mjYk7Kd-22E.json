@@ -1,0 +1,191 @@
+{
+  "video_id": "mjYk7Kd-22E",
+  "playlist_id": "youtube-PLdrssI0Y3cR4",
+  "subject_id": "plant-physiology",
+  "title": "CSIR NET Question practice Part 6 | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This JSON is grounded in 61 evenly sampled 30-second blocks out of 130 total blocks across 1:31:34; omitted intervening question stems are not reconstructed.",
+    "At 04:36, auto-captions rendered 'Exportin-5' as 'एक्सपोर्टन फाइव'.",
+    "At 10:23, 'uracil' appeared as 'यूरसल/यूरसिल' and 'cytosine' as 'साइटोसिन'.",
+    "At 20:12, the lecture refers to the vaccine for cervical cancer (auto-caption does not explicitly print the virus acronym 'HPV').",
+    "At 35:05, 'PEPCase' appeared as 'पेप्टकेस/पेपकेस' and 'oxaloacetic acid' as 'ऑक्सालो एसिटिक एसिड'.",
+    "At 43:26–44:57, the lecturer explicitly notes writing the PSI Fe-S cluster order (X, A, B) reversed initially and corrects it on screen to X → A → B.",
+    "At 1:09:04, auto-captions rendered 'FLC' as 'एफएलसी/एसएलसी' and 'FRIGIDA' as 'फ्रिज' (standard Arabidopsis gene names: FLC and FRI).",
+    "At 1:12:41–1:15:18, the lecturer expressly notes wanting to double-check Option 4 of the PEPCK-type C4 photosynthesis question regarding oxaloacetate formation in mesophyll vs bundle sheath cells."
+  ],
+  "summary": {
+    "overview": "Part 6 of the 60-day CSIR NET Life Science challenge combines DBT 2023/2024 and CSIR NET-style PYQ practice across molecular biology (miRNA biogenesis, cytosine deamination, RNAi, Klenow fragment, CpG islands, silent mutations), plant physiology (auxin, C4 PEPCase/PEPCK, water potential, light-reaction Z-scheme, ABA stomatal closure, FLC/vernalization), developmental genetics (ABC mutant flower), cell biology (middle lamella, absent centrioles in angiosperms), tissue culture (microspore culture), and bioremediation (BOD).",
+    "mainTopics": [
+      "miRNA nuclear export (Exportin-5), guide vs passenger strand, and translational inhibition vs mRNA degradation",
+      "Cytosine deamination to uracil, RNAi discovery, and Klenow fragment enzymatic activities",
+      "Auxin discovery via coleoptile bending and roles in plant tissue culture",
+      "C4 photosynthesis (PEPCase → oxaloacetate, PEPCK-type note) and PSI electron transport (X → A → B)",
+      "Water potential components (solute, pressure, gravity, matrix) and pure water baseline (Psi_w = 0)",
+      "ABC model Class A loss-of-function phenotype (Carpel–Stamen–Stamen–Carpel) and FLC flowering repression",
+      "ABA-dependent stomatal closure reducing both transpiration and CO2 uptake/photosynthesis",
+      "Silent mutations, CpG islands, absence of centrioles in angiosperms, and Biological Oxygen Demand (BOD)"
+    ],
+    "importantExplanations": [
+      "miRNA is exported from the nucleus to cytosol by Exportin-5; the passenger strand is degraded/discarded while the guide strand directs the complex to target mRNA. Imperfect base pairing primarily drives translational inhibition, whereas perfect complementarity promotes mRNA degradation.",
+      "Deamination removes the amino group from cytosine, directly converting it into uracil—the chemical difference underlying cytosine-to-uracil RNA editing.",
+      "The Klenow fragment carries 5'→3' DNA polymerase and 3'→5' proofreading exonuclease activities, but lacks 5'→3' RNA-dependent DNA polymerase (reverse transcriptase) activity.",
+      "In the PSI branch of the light reaction, excited electrons pass through modified chlorophyll (A0), A1, and iron–sulfur clusters in the corrected sequence Fx → FA → FB before reaching ferredoxin and NADP+.",
+      "Under the ABC model, loss of Class A function lets Class C expand into outer whorls, converting Whorls 1–4 from Sepal–Petal–Stamen–Carpel to Carpel (C), Stamen (C+B), Stamen (B+C), and Carpel (C).",
+      "FLC (Flowering Locus C) acts as a strong repressor of flowering activated by FRIGIDA (FRI) and downregulated by vernalization; therefore claiming high FLC induces early flowering is false."
+    ],
+    "keyTakeaways": [
+      "Pure water has a water potential (Psi_w) of 0.",
+      "ABA-induced stomatal closure immediately cuts transpiration AND drops internal CO2, lowering photosynthesis rate.",
+      "Centrioles are absent in cells of angiosperms (flowering plants).",
+      "Silent mutations alter the nucleotide sequence without changing the encoded amino acid/protein, proving mutations are not necessarily lethal.",
+      "BOD measures the oxygen consumed by aerobic microbes to break down organic matter (relevant to bioremediation)."
+    ],
+    "finalSummary": "This mixed-unit practice session reinforces foundational concepts behind DBT and CSIR NET objective questions—especially careful reading to avoid rushing traps. High-yield anchors include miRNA complementarity rules, cytosine-to-uracil deamination, Klenow fragment activity limits, PSI electron-transfer order (X→A→B), Class A loss-of-function floral conversions, water potential fundamentals, and FLC repression of flowering."
+  },
+  "timestamps": [
+    { "time": "03:32", "seconds": 212, "title": "miRNA Processing & Exportin-5", "description": "Nuclear export via Exportin-5, passenger strand removal, and imperfect pairing causing translational inhibition." },
+    { "time": "09:22", "seconds": 562, "title": "Cytosine Deamination to Uracil", "description": "Removal of the amino group converts cytosine into uracil (RNA editing basis)." },
+    { "time": "12:39", "seconds": 759, "title": "RNAi Discovery Overview", "description": "RNA interference characterized in C. elegans alongside early plant trans-acting siRNA observations." },
+    { "time": "16:32", "seconds": 992, "title": "Klenow Fragment Activities", "description": "Possesses 5'→3' polymerase and 3'→5' proofreading; lacks reverse transcriptase (RNA-dependent DNA pol)." },
+    { "time": "24:14", "seconds": 1454, "title": "Antibiotics (Streptomycin & Penicillin)", "description": "Quick contrast highlighting streptomycin inhibition of protein synthesis." },
+    { "time": "28:36", "seconds": 1716, "title": "Auxin & Coleoptile Bending", "description": "Discovery of auxin via coleoptile bending and roles in tissue culture." },
+    { "time": "35:05", "seconds": 2105, "title": "C4 Cycle & PEPCase", "description": "Phosphoenolpyruvate carboxylase (PEPCase) generates oxaloacetic acid (first 4-carbon stable product)." },
+    { "time": "37:14", "seconds": 2234, "title": "Water Potential Assertion–Reason", "description": "Pure water has Psi_w = 0; components include solute, pressure, gravity, and matrix potentials." },
+    { "time": "42:25", "seconds": 2545, "title": "Photosynthetic Light Reaction & PSI", "description": "P680 excitation through PSI (A0, A1, Fe-S clusters X→A→B corrected at 44:57) to ferredoxin and NADP+." },
+    { "time": "46:23", "seconds": 2783, "title": "ABC Model: Class A Mutant", "description": "Loss of Class A allows C expansion across all whorls → Carpel, Stamen, Stamen, Carpel." },
+    { "time": "53:30", "seconds": 3210, "title": "ABA-Dependent Stomatal Closure", "description": "Closing stomata decreases both transpiration and internal CO2/photosynthesis rate." },
+    { "time": "1:03:31", "seconds": 3811, "title": "DNA Replication Enzymes & Microspore Culture", "description": "Roles of helicase and primase; explant choice for microspore culture (1:06:32)." },
+    { "time": "1:09:04", "seconds": 4144, "title": "FLC Flowering Repressor & FRIGIDA", "description": "FLC strongly represses flowering and is activated by FRI; high FLC does NOT cause early flowering." },
+    { "time": "1:12:41", "seconds": 4361, "title": "PEPCK-Type C4 Question (Pending Verify)", "description": "Discusses oxaloacetate localization in PEPCK-type C4 photosynthesis; lecturer flags option 4 to double-check." },
+    { "time": "1:17:35", "seconds": 4655, "title": "CpG Islands & Angiosperm Centrioles", "description": "CpG islands in eukaryotic DNA; absence of centrioles in angiosperm cells (1:19:58)." },
+    { "time": "1:24:01", "seconds": 5041, "title": "Silent Mutations", "description": "Nucleotide change with zero protein-level change shows mutations need not be lethal." },
+    { "time": "1:27:12", "seconds": 5232, "title": "BOD & Bioremediation", "description": "Biological Oxygen Demand reflects oxygen used by aerobic microbes in bioremediation context." }
+  ],
+  "study_notes": "## 1. Lecture Overview\n\nPart 6 of the 60-day CSIR NET challenge practices **DBT 2023/2024** and **CSIR NET** objective questions spanning molecular biology, plant physiology, developmental biology, cell biology, and bioremediation.\n\n---\n\n## 2. Molecular Biology & Gene Silencing\n\n### miRNA Biogenesis & Mechanism\n1. Nuclear processing occurs inside the nucleus.\n2. **Exportin-5** exports the precursor miRNA from the nucleus into the **cytosol**.\n3. The **passenger strand** is discarded/degraded; the **guide strand** binds the target mRNA.\n4. **Complementarity rule:**\n   - **Imperfect base pairing** $\\rightarrow$ **translational inhibition** *(primary function)*.\n   - **Perfect base pairing** $\\rightarrow$ **mRNA degradation** *(secondary function)*.\n\n### Key Quick-Fire Facts\n- **Cytosine Deamination:** Removing the amino group from **cytosine** yields **uracil** (the sole structural difference highlighted between cytosine and uracil in RNA editing).\n- **RNAi:** Full mechanism characterized in ***C. elegans***, alongside early observations of RNA interference / trans-acting siRNA in plants.\n- **Klenow Fragment:** Has **5'→3' DNA polymerase** and **3'→5' proofreading exonuclease** activities. **Lacks** 5'→3' **RNA-dependent DNA polymerase (reverse transcriptase)** activity.\n- **CpG Islands:** Regulatory sequences present in **eukaryotic DNA**.\n- **Silent Mutations:** Change the DNA nucleotide sequence without altering the encoded protein—demonstrating that mutations are **not always lethal**.\n\n---\n\n## 3. Plant Physiology & Photosynthesis\n\n### Auxin & Tissue Culture\n- **Auxin** was discovered through **coleoptile bending** observations.\n- In plant tissue culture, **microspores** serve as the explant for **microspore culture**.\n\n### Water Potential\n$$\\Psi_w = \\Psi_s + \\Psi_p + \\Psi_g + \\Psi_m$$\n- **Pure water** has $\\Psi_w = 0$ (and osmotic pressure = 0).\n- Factors noted in the lecture: **solute potential**, **pressure/turgor potential**, **gravitational potential**, and **matrix potential**.\n\n### Light Reaction & PSI Electron Flow (Corrected Order)\n- **P680** absorbs light $\\rightarrow$ **P680***.\n- In **Photosystem I (PSI)**, electrons flow through modified chlorophyll (**`A0`**), **`A1`**, iron–sulfur clusters (**`Fx → FA → FB`** — *explicitly corrected by the lecturer at 44:57*), **ferredoxin**, and finally **`NADP+`**.\n\n### C4 Photosynthesis & Stomatal Control\n- **PEPCase** (phosphoenolpyruvate carboxylase) converts PEP into **oxaloacetic acid**, the first stable 4-carbon product.\n- *Verification note:* On the **PEPCK-type C4** question (1:12:41–1:15:18), the lecturer notes wanting to re-confirm Option 4 regarding oxaloacetate formation in mesophyll vs bundle sheath cells.\n- **ABA-Dependent Stomatal Closure:** Reduces **transpiration** *and* restricts **$\\text{CO}_2$ entry**, driving down internal $\\text{CO}_2$ concentration and lowering the **rate of photosynthesis**.\n\n---\n\n## 4. Floral Development & Flowering Regulation\n\n### ABC Model: Loss of Class A Function\n- Wild-type sequence (outside $\\rightarrow$ inside): Sepal (`A`) – Petal (`A+B`) – Stamen (`B+C`) – Carpel (`C`).\n- **Class A mutant** (mutual antagonism lost $\\Rightarrow$ **C expands into whorls 1 & 2**):\n\n| Whorl | Gene Combination | Organ Formed |\n| :---: | :---: | :--- |\n| **1 (Outer)** | **`C`** | **Carpel** |\n| **2** | **`C + B`** | **Stamen** |\n| **3** | **`B + C`** | **Stamen** |\n| **4 (Inner)** | **`C`** | **Carpel** |\n\n### FLC (Flowering Locus C)\n- **`FLC`** is a **strong repressor** of flowering.\n- **`FLC`** is **activated by `FRIGIDA` (`FRI`)**.\n- Statement *\"higher FLC expression induces early flowering\"* is **FALSE**.\n\n---\n\n## 5. Cell Biology, Antibiotics & Bioremediation\n- **Vinca Alkaloids & Middle Lamella:** Specialized cells store vinca alkaloids; plant middle lamella sits between cell walls.\n- **Centrioles:** **Absent** in cells of **angiosperms** (flowering plants).\n- **Streptomycin:** Inhibits **protein synthesis**.\n- **Biological Oxygen Demand (BOD):** Amount of oxygen utilized by **aerobic microbes** (featured in the DBT bioremediation question).",
+  "key_concepts": [
+    {
+      "name": "miRNA Export & Complementarity Rule",
+      "definition": "Exportin-5-mediated cytoplasmic export followed by guide-strand-directed gene silencing.",
+      "explanation": "After nuclear processing, Exportin-5 exports miRNA to the cytosol. The passenger strand is degraded while the guide strand pairs with target mRNA: imperfect complementarity inhibits translation (primary function), whereas perfect complementarity degrades mRNA.",
+      "importance": "Classic molecular biology trap contrasting miRNA primary vs secondary actions.",
+      "relatedConcepts": ["Exportin-5", "Guide Strand", "RNA Interference"],
+      "source": "lecture"
+    },
+    {
+      "name": "Cytosine Deamination",
+      "definition": "Hydrolytic loss of the amino group from cytosine yielding uracil.",
+      "explanation": "Removing cytosine's amino group converts it chemically into uracil, forming the molecular basis of C-to-U RNA editing.",
+      "importance": "Frequently tested nucleotide chemistry concept.",
+      "relatedConcepts": ["Uracil", "RNA Editing"],
+      "source": "lecture"
+    },
+    {
+      "name": "Klenow Fragment Enzymatic Profile",
+      "definition": "Large fragment of E. coli DNA Polymerase I retaining polymerization and proofreading.",
+      "explanation": "Retains 5'→3' DNA polymerase and 3'→5' exonuclease proofreading activities, but lacks 5'→3' RNA-dependent DNA polymerase (reverse transcriptase) activity.",
+      "importance": "Common Part B distinction in Molecular Biology & Techniques.",
+      "relatedConcepts": ["Proofreading Activity", "Reverse Transcriptase"],
+      "source": "lecture"
+    },
+    {
+      "name": "PSI Electron Transport Sequence",
+      "definition": "Linear transfer path through iron–sulfur clusters on the acceptor side of Photosystem I.",
+      "explanation": "Electrons proceed through modified chlorophyll (A0), A1, and Fe-S clusters in the order X → A → B (corrected on screen by the lecturer), then to ferredoxin and NADP+.",
+      "importance": "Exact cluster order is frequently tested in photosynthesis MCQs.",
+      "relatedConcepts": ["P680", "Ferredoxin", "NADP+"],
+      "source": "lecture"
+    },
+    {
+      "name": "Class A Loss-of-Function ABC Mutant",
+      "definition": "Homeotic floral phenotype resulting from mutation of Class A organ identity genes.",
+      "explanation": "Loss of Class A removes repression of Class C in Whorls 1 and 2, giving C, C+B, B+C, C — transforming the flower into Carpel–Stamen–Stamen–Carpel.",
+      "importance": "One of the most frequently repeated CSIR NET Unit 5 questions.",
+      "relatedConcepts": ["ABC Model", "Mutual Antagonism", "Carpel"],
+      "source": "lecture"
+    },
+    {
+      "name": "FLC & FRIGIDA Flowering Repression",
+      "definition": "Epigenetic/transcriptional braking module controlling floral transition.",
+      "explanation": "FLC acts as a strong flowering repressor activated by FRIGIDA (FRI). Elevated FLC delays rather than induces flowering.",
+      "importance": "High-yield flowering pathway question alongside photoperiodism.",
+      "relatedConcepts": ["Vernalization", "Flowering Induction"],
+      "source": "lecture"
+    },
+    {
+      "name": "Water Potential & ABA Stomatal Closure",
+      "definition": "Thermodynamic measure of water movement and hormonal regulation of gas exchange.",
+      "explanation": "Pure water has Psi_w = 0, determined by solute, pressure, gravitational, and matrix components. ABA-mediated stomatal closure curtails transpiration but also lowers internal CO2, reducing photosynthesis rate.",
+      "importance": "Foundational physiological link between water stress and carbon fixation.",
+      "relatedConcepts": ["Transpiration", "CO2 Uptake", "Solute Potential"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# CSIR NET Question Practice Part 6 (mjYk7Kd-22E)\n## 1. Molecular Biology\n- miRNA: Exportin-5 → guide strand\n  - Imperfect match → translation inhibition\n  - Perfect match → mRNA degradation\n- Cytosine deamination → Uracil\n- RNAi (C. elegans & plants)\n- Klenow fragment: 5'→3' pol, 3'→5' exo; NO RT activity\n- CpG islands & silent mutations\n## 2. Plant Physiology\n- Auxin discovery (coleoptile bending)\n- Water potential: pure water = 0 (solute, pressure, gravity, matrix)\n- C4 PEPCase → oxaloacetic acid\n- PSI Fe-S cluster order: X → A → B → Ferredoxin → NADP+\n- ABA stomatal closure: ↓ transpiration & ↓ CO2 / photosynthesis\n## 3. Development & Cell Biology\n- ABC Class A mutant → Carpel, Stamen, Stamen, Carpel\n- FLC: strong flowering repressor (activated by FRI)\n- Angiosperms lack centrioles\n- Microspore culture\n## 4. Applied & Bioremediation\n- Streptomycin inhibits protein synthesis\n- BOD: O2 demand of aerobic microbes",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which export receptor transports processed miRNA precursors from the nucleus to the cytosol?",
+      "options": ["Importin-alpha", "Exportin-5", "Ran-GAP", "Nucleoporin-98"],
+      "answerIndex": 1,
+      "explanation": "Stated directly at 04:36: Exportin-5 exports miRNA from the nucleus into the cytosol for further processing."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Due to a loss-of-function mutation in Class A floral organ identity genes, what sequence of whorls forms from outside to inside?",
+      "options": [
+        "Sepal – Sepal – Carpel – Carpel",
+        "Petal – Petal – Stamen – Stamen",
+        "Carpel – Stamen – Stamen – Carpel",
+        "Sepal – Petal – Petal – Sepal"
+      ],
+      "answerIndex": 2,
+      "explanation": "At 47:25, removing Class A allows Class C to expand into Whorls 1 and 2, producing C (Carpel), C+B (Stamen), B+C (Stamen), C (Carpel)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which of the following activities is ABSENT in the Klenow fragment of DNA Polymerase I?",
+      "options": [
+        "5'→3' DNA synthesis (polymerization)",
+        "3'→5' proofreading exonuclease",
+        "5'→3' RNA-dependent DNA polymerase (reverse transcriptase)",
+        "Template-directed dNTP incorporation"
+      ],
+      "answerIndex": 2,
+      "explanation": "At 16:32–18:04, the lecture confirms Klenow retains 5'→3' polymerization and 3'→5' proofreading, but lacks RNA-dependent DNA polymerase (RT) activity."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which immediate physiological consequence follows ABA-dependent stomatal closure in leaves?",
+      "options": [
+        "Increased CO2 entry and higher photosynthesis",
+        "Reduced transpiration alongside reduced internal CO2 and photosynthesis",
+        "Immediate doubling of water potential to +1 MPa",
+        "Complete halt of respiration"
+      ],
+      "answerIndex": 1,
+      "explanation": "Covered at 53:30–54:31: closing stomata stops water loss (transpiration) while also blocking external CO2 entry, reducing photosynthesis."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Distinguish between the primary and secondary gene-silencing actions of miRNA based on complementarity with target mRNA.",
+      "modelAnswer": "When base pairing between the miRNA guide strand and target mRNA is imperfect, miRNA performs its primary function: translational inhibition. When base pairing is perfect, it triggers its secondary function: mRNA degradation.",
+      "explanation": "Directly summarized at 07:12 of the lecture."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "easy",
+      "question": "State the chemical outcome of cytosine deamination and explain why silent mutations contradict the claim that all mutations are lethal.",
+      "modelAnswer": "Deamination removes the amino group from cytosine, converting it into uracil. Silent mutations change the nucleotide sequence without altering the encoded protein, proving that a mutation does not necessarily cause lethality.",
+      "explanation": "Combines key points from 10:23 and 1:24:01–1:25:04."
+    }
+  ]
+}

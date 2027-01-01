@@ -1,0 +1,178 @@
+{
+  "video_id": "a284g2zCUQ0",
+  "playlist_id": "youtube-PLdrssI0Y3cR4",
+  "subject_id": "plant-physiology",
+  "title": "CSIR NET Question practice | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "At 04:55, auto-captions rendered 'mutually antagonistic' as 'एागोनिस्ट' (agonist); biologically, phage lambda Cro and cI repressors mutually inhibit each other.",
+    "At 03:54 and 41:00–42:01, auto-captions wrote 'लैम्ब्डा पाच' for 'lambda phage', 'सीआई' for 'cI', 'पीआरई'/promoter repressor establishment for PRE, and 'C2 C3' for CII/CIII.",
+    "At 23:44 and 26:14, auto-captions rendered 'translesion synthesis polymerase' as 'ट्रांसलेशन पॉलीमरेज' (translation polymerase) and 'Pol η (eta)' as 'ईटा/एटा'; corrected to standard TLS/Pol η terminology.",
+    "At 1:04:27–1:07:18, auto-captions wrote 'आईए' once and 'आईएनए' thereafter for INA (2,6-dichloroisonicotinic acid derivative) and 'सेलिसाइलेट हाइड्रोक्सिलेस' for salicylate hydroxylase (verify exact breakdown product on lecture slide — digest truncates right after 'तोड़ा जाता').",
+    "At 1:11:14–1:15:20, auto-captions wrote 'ज' for 'Jun', 'फॉस' for 'Fos', 'जिपमोटिव' for 'zipper motif', and 'मायोडी' for 'MyoD'; verify exact option-matching labels against slide visuals.",
+    "At 1:18:16–1:19:49, auto-captions wrote 'फ्रिजडा' for FRIGIDA (FRI) and 'वर्णनलाइजेशन' for vernalization; confirm exact gene pairs (FRI/FLC) against the question slide."
+  ],
+  "summary": {
+    "overview": "A 97-minute interactive CSIR NET Dec 2026 (60 Days Challenge) question-practice session by Dr. Ankita H. Tripathi focused mainly on molecular biology alongside selected genetics and plant biology questions. Each poll question is paired with a concept breakdown—covering bacteriophage lambda lysogeny, reciprocal translocations, DNA repair and translesion synthesis, polymerase priming, aminoacyl-tRNA synthetase fidelity, histone variants, polyploidy, plant SAR, TF DNA-binding motifs, vernalization, and bacterial vs eukaryotic promoter escape.",
+    "mainTopics": [
+      "Bacteriophage lambda lysogenic vs lytic switch (Cro vs cI mutual repression, PRE, CII/CIII, N, Q)",
+      "Reciprocal translocation heterozygotes: Alternate vs Adjacent-1 and Adjacent-2 segregation",
+      "DNA repair pathways: Nucleotide Excision Repair (NER) and Translesion Synthesis (TLS / Pol η, Pol IV)",
+      "Bacterial single oriC replication and 3'-OH priming requirements for DNA polymerase",
+      "Aminoacyl-tRNA synthetase catalytic/editing sites and acceptor-arm specificity",
+      "Histone variants, autopolyploidy vs allopolyploidy, and post-translational modifications",
+      "Plant systemic acquired resistance (SA vs INA, salicylate hydroxylase) and vernalization/floral genes",
+      "Transcription factor DNA-binding domains (C2H2 zinc finger, HTH, leucine zipper, bHLH) and promoter escape"
+    ],
+    "importantExplanations": [
+      "In bacteriophage lambda, Cro and cI mutually repress each other: active cI (established via PRE) blocks Cro to maintain lysogeny, whereas Cro inhibits cI to favor the lytic state.",
+      "In a reciprocal translocation heterozygote involving non-homologous chromosomes 1 and 2, Adjacent-1 and Adjacent-2 segregations generate unbalanced, non-viable gametes; only alternate segregation (N1+N2 to one pole, T1+T2 to the other) yields balanced, viable gametes containing the full gene complement.",
+      "When replicative DNA polymerase encounters heavy lesions such as thymine-thymine dimers, it is swapped for specialized translesion synthesis (TLS) polymerases (e.g., Pol η / Pol IV) to bypass damage, distinct from NER which excises bulky UV-induced lesions.",
+      "DNA polymerase requires both a template strand and a free 3'-OH priming end to add nucleotides via phosphodiester bond formation; an unprimed circular ssDNA or an unmatched 3'-OH lacking a template cannot support extension.",
+      "In question-solving, absolute qualifiers (such as 'only') are frequent red flags—for example, tRNA charging recognition relies primarily on the acceptor stem residues rather than the anticodon alone.",
+      "Salicylic acid (SA) triggers systemic acquired resistance (SAR) and is degraded by salicylate hydroxylase, whereas the synthetic derivative INA resists this enzyme and still induces SAR."
+    ],
+    "keyTakeaways": [
+      "Lambda switch: cI maintains lysogeny (blocks Cro); Cro promotes lysis (blocks cI).",
+      "Reciprocal translocation: Alternate segregation = balanced/viable (N1+N2 or T1+T2); Adjacent-1 & Adjacent-2 = unbalanced/non-viable.",
+      "Autopolyploidy doubles chromosome sets from the same parental species; allopolyploidy combines sets from different species.",
+      "Match DNA-binding motifs accurately: TFIIIA (C2H2 zinc finger), Lac/lambda repressor & Cro (HTH), Fos/Jun (leucine zipper), MyoD (bHLH).",
+      "Vernalization makes plants *competent* to flower rather than directly guaranteeing flowering; floral organs follow the ABC/ABCDE model.",
+      "Bacterial abortive initiation generates short ~10 nt transcripts; watch for false numeric claims about eukaryotic abortive transcript length (~75 nt)."
+    ],
+    "finalSummary": "Through poll-based CSIR NET questions drawn largely from 2013 and 2022 patterns, the session reinforces high-yield molecular biology and genetics reasoning: spotting absolute-word traps, applying structural logic (3'-OH + template, chromosome alignment in translocations, TF motif classes), and linking core mechanisms like lambda lysogeny, TLS/NER repair, tRNA charging, and plant SAR/flowering pathways."
+  },
+  "timestamps": [
+    { "time": "00:00", "seconds": 0, "title": "Session Introduction", "description": "Introduction to the 60 Days Challenge CSIR NET Dec 2026 molecular biology and combined question-practice session." },
+    { "time": "02:05", "seconds": 125, "title": "Poll 1: Phage Lambda Lysogeny", "description": "First poll question asking what characterizes the lysogenic state of bacteriophage lambda." },
+    { "time": "03:54", "seconds": 234, "title": "Cro vs cI Mutual Repression", "description": "Explains how Cro and cI repressors mutually antagonize each other to control lysogenic vs lytic states." },
+    { "time": "06:46", "seconds": 406, "title": "Reciprocal Translocation Setup", "description": "Introduces heterozygosity for reciprocal translocation involving segment exchange between non-homologous chromosomes 1 and 2." },
+    { "time": "09:19", "seconds": 559, "title": "Adjacent-1 & Adjacent-2 Segregation", "description": "Explains why both Adjacent-1 and Adjacent-2 segregations produce non-viable gametes." },
+    { "time": "14:58", "seconds": 898, "title": "Alternate Segregation Viability", "description": "Shows N1+N2 moving to one pole and T1+T2 to the opposite pole, preserving a complete gene complement." },
+    { "time": "17:50", "seconds": 1070, "title": "Nucleotide Excision Repair (NER)", "description": "Identifies NER as the repair mechanism for heavy UV-induced DNA damage." },
+    { "time": "20:11", "seconds": 1211, "title": "Bacterial Origin of Replication", "description": "States that bacterial chromosomal DNA contains a single origin of replication." },
+    { "time": "23:44", "seconds": 1424, "title": "Translesion Synthesis (TLS) Polymerases", "description": "Discusses replacing replicative polymerase with bypass polymerases (Pol η / Pol IV) at thymine-thymine dimers." },
+    { "time": "31:02", "seconds": 1862, "title": "DNA Polymerase Priming Assay", "description": "Compares ssDNA circular molecules with linear base-paired molecules providing a free 3'-OH end on a template." },
+    { "time": "37:02", "seconds": 2222, "title": "Post-Translational Modification MCQ", "description": "Practice question identifying which listed process is not a post-translational modification." },
+    { "time": "41:00", "seconds": 2460, "title": "Lambda Phage Genetic Switch Regulators", "description": "Reviews temperate phage regulators: PRE-mediated cI activation for lysogeny plus N, CII, CIII, and Q roles." },
+    { "time": "46:08", "seconds": 2768, "title": "Aminoacyl-tRNA Synthetase Sites", "description": "Distinguishes catalytic and editing sites and emphasizes acceptor-arm recognition in tRNA charging." },
+    { "time": "49:39", "seconds": 2979, "title": "Histone Variants Chart", "description": "Reviews variants across the five histone protein classes and advises listing them for exam recall." },
+    { "time": "53:51", "seconds": 3231, "title": "Autopolyploidy vs Allopolyploidy", "description": "Defines complete-set chromosome increases from the same species versus different parental species." },
+    { "time": "1:00:37", "seconds": 3637, "title": "Exam Tip & tRNA Charging Trap", "description": "Warns against absolute terms like 'only' and reiterates that charging specificity is not restricted to anticodons." },
+    { "time": "1:04:27", "seconds": 3867, "title": "Plant SAR: Salicylic Acid vs INA", "description": "Experimental question contrasting salicylic acid (cleaved by salicylate hydroxylase) with the resistant derivative INA." },
+    { "time": "1:09:44", "seconds": 4184, "title": "TF DNA-Binding Domains Matching", "description": "Matches TFIIIA (C2H2 zinc finger), Lac/lambda repressor & Cro (HTH), Fos/Jun (leucine zipper), and MyoD (bHLH)." },
+    { "time": "1:18:16", "seconds": 4696, "title": "Vernalization & Floral Gene Regulation", "description": "Explains vernalization as conferring flowering competence, FRIGIDA inhibition context, and ABC/ABCDE organ identity." },
+    { "time": "1:28:10", "seconds": 5290, "title": "Promoter Escape & Abortive Initiation", "description": "Evaluates statements on bacterial promoter escape and flags the incorrect claim about ~75 nt eukaryotic abortive transcripts." },
+    { "time": "1:34:42", "seconds": 5682, "title": "Wrap-Up: Translation & Next Session", "description": "Concludes with ribosome incorporation of 20 amino acids via tRNA charging and previews upcoming practice classes." }
+  ],
+  "study_notes": "## 1. Session Overview\n\nThis question-practice session (60 Days Challenge, CSIR NET Dec 2026) revises core **molecular biology**, **cytogenetics**, and selected **plant biology** concepts using poll-based problems modeled on multi-year exam patterns (notably referencing 2013 and 2022 question styles).\n\n---\n\n## 2. Bacteriophage Lambda: Lysogenic vs. Lytic Switch\n\n- **Temperate phage:** Bacteriophage λ can switch between **lysogenic** and **lytic** modes.\n- **Mutual repression (Cro vs. cI):**\n  - **`cI` repressor** inhibits `cro` → maintains **lysogeny**.\n  - **`Cro` repressor** inhibits `cI` → drives the **lytic** cycle.\n  - *(Note: Auto-captions printed 'agonist'; biologically these proteins are **mutually antagonistic**.)*\n- **Key regulatory cascade noted:** Establishment of `cI` expression begins from the **promoter for repressor establishment (`PRE`)** with input from auxiliary regulators mentioned in the lecture (`N`, `CII`, `CIII`), while **`Q`** acts in lytic activation *(verify exact slide diagram for `PRE`/`CII`/`CIII`/`Q` arrows)*.\n\n---\n\n## 3. Reciprocal Translocation Heterozygote Segregation\n\n- **Definition:** Breakage and exchange of segments between two **non-homologous chromosomes** (Chromosome 1 and Chromosome 2, distinct from maternal/paternal homologs) with no net initial gene loss.\n- **Segregation outcomes:**\n\n| Segregation Pattern | Chromosomes Going to Each Pole | Gamete Viability |\n| :--- | :--- | :--- |\n| **Alternate** | `N1 + N2` to one pole; `T1 + T2` to the opposite pole | **Viable / Balanced** (complete gene complement) |\n| **Adjacent-1** | One normal + one translocated per pole | **Non-viable** (duplications/deletions) |\n| **Adjacent-2** | One normal + one translocated per pole | **Non-viable** (duplications/deletions) |\n\n---\n\n## 4. DNA Replication, Repair & Damage Bypass\n\n- **Bacterial Replication Origin:** Bacterial chromosomal DNA (main genome) carries a **single origin of replication**.\n- **DNA Polymerase Priming Requirement:** Extension occurs only when a **free `3'-OH` end** is base-paired against an available **template strand**, enabling **phosphodiester bond** synthesis.\n- **Nucleotide Excision Repair (NER):** Handles heavily damaged DNA caused by **UV irradiation**.\n- **Translesion Synthesis (TLS) / Damage Bypass:**\n  - When a replicative polymerase stalls at a **thymine–thymine dimer**, it is replaced by a specialized TLS polymerase such as **`DNA Pol η` (eta)** or **`DNA Pol IV`** *(as noted in lecture)* to bypass the lesion.\n  - Distinct from direct damage reversal and excision repair.\n\n---\n\n## 5. Transcription Factor DNA-Binding Motifs\n\n| Transcription Factor / Protein | DNA-Binding Domain / Motif | Key Feature Mentioned |\n| :--- | :--- | :--- |\n| **`TFIIIA`** | **Zinc finger (`C2H2`)** | Two cysteines + two histidines coordinating $\\text{Zn}^{2+}$ |\n| **`Lac` repressor, `λ` repressor, `Cro`** | **Helix-Turn-Helix (HTH)** | Two $\\alpha$-helices linked by a short turn |\n| **`Fos`, `Jun`** | **Leucine zipper** | Dimerizing helices gripping DNA |\n| **`MyoD`** | **Basic Helix-Loop-Helix (bHLH)** | Basic DNA-contact region + HLH dimerization |\n\n*(Note: Confirm exact option numbering against lecture slides where the lecturer briefly swapped 'turn' vs 'loop' orally while reading `MyoD`.)*\n\n---\n\n## 6. tRNA Charging, Histone Variants & Chromosomal Ploidy\n\n- **Aminoacyl-tRNA Synthetase:** Possesses both a **catalytic site** (charging) and an **editing site** (proofreading). Specificity relies **primarily on acceptor-arm residues**, not solely on the anticodon.\n  - **Exam strategy:** Beware of statements containing absolute words like *\"only\"*—they are frequently incorrect.\n- **Histone Variants:** Variants exist across all five histone classes (lecture recommends preparing a personal summary chart).\n- **Polyploidy Definitions:**\n  - **Autopolyploidy:** More than two complete chromosome sets derived from the **same parental species**.\n  - **Allopolyploidy:** Extra complete chromosome sets derived from **different species**.\n\n$$\n\\text{Human diploid } (2n) = 46 \\text{ chromosomes (2 complete sets)}\n$$\n\n---\n\n## 7. Plant Biology Highlights & Promoter Escape\n\n- **Systemic Acquired Resistance (SAR):**\n  - **Salicylic acid (SA)** induces SAR but is metabolized/inactivated by **salicylate hydroxylase** *(exact breakdown product truncated in digest—verify on slide)*.\n  - **`INA`** (isonicotinic acid derivative) is **not** degraded by salicylate hydroxylase and can still trigger SAR.\n- **Vernalization & Floral Development:**\n  - Vernalization makes a plant **competent to flower** (it does not guarantee absolute flowering alone).\n  - Floral gene regulation references `FRIGIDA` activation of a floral repressor *(supplementary context: `FLC`)*, followed downstream by **ABC / ABCDE floral organ identity genes** (sepals, petals, stamens, carpels) acting in combination.\n- **Promoter Escape & Abortive Initiation:**\n  - In prokaryotes, abortive initiation produces short transcripts of approximately **10 nucleotides**.\n  - A statement claiming eukaryotic abortive initiation produces ~**75-nucleotide** transcripts is flagged as **incorrect** in the lecture.\n\n---\n\n## 8. Key Definitions & Exam Takeaways\n- **Alternate Segregation:** Balanced meiotic disjunction of reciprocal translocation chromosomes (`N1+N2` and `T1+T2`).\n- **TLS Polymerase:** Specialized DNA polymerase capable of synthesizing across bulky/dimerized template lesions.\n- **Exam Tip:** Flag extreme qualifiers (*only*, *always*, *never*) and check both priming (`3'-OH`) and template availability in DNA-synthesis assays.",
+  "key_concepts": [
+    {
+      "name": "Cro–cI Mutual Repression",
+      "definition": "Antagonistic regulatory switch governing lysogeny vs lysis in bacteriophage lambda.",
+      "explanation": "cI repressor inhibits cro expression to maintain the lysogenic state, while Cro inhibits cI to promote lytic growth. Establishment of cI involves PRE.",
+      "importance": "Core prokaryotic gene-regulation paradigm tested frequently in CSIR NET.",
+      "relatedConcepts": ["Bacteriophage Lambda", "PRE Promoter", "CII/CIII"],
+      "source": "lecture"
+    },
+    {
+      "name": "Reciprocal Translocation Segregation",
+      "definition": "Meiotic distribution patterns of normal (N1, N2) and translocated (T1, T2) chromosomes in a heterozygote.",
+      "explanation": "Adjacent-1 and Adjacent-2 segregations yield unbalanced, non-viable gametes. Only alternate segregation (N1+N2 together; T1+T2 together) preserves the complete gene set.",
+      "importance": "Explains semisterility and viability patterns in translocation heterozygotes.",
+      "relatedConcepts": ["Non-homologous Chromosomes", "Alternate Segregation", "Adjacent-1/2"],
+      "source": "lecture"
+    },
+    {
+      "name": "Translesion Synthesis (TLS)",
+      "definition": "DNA damage-bypass process using specialized polymerases when replicative enzymes stall.",
+      "explanation": "At lesions like thymine-thymine dimers, polymerases such as Pol η (eta) or Pol IV temporarily replace the replicative polymerase to bypass damage, distinct from NER.",
+      "importance": "High-yield distinction among damage reversal, excision repair (NER), and damage bypass.",
+      "relatedConcepts": ["DNA Pol η", "DNA Pol IV", "NER"],
+      "source": "lecture"
+    },
+    {
+      "name": "TF DNA-Binding Motifs",
+      "definition": "Conserved structural domains enabling transcription factors to recognize specific DNA sequences.",
+      "explanation": "Includes C2H2 zinc fingers (TFIIIA), helix-turn-helix (Lac/λ repressor, Cro), leucine zipper (Fos/Jun), and basic helix-loop-helix (MyoD).",
+      "importance": "Classic match-the-following topic across molecular biology exams.",
+      "relatedConcepts": ["TFIIIA", "Leucine Zipper", "bHLH", "HTH"],
+      "source": "lecture"
+    },
+    {
+      "name": "Autopolyploidy vs Allopolyploidy",
+      "definition": "Two forms of polyploidy distinguished by whether extra chromosome sets come from one or multiple species.",
+      "explanation": "Autopolyploidy involves >2 sets from the same parental species; allopolyploidy combines chromosome sets from different species.",
+      "importance": "Fundamental cytogenetics distinction affecting fertility and speciation.",
+      "relatedConcepts": ["Euploidy", "Complete Chromosome Set"],
+      "source": "lecture"
+    },
+    {
+      "name": "Aminoacyl-tRNA Synthetase Editing & Recognition",
+      "definition": "Enzymatic charging of tRNA with its cognate amino acid coupled with proofreading.",
+      "explanation": "Uses distinct catalytic and editing sites; charging specificity is largely encoded in the acceptor stem residues rather than exclusively in the anticodon.",
+      "importance": "Demonstrates how molecular fidelity is enforced and illustrates 'only'-word MCQ traps.",
+      "relatedConcepts": ["Acceptor Arm", "Anticodon", "Translation Fidelity"],
+      "source": "lecture"
+    },
+    {
+      "name": "SAR Induction by SA vs INA",
+      "definition": "Plant immune priming triggered by salicylic acid or its synthetic analog INA.",
+      "explanation": "Salicylate hydroxylase degrades SA and blocks SA-induced SAR, but cannot degrade INA, allowing INA to still establish SAR.",
+      "importance": "Tests experimental reasoning in plant defense signaling.",
+      "relatedConcepts": ["Salicylic Acid", "Salicylate Hydroxylase", "INA"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# CSIR NET Question Practice (a284g2zCUQ0)\n## 1. Lambda Phage Switch\n- cI repressor blocks Cro → Lysogeny\n- Cro blocks cI → Lysis\n- PRE establishes cI (with N, CII, CIII; Q in lytic)\n## 2. Cytogenetics & Ploidy\n- Reciprocal translocation heterozygote\n  - Alternate (N1+N2 / T1+T2) → Viable\n  - Adjacent-1 & Adjacent-2 → Non-viable\n- Polyploidy\n  - Autopolyploidy: same species\n  - Allopolyploidy: different species\n## 3. DNA Replication, Repair & Transcription\n- Bacterial chromosome: single oriC\n- Priming: requires template + free 3'-OH\n- NER: heavy UV damage\n- TLS bypass: Pol η / Pol IV (thymine dimers)\n- Promoter escape: bacterial abortive ~10 nt (not ~75 nt in eukaryotes)\n## 4. Proteins, Motifs & Translation\n- TFIIIA: C2H2 zinc finger\n- Lac/λ repressor, Cro: HTH\n- Fos/Jun: Leucine zipper\n- MyoD: bHLH\n- Aminoacyl-tRNA synthetase: catalytic + editing sites; acceptor arm specificity\n- Histone variants across all 5 classes\n## 5. Plant Biology\n- SAR: SA degraded by salicylate hydroxylase; INA resistant\n- Vernalization: induces flowering competence\n- Floral organs: ABC / ABCDE genes",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "In a heterozygote carrying a reciprocal translocation between non-homologous chromosomes 1 and 2, which meiotic segregation pattern yields balanced, viable gametes?",
+      "options": ["Adjacent-1 segregation only", "Adjacent-2 segregation only", "Alternate segregation (N1+N2 and T1+T2)", "Both Adjacent-1 and Adjacent-2 segregations"],
+      "answerIndex": 2,
+      "explanation": "As explained at 09:19–14:58, both Adjacent-1 and Adjacent-2 produce unbalanced, non-viable gametes, whereas alternate segregation keeps N1+N2 together and T1+T2 together with a full gene complement."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which transcription factor is correctly paired with its DNA-binding motif?",
+      "options": ["TFIIIA — Leucine zipper", "MyoD — C2H2 zinc finger", "Fos/Jun — Leucine zipper", "Cro — Basic helix-loop-helix"],
+      "answerIndex": 2,
+      "explanation": "The session matches TFIIIA to C2H2 zinc finger, Cro and Lac/lambda repressors to helix-turn-helix (HTH), Fos/Jun to leucine zipper, and MyoD to basic helix-loop-helix (bHLH) (1:09:44–1:15:20)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "A transgenic plant expressing salicylate hydroxylase cannot sustain salicylic acid (SA)–mediated SAR. Why does treating this plant with INA still induce SAR?",
+      "options": ["INA activates Cro/cI repression", "Salicylate hydroxylase does not metabolize INA", "INA converts into salicylic acid in the nucleus", "INA blocks vernalization competence"],
+      "answerIndex": 1,
+      "explanation": "According to the experimental question discussed at 1:04:27–1:07:18, salicylate hydroxylase breaks down salicylic acid but leaves INA intact, so INA still triggers systemic acquired resistance."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Distinguish between Nucleotide Excision Repair (NER) and Translesion Synthesis (TLS) as discussed in the lecture.",
+      "modelAnswer": "NER excises and repairs heavily damaged DNA lesions caused by UV irradiation. By contrast, TLS is a damage-bypass strategy in which the stalled replicative DNA polymerase is replaced by a specialized bypass polymerase (such as DNA Pol η or Pol IV) to synthesize past lesions like thymine-thymine dimers.",
+      "explanation": "Separates excision-based repair (17:50) from lesion-bypass replication (23:44–26:14)."
+    },
+    {
+      "type": "definition",
+      "difficulty": "easy",
+      "question": "Define autopolyploidy and allopolyploidy in terms of parental species origin.",
+      "modelAnswer": "Autopolyploidy occurs when more than two complete chromosome sets originate from the same parental species. Allopolyploidy occurs when complete chromosome sets from different species combine and undergo duplication.",
+      "explanation": "Directly matches the distinction presented at 53:51–56:24."
+    },
+    {
+      "type": "application",
+      "difficulty": "hard",
+      "question": "Why is the statement 'tRNA charging specificity is determined solely by the anticodon arm' incorrect, and what general exam-solving lesson does the lecturer draw from it?",
+      "modelAnswer": "Aminoacyl-tRNA synthetases rely heavily on specific residues in the acceptor arm (and only in certain tRNAs on the anticodon) alongside catalytic and editing sites to achieve accurate charging. The lecturer warns that absolute terms such as 'only' or 'solely' are frequently false in CSIR NET statements.",
+      "explanation": "Combines the structural explanation (46:08–47:08) with the MCQ elimination strategy (1:00:37–1:01:38)."
+    }
+  ]
+}

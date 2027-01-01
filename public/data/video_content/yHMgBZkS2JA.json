@@ -1,0 +1,205 @@
+{
+  "video_id": "yHMgBZkS2JA",
+  "playlist_id": "youtube-PLVcfKAZOewNk",
+  "subject_id": "cell-biology",
+  "title": "Practice Session | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Digest contains 61 evenly sampled 30-second blocks out of 132 across a 2:01:10 live session.",
+    "Auto-caption phonetic renderings normalized: 'स्मैट सिक्स/फोर' → SMAD6/SMAD4 (05:21), 'एडेनाइल साइक्लेज' → adenylyl cyclase (13:19), 'जी अल्फा एस' → Gαs (13:19), 'आई टेम' → ITAM (28:23), 'बाइफिलोमाइसिन' → bafilomycin (59:40), 'डाई स्टेरॉइड' → distearoyl (1:14:19), 'फ्लिप एसेस' → flippase (1:28:14).",
+    "At 24:27, the lecturer explicitly corrects an earlier answer-key oversight, confirming both botulism and cholera are foodborne.",
+    "At 1:14:19, the lecturer briefly says '34' for 18+18 and immediately corrects herself to '36' carbons for distearoyl.",
+    "At 1:46:21, the lecturer marks one question ('regenerated / disappears') as doubtful to verify later; it is excluded from firm quiz takeaways.",
+    "At 1:52:44, the lecturer mentions Inheritance Biology topics recommended regardless of post-merger paper shifts (Mendelian basics, pedigree analysis, extrachromosomal inheritance, tetrad analysis)."
+  ],
+  "summary": {
+    "overview": "A 2 hour 1 minute mixed practice session from the 60 Days Challenge bridging Cell Signalling, Immunology, and core Cell Biology. It works through TGF-β/Activin SMAD signaling, toxin mechanisms (cholera/pertussis), chimeric nuclear receptor logic, TCR/BCR/Th17 comparisons, CDK licensing control, autophagy and bafilomycin A lysosomal inhibition, lipid melting temperature (Tm) calculations, lipid stoichiometry, Golgi-to-plasma-membrane topological sorting, differential centrifugation, and SRP composition.",
+    "mainTopics": [
+      "Activin/TGF-β SMAD signaling (Co-SMAD4 vs. inhibitory SMAD6)",
+      "Antibody detection (anti-isotypic secondary antibodies) & BCR vs. TCR / Th17 immunology tables",
+      "Bacterial toxin signaling: cholera toxin ADP-ribosylation of Gαs vs. pertussis toxin",
+      "Hybrid/chimeric receptor (X ligand-binding + Y DNA-binding) signal-response logic",
+      "Cell cycle control: G1 low-CDK licensing vs. S-phase high-CDK firing, Rb–E2F, and G2 synthesis of M-phase CDK",
+      "Autophagy, bafilomycin A inhibition of vacuolar H+-ATPase, and GFP localization assays",
+      "Membrane biophysics: RBC integral vs. peripheral proteins, fatty acid Tm (dipalmitoyl vs. distearoyl), lipid ratio math, planar cholesterol, and FRAP",
+      "Topological sorting of glycolipids/sphingomyelin, differential centrifugation (10,000 g vs. 100,000 g), SRP composition, and pH ion exchange"
+    ],
+    "importantExplanations": [
+      "In Activin/TGF-β signaling, phosphorylated R-SMAD partners with Co-SMAD4 to enter the nucleus and drive transcription, whereas SMAD6 is an inhibitory SMAD that blocks signaling.",
+      "Cholera toxin ADP-ribosylates Gαs, locking adenylyl cyclase in a constitutively active state that raises cAMP and causes intestinal ion/water loss (diarrhea).",
+      "For a hybrid receptor H bearing X's ligand-binding domain and Y's DNA-binding domain, ligand X triggers response Y; ligand Y cannot bind H and produces no response.",
+      "Replication licensing requires temporal separation: low CDK activity in G1 permits helicase/pre-RC loading, while high CDK activity in S phase initiates replication and prevents reloading.",
+      "Longer saturated fatty acid chains pack more tightly, lowering fluidity and raising melting temperature (Tm): distearoyl (18+18=36 carbons) has lower fluidity and higher Tm than dipalmitoyl (16+16=32 carbons).",
+      "SRP is a cytosolic ribonucleoprotein complex (RNA + protein), NOT an integral membrane protein."
+    ],
+    "keyTakeaways": [
+      "Secondary antibodies recognizing a primary antibody's constant region are anti-isotypic.",
+      "DNA repair genes protect against cancer; loss of pro-apoptotic genes promotes cell survival and cancer.",
+      "Bafilomycin A inhibits proton-ATPase, disrupting lysosomal acidification/function and altering cargo localization.",
+      "RBC membrane extraction releases peripheral spectrin into supernatant, whereas integral Band 3 and glycophorin stay in the membrane pellet.",
+      "Glycolipids and sphingomyelin destined for the outer plasma membrane leaflet must face the vesicle/Golgi lumen before fusion."
+    ],
+    "finalSummary": "This practice session reinforces high-value quantitative and experimental reasoning across Cell Signalling and Cell Biology: parsing chimeric-receptor matrices, computing fatty-acid chain lengths for Tm ranking, solving cholesterol:sphingolipid ratio problems, interpreting bafilomycin A and differential-centrifugation readouts, and keeping immunological tables (BCR vs. TCR, Th17) sharp alongside a firm reminder on SRP composition and replication licensing."
+  },
+  "timestamps": [
+    { "time": "00:51", "seconds": 51, "title": "Session Introduction", "description": "Introduces the mixed Cell Signalling and Cell Biology practice session for CSIR NET Dec 2026." },
+    { "time": "04:18", "seconds": 258, "title": "Activin / TGF-β SMAD Signalling", "description": "Distinguishes Co-SMAD4 (nuclear transcriptional complex) from inhibitory SMAD6." },
+    { "time": "07:06", "seconds": 426, "title": "Anti-Isotypic Secondary Antibodies", "description": "Explains routine secondary antibody detection targeting primary antibody isotypes." },
+    { "time": "10:29", "seconds": 629, "title": "DNA Repair vs. Pro-Apoptotic Genes", "description": "Contrasts tumor-protective DNA repair with cancer-promoting loss of pro-apoptotic genes." },
+    { "time": "13:19", "seconds": 799, "title": "Cholera Toxin & Pertussis Toxin", "description": "ADP-ribosylation of Gαs locks adenylyl cyclase ON, elevating cAMP and causing diarrhea." },
+    { "time": "17:13", "seconds": 1033, "title": "Chimeric Receptor (H) Response Logic", "description": "Hybrid receptor with ligand-binding domain X and DNA-binding domain Y converts signal X into response Y." },
+    { "time": "23:15", "seconds": 1395, "title": "CAMs Summary", "description": "Quick review: integrins (ECM), cadherins (Ca2+-dependent), Ig superfamily, and selectins." },
+    { "time": "24:27", "seconds": 1467, "title": "Correction: Botulism & Cholera", "description": "Speaker clarifies that both botulism and cholera are foodborne diseases." },
+    { "time": "27:22", "seconds": 1642, "title": "BCR vs. TCR, CD3 ITAMs & Th17 Cells", "description": "Reviews BCR/TCR tables, CD3 ITAM signaling, CD28/CTLA-4/PD-1, and Th17 cytokines (IL-17, IL-22 → neutrophils, autoimmunity)." },
+    { "time": "34:46", "seconds": 2086, "title": "Caspase Pairing Evaluation", "description": "Identifies the incorrect statement concerning caspase-3 vs. caspase-9 pairing." },
+    { "time": "38:28", "seconds": 2308, "title": "FRAP Recovery Ranking", "description": "Ranks protein B as fastest-recovering and matches most appropriate membrane-localization options." },
+    { "time": "44:10", "seconds": 2650, "title": "CDK Licensing Paradox (G1 vs. S)", "description": "Low CDK in G1 enables loading; high CDK in S phase initiates DNA replication." },
+    { "time": "53:53", "seconds": 3233, "title": "Rb–E2F Cell-Cycle Arrest Check", "description": "Analyzes why disrupting Rb–E2F binding promotes progression rather than causing arrest." },
+    { "time": "54:54", "seconds": 3294, "title": "Autophagy & Autophagosome", "description": "Describes sequestering non-functional cellular components in an autophagosome for lysosomal degradation." },
+    { "time": "59:40", "seconds": 3580, "title": "Bafilomycin A & Proton-ATPase", "description": "Inhibiting H+-ATPase blocks lysosomal function and stalls GFP-tagged cargo localization." },
+    { "time": "1:05:17", "seconds": 3917, "title": "RBC Integral vs. Peripheral Proteins", "description": "Band 3 and glycophorin are integral; spectrin is peripheral and extracted into supernatant." },
+    { "time": "1:09:48", "seconds": 4188, "title": "Fatty Acid Carbon Lengths & Tm", "description": "Counts palmitate (16:0), stearate (18:0), dipalmitoyl (32), and distearoyl (36) to rank lowest fluidity / highest Tm." },
+    { "time": "1:21:05", "seconds": 4865, "title": "M-Phase CDK Activation", "description": "Synthesized in G2 (not M); activated by adding activating phosphate and removing inhibitory phosphate." },
+    { "time": "1:27:10", "seconds": 5230, "title": "Topological Sorting to Outer Leaflet", "description": "Glycolipids and sphingomyelin orient toward the Golgi/vesicle lumen to end up on the outer plasma membrane half." },
+    { "time": "1:33:09", "seconds": 5589, "title": "Lipid Mass Ratio Calculation", "description": "Solves 2x(40) + x(60) equation yielding x = 25 (50 cholesterol, 25 sphingolipid)." },
+    { "time": "1:35:35", "seconds": 5735, "title": "FRAP Core Use", "description": "Direct recall: FRAP studies lateral diffusion of proteins." },
+    { "time": "1:38:08", "seconds": 5888, "title": "Differential Centrifugation & Western Blot", "description": "Interprets 10,000 g vs. 100,000 g pellets/supernatants with antibody blotting to deduce membrane localization." },
+    { "time": "1:44:55", "seconds": 6295, "title": "Planar Cholesterol Filling Voids", "description": "Cholesterol molecules fill gaps between sphingolipids to stabilize rigid lipid raft regions." },
+    { "time": "1:55:33", "seconds": 6933, "title": "SRP Composition (Incorrect Option)", "description": "SRP contains both RNA and protein (ribonucleoprotein); it is NOT an integral membrane protein." },
+    { "time": "1:59:40", "seconds": 7180, "title": "Basic vs. Acidic pH Ion Exchange", "description": "Contrasts bicarbonate export / Cl- import in basic pH against the acidic pH ion-transport case." }
+  ],
+  "study_notes": "## 1. Lecture Overview\n\nA mixed **Cell Signalling + Cell Biology + Immunology** problem-solving session featuring experimental interpretation, quantitative lipid calculations, and high-yield conceptual tables.\n\n---\n\n## 2. Signalling Pathways, Toxins & Chimeric Receptors\n\n- **Activin / TGF-β (`SMAD`):** Phosphorylated R-SMAD binds **`SMAD4`** to enter the nucleus and activate transcription. **`SMAD6`** is an **inhibitory SMAD** (does not activate transcription).\n- **Cholera toxin:** Catalyzes **ADP-ribosylation of `Gαs`** → adenylyl cyclase remains constitutively active → elevated `cAMP` → intestinal ion & water loss (diarrhea).\n- **Hybrid / Chimeric Receptor `H`:**\n  - Ligand-binding domain from **`X`** + DNA-binding domain from **`Y`**.\n  - Signal `X` binds `H` → activates **`Y`-specific output**.\n  - Signal `Y` cannot bind `H` → **no output**.\n- **Cancer-gene logic:** Functional **DNA repair genes** prevent cancer; loss-of-function of **pro-apoptotic genes** lets damaged cells survive and promotes cancer.\n\n---\n\n## 3. Immunology Quick Tables\n\n- **Secondary antibodies** recognizing a primary antibody's constant region are **anti-isotypic**.\n- **TCR co-receptors/checkpoints:** `CD3` contains **`ITAM`** motifs; `CD28`, `CTLA-4`, and `PD-1` modulate signal transduction.\n- **`Th17` cells:** Release **`IL-17`** and **`IL-22`** → activate **neutrophils** to attack extracellular pathogens; also implicated in **autoimmunity**.\n- **Key correction (`24:27`):** Both **botulism** and **cholera** are foodborne.\n\n---\n\n## 4. Cell Cycle Licensing & Protein Degradation\n\n### Replication Licensing Paradox\n| Phase | CDK Activity | Functional Outcome |\n| :--- | :---: | :--- |\n| **`G1`** | **Low** | Permits **loading** of helicase / pre-RC |\n| **`S`** | **High** | Fires **DNA replication** & inhibits re-loading |\n\n- **M-phase CDK** is synthesized in **`G2`** (not M) and fully activated via **activating phosphorylation + removal of inhibitory phosphate**.\n- **Autophagy:** Non-functional cellular components are engulfed by an **autophagosome** for degradation by the **lysosome**.\n- **Bafilomycin A:** Inhibitor of the **proton (`H+`) ATPase** — disrupts lysosomal acidification/function and traps targeted GFP fusion cargo.\n\n---\n\n## 5. Membrane Biophysics & Quantitative Problems\n\n### RBC Membrane Extraction\n- **Integral proteins:** `Band 3`, `glycophorin` (remain with membrane fraction).\n- **Peripheral protein:** `Spectrin` (released into supernatant after extraction).\n\n### Fatty Acid Chain Length vs. $T_m$ & Fluidity\n- Palmitate = `C16:0` → **Dipalmitoyl (`DP`)** = $16 + 16 = 32$ carbons.\n- Stearate = `C18:0` → **Distearoyl (`DS`)** = $18 + 18 = 36$ carbons *(no double bonds)*.\n- **Rule:** Longer saturated chains → lower fluidity → **higher melting temperature ($T_m$)**. Thus `DS` has the **lowest fluidity and highest $T_m$**.\n\n### Lipid Ratio Problem (`1:33:09`)\n$$2x(40) + x(60) = 80x + 60x = 140x \\implies x = 25$$\n- **Cholesterol** ($2x$) = **50**, **Sphingolipid** ($x$) = **25**.\n\n### Cholesterol, Topological Sorting & SRP\n- **Planar cholesterol** fills **voids (gaps)** between sphingolipids, rigidifying **lipid rafts**.\n- **Membrane topology:** Vesicle lumen = future **extracellular side**. Glycolipids and sphingomyelin must face the **lumen** (with **flippase** moving outer-side species inward if needed) to land on the **outer half of the plasma membrane**.\n- **`SRP` (Signal Recognition Particle):** **Ribonucleoprotein (RNA + protein)** — **NOT** an integral membrane protein.\n- **pH exchange:** Basic pH drives **bicarbonate export / `Cl-` import** (opposite to the acidic-pH direction).\n\n---\n\n## 6. Examination-Oriented Summary\n1. Use the **\"most appropriate answer\"** strategy when multiple options seem partially true.\n2. Remember **`SMAD4` = Co-SMAD**, **`SMAD6` = inhibitory**.\n3. Verify quantitative lipids step-by-step (carbon sum for $T_m$, $2x:x$ algebra for raft ratios).\n4. Recommended **Inheritance Biology** priorities noted by lecturer (`1:52:44`): Mendelian basics, pedigree analysis, extrachromosomal inheritance, and tetrad analysis.",
+  "key_concepts": [
+    {
+      "name": "Co-SMAD4 vs. Inhibitory SMAD6",
+      "definition": "Opposing intracellular effectors in Activin/TGF-β signaling.",
+      "explanation": "SMAD4 complexes with phosphorylated R-SMAD to enter the nucleus and drive transcription, whereas SMAD6 acts as an inhibitory SMAD.",
+      "importance": "Core TGF-β pathway distinction tested directly in MCQs.",
+      "relatedConcepts": ["Activin", "TGF-β", "Phosphorylation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Cholera Toxin (ADP-Ribosylation of Gαs)",
+      "definition": "Bacterial toxin locking Gs signaling permanently active.",
+      "explanation": "ADP-ribosylation of Gαs keeps adenylyl cyclase active, driving continuous cAMP synthesis, intestinal contraction, and ion/water loss (diarrhea).",
+      "importance": "Classic toxin-mechanism problem in Unit 4.",
+      "relatedConcepts": ["Adenylyl Cyclase", "cAMP", "Pertussis Toxin"],
+      "source": "lecture"
+    },
+    {
+      "name": "Chimeric Nuclear Receptor Logic",
+      "definition": "Domain-swap test separating ligand specificity from DNA-response specificity.",
+      "explanation": "A hybrid receptor with ligand-binding domain X and DNA-binding domain Y responds only to signal X and produces the transcriptional outcome of Y.",
+      "importance": "High-yield experimental reasoning question style.",
+      "relatedConcepts": ["Ligand-Binding Domain", "DNA-Binding Domain"],
+      "source": "lecture"
+    },
+    {
+      "name": "Replication Licensing (Low G1 vs. High S CDK)",
+      "definition": "Two-step CDK oscillation ensuring DNA replicates exactly once per cycle.",
+      "explanation": "Low CDK in G1 permits helicase/pre-RC loading; high CDK in S phase initiates replication while inhibiting new loading.",
+      "importance": "Prevents re-replication error questions in cell-cycle regulation.",
+      "relatedConcepts": ["Pre-RC", "G2 M-Phase CDK Synthesis"],
+      "source": "lecture"
+    },
+    {
+      "name": "Bafilomycin A & Autophagy",
+      "definition": "Chemical inhibition of proton ATPase disrupting lysosomal degradation of autophagosomes.",
+      "explanation": "Damaged cellular components are wrapped into autophagosomes destined for lysosomes. Blocking H+-ATPase with bafilomycin A abolishes lysosomal function and alters cargo localization.",
+      "importance": "Tests drug-target interpretation in organelle-trafficking assays.",
+      "relatedConcepts": ["Autophagosome", "H+-ATPase", "Lysosome"],
+      "source": "lecture"
+    },
+    {
+      "name": "Fatty Acid Chain Length vs. Tm",
+      "definition": "Inverse relationship between saturated hydrocarbon length and membrane fluidity.",
+      "explanation": "Distearoyl (18+18=36 carbons) is longer than dipalmitoyl (16+16=32 carbons), giving lower fluidity and a higher melting temperature (Tm).",
+      "importance": "Classic quantitative membrane biophysics ranking.",
+      "relatedConcepts": ["Palmitate", "Stearate", "Lipid Rafts"],
+      "source": "lecture"
+    },
+    {
+      "name": "Membrane Topology & Outer-Leaflet Sorting",
+      "definition": "Orientation equivalence between Golgi/vesicle lumen and extracellular plasma membrane leaflet.",
+      "explanation": "Glycolipids and sphingomyelin targeted to the outer half of the plasma membrane must orient toward the vesicle lumen prior to exocytic fusion.",
+      "importance": "Tested with orientation diagrams and flippase requirements.",
+      "relatedConcepts": ["Flippase", "Sphingomyelin", "Glycolipid"],
+      "source": "lecture"
+    },
+    {
+      "name": "SRP Ribonucleoprotein Composition",
+      "definition": "Signal Recognition Particle composed of both RNA and protein.",
+      "explanation": "SRP is a soluble/cytosolic ribonucleoprotein complex—NOT an integral membrane protein.",
+      "importance": "Common Part B negative ('which is incorrect') MCQ.",
+      "relatedConcepts": ["ER Targeting", "Sec61"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Cell Signalling & Cell Biology Practice (yHMgBZkS2JA)\n## 1. Signalling & Toxins\n- Activin/TGF-β: SMAD4 (nuclear Co-SMAD) vs SMAD6 (inhibitory)\n- Cholera toxin: ADP-ribosylates Gαs → ↑cAMP → diarrhea\n- Hybrid receptor H (LBD-X + DBD-Y): signal X → output Y\n- Cancer genes: DNA repair protects; ↓pro-apoptotic promotes\n## 2. Immunology Quick Checks\n- Secondary Ab: anti-isotypic\n- TCR/CD3 ITAMs, CD28/CTLA-4/PD-1\n- Th17: IL-17, IL-22 → neutrophils, autoimmunity\n- Both botulism & cholera are foodborne\n## 3. Cell Cycle & Autophagy\n- G1 low CDK → loading; S high CDK → replication\n- M-phase CDK made in G2\n- Autophagosome → lysosome\n- Bafilomycin A blocks H+-ATPase\n## 4. Membrane Biophysics & Math\n- RBC: Band 3 & glycophorin (integral); spectrin (peripheral)\n- Tm: Distearoyl (36C) > Dipalmitoyl (32C)\n- Lipid ratio: 2x(40)+x(60) → 50 cholesterol, 25 sphingolipid\n- Planar cholesterol fills raft voids\n- FRAP measures protein diffusion\n## 5. Sorting & SRP\n- Vesicle lumen = outer PM leaflet (glycolipid, sphingomyelin)\n- SRP = RNA + protein (NOT integral membrane protein)\n- Basic pH: HCO3- export / Cl- import",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "A hybrid nuclear receptor H contains the ligand-binding domain of receptor X and the DNA-binding domain of receptor Y. What happens when ligand X is supplied to cells expressing only H?",
+      "options": [
+        "No binding and no response",
+        "Ligand X binds H and activates receptor X target genes",
+        "Ligand X binds H and activates receptor Y target genes",
+        "Ligand X irreversibly destroys receptor H"
+      ],
+      "answerIndex": 2,
+      "explanation": "As worked through at 17:13–19:48, the ligand-binding domain (X) dictates signal recognition while the DNA-binding domain (Y) dictates the transcriptional response."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which statement about the Signal Recognition Particle (SRP) is INCORRECT?",
+      "options": [
+        "It contains RNA",
+        "It contains protein",
+        "It is a ribonucleoprotein complex",
+        "It is an integral membrane protein"
+      ],
+      "answerIndex": 3,
+      "explanation": "At 1:55:33, the lecture explicitly notes SRP contains RNA and protein (ribonucleoprotein) and is NOT an integral membrane protein."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Comparing fully saturated dipalmitoyl (16 + 16 carbons) and distearoyl (18 + 18 carbons) phospholipids, which has the higher melting temperature (Tm) and why?",
+      "options": [
+        "Dipalmitoyl, because shorter chains resist melting",
+        "Distearoyl, because longer saturated chains reduce fluidity and require a higher Tm",
+        "Both have identical Tm because neither contains double bonds",
+        "Dipalmitoyl, because 32 carbons pack more tightly than 36"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 1:14:19–1:15:22, distearoyl (36 carbons) is ranked lowest in fluidity and therefore requires the highest Tm."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "What is the cellular target directly inhibited by bafilomycin A?",
+      "options": ["Na+/K+-ATPase", "Proton (H+) ATPase", "Adenylyl cyclase", "SCF ubiquitin ligase"],
+      "answerIndex": 1,
+      "explanation": "At 59:40, bafilomycin A is defined as an inhibitor of the proton ATPase, preventing normal lysosomal function."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Explain how cholera toxin leads to persistent cAMP elevation and diarrhea.",
+      "modelAnswer": "Cholera toxin ADP-ribosylates the Gαs subunit, keeping adenylyl cyclase continuously active. This drives sustained cAMP production, causing intestinal cells to contract and lose ions and water, resulting in diarrhea.",
+      "explanation": "Directly grounded in the mechanism explained at 13:19."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "A lipid bilayer contains cholesterol and sphingolipid in a 2:1 molar ratio (2x cholesterol of molecular weight 40 and x sphingolipid of molecular weight 60). If total contribution solves 140x = 3500, find the counts of cholesterol and sphingolipid as solved in the lecture.",
+      "modelAnswer": "80x + 60x = 140x → x = 25. Therefore sphingolipid = 25 and cholesterol (2x) = 50.",
+      "explanation": "Matches the step-by-step algebra at 1:33:09–1:34:11 (note: total mass constant itself is implicit in the truncated snippet; verify exact slide prompt)."
+    }
+  ]
+}

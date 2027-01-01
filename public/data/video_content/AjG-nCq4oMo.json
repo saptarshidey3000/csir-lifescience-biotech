@@ -1,0 +1,195 @@
+{
+  "video_id": "AjG-nCq4oMo",
+  "playlist_id": "youtube-PLdrssI0Y3cR4",
+  "subject_id": "plant-physiology",
+  "title": "DNA replication part 1 | CSIR NET Life Science Dec 2026 | Sankalp JRF | Complete Concept | PW",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This JSON is grounded in a 61-block sampled transcript digest covering 00:00 to 1:23:43 (61/162 30-second blocks), providing thorough coverage of the lecture.",
+    "At 00:05:06, the scientist's name was omitted in the sampled snippet before 'isolated nuclein from discarded bandages / WBCs' (standard textbook credit: Friedrich Miescher, 1869).",
+    "At 00:22:39 and 00:27:18, auto-captions rendered 'Avery, MacLeod, and McCarty' as 'ए्री मैक्लियार्ड और मैकाटी' / 'मेकाटी'; at 00:30:28, 'Chargaff' as 'शार्गव'.",
+    "At 00:52:43, the lecturer corrected a live-board drawing omission at the C4 substituent of the pyrimidine ring; double-check exact ring tautomer drawings against final lecture PDF.",
+    "At 01:22:43, the lecturer states the phosphodiester bond forms from the upper 3'-OH to the lower 5'-phosphate ('3' to 5' direction of bond formation'). Standard CSIR exam phrasing defines nucleic acid polymerization polarity as 5' → 3' (new nucleotides attach to the growing 3'-OH end)."
+  ],
+  "summary": {
+    "overview": "Part 1 of Dr. Ankita Tripathi's Sankalp JRF DNA Replication series establishes the historical, structural, and chemical foundations required before studying replication enzymes. The lecture covers classic proof-of-DNA experiments (nuclein isolation, Griffith's transformation experiment, Avery–MacLeod–McCarty, Chargaff/Watson–Crick context), nitrogenous base chemistry (purines vs pyrimidines, N9 vs N1 glycosidic linkage, adenine/guanine/thymine/uracil distinctions), pentose sugars (deoxyribose vs ribose), phosphate charge, nucleosides vs nucleotides, and phosphoester/phosphoanhydride/phosphodiester bond formation.",
+    "mainTopics": [
+      "Historical discovery of nucleic acids: 'nuclein' from WBCs (bandages), DNA vs RNA overview",
+      "Griffith's transformation experiment in Streptococcus pneumoniae (S smooth encapsulated virulent vs R rough avirulent, 4 stages)",
+      "Avery, MacLeod, and McCarty biochemical characterization proving DNA is the transforming principle",
+      "Context for Chargaff's rules, X-ray diffraction, and Watson–Crick (1953) DNA model",
+      "Nitrogenous bases: heterocyclic aromatic double-ring purines (N9 linkage) vs single-ring pyrimidines (N1 linkage); T vs U methyl group",
+      "Pentose sugars (deoxyribose lacks 2' oxygen vs ribose) and phosphoric-acid-derived negative charge on DNA/RNA",
+      "Nucleoside (base + sugar) vs nucleotide (base + sugar + phosphate) and covalent bond types (N-glycosidic, phosphoester, phosphoanhydride)",
+      "Phosphodiester bond synthesis: condensation between 3'-OH and 5'-α-phosphate powered by phosphoanhydride cleavage"
+    ],
+    "importantExplanations": [
+      "Transformation requires free DNA to be physically present in the immediate environment of the recipient bacterium; if heat-killed S-strain DNA and live R-strain cells remain in separate tubes, no transformation occurs.",
+      "The smooth (S) strain of Streptococcus pneumoniae synthesizes a virulent polysaccharide capsule causing pneumonia, whereas the rough (R) strain lacks it; transformation transfers the ability to produce that smooth capsule.",
+      "Purines are double-ring heterocyclic aromatic bases linked to pentose sugar via their N9 nitrogen; pyrimidines are single-ring bases linked via their N1 nitrogen.",
+      "Thymine and uracil share the same core pyrimidine ring, differing solely by the presence of a methyl group on thymine that is absent in uracil.",
+      "Deoxyribose specifically lacks an oxygen atom at the 2' carbon compared to ribose; the phosphate group (from phosphoric acid) imparts net negative charge to both DNA and RNA.",
+      "Joining two nucleotides involves an attack of the 3'-OH on the incoming nucleotide's 5' α-phosphate with loss of water (forming a phosphoester bond), energized by cleavage of the high-energy phosphoanhydride bond. Two phosphoester linkages around the phosphate form the phosphodiester bond."
+    ],
+    "keyTakeaways": [
+      "Avery, MacLeod, and McCarty proved DNA—not protein or RNA—is Griffith's transforming principle.",
+      "Glycosidic bond atoms: Purine = N9; Pyrimidine = N1.",
+      "Adenine = 6-aminopurine; Guanine = 6-oxo (purine); Thymine = methylated uracil (DNA), Uracil lacks methyl group (RNA).",
+      "Nucleoside = sugar + base (N-glycosidic bond); Nucleotide = nucleoside + phosphate (phosphoester bond).",
+      "Phosphoanhydride bonds between α, β, and γ phosphates store/release the energy driving phosphodiester bond formation."
+    ],
+    "finalSummary": "This foundational lecture bridges genetics history and nucleic-acid chemistry—showing how Avery–MacLeod–McCarty established DNA as the transforming principle, how N9/N1 bases, 2'-deoxyribose, and negatively charged phosphates assemble into nucleotides, and how energy-coupled condensation links nucleotides via phosphodiester bonds—setting up Part 2 on replication enzymes and prokaryotic DNA replication."
+  },
+  "timestamps": [
+    { "time": "00:00", "seconds": 0, "title": "Series & Session Introduction", "description": "Dr. Ankita Tripathi opens DNA Replication Part 1 in the Sankalp JRF Dec 2026 series." },
+    { "time": "03:33", "seconds": 213, "title": "DNA & RNA Nucleic Acids", "description": "Introduces deoxyribonucleic acid (DNA) and ribonucleic acid (RNA)." },
+    { "time": "05:06", "seconds": 306, "title": "Discovery of 'Nuclein'", "description": "Acidic substance isolated from white blood cells (leukocytes) in discarded bandages (Friedrich Miescher, 1869)." },
+    { "time": "07:38", "seconds": 458, "title": "Defining Transformation", "description": "Introduces bacterial transformation as the core concept of Griffith's experiment." },
+    { "time": "09:10", "seconds": 550, "title": "Immediate Environment Requirement", "description": "External DNA fragment must lie in the immediate environment of the recipient bacterium." },
+    { "time": "12:16", "seconds": 736, "title": "Streptococcus pneumoniae Strains", "description": "Contrasts virulent and non-virulent strains causing/not causing pneumonia." },
+    { "time": "13:48", "seconds": 828, "title": "Smooth (S) vs Rough (R) Colonies", "description": "Distinguishes shiny smooth colonies from rough colonies." },
+    { "time": "15:20", "seconds": 920, "title": "Polysaccharide Capsule", "description": "S strain synthesizes a virulent polysaccharide capsule responsible for pathogenicity." },
+    { "time": "16:51", "seconds": 1011, "title": "Griffith's 4 Experimental Stages", "description": "Begins stage-by-stage walkthrough starting with live S-strain injection." },
+    { "time": "18:28", "seconds": 1108, "title": "Stage 2: Live R Strain", "description": "Mouse survives when injected with live avirulent R strain." },
+    { "time": "19:28", "seconds": 1168, "title": "Stage 4: Transformation Combination", "description": "Combines heat-killed S strain with live R strain." },
+    { "time": "21:04", "seconds": 1264, "title": "Death of Mouse & Mystery Factor", "description": "Mouse dies, proving an unknown factor transformed R into virulent S." },
+    { "time": "22:39", "seconds": 1359, "title": "Avery, MacLeod & McCarty", "description": "Biochemical characterization proves the transforming principle is DNA." },
+    { "time": "24:15", "seconds": 1455, "title": "Separate-Tube Thought Experiment", "description": "No transformation occurs if DNA is not in direct contact/immediate environment of R cells." },
+    { "time": "25:47", "seconds": 1547, "title": "Phenotypic Conversion of R Strain", "description": "Transformed R bacteria secrete smooth polysaccharide coating and form smooth colonies." },
+    { "time": "30:28", "seconds": 1828, "title": "Chargaff & Watson–Crick (1953)", "description": "Frames base-ratio math (Chargaff) and 1953 double-helix discovery context." },
+    { "time": "31:29", "seconds": 1889, "title": "X-Ray Diffraction Context", "description": "Notes X-ray diffraction studies resolving DNA's three-dimensional shape." },
+    { "time": "34:33", "seconds": 2073, "title": "Purines & Pyrimidines", "description": "Defines nitrogenous bases as nitrogen-containing compounds split into purines and pyrimidines." },
+    { "time": "36:10", "seconds": 2170, "title": "Double-Ring Purines", "description": "Purines are heterocyclic aromatic double-ring structures." },
+    { "time": "37:43", "seconds": 2263, "title": "Pyrimidines in DNA vs RNA", "description": "DNA contains T & C; RNA contains U & C." },
+    { "time": "40:45", "seconds": 2445, "title": "Purine N9 Glycosidic Linkage", "description": "N9 position of purines forms the N-glycosidic bond with pentose sugar." },
+    { "time": "42:17", "seconds": 2537, "title": "Pyrimidine N1 Glycosidic Linkage", "description": "N1 position of pyrimidines forms the N-glycosidic bond with pentose sugar." },
+    { "time": "43:22", "seconds": 2602, "title": "6-Aminopurine (Adenine) vs 6-Oxo", "description": "Distinguishes adenine (C6 amino group) from guanine (C6 oxo group)." },
+    { "time": "44:55", "seconds": 2695, "title": "Thymine vs Uracil Difference", "description": "Only structural difference between thymine and uracil is the methyl group." },
+    { "time": "52:43", "seconds": 3163, "title": "Live Ring Drawing Check", "description": "Corrects C4 oxygen/group placement while comparing pyrimidine structures." },
+    { "time": "55:23", "seconds": 3323, "title": "Ribose vs Deoxyribose Pentose Sugars", "description": "Draws both pentose sugars side by side." },
+    { "time": "56:58", "seconds": 3418, "title": "2'-Deoxy Meaning", "description": "Oxygen is absent at the 2' carbon of deoxyribose." },
+    { "time": "1:00:01", "seconds": 3601, "title": "Shared Sugar–Phosphate Backbone", "description": "Notes sugar identity distinguishes DNA vs RNA." },
+    { "time": "1:01:33", "seconds": 3693, "title": "Phosphate Negative Charge", "description": "Phosphate group from phosphoric acid gives DNA and RNA negative charge." },
+    { "time": "1:08:44", "seconds": 4124, "title": "N-Glycosidic Bond", "description": "Joins pentose sugar covalently to the nitrogenous base." },
+    { "time": "1:11:47", "seconds": 4307, "title": "Nucleoside vs Nucleotide", "description": "Sugar + base = nucleoside; adding phosphate yields a nucleotide." },
+    { "time": "1:14:55", "seconds": 4495, "title": "Phosphoester Bond", "description": "Identifies the ester bond attaching phosphate to the sugar 5' carbon." },
+    { "time": "1:16:28", "seconds": 4588, "title": "High-Energy Phosphoanhydride Bonds", "description": "Cleaving phosphoanhydride bonds between phosphates releases energy." },
+    { "time": "1:19:04", "seconds": 4744, "title": "3'-OH to 5'-α-Phosphate Condensation", "description": "Water loss forms a phosphoester bond linking two nucleotides." },
+    { "time": "1:20:38", "seconds": 4838, "title": "Source of Polymerization Energy", "description": "Energy released by cleaving the phosphoanhydride bond drives bond formation." },
+    { "time": "1:22:11", "seconds": 4931, "title": "Phosphodiester Bond Defined", "description": "Two phosphoester linkages sharing a phosphate constitute one phosphodiester bond." },
+    { "time": "1:22:43", "seconds": 4963, "title": "Bond Formation Orientation", "description": "Explains upper 3'-OH linking to lower 5'-phosphate (see verification note on 5'→3' synthesis polarity)." },
+    { "time": "1:23:14", "seconds": 4994, "title": "Wrap-up & Next Class Preview", "description": "Previews Part 2: DNA replication enzymes and prokaryotic replication." }
+  ],
+  "study_notes": "## 1. Historical Proof That DNA Is the Genetic Material\n\n### Early Isolation\n- **'Nuclein':** Acidic substance isolated from white blood cells (leukocytes) in discarded bandages *(Friedrich Miescher, 1869 — see verification note)*.\n\n### Griffith's Transformation Experiment (*Streptococcus pneumoniae*)\n- **Transformation:** Uptake of naked DNA from a bacterium's **immediate environment**.\n  - *Critical control:* If DNA and recipient cells are in separate tubes (no physical contact), **no transformation occurs**.\n\n| Strain | Colony Appearance | Capsule | Mouse Outcome (Live) |\n| :--- | :--- | :--- | :--- |\n| **S strain** | Smooth, shiny | **Polysaccharide capsule** (virulent) | Dies *(pneumonia)* |\n| **R strain** | Rough | No capsule (avirulent) | **Lives** |\n\n- **Key Stage 4 Result:** **Heat-killed S + Live R $\\longrightarrow$ Mouse dies.** Transformed R bacteria acquire the ability to secrete the smooth polysaccharide capsule.\n\n### Avery, MacLeod & McCarty\n- Performed biochemical characterization proving that the **transforming principle is DNA** (not protein or RNA).\n- Context laid for **Chargaff's base ratios**, **X-ray diffraction**, and **Watson & Crick (1953)** double-helix model.\n\n---\n\n## 2. Chemical Building Blocks of Nucleic Acids\n\n### Nitrogenous Bases (Heterocyclic Aromatic Rings)\n| Class | Ring Count | Bases | Glycosidic Bond Atom |\n| :--- | :--- | :--- | :---: |\n| **Purines** | **Double ring** | Adenine (`A`: 6-aminopurine), Guanine (`G`: 6-oxo) | **`N9`** |\n| **Pyrimidines** | **Single ring** | Cytosine (`C`), Thymine (`T` — DNA), Uracil (`U` — RNA) | **`N1`** |\n\n- **Thymine vs. Uracil:** Thymine carries a **methyl group** that is **absent** in uracil.\n\n### Pentose Sugar & Phosphate Group\n- **Deoxyribose (DNA) vs. Ribose (RNA):** *Deoxy-* means **oxygen is absent at the $2'$ carbon**.\n- **Phosphate Group:** Derived from phosphoric acid ($\\text{PO}_4^{3-}$); imparts the **net negative charge** on both DNA and RNA.\n\n---\n\n## 3. Nucleosides, Nucleotides & Key Covalent Bonds\n\n$$\\text{Pentose Sugar} + \\text{Nitrogenous Base} \\xrightarrow{\\text{N-glycosidic bond}} \\textbf{Nucleoside}$$\n\n$$\\text{Nucleoside} + \\text{Phosphate(s)} \\xrightarrow{\\text{Phosphoester bond}} \\textbf{Nucleotide}$$\n\n### Four Essential Bonds to Know\n1. **N-Glycosidic Bond:** Connects $1'$ sugar carbon to **`N9` (purine)** or **`N1` (pyrimidine)**.\n2. **Phosphoester Bond:** Connects $5'$ sugar carbon to the $\\alpha$-phosphate.\n3. **Phosphoanhydride Bond:** High-energy linkages between $\\alpha$–$\\beta$ and $\\beta$–$\\gamma$ phosphates; **hydrolysis releases the energy** driving polymerization.\n4. **Phosphodiester Bond:** **Two phosphoester bonds** around one phosphate joining adjacent nucleotides together.\n\n### Condensation Reaction & Polarity Note\n- **Mechanism:** The **$3'\\text{-OH}$** of the existing nucleotide attacks the **$5'$ $\\alpha$-phosphate** of the incoming nucleotide, losing $\\text{H}_2\\text{O}$ and cleaving pyrophosphate to power formation of the new phosphoester bond.\n- **Polarity Clarification:** *(See verification note)* While the lecture traces the bond linkage visually from upper $3'\\text{-OH}$ to lower $5'$-phosphate, standard CSIR exam convention states **DNA synthesis/elongation proceeds $5' \\to 3'$** (adding new nucleotides to the free $3'$-OH end).\n\n---\n\n## 4. Quick Exam Revision Points\n1. **Transformation** requires DNA in the **immediate environment** of recipient cells.\n2. **Avery, MacLeod & McCarty** proved **DNA = transforming principle**.\n3. **Purine = `N9`**; **Pyrimidine = `N1`** for N-glycosidic bond formation.\n4. **Deoxyribose** lacks oxygen specifically at the **`2'` carbon**.\n5. **Net negative charge** of DNA/RNA comes from the **phosphate group**.\n6. **Phosphoanhydride bond cleavage** supplies the energy for **phosphodiester bond** formation.",
+  "key_concepts": [
+    {
+      "name": "Bacterial Transformation (Griffith)",
+      "definition": "Uptake of free DNA from the immediate environment by recipient bacteria causing a heritable trait change.",
+      "explanation": "In Streptococcus pneumoniae, heat-killed virulent S strain combined with live avirulent R strain killed mice because DNA from S transformed R cells to synthesize a smooth polysaccharide capsule.",
+      "importance": "Foundational proof leading to identification of DNA as genetic material.",
+      "relatedConcepts": ["Streptococcus pneumoniae", "Avery-MacLeod-McCarty"],
+      "source": "lecture"
+    },
+    {
+      "name": "Avery, MacLeod & McCarty Principle",
+      "definition": "Biochemical characterization demonstrating that DNA is the transforming principle.",
+      "explanation": "Resolved Griffith's mystery factor by rigorously showing DNA—not protein or polysaccharide—transfers virulence from S strain to R strain.",
+      "importance": "High-yield historical MCQ matching scientists to discoveries.",
+      "relatedConcepts": ["Transforming Principle", "Griffith's Experiment"],
+      "source": "lecture"
+    },
+    {
+      "name": "Purine N9 vs Pyrimidine N1 Linkage",
+      "definition": "Specific nitrogen ring atoms forming the covalent N-glycosidic bond with pentose sugar.",
+      "explanation": "Double-ring purines (A, G) link through N9; single-ring pyrimidines (C, T, U) link through N1.",
+      "importance": "Frequently tested structural detail in CSIR NET Unit 1 & Unit 3.",
+      "relatedConcepts": ["N-Glycosidic Bond", "Nucleoside"],
+      "source": "lecture"
+    },
+    {
+      "name": "2'-Deoxyribose vs Ribose",
+      "definition": "Structural distinction between the pentose sugars of DNA and RNA.",
+      "explanation": "Deoxyribose lacks an oxygen atom at the 2' carbon compared to ribose; the sugar-phosphate backbone concept itself is shared by both nucleic acids.",
+      "importance": "Core structural basis differentiating DNA from RNA.",
+      "relatedConcepts": ["Phosphate Negative Charge", "Thymine vs Uracil"],
+      "source": "lecture"
+    },
+    {
+      "name": "Nucleoside vs Nucleotide",
+      "definition": "Chemical distinction based on presence or absence of phosphate group(s).",
+      "explanation": "Pentose sugar + nitrogenous base = nucleoside (linked via N-glycosidic bond). Adding phosphate via a phosphoester bond yields a nucleotide.",
+      "importance": "Essential vocabulary for all nucleic acid synthesis and sequencing questions.",
+      "relatedConcepts": ["Phosphoester Bond", "Phosphoanhydride Bond"],
+      "source": "lecture"
+    },
+    {
+      "name": "Phosphodiester Bond & Energy Coupling",
+      "definition": "Two phosphoester bonds bridging adjacent nucleotides via a shared phosphate group.",
+      "explanation": "Condensation between a 3'-OH and an incoming 5' α-phosphate loses water and is energized by cleavage of high-energy phosphoanhydride bonds between α–β–γ phosphates.",
+      "importance": "Directly explains how DNA polymerization proceeds without separate ATP input.",
+      "relatedConcepts": ["Phosphoanhydride Bond", "5'→3' Elongation"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# DNA Replication Part 1 (AjG-nCq4oMo)\n## 1. Historical Discoveries\n- 'Nuclein' from WBCs in bandages (Miescher, 1869)\n- Griffith Experiment (S. pneumoniae)\n  - S strain: smooth, polysaccharide capsule, virulent\n  - R strain: rough, avirulent\n  - Heat-killed S + live R → mouse dies (transformation)\n  - Requires DNA in immediate environment\n- Avery, MacLeod & McCarty: DNA = transforming principle\n- Context: Chargaff ratios, X-ray diffraction, Watson–Crick (1953)\n## 2. Nucleic Acid Building Blocks\n- Purines (double ring, N9 linkage)\n  - Adenine (6-aminopurine)\n  - Guanine (6-oxo)\n- Pyrimidines (single ring, N1 linkage)\n  - Cytosine (DNA & RNA)\n  - Thymine (DNA, has methyl group)\n  - Uracil (RNA, lacks methyl group)\n- Pentose sugar: deoxyribose lacks 2' oxygen\n- Phosphate (phosphoric acid) → net negative charge\n## 3. Nucleotides & Covalent Bonds\n- Sugar + Base = Nucleoside (N-glycosidic bond)\n- Nucleoside + Phosphate = Nucleotide (phosphoester bond)\n- α–β–γ Phosphoanhydride bonds = energy source\n- Phosphodiester bond = two phosphoester bonds\n  - 3'-OH + 5' α-phosphate condensation (−H2O)\n  - Standard exam polarity: 5' → 3' elongation",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which specific nitrogen atoms of purines and pyrimidines participate in N-glycosidic bond formation with the pentose sugar?",
+      "options": [
+        "Purine N1 and Pyrimidine N9",
+        "Purine N9 and Pyrimidine N1",
+        "Purine N3 and Pyrimidine N6",
+        "Purine N7 and Pyrimidine N3"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 00:40:45–00:42:17, the lecture clearly states that purines use N9 and pyrimidines use N1 to form the N-glycosidic bond."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which component is directly responsible for imparting the net negative charge to DNA and RNA molecules?",
+      "options": ["Nitrogenous bases", "Pentose sugar hydroxyl group", "Phosphate group", "Polysaccharide capsule"],
+      "answerIndex": 2,
+      "explanation": "At 01:01:33, the lecturer emphasizes that the phosphate group derived from phosphoric acid imparts the negative charge to DNA and RNA."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Where does the chemical energy needed to form a new phosphodiester bond during nucleotide addition come from?",
+      "options": [
+        "Breaking the N-glycosidic bond",
+        "Cleaving the high-energy phosphoanhydride bond",
+        "Oxidizing the 2' carbon of ribose",
+        "Breaking hydrogen bonds of the methyl group on thymine"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 01:16:28 and 01:20:38, the lecture explains that cleaving phosphoanhydride bonds between phosphates releases the energy required for bond formation."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "If heat-killed S-strain DNA and live R-strain Streptococcus pneumoniae are placed in separate test tubes and never mixed prior to injection, will transformation happen? Why?",
+      "modelAnswer": "No transformation will occur, and the mouse will survive. As emphasized in the lecture's thought experiment, external DNA must be physically present in the immediate environment of the recipient R cells so they can take it up and acquire capsule synthesis.",
+      "explanation": "Directly reflects the separate-tube scenario taught at 00:24:15."
+    },
+    {
+      "type": "definition",
+      "difficulty": "easy",
+      "question": "Distinguish between a nucleoside and a nucleotide, naming the covalent bonds involved.",
+      "modelAnswer": "A nucleoside consists of a pentose sugar covalently attached to a nitrogenous base via an N-glycosidic bond. A nucleotide consists of a nucleoside covalently attached to one or more phosphate groups via a phosphoester bond (with additional phosphates linked by phosphoanhydride bonds).",
+      "explanation": "Synthesizes the bond-by-bond assembly explained from 01:08:44 to 01:16:28."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "easy",
+      "question": "State the exact structural difference between thymine and uracil, and between deoxyribose and ribose.",
+      "modelAnswer": "Thymine possesses a methyl group that is absent in uracil. Deoxyribose lacks an oxygen atom at the 2' carbon compared to ribose.",
+      "explanation": "Directly grounded in 00:44:55–00:46:26 and 00:56:58 of the lecture."
+    }
+  ]
+}

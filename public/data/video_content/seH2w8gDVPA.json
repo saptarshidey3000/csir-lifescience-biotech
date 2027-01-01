@@ -1,0 +1,193 @@
+{
+  "video_id": "seH2w8gDVPA",
+  "playlist_id": "youtube-PLVcfKAZOewNk",
+  "subject_id": "cell-biology",
+  "title": "Cell Signalling Revision Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This transcript digest samples 61 of 150 30-second blocks across the 2:05:34 question-practice revision session.",
+    "At 00:06:20, the speaker momentarily misspoke 'diphtheria' and self-corrected to 'rubella' for the MMR vaccine (Measles, Mumps, Rubella).",
+    "At 00:09:48–00:11:21, auto-captions transcribed 'CaM kinase' as 'कैम काइनेज' and 'eEF2 kinase' (eukaryotic elongation factor 2 kinase) as 'यूकेरियोटिक इलोंगेशन वेक्टर टू काइनेज'.",
+    "At 00:40:38–00:42:10, 'Bak/Bax' appeared as 'बैक/बैक्स' (and at 02:03:57 as 'बैग्स और बैग'), and 'Fas receptor' appeared as 'पास रिसेप्टर'.",
+    "At 00:52:30, 'vinculin' appeared as 'विंकुलिन'; at 00:54:23, 'Myc, Fos, Jun' appeared as 'मिक फॉस और जून'.",
+    "At 01:38:33, 'GM-CSF' was transcribed as 'माइक्रोफेज कॉलोनी सिमुलेटिंग' (auto-caption truncated 'granulocyte-') and 'erythropoietin' as 'एरिथ्रोपोइटिन'.",
+    "At 01:45:18–01:46:18, 'aminopterin' appeared as 'अमाइनोपेरिन' (then 'अमाइनोप्टेरिन' at 01:49:22), and 'HGPRT' was transcribed phonetically as 'एचजीपीआरटी'.",
+    "At 01:54:10, 'CREB' appeared as 'क्रैब' (cAMP response element-binding protein)."
+  ],
+  "summary": {
+    "overview": "Part 2 of the Cell Signalling Revision series (60 Days Challenge) mixes high-yield Cell Signalling and Immunology problem solving—covering CaM kinases, apoptosis pathways and graphs, nuclear receptor domains, constitutively active EGF receptors, ECM degradation, Ras-MAPK transcription factors, antibody determinants (isotypic/allotypic/idiotypic), vaccines, CD40/IL-4 B-cell activation, immunotoxins, and hybridoma technology (HAT selection).",
+    "mainTopics": [
+      "Vaccines & immunology basics: MMR vaccine, toxoids (inactivated toxicity with retained immunogenicity), and nucleic acid (RNA/DNA) vaccines",
+      "Ca2+/Calmodulin-dependent protein kinases (CaMKI, CaMKII autophosphorylation & memory, CaMKIII/eEF2K in translation, CaMKIV)",
+      "Antibody biology: hapten-carrier secondary response, isotypic/allotypic/idiotypic determinants, CDRs/paratope, and non-covalent antigen-antibody bonding",
+      "Apoptosis pathways & experimental graphs: intrinsic (Bak/Bax → cytochrome c) vs. extrinsic (Fas/TNF death receptors), plus bypassing Bak/Bax with exogenous cytochrome c",
+      "Nuclear/steroid receptor architecture (NLS and flexible hinge region), intracellular anchor protein vinculin, and Ras-MAPK transcription factors (Myc, Fos, Jun)",
+      "Constitutively active EGF receptor mutant lacking the extracellular ligand-binding domain",
+      "B-cell CD40 + IL-4 signalling (survival/proliferation & IgE class switching), immunotoxins (mAb + toxin), and ECM degradation (collagen/laminin) for cell migration",
+      "Hematopoietic cytokines (GM-CSF, G-CSF, EPO) and monoclonal antibodies via hybridoma technology (HAT medium, aminopterin, HGPRT)"
+    ],
+    "importantExplanations": [
+      "CaMKII requires autophosphorylation to stay active for memory processes; CaMKIII is uniquely eEF2 kinase, regulating protein translation rather than typical CaMKII-like targets.",
+      "Isotypic determinants lie in constant regions shared by all individuals of a species; allotypic determinants share the same constant gene but differ by allele; idiotypic determinants reside in the antigen-binding site (variable/CDR region).",
+      "Deleting the extracellular ligand-binding domain of the EGF receptor yields a constitutively active receptor that signals regardless of whether EGF ligand is present.",
+      "In apoptosis graph problems, cells possessing both intrinsic and extrinsic pathways show higher apoptosis than cells with only one pathway; adding exogenous cytochrome c directly bypasses Bak/Bax defects to activate caspases.",
+      "In immunotoxin therapy, deleting the toxin's binding polypeptide or attaching an inhibitor to the antibody's Fab region abolishes tumor recognition/binding and prevents killing.",
+      "In hybridoma selection on HAT medium, aminopterin blocks the de novo nucleic acid synthesis pathway for all cells; unfused myeloma cells lack HGPRT (cannot use salvage pathway) and die, unfused B cells die naturally due to short lifespan, and only hybridoma cells survive and divide indefinitely."
+    ],
+    "keyTakeaways": [
+      "MMR protects against Measles, Mumps, and Rubella (NOT diphtheria); toxoids eliminate toxicity while keeping immunogenicity.",
+      "Both hapten AND carrier identity matter in a secondary immune response.",
+      "Vinculin is an intracellular anchor protein linking to actin filaments; Myc, Fos, and Jun are transcription factors in Ras-MAPK signalling.",
+      "In B-cell experiments, CD40 signalling rescues cells from anti-Ig-induced death, and adding IL-4 promotes class switching to IgE.",
+      "HAT medium = de novo block (aminopterin) + salvage requirement (HGPRT): myeloma (HGPRT−) dies, B cell (short-lived) dies, hybridoma (HGPRT+ & immortal) survives.",
+      "GPCR → G-protein → Adenylyl Cyclase → cAMP → PKA → CREB sequence is revised directly near the end of the session."
+    ],
+    "finalSummary": "This revision session sharpens CSIR NET/DBT experimental problem-solving across signalling and immunology. Learners practice dissecting deletion mutants (EGF receptor), multi-pathway apoptosis graphs, B-cell co-stimulation assays (CD40/IL-4), immunotoxin designs, ECM migration, and hybridoma HAT selection alongside crisp conceptual anchors like CaMK families, antibody determinant classes, and Ras-MAPK transcription factors."
+  },
+  "timestamps": [
+    { "time": "00:27", "seconds": 27, "title": "Session Introduction", "description": "Welcome to Cell Signalling Revision Part 2 in the 60 Days Challenge." },
+    { "time": "06:20", "seconds": 380, "title": "MMR Vaccine Clarification", "description": "MMR stands for Measles, Mumps, and Rubella (correcting diphtheria distractor)." },
+    { "time": "09:48", "seconds": 588, "title": "CaM Kinase Family Overview", "description": "Overview of Ca2+/calmodulin-dependent protein kinases starting with CaMKI." },
+    { "time": "11:21", "seconds": 681, "title": "CaMKIII (eEF2 Kinase) & CaMKIV", "description": "CaMKIII acts in protein translation as eukaryotic elongation factor 2 kinase." },
+    { "time": "13:00", "seconds": 780, "title": "CaMKII Autophosphorylation & Memory", "description": "Loss of autophosphorylation prevents CaMKII activation and disrupts memory." },
+    { "time": "22:24", "seconds": 1344, "title": "Hapten-Carrier Secondary Response", "description": "Both the hapten and the carrier used in priming matter for secondary immune responses." },
+    { "time": "25:11", "seconds": 1511, "title": "Allotypic, Idiotypic & Isotypic Determinants", "description": "Constant-region alleles (allotypic), antigen-binding site (idiotypic), and species constant regions (isotypic)." },
+    { "time": "33:17", "seconds": 1997, "title": "Neutrophil Properties", "description": "Most abundant circulating leukocyte; differentiates in bone marrow; recruited by chemokines; not restricted solely to bacterial infections." },
+    { "time": "37:11", "seconds": 2231, "title": "Toxoids & Nucleic Acid Vaccines", "description": "Toxoids lose toxicity while preserving immunogenicity; RNA/DNA vaccines exemplified by COVID vaccines." },
+    { "time": "40:38", "seconds": 2438, "title": "Intrinsic Apoptosis: Bak, Bax & Cytochrome c", "description": "Bak (outer mitochondrial membrane) and Bax (cytoplasm) form channels releasing cytochrome c." },
+    { "time": "42:10", "seconds": 2530, "title": "Extrinsic Apoptosis: Death Receptors", "description": "Death receptors such as Fas and TNF receptors trigger extrinsic apoptosis upon ligand binding." },
+    { "time": "45:18", "seconds": 2718, "title": "Antibody CDRs & Paratope", "description": "Hierarchy from variable region to CDRs (hypervariable regions on both heavy and light chains) to paratope." },
+    { "time": "48:17", "seconds": 2897, "title": "Steroid/Nuclear Receptor NLS & Hinge Region", "description": "NLS enables nuclear localization; flexible hinge region supports DNA binding." },
+    { "time": "52:30", "seconds": 3150, "title": "Intracellular Anchor Protein: Vinculin", "description": "Vinculin anchors actin filaments inside the cell." },
+    { "time": "54:23", "seconds": 3263, "title": "Ras-MAPK Transcription Factors", "description": "Myc, Fos, and Jun act as transcription factors downstream of Ras-MAPK signalling." },
+    { "time": "58:58", "seconds": 3538, "title": "Constitutively Active EGF Receptor Mutant", "description": "Deleting the extracellular ligand-binding domain causes continuous ligand-independent signalling." },
+    { "time": "1:04:14", "seconds": 3854, "title": "Interpreting Apoptosis Graphs", "description": "Cells retaining both intrinsic and extrinsic pathways show greater apoptosis than single-pathway cells." },
+    { "time": "1:17:09", "seconds": 4629, "title": "B-Cell Anti-Ig, CD40 & IL-4 Experiment", "description": "Role of CD40 signalling in preventing cell death and IL-4 in promoting IgE class switching." },
+    { "time": "1:28:07", "seconds": 5287, "title": "Immunotoxin Design (mAb + Toxin)", "description": "Tumor killing requires intact antibody targeting (Fab) and toxin binding/delivery without inhibitors." },
+    { "time": "1:35:59", "seconds": 5759, "title": "ECM Degradation & Cell Migration", "description": "Cleaving collagen and laminin clears a path through the ECM to enable cell migration." },
+    { "time": "1:38:33", "seconds": 5913, "title": "Hematopoietic Cytokines (GM-CSF, G-CSF, EPO)", "description": "Lineage specificity: GM-CSF (granulocytes/macrophages), G-CSF (neutrophils), EPO (erythrocytes)." },
+    { "time": "1:41:07", "seconds": 6067, "title": "Monoclonal Antibodies & Hybridoma Concept", "description": "mAbs target a single epitope; produced via hybridoma fusion of B cells and cancerous myeloma cells." },
+    { "time": "1:45:18", "seconds": 6318, "title": "HAT Medium Selection (De Novo vs. Salvage)", "description": "Aminopterin blocks de novo synthesis; HGPRT-deficient myeloma cells die while HGPRT+ hybridomas survive." },
+    { "time": "1:54:10", "seconds": 6850, "title": "GPCR → cAMP → PKA → CREB Cascade", "description": "Sequential recap: receptor → G-protein → adenylyl cyclase → cAMP → PKA → CREB." },
+    { "time": "2:02:25", "seconds": 7345, "title": "Exogenous Cytochrome c Bypassing Bak/Bax", "description": "If cytochrome c is already provided inside the cell, caspases activate despite defective Bak/Bax." }
+  ],
+  "study_notes": "## 1. Signalling Proteins, Mutants & Cascades\n\n### Ca²⁺/Calmodulin-Dependent Protein Kinases (CaM Kinases)\n\n| Enzyme | Key Role Highlighted |\n| :--- | :--- |\n| **CaMKI** | Activated by Ca²⁺/calmodulin binding |\n| **CaMKII** | Requires **autophosphorylation**; critical for **memory** (blocking autophosphorylation blocks activation and memory) |\n| **CaMKIII (eEF2 kinase)** | Distinct from the others; regulated by Ca²⁺/calmodulin and acts in **protein translation** |\n| **CaMKIV** | Member of the CaM kinase family reviewed alongside I–III |\n\n### Nuclear Receptors, Anchors & MAPK Targets\n- **Steroid/nuclear receptors:** Contain an **NLS** (Nuclear Localization Signal) for cytosolic-to-nuclear translocation and a flexible **hinge region** permitting open/close conformational flexibility for DNA binding.\n- **Vinculin:** **Intracellular anchor protein** linking to actin filaments inside the cell.\n- **Ras-MAPK transcription factors:** **Myc, Fos, and Jun** act as nuclear transcription factors (not upstream receptors/kinases).\n- **GPCR → CREB sequence:**\n\n$$\\text{Receptor} \\longrightarrow \\text{G-protein} \\longrightarrow \\text{Adenylyl Cyclase} \\longrightarrow \\text{cAMP} \\longrightarrow \\text{PKA} \\longrightarrow \\text{CREB}$$\n\n### Experimental Mutant Logic: EGF Receptor & ECM\n- **EGF receptor lacking extracellular ligand-binding domain:** Becomes **constitutively active**—signals continuously whether EGF ligand is present (`+`) or absent (`−`).\n- **ECM degradation:** Breaking down **collagen and laminin** clears a physical corridor through the extracellular matrix, allowing cells to migrate.\n\n---\n\n## 2. Apoptosis Pathways & Graph Reasoning\n\n- **Intrinsic (mitochondrial) pathway:** **Bak** (outer mitochondrial membrane) and **Bax** (cytoplasm) form channels in the outer mitochondrial membrane → **cytochrome c** exits → caspase activation → cell death.\n  - **Bypass experiment:** If **cytochrome c** is already supplied directly in the cytosol, caspases activate and trigger apoptosis even if Bak/Bax fail to release it.\n- **Extrinsic (death-receptor) pathway:** Triggered by ligand binding to **Fas** or **TNF receptors**.\n- **Graph interpretation rule:** Compare the number of intact pathways first—cells running **both** intrinsic and extrinsic pathways show greater apoptosis than cells restricted to **only one** pathway.\n\n---\n\n## 3. Antibody Structure, Determinants & Immunology Basics\n\n### Determinants & Antigen-Binding Hierarchy\n- **Isotypic determinant:** Constant region of both heavy and light chains shared within a species.\n- **Allotypic determinant:** Same constant-region gene, **different allele**.\n- **Idiotypic determinant:** Unique **antigen-binding site** (variable region).\n- **Variable region hierarchy:** Variable region → **CDRs** (hypervariable regions on **both heavy and light chains**) → **paratope**.\n- **Hapten-carrier effect:** Secondary immune response depends on **both the hapten and the carrier** used during priming.\n\n### Neutrophils, Vaccines & Cytokines\n- **Neutrophils:** Most abundant circulating leukocytes; differentiate in bone marrow; recruited to infection sites by chemokines; **not** limited solely to bacterial infections.\n- **MMR vaccine:** Protects against **Measles, Mumps, and Rubella** *(not diphtheria)*.\n- **Toxoids:** Toxicity inactivated while **immunogenicity retained**.\n- **Nucleic acid vaccines:** Use RNA or DNA (e.g., COVID vaccines).\n- **Hematopoietic cytokines:** **GM-CSF** → granulocytes & macrophages; **G-CSF** → neutrophils; **EPO (erythropoietin)** → erythrocytes.\n\n---\n\n## 4. B-Cell Activation, Immunotoxins & Hybridoma Technology\n\n### CD40 + IL-4 Co-Stimulation Experiment\n- Anti-Ig alone → B-cell death.\n- Anti-Ig + **CD40 ligand** → rescues survival/supports activation.\n- Adding **IL-4** → drives **class switching** to **IgE**.\n\n### Immunotoxins (mAb + Toxin)\n- Designed to kill tumor cells selectively by linking a **monoclonal antibody** (recognition/binding) to a **toxin**.\n- **Why perturbations fail:** Removing the toxin's binding polypeptide or attaching an inhibitor to the **Fab / F(ab')₂** region blocks tumor binding, making killing impossible.\n\n### Monoclonal Antibodies & Hybridoma Selection (HAT Medium)\n- **Monoclonal antibody (mAb):** Group of identical antibodies targeting a **single epitope** of an antigen.\n- **Fusion partners:** Short-lived **B cell** (antibody production, **HGPRT⁺**) × immortal cancerous **myeloma cell** (unlimited division, **HGPRT⁻**).\n- **HAT medium logic:**\n  - **Aminopterin** blocks the **de novo** nucleotide synthesis pathway in **all three** cell types.\n  - Cells must therefore rely on the **salvage pathway**, which requires the enzyme **HGPRT**.\n\n| Cell Type on HAT Medium | De Novo (blocked) | Salvage (HGPRT) | Fate |\n| :--- | :---: | :---: | :--- |\n| **Unfused Myeloma Cell** | Blocked | **Absent (HGPRT⁻)** | **Dies** |\n| **Unfused B Cell** | Blocked | Present (HGPRT⁺) | **Dies naturally** (short lifespan) |\n| **Hybridoma Cell** | Blocked | **Present (HGPRT⁺)** | **Survives & divides indefinitely** |\n\n---\n\n## 5. Examination-Oriented Summary\n1. Always read receptor mutants carefully: **loss of EGF ligand-binding domain = constitutively active**, not inactive.\n2. Remember **CaMKII = autophosphorylation & memory** vs. **CaMKIII = eEF2K / translation**.\n3. Keep antibody terms distinct: **isotypic (species constant)**, **allotypic (allele variant)**, **idiotypic (variable/binding site)**.\n4. For **HAT selection** questions, link **aminopterin → blocks de novo** and **HGPRT → salvage enzyme**.\n5. *Exam context:* The lecturer notes that the **DBT merger** could introduce trickier applied immunology items (e.g., hybridoma/immunotoxin questions).",
+  "key_concepts": [
+    {
+      "name": "CaM Kinase Family (CaMKI–IV)",
+      "definition": "Calcium/calmodulin-dependent protein kinases with specialized signalling and translation roles.",
+      "explanation": "CaMKII depends on autophosphorylation to maintain activity required for memory. CaMKIII is eEF2 kinase, uniquely regulating protein translation.",
+      "importance": "Common distractor trap in CSIR NET signalling MCQs.",
+      "relatedConcepts": ["Calmodulin", "Autophosphorylation", "eEF2 Kinase"],
+      "source": "lecture"
+    },
+    {
+      "name": "Intrinsic vs. Extrinsic Apoptosis",
+      "definition": "Two convergent programmed cell-death pathways triggered by mitochondrial permeabilization or death receptors.",
+      "explanation": "Intrinsic apoptosis uses Bak (mitochondrial outer membrane) and Bax (cytosol) to release cytochrome c. Extrinsic apoptosis uses Fas or TNF death receptors. Exogenous cytochrome c bypasses Bak/Bax defects.",
+      "importance": "Frequently tested via multi-condition bar graphs and bypass experiments.",
+      "relatedConcepts": ["Bak/Bax", "Cytochrome c", "Fas/TNF Receptors"],
+      "source": "lecture"
+    },
+    {
+      "name": "Antibody Determinants (Isotypic, Allotypic, Idiotypic)",
+      "definition": "Three classes of antigenic variation across immunoglobulin molecules.",
+      "explanation": "Isotypic determinants reflect constant regions (heavy and light chains); allotypic determinants share the same constant gene but differ by allele; idiotypic determinants map to the antigen-binding site (variable/CDR regions).",
+      "importance": "High-yield definition matching question in CSIR NET Immunology.",
+      "relatedConcepts": ["CDRs", "Paratope", "Variable Region"],
+      "source": "lecture"
+    },
+    {
+      "name": "Constitutively Active Receptor Mutant",
+      "definition": "A mutant receptor that transmits signals continuously in the absence of ligand.",
+      "explanation": "Deleting the extracellular ligand-binding domain of the EGF receptor removes autoinhibition/ligand dependence, producing continuous signalling in both +EGF and −EGF conditions.",
+      "importance": "Classic experimental table/truth-table problem in CSIR NET.",
+      "relatedConcepts": ["EGF Receptor", "Ligand-Binding Domain"],
+      "source": "lecture"
+    },
+    {
+      "name": "CD40 & IL-4 B-Cell Signalling",
+      "definition": "Co-stimulatory and cytokine signals guiding B-cell survival, proliferation, and class switching.",
+      "explanation": "In anti-Ig-treated B cells, CD40 signalling rescues cells from apoptosis and supports activation, while IL-4 drives class switching to IgE.",
+      "importance": "Frequently tested experimental assay of T-cell help to B cells.",
+      "relatedConcepts": ["IgE", "Class Switching", "B-Cell Activation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Hybridoma Technology & HAT Selection",
+      "definition": "Method generating monoclonal antibodies by fusing antibody-secreting B cells with immortal myeloma cells.",
+      "explanation": "Aminopterin in HAT medium blocks de novo nucleotide synthesis. Myeloma cells lack HGPRT (cannot run salvage) and die, unfused B cells die naturally due to short lifespan, and HGPRT+ immortal hybridomas survive.",
+      "importance": "High-priority topic especially with the CSIR-DBT merged exam pattern.",
+      "relatedConcepts": ["Aminopterin", "HGPRT", "Monoclonal Antibody", "Salvage Pathway"],
+      "source": "lecture"
+    },
+    {
+      "name": "Immunotoxins",
+      "definition": "Therapeutic conjugates linking a tumor-specific monoclonal antibody to a toxin.",
+      "explanation": "Selective tumor killing requires intact antigen recognition via the antibody Fab region and functional toxin delivery; blocking either abolishes cytotoxicity.",
+      "importance": "Applied immunology design question highlighting Fab specificity.",
+      "relatedConcepts": ["Monoclonal Antibody", "Fab Region"],
+      "source": "lecture"
+    },
+    {
+      "name": "Nuclear Receptor Hinge & Vinculin",
+      "definition": "Structural elements enabling DNA binding (hinge) and cytoskeletal anchoring (vinculin).",
+      "explanation": "Steroid/nuclear receptors pair an NLS with a flexible hinge region for open/close DNA binding. Vinculin acts intracellularly to anchor actin filaments.",
+      "importance": "Sharp single-line factual recall items for Part B.",
+      "relatedConcepts": ["NLS", "Actin Filaments", "Myc/Fos/Jun"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Cell Signalling Revision Part 2 (seH2w8gDVPA)\n## 1. Signalling Proteins & Mutants\n- CaM Kinases: CaMKII (autophosphorylation/memory), CaMKIII = eEF2K (translation)\n- Nuclear receptors: NLS + flexible hinge region\n- Vinculin: intracellular actin anchor protein\n- Ras-MAPK TFs: Myc, Fos, Jun\n- EGF-R Δextracellular domain → constitutively active (+/− EGF)\n- GPCR → G-protein → AC → cAMP → PKA → CREB\n- ECM degradation (collagen/laminin) enables migration\n## 2. Apoptosis & Graphs\n- Intrinsic: Bak (OMM) + Bax (cytosol) → cytochrome c release\n- Extrinsic: Fas / TNF death receptors\n- Both pathways intact > single pathway apoptosis level\n- Exogenous cytochrome c bypasses Bak/Bax defect\n## 3. Immunology & Antibodies\n- Vaccines: MMR (Measles, Mumps, Rubella), toxoids (no toxicity, keeps immunogenicity), RNA/DNA\n- Determinants: isotypic (constant), allotypic (allele), idiotypic (binding site)\n- Binding hierarchy: variable region → CDRs (H+L) → paratope\n- Hapten + carrier both required for secondary response\n- Cytokines: GM-CSF, G-CSF (neutrophils), EPO (erythrocytes)\n## 4. Applied Immunology\n- B cells: CD40 rescues survival; IL-4 drives IgE class switching\n- Immunotoxin: mAb (Fab targeting) + toxin\n- Hybridoma (HAT medium)\n  - Aminopterin blocks de novo synthesis\n  - Myeloma (HGPRT−) dies\n  - Unfused B cell dies naturally\n  - Hybridoma (HGPRT+ & immortal) survives",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which enzyme is targeted/blocked by aminopterin in HAT medium during hybridoma selection, forcing cells to depend on HGPRT?",
+      "options": ["The salvage pathway (HGPRT itself)", "The de novo nucleic acid synthesis pathway", "Cytochrome c oxidase", "Adenylyl cyclase"],
+      "answerIndex": 1,
+      "explanation": "At 1:45:18–1:46:18, the lecture explains that aminopterin completely blocks the de novo pathway, making the HGPRT-dependent salvage pathway mandatory for survival."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which member of the CaM kinase family corresponds to eukaryotic elongation factor 2 kinase (eEF2K) and functions in protein translation?",
+      "options": ["CaMKI", "CaMKII", "CaMKIII", "CaMKIV"],
+      "answerIndex": 2,
+      "explanation": "At 11:21, the lecture identifies CaMKIII as eukaryotic elongation factor 2 kinase, distinguishing it from the other CaM kinases by its role in protein translation."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which antibody determinant class compares antibodies that share the same constant-region gene but carry different alleles?",
+      "options": ["Isotypic", "Allotypic", "Idiotypic", "Paratopic"],
+      "answerIndex": 1,
+      "explanation": "At 25:11–26:37, allotypic determinants are defined as the same constant gene with different alleles, isotypic as the constant region (heavy and light), and idiotypic as the antigen-binding site."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "What happens when the extracellular ligand-binding domain of the EGF receptor is deleted?",
+      "options": ["The receptor becomes permanently inactive even with EGF", "The receptor becomes constitutively active regardless of EGF presence", "The receptor can only bind IL-4", "The receptor relocates to the outer mitochondrial membrane"],
+      "answerIndex": 1,
+      "explanation": "At 58:58–59:59, deleting the extracellular ligand-binding domain renders the EGF receptor constitutively active, signalling whether or not EGF ligand is supplied."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "In a cell carrying defective Bak and Bax proteins, why can microinjecting exogenous cytochrome c directly into the cytosol still trigger apoptosis?",
+      "modelAnswer": "Bak and Bax normally act upstream by forming channels in the outer mitochondrial membrane to release cytochrome c into the cytosol. Once cytochrome c is already present directly inside the cytosol, it bypasses the Bak/Bax requirement and directly activates caspases to execute cell death.",
+      "explanation": "Directly explains the bypass logic discussed at 2:02:25–2:03:57."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "medium",
+      "question": "State the fate of unfused myeloma cells, unfused B cells, and hybridoma cells grown on HAT medium, and explain the reason for each.",
+      "modelAnswer": "Aminopterin blocks de novo synthesis in all cells. Unfused myeloma cells die because they lack HGPRT and cannot use the salvage pathway. Unfused B cells possess HGPRT and can survive initially, but die naturally after a few days due to their short lifespan. Hybridoma cells survive and proliferate indefinitely because they inherit HGPRT from B cells and immortality from myeloma cells.",
+      "explanation": "Matches the full hybridoma selection summary at 1:47:52–1:49:22."
+    }
+  ]
+}

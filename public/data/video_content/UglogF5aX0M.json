@@ -1,0 +1,200 @@
+{
+  "video_id": "UglogF5aX0M",
+  "playlist_id": "youtube-PLVcfKAZOewNk",
+  "subject_id": "cell-biology",
+  "title": "Cell Signalling One Shot | CSIR-DBT Merged Dec 2026 Life Sciences",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This 5-hour marathon transcript digest samples 61 of 468 30-second blocks across the full duration (5:00:08), with an un-sampled/break gap between 02:59:57 and 03:32:22 and a non-academic motivational discussion between 01:55:26 and 02:13:03.",
+    "At 00:22:17, auto-captions rendered 'GAP' as 'गैप' and expanded it as 'जीटीपीएस एक्टिवेटिंग फैक्टर'; in standard literature GAP stands for GTPase-Activating Protein.",
+    "At 00:44:01, auto-captions transcribed 'रैश एंड एच डोमेन' (likely RH/RGS domain for G12/13 signaling) — verify the exact domain name against the lecture slides.",
+    "At 00:53:43, auto-captions wrote 'कार्लमोडिन, कैल्सिन्यूरन' for Calmodulin and Calcineurin; standard spellings are used.",
+    "At 01:09:30, auto-captions rendered 'arrestin' as 'अरेस्टिन' and 'अरिस्टिन'; at 01:41:12–01:46:35, 'PI3 kinase' was transcribed as 'Pi3 कानेज़' and 'पीआईपी3 की सिग्नलिंग'.",
+    "At 02:17:13, 'SMURF' (Smad ubiquitination regulatory factor) appeared as 'स्मरफ' and 'Smad' as 'स्मैड'; at 02:26:28, 'Patched' appeared as 'पैच्ज्ड' and 'Smoothened' as 'स्मूदंड'.",
+    "At 02:41:16, 'connexin/connexon' appeared as 'कोनेग्जिन/कोनेग्जोन'; at 02:46:25–02:50:38, 'procaspase/caspase' appeared as 'प्रोकेस्पेस/केस्पेस'.",
+    "At 04:23:02, auto-captions transcribed the thymic transcription factor 'AIRE' (Autoimmune Regulator) as 'एयर'; at 04:32:30, 'erythroblastosis fetalis' appeared as 'एथ्रोब्लास्टोसिस, फैटलियासिस' and 'Arthus reaction' as 'आर्थरस रिएक्शन'."
+  ],
+  "summary": {
+    "overview": "A 5-hour one-shot revision marathon under the PW CSIR NET 60 Days Challenge covering two major modules: Cell Signalling (from signalling modes, GPCRs, RTKs, JAK-STAT, TGF-β/Smad, Wnt, Hedgehog, ECM, gap junctions, apoptosis, and NF-κB) followed by Immunology (innate vs. adaptive immunity, hematopoiesis, B-cell and T-cell development, antibody classes, hypersensitivity, MHC, and the complement system).",
+    "mainTopics": [
+      "Modes of cell signalling (autocrine, juxtacrine, paracrine, endocrine) and hydrophilic vs. hydrophobic ligands",
+      "GPCR signalling: Gαs/adenylyl cyclase/cAMP, G12/13 cytoskeleton movement, PKC, Ca2+/calmodulin/calcineurin, ER Ca2+ P-type pump, arrestin desensitization, and nitric oxide",
+      "RTK dimerization, trans-autophosphorylation, PI3K/PIP3 signalling, and JAK-STAT cytokine signalling",
+      "Developmental & regulatory pathways: TGF-β/Smad (SMURF ubiquitination), Wnt/β-catenin (GSK3/CK1 destruction complex), Hedgehog (Patched/Smoothened), and NF-κB",
+      "ECM (collagen triple helix), cell junctions (connexin/connexon gap junctions vs. plant equivalent), apoptosis (caspases 8, 3, 7 and Bcl-2 family), and cancer angiogenesis",
+      "Innate vs. adaptive immunity, tolerance (self vs. non-self), inflammation, complement, and hematopoiesis (HSC → myeloid/lymphoid lineages)",
+      "B-cell development (pre-BCR, allelic exclusion, somatic hypermutation vs. class switching, T-independent vs. T-dependent activation) and T-cell negative selection (AIRE)",
+      "Antibody isotypes (IgG, IgE, IgM, IgA), hypersensitivity types (Type II & III examples), lysosomal antigen degradation, MHC classes I/II/III, and complement activation"
+    ],
+    "importantExplanations": [
+      "GTPase activity is intrinsic to the G-protein subunit itself, while GAP (GTPase-Activating Protein) initiates/accelerates GTP hydrolysis; membrane-bound Gαs activates adenylyl cyclase to convert ATP to cAMP.",
+      "Calcium signalling termination relies on P-type Ca2+-ATPase pumps on the ER membrane that pump cytosolic Ca2+ back into the ER lumen; rhodopsin kinase and arrestin desensitize GPCR signalling by blocking rhodopsin–Gt interaction.",
+      "In the Wnt pathway (off state), GSK3 and CK1 phosphorylate β-catenin, targeting it for ubiquitination and proteasomal degradation; in Hedgehog signalling, ligand binding inhibits Patched, activating Smoothened.",
+      "Six connexin subunits assemble into one connexon, and two connexons from adjacent animal cells dock to form a gap junction; plant cells lack gap junctions.",
+      "Apoptosis converts inactive procaspases into active caspases via proteolysis (removing inhibitory sequences); active caspase-8 cleaves procaspase-3 and -7 to drive cell death, regulated by the Bcl-2 family.",
+      "Tolerance is the immune system's ability to distinguish self from non-self; during T-cell negative selection, the AIRE transcription factor helps eliminate self-reactive T cells."
+    ],
+    "keyTakeaways": [
+      "Large hydrophilic ligands require cell-surface receptors because they cannot cross the plasma membrane.",
+      "G-proteins are membrane-bound; Gαs activates adenylyl cyclase (ATP → cAMP); cAMP acts as a second messenger.",
+      "Pre-BCR formation (μ heavy chain + surrogate light chain) signals allelic exclusion; germinal center reactions drive somatic hypermutation and class switching.",
+      "IgG is the most abundant serum antibody, IgE is the least abundant, IgM appears on the B-cell surface alongside blood/lymph, and IgA guards mucosal surfaces.",
+      "MHC I and II perform antigen presentation, whereas MHC III participates in other immune responses without classical antigen presentation.",
+      "The lecturer recommends studying immunology tables thoroughly and doing active question practice immediately after revision."
+    ],
+    "finalSummary": "This marathon consolidates core CSIR NET Cell Signalling and Immunology frameworks into a single rapid-revision roadmap. Part 1 maps signal perception, second messengers, intracellular cascades (GPCR, RTK/PI3K, JAK-STAT, Wnt, Hedgehog, TGF-β, NF-κB), ECM/junctions, and apoptosis, while Part 2 synthesizes innate/adaptive defenses, lymphocyte selection and maturation, antibody distribution, hypersensitivity, MHC classes, and complement activation."
+  },
+  "timestamps": [
+    { "time": "00:15", "seconds": 15, "title": "Session Introduction & Two-Part Plan", "description": "Welcome to the 60 Days Challenge marathon; session split into Part 1 (Cell Signalling) and Part 2 (Immunology)." },
+    { "time": "07:39", "seconds": 459, "title": "Modes of Cell Signalling", "description": "Comparison of autocrine (same cell), juxtacrine (close contact), paracrine (neighboring cells), and endocrine (bloodstream) signalling." },
+    { "time": "12:52", "seconds": 772, "title": "Cell-Surface Receptors for Hydrophilic Ligands", "description": "Large hydrophilic molecules cannot cross the membrane and therefore require cell-surface receptors." },
+    { "time": "22:17", "seconds": 1337, "title": "Intrinsic GTPase Activity & GAP", "description": "Clarification that G-protein performs GTP hydrolysis while GAP initiates/accelerates GTPase activity." },
+    { "time": "27:23", "seconds": 1643, "title": "Gαs–Adenylyl Cyclase–cAMP Pathway", "description": "Membrane-bound Gαs activates adenylyl cyclase to synthesize second messenger cAMP from ATP." },
+    { "time": "44:01", "seconds": 2641, "title": "G12/13 & Cytoskeletal Movement", "description": "Discussion of G12/13 signalling and domain terminology related to cytoskeleton regulation." },
+    { "time": "49:12", "seconds": 2952, "title": "PKC Activation Prompt", "description": "Revision question asking students to explain how GPCR signalling activates Protein Kinase C (PKC)." },
+    { "time": "53:43", "seconds": 3223, "title": "Calmodulin & Calcineurin Signalling", "description": "Synaptic changes, gene regulation, and the calmodulin–calcineurin pathway." },
+    { "time": "59:15", "seconds": 3555, "title": "ER Calcium Pump (P-Type Pump)", "description": "How cytosolic Ca2+ is cleared into the ER via P-type calcium pumps to terminate signalling." },
+    { "time": "1:09:30", "seconds": 4170, "title": "GPCR Desensitization: Arrestin & Rhodopsin Kinase", "description": "Arrestin blocks rhodopsin–Gt interaction following GPCR phosphorylation by rhodopsin kinase." },
+    { "time": "1:14:18", "seconds": 4458, "title": "Nitric Oxide Signalling & GPCR Wrap-Up", "description": "Emphasis on nitric oxide synthesis via calmodulin signalling and closing the GPCR block." },
+    { "time": "1:24:26", "seconds": 5066, "title": "RTK Dimerization & Kinase Activation", "description": "How ligand-induced dimerization initiates RTK kinase activity and receptor phosphorylation." },
+    { "time": "1:46:35", "seconds": 6395, "title": "PI3K / PIP3 Signalling", "description": "Importance of initial PI3K activation steps at phosphorylated tyrosine residues." },
+    { "time": "1:50:47", "seconds": 6647, "title": "JAK-STAT Cytokine Pathway", "description": "Cytokine receptors lack intrinsic kinase activity; STAT phosphorylation drives nuclear transcription." },
+    { "time": "2:17:13", "seconds": 8233, "title": "TGF-β/Smad Ubiquitination (SMURF)", "description": "SMURF-mediated ubiquitination and degradation of Smad terminates signalling." },
+    { "time": "2:21:51", "seconds": 8511, "title": "Wnt/β-Catenin Degradation Complex", "description": "GSK3 and CK1 phosphorylate β-catenin, leading to ubiquitination and degradation alongside transcriptional repressors." },
+    { "time": "2:26:28", "seconds": 8788, "title": "Hedgehog Pathway (Patched & Smoothened)", "description": "Ligand binding inhibits Patched, activating Smoothened and moving it to the plasma membrane." },
+    { "time": "2:32:00", "seconds": 9120, "title": "ECM: Collagen Structure", "description": "Collagen as the most abundant animal protein with a triple-helical structure of three polypeptide chains." },
+    { "time": "2:41:16", "seconds": 9676, "title": "Gap Junctions (Connexin & Connexon)", "description": "Six connexins form a connexon; two docked connexons form a gap junction in animal (not plant) cells." },
+    { "time": "2:46:25", "seconds": 9985, "title": "Apoptosis: Procaspase Proteolysis", "description": "Proteolytic removal of inhibitory amino acids converts inactive procaspases into active caspases." },
+    { "time": "2:59:57", "seconds": 10797, "title": "NF-κB Signalling (No-Ligand State)", "description": "Transition topic at the end of Part 1 before moving into the Immunology module." },
+    { "time": "3:32:22", "seconds": 12742, "title": "Immunology Part 2: Immune State & Immunity", "description": "Definitions of immune state (healthy/disease-free) and immunity." },
+    { "time": "3:41:09", "seconds": 13269, "title": "Self vs. Non-Self & Tolerance", "description": "Explanation of immune tolerance as the ability to discriminate self from non-self." },
+    { "time": "3:49:54", "seconds": 13794, "title": "Hematopoiesis (HSC Differentiation)", "description": "Pluripotent hematopoietic stem cells differentiate into myeloid and lymphoid lineages (T/B lymphocytes)." },
+    { "time": "4:04:01", "seconds": 14641, "title": "B-Cell Development & Pre-BCR", "description": "Rearrangement of μ heavy chain with surrogate light chain forms pre-BCR and signals allelic exclusion." },
+    { "time": "4:13:41", "seconds": 15221, "title": "Germinal Center: SHM vs. Class Switching", "description": "Revision question on the order of somatic hypermutation versus class switching." },
+    { "time": "4:23:02", "seconds": 15782, "title": "T-Cell Negative Selection & AIRE", "description": "Role of the AIRE transcription factor in testing T cells against self-antigens during negative selection." },
+    { "time": "4:27:17", "seconds": 16037, "title": "Antibody Isotypes & Locations", "description": "Abundance (IgG highest, IgE lowest) and localization of IgM, IgA (mucosal surfaces), IgG, and IgE." },
+    { "time": "4:32:30", "seconds": 16350, "title": "Hypersensitivity Types II & III", "description": "Immune-complex deposition in Type III and examples of Type II (erythroblastosis fetalis, transfusion reaction, autoimmune hemolytic anemia)." },
+    { "time": "4:49:31", "seconds": 17371, "title": "MHC (HLA) Classes I, II & III", "description": "MHC I and II mediate antigen presentation; MHC III serves other immune functions." },
+    { "time": "4:53:37", "seconds": 17617, "title": "Complement System Overview", "description": "Circulating innate proteins involved in inflammation that can be activated by both innate and adaptive pathways." },
+    { "time": "4:59:34", "seconds": 17974, "title": "Exam Advice & Closing", "description": "Recommendation to revise immunology tables carefully before wrapping up the 5-hour marathon." }
+  ],
+  "study_notes": "## 1. Session Structure\n\nThis 5-hour marathon is divided into two halves:\n- **Part 1 — Cell Signalling:** Modes of signalling, GPCRs, RTKs/PI3K, JAK-STAT, TGF-β/Smad, Wnt, Hedgehog, NF-κB, ECM/gap junctions, apoptosis, and angiogenesis.\n- **Part 2 — Immunology:** Innate vs. adaptive immunity, tolerance, inflammation, hematopoiesis, B- and T-cell maturation, antibody classes, hypersensitivity, MHC, and complement.\n\n---\n\n## 2. Part 1: Modes of Cell Signalling & Receptor Types\n\n| Mode | Target / Route | Key Feature |\n| :--- | :--- | :--- |\n| **Autocrine** | Same cell | Signal acts back on the secreting cell (e.g., initiating cell division) |\n| **Juxtacrine** | Close-contact cells | Direct physical contact between adjacent cells |\n| **Paracrine** | Neighboring cells | Local diffusion between nearby cells |\n| **Endocrine** | Distant cells via bloodstream | Long-distance transport through circulation |\n\n- **Hydrophilic ligands:** Large hydrophilic signalling molecules cannot cross the plasma membrane, so they bind **cell-surface receptors**.\n- **Hydrophobic ligands:** Small hydrophobic/steroid signals interact with intracellular/nuclear receptors (reviewed briefly in the lecture images).\n\n---\n\n## 3. GPCR Signalling & Second Messengers\n\n### Intrinsic GTPase Activity vs. GAP\n- **G-protein (intrinsic activity):** Performs the actual GTP hydrolysis.\n- **GAP (GTPase-Activating Protein):** Initiates/accelerates GTPase activity *(auto-caption rendered 'factor'; standard term is GAP = GTPase-Activating Protein)*.\n\n### Key GPCR Branches Covered\n$$\\text{Ligand} \\longrightarrow \\text{GPCR} \\longrightarrow \\text{G}\\alpha_s \\text{ (membrane-bound)} \\longrightarrow \\text{Adenylyl Cyclase} \\longrightarrow \\text{ATP} \\to \\text{cAMP}$$\n\n- **Gαs pathway:** Membrane-bound Gαs activates **adenylyl cyclase**, generating **cAMP** (second messenger) from ATP.\n- **G12/13:** Linked to **cytoskeletal movement** *(lecture asked for domain involved; exact domain name flagged in verification notes)*.\n- **PKC & Ca²⁺ pathways:**\n  - Students are prompted to trace **Protein Kinase C (PKC)** activation from GPCR signalling.\n  - **Calmodulin → Calcineurin** regulates synaptic changes and gene expression.\n  - **ER Ca²⁺ clearance:** Signalling terminates as cytosolic Ca²⁺ is pumped back into the ER lumen via **P-type Ca²⁺-ATPase pumps**.\n- **Desensitization:** **Rhodopsin kinase** phosphorylates GPCRs, and **arrestin** blocks **rhodopsin–Gt** interaction.\n- **Nitric oxide (NO):** Emphasized for its synthesis pathway involving **calmodulin signalling** and downstream end-result.\n\n---\n\n## 4. Enzyme-Linked & Developmental Signalling Pathways\n\n| Pathway | Core Mechanism Highlighted in Lecture |\n| :--- | :--- |\n| **RTK** | Ligand-induced **dimerization** activates kinase activity and receptor phosphorylation. *(Note: textbooks differ on whether initial kinase activation or phosphorylation is called 'activation'.)* |\n| **PI3K / PIP3** | Initiated at **phosphorylated tyrosine** residues; early recruitment/activation steps are emphasized as high-yield. |\n| **JAK-STAT** | Cytokine receptors lack intrinsic enzymatic activity; **STAT phosphorylation** activates STAT to enter the nucleus and drive gene transcription. |\n| **TGF-β / Smad** | Terminated by **SMURF** (*Smad ubiquitination regulatory factor*), causing Smad ubiquitination and degradation. |\n| **Wnt / β-catenin** | In the absence of signal, **GSK3** and **CK1** (*casein kinase 1*) phosphorylate **β-catenin**, causing ubiquitination and degradation alongside transcriptional repressors. |\n| **Hedgehog** | When ligand is present, **Patched** is inhibited, allowing **Smoothened** activation and translocation to the plasma membrane *(note: check exact phosphorylation roles of GSK3/PKA in textbook slides)*. |\n| **NF-κB** | Discussed at the end of Part 1 starting from the **no-ligand** resting state. |\n\n---\n\n## 5. ECM, Cell Junctions & Apoptosis\n\n### Extracellular Matrix & Junctions\n- **Collagen:** Most abundant structural protein in animal cells; forms a **triple helix** of three polypeptide chains.\n- **Gap junctions (animal cells):** Six **connexin** subunits assemble into a cylindrical **connexon**; two connexons from neighboring cells join to form a **gap junction**.\n- **Plant cells:** Lack gap junctions.\n\n### Apoptosis\n- **Procaspases → Caspases:** Inactive procaspases undergo **proteolysis** (removal of inhibitory amino acids) to yield active caspases.\n- **Extrinsic effector cascade:** Active **caspase-8** cleaves **procaspase-3 and procaspase-7** → active caspases-3/7 → cell death.\n- **Regulation:** Controlled by the **Bcl-2 family** (followed by a quick check of cancer hallmarks including **angiogenesis**).\n\n---\n\n## 6. Part 2: Immunology Foundations\n\n### Innate vs. Adaptive Immunity & Tolerance\n- **Immune state:** Healthy, disease-free state; **immunity** is the immune system's property that maintains this state.\n- **Innate immunity:** Fast response with **broad specificity**; includes complement, iron-binding proteins, and localized **inflammation** to confine the antigen.\n- **Adaptive immunity:** Recognizes **specialized/specific features** of an organism.\n- **Tolerance:** The ability of the immune system to differentiate **self from non-self**.\n\n### Hematopoiesis & Cytokines\n- Pluripotent **hematopoietic stem cells (HSCs)** branch into:\n  - **Lymphoid stem cells:** T cells, B cells (lymphocytes).\n  - **Myeloid stem cells:** Granulocytes and other myeloid lineages (granule contents briefly reviewed for neutrophils).\n- **IL-4:** Produced by **Th2 cells**; acts on naive T helper cells (converting them to Th2) and B cells.\n\n---\n\n## 7. Lymphocyte Development, Antibodies & Immune Effectors\n\n### B-Cell Development\n- **μ heavy chain** undergoes gene rearrangement and pairs with a temporary **surrogate light chain** to form the **pre-BCR** on pre-B cells.\n- **Pre-BCR signalling** enforces **allelic exclusion**; receptor editing is also mentioned.\n- **Activation:** Two pathways (**T-dependent** vs. **T-independent**); T-independent responses are weaker and lack memory.\n- **Germinal center:** Site of **somatic hypermutation (SHM)** and **class switching**.\n\n### T-Cell Negative Selection\n- Tests whether developing T cells recognize **self-antigens**.\n- Driven by the **AIRE** transcription factor *(auto-caption: 'एयर')*.\n\n### Antibody Isotypes & Locations\n\n| Feature | Lecture Highlight |\n| :--- | :--- |\n| **Most abundant** | **IgG** |\n| **Least abundant** | **IgE** |\n| **B-cell surface (+ blood/lymph)** | **IgM** |\n| **Mucosal surfaces (secretory)** | **IgA** |\n| **General circulation** | All classes present in blood and lymph |\n\n### Hypersensitivity, Lysosome, MHC & Complement\n- **Type II hypersensitivity examples:** Erythroblastosis fetalis, blood transfusion reaction, autoimmune hemolytic anemia.\n- **Type III hypersensitivity:** Immune-complex deposition in blood vessels damaging cells; Arthus reaction mentioned.\n- **Lysosomal degradation:** Hydrolytic enzymes act at **acidic pH**.\n- **MHC (HLA — Human Leukocyte Antigen):** **MHC I and II** perform **antigen presentation**; **MHC III** mediates other immune responses without antigen presentation.\n- **Complement system:** Circulating **innate** proteins participating in inflammation, yet activatable by **both innate and adaptive** immunity.\n\n---\n\n## 8. Key Exam Takeaways\n1. Distinguish **who performs** GTP hydrolysis (G-protein) vs. **who triggers/accelerates** it (GAP).\n2. Remember **P-type Ca²⁺ pumps** clear cytosolic Ca²⁺ into the ER to end calcium signalling.\n3. Keep **collagen** (triple helix) and **connexon** (6 connexins; 2 connexons = 1 gap junction) straight.\n4. In immunology, memorize **antibody abundance/localization**, **MHC I/II vs. III**, **Type II vs. III hypersensitivity examples**, and **pre-BCR → allelic exclusion**.\n5. *Study advice from lecture:* Consolidate immunology facts using **summary tables** and practice questions actively afterward.",
+  "key_concepts": [
+    {
+      "name": "GPCR–Gαs–Adenylyl Cyclase–cAMP Pathway",
+      "definition": "A G-protein-coupled receptor cascade where membrane-bound Gαs activates adenylyl cyclase to convert ATP into cAMP.",
+      "explanation": "Signalling is terminated when GTP is hydrolyzed by the G-protein's intrinsic GTPase activity, accelerated by GAP. Desensitization occurs via GPCR phosphorylation (e.g., rhodopsin kinase) and arrestin binding.",
+      "importance": "Core foundational signalling module repeatedly tested in CSIR NET.",
+      "relatedConcepts": ["GAP", "Arrestin", "Second Messenger"],
+      "source": "lecture"
+    },
+    {
+      "name": "ER P-Type Ca2+ Pump",
+      "definition": "A P-type ATPase pump on the endoplasmic reticulum membrane that pumps Ca2+ back into the ER lumen.",
+      "explanation": "After cytosolic Ca2+ activates effectors such as calmodulin/calcineurin or PKC, ER P-type pumps remove Ca2+ from the cytosol to terminate signalling.",
+      "importance": "Connects membrane transport mechanics directly with signalling termination.",
+      "relatedConcepts": ["Calmodulin", "Calcineurin", "PKC"],
+      "source": "lecture"
+    },
+    {
+      "name": "Wnt/β-Catenin & Hedgehog Pathways",
+      "definition": "Conserved developmental pathways controlled by phosphorylation/degradation complexes or receptor inhibition.",
+      "explanation": "In Wnt off-state, GSK3 and CK1 phosphorylate β-catenin for ubiquitination and degradation. In Hedgehog on-state, ligand inhibits Patched so Smoothened becomes active and moves to the plasma membrane.",
+      "importance": "High-frequency CSIR NET Part C pathway logic questions.",
+      "relatedConcepts": ["GSK3", "Patched", "Smoothened", "TGF-β/Smad"],
+      "source": "lecture"
+    },
+    {
+      "name": "Connexin & Gap Junctions",
+      "definition": "Intercellular channels in animal cells built from hexameric connexons.",
+      "explanation": "Six cylindrical connexin subunits assemble into one connexon; docking of two connexons across adjacent plasma membranes creates a gap junction. Plant cells lack gap junctions.",
+      "importance": "High-yield structural detail distinguishing animal and plant cell communication.",
+      "relatedConcepts": ["Collagen", "Juxtacrine Signalling"],
+      "source": "lecture"
+    },
+    {
+      "name": "Caspase Proteolytic Cascade",
+      "definition": "Protease activation cascade executing apoptosis via cleavage of inactive procaspases.",
+      "explanation": "Removal of inhibitory amino acids activates procaspases. Active caspase-8 cleaves procaspase-3 and procaspase-7 to execute cell death, while the Bcl-2 family regulates apoptotic progression.",
+      "importance": "Essential mechanism for programmed cell death questions.",
+      "relatedConcepts": ["Procaspase", "Bcl-2 Family", "Angiogenesis"],
+      "source": "lecture"
+    },
+    {
+      "name": "Immune Tolerance & AIRE Negative Selection",
+      "definition": "The immune system's ability to distinguish self from non-self and eliminate self-reactive T cells.",
+      "explanation": "During thymic negative selection, the AIRE transcription factor helps ensure developing T cells do not attack self-antigens, preventing loss of tolerance.",
+      "importance": "Core concept bridging T-cell development and autoimmunity.",
+      "relatedConcepts": ["T-Cell Development", "Autoimmunity"],
+      "source": "lecture"
+    },
+    {
+      "name": "Pre-BCR & Allelic Exclusion",
+      "definition": "Checkpoint complex formed during B-cell development by rearranged μ heavy chain and a surrogate light chain.",
+      "explanation": "Expression of the pre-BCR on pre-B cells transmits signals enforcing allelic exclusion. Later, germinal centers mediate somatic hypermutation and class switching.",
+      "importance": "High-yield sequence of events in B-cell maturation.",
+      "relatedConcepts": ["Somatic Hypermutation", "Class Switching", "T-Independent Activation"],
+      "source": "lecture"
+    },
+    {
+      "name": "MHC Classes & Complement System",
+      "definition": "HLA antigen-presenting complexes (MHC I/II) and circulating innate effector proteins (complement).",
+      "explanation": "MHC I and II present antigens to T cells, while MHC III participates in other immune responses. Complement proteins belong to innate immunity and drive inflammation, but both innate and adaptive pathways can activate them.",
+      "importance": "Frequent conceptual distinction tested in CSIR NET Immunology.",
+      "relatedConcepts": ["HLA", "Innate Immunity", "Inflammation"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Cell Signalling & Immunology One Shot (UglogF5aX0M)\n## 1. Cell Signalling Basics & GPCR\n- Modes: Autocrine, Juxtacrine, Paracrine, Endocrine\n- Large hydrophilic ligands → cell-surface receptors\n- Gαs (membrane-bound) → Adenylyl Cyclase → ATP to cAMP\n- Intrinsic GTPase activity (hydrolysis) accelerated by GAP\n- Ca2+/Calmodulin → Calcineurin; cleared via ER P-type Ca2+ pump\n- Desensitization: Rhodopsin kinase + Arrestin\n## 2. Other Signalling Pathways\n- RTK: dimerization → kinase activation → phosphorylation\n- PI3K/PIP3: activated at phosphorylated tyrosine\n- JAK-STAT: cytokine receptor lacks intrinsic kinase\n- TGF-β/Smad: SMURF-mediated ubiquitination/degradation\n- Wnt/β-catenin: GSK3 & CK1 phosphorylate β-catenin → degradation\n- Hedgehog: ligand inhibits Patched → Smoothened activates\n- NF-κB (no-ligand resting state)\n## 3. ECM, Junctions & Apoptosis\n- Collagen: most abundant animal protein (triple helix)\n- Gap junction: 6 connexins = 1 connexon; 2 connexons = gap junction\n- Apoptosis: procaspase proteolysis → caspase-8 activates 3 & 7\n- Bcl-2 family regulation & cancer angiogenesis\n## 4. Immunology Foundations\n- Innate (fast, broad) vs. Adaptive (specific)\n- Tolerance = self vs. non-self discrimination\n- Inflammation: localized response\n- HSC → Myeloid & Lymphoid (T/B cells); Th2 makes IL-4\n## 5. Lymphocytes, Antibodies & Effectors\n- B cells: μ heavy chain + surrogate light chain = pre-BCR → allelic exclusion\n- Germinal center: SHM & class switching\n- T cells: negative selection with AIRE\n- Antibodies: IgG highest, IgE lowest, IgM on B cell, IgA mucosal\n- Hypersensitivity: Type II (transfusion/erythroblastosis) & Type III (immune complexes/Arthus)\n- MHC I & II present antigens; MHC III does not\n- Complement: innate protein, activated by innate & adaptive",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "In the GPCR–Gαs pathway described in the lecture, which enzyme catalyzes the conversion of ATP into the second messenger cAMP?",
+      "options": ["Phospholipase C", "Adenylyl cyclase", "Protein kinase C", "Rhodopsin kinase"],
+      "answerIndex": 1,
+      "explanation": "At 27:23, the lecture states that membrane-bound Gαs activates adenylyl cyclase, which converts ATP into cAMP."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which structural assembly forms a single gap junction between two adjacent animal cells?",
+      "options": ["Three collagen chains forming a triple helix", "Six connexins forming one connexon, with two connexons joining across cells", "Four connexins forming one connexon attached to the ER", "One transmembrane β-catenin dimer paired with Smoothened"],
+      "answerIndex": 1,
+      "explanation": "At 2:41:16, the lecturer explains that six connexins form one connexon, and two connexons join together to create a gap junction (absent in plant cells)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which statement accurately describes the MHC (HLA) classes and the complement system as revised in Part 2?",
+      "options": ["All three classes (MHC I, II, III) perform classical antigen presentation", "Complement belongs to adaptive immunity and can only be activated by IgE", "MHC I and II mediate antigen presentation, while complement is an innate system activatable by both innate and adaptive immunity", "MHC III is located exclusively on B-cell surfaces as a surrogate light chain"],
+      "answerIndex": 2,
+      "explanation": "At 4:49:31–4:53:37, MHC I and II are specified for antigen presentation (MHC III acts in other immune responses), and complement is identified as circulating innate proteins that both innate and adaptive pathways can activate."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which antibody isotype is the most abundant, and which is primarily localized on mucosal surfaces?",
+      "options": ["IgE most abundant; IgM mucosal", "IgG most abundant; IgA mucosal", "IgA most abundant; IgG mucosal", "IgM most abundant; IgE mucosal"],
+      "answerIndex": 1,
+      "explanation": "At 4:27:17, the lecture reviews that IgG is the most abundant, IgE is the least abundant, IgM is also found on the B-cell surface, and IgA is secreted at mucosal surfaces."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Distinguish between the role of the G-protein itself and the role of GAP in terminating G-protein signalling.",
+      "modelAnswer": "The G-protein subunit possesses the intrinsic GTPase activity that actually carries out GTP hydrolysis. GAP (GTPase-Activating Protein) does not perform the hydrolysis itself; rather, it initiates and accelerates the G-protein's GTPase activity to switch the G-protein off.",
+      "explanation": "Directly emphasizes the distinction clarified at 22:17 to prevent a common conceptual trap in CSIR NET questions."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "medium",
+      "question": "Briefly explain what pre-BCR is, which transcription factor supports T-cell negative selection, and what immune tolerance means.",
+      "modelAnswer": "Pre-BCR is formed when a rearranged μ heavy chain pairs with a temporary surrogate light chain on pre-B cells, signalling allelic exclusion. AIRE is the transcription factor highlighted for T-cell negative selection against self-antigens. Immune tolerance is the immune system's ability to differentiate self from non-self.",
+      "explanation": "Synthesizes key immunology checkpoint definitions covered across 3:41:09, 4:04:01, and 4:23:02."
+    }
+  ]
+}

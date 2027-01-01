@@ -1,0 +1,169 @@
+{
+  "video_id": "Ou-xJdXsyRA",
+  "playlist_id": "youtube-PLVcfKAZOewNk",
+  "subject_id": "cell-biology",
+  "title": "Cell Biology Ultimate Revision Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "This digest samples 61 of 175 30-second blocks evenly across a 2-hour problem-solving revision lecture.",
+    "At 22:29, auto-captions render 'COPI and clathrin' together for secretory proteins; biologically, clathrin coats secretory/TGN-to-endosome/plasma membrane vesicles while COPI mediates Golgi retrograde retrieval — verify slide diagram.",
+    "At 33:09, 'nexin' appeared as 'नेग्जिन/नेगिन'. At 36:50, the lecturer notes cofilin prevents ADP→ATP exchange on G-actin (in standard actin biology, cofilin primarily binds/severs ADP-actin filaments and inhibits ADP release from G-actin while profilin promotes nucleotide exchange — verify slide).",
+    "At 53:16, 'SERCA pumps' appeared as 'सेरका पंप्स'.",
+    "At 56:40, 'Angstrom' appeared as 'एमस्ट्रॉन्ग' (35 nm² = 35 × 10 × 10 = 3500 Å²).",
+    "At 1:01:43, 'colcemid' appeared as 'कोल्समिड'.",
+    "At 1:18:52, 'condensin' appeared as 'कंडेंसिंग' and SMC as 'Structural Maintenance of Chromatin/Chromosomes' (standard: Chromosomes). At 1:27:48, 'securin' and 'separase' appeared as 'सिक्योरिन' and 'सेपरेज'.",
+    "At 1:30:20, 'MCM helicase' appeared as 'एमसीएम हेलिकज़'.",
+    "At 2:01:23, the sampled snippet truncates while contrasting de novo synthesis/destruction of cyclin B with CDK levels (standard cell-cycle biology: cyclin B cycles de novo while CDK protein levels remain relatively constant)."
+  ],
+  "summary": {
+    "overview": "Part 3 of the Cell Biology Ultimate Revision (60 Days Challenge) tackles higher-order analytical questions across protein trafficking (early post-translational MTS recognition, COPII/COPI/clathrin vs. v-SNARE, MPP mitochondrial sorting), cytoskeleton (actin polymerization phases, nexin axonemal linker, cofilin, colcemid chemotherapy, central spindle/cytokinesis), membrane biophysics (bacterial 20°C→37°C adaptation, lipid raft 3500 Å² numerical, cholesterol void-filling, TMD length vs. cholesterol/thickness, topology/flippases), SMC complexes (condensin, cohesin, separase/securin), MCM helicase loading vs. activation, SERCA pumps, and differential centrifugation.",
+    "mainTopics": [
+      "Post-translational targeting: early recognition of mitochondrial targeting sequence (MTS) while waiting for translation completion before transport",
+      "Vesicular trafficking flowchart: ER-to-Golgi (COPII), retrograde retrieval (COPI), secretory vesicle coats (clathrin), and vesicle fusion (v-SNARE/t-SNARE) vs. budding",
+      "Cytoskeleton & mitosis: actin polymerization phases (nucleation/lag, elongation/growth, steady state), axonemal nexin linker, cofilin on ADP-G-actin, central spindle defining cytokinesis plane, and colcemid chemotherapy",
+      "Membrane biophysics & numerical: bacterial adaptation (20°C→37°C), acyl chain length & cis/trans fluidity/Tm, cholesterol filling voids between sphingolipids, and lipid raft area calculation (35 nm² = 3500 Å²)",
+      "Membrane transport & topology: CFTR (ABC, Cl⁻), SERCA Ca²⁺ pumps, flippase-maintained topology, and TMD length matching membrane thickness/cholesterol",
+      "Chromosome cohesion & replication: SMC family (condensin & cohesin), securin/separase at metaphase→anaphase transition, and MCM helicase loading (G1) vs. activation (S)",
+      "Subcellular fractionation & cyclin B: differential centrifugation spins (10,000 × g vs. 100,000 × g) and cyclin B de novo synthesis/destruction"
+    ],
+    "importantExplanations": [
+      "In vesicle trafficking errors, read the exact failure step: v-SNARE/t-SNARE govern vesicle FUSION (not budding), whereas proteins trapped in the ER fail at COPII-mediated budding; COPI mediates retrograde retrieval.",
+      "Actin polymerization exhibits three kinetic phases: nucleation (lag phase), elongation (exponential growth phase), and steady state (stationary phase).",
+      "For lipid raft numericals, convert nm² to Å² by multiplying by 10 × 10 = 100 (35 nm² = 3500 Å²), then assign sphingolipids = x and cholesterol = 2x using the 2:1 ratio.",
+      "At the metaphase-to-anaphase transition, securin degradation activates separase, which cleaves cohesin to separate sister chromatids; condensin (also SMC family) drives chromatin condensation starting in prophase.",
+      "During eukaryotic DNA replication, MCM helicase is LOADED onto origins in G1 phase but ACTIVATED only in S phase.",
+      "Short transmembrane domains (TMDs) partition into thinner membranes (lower cholesterol), whereas longer TMDs partition into thicker membranes (higher cholesterol); cholesterol also fills empty voids between sphingolipids, reducing their lateral mobility and rigidifying rafts."
+    ],
+    "keyTakeaways": [
+      "Distinguish vesicle BUDDING (COPII/COPI/clathrin) from vesicle FUSION (v-SNARE/t-SNARE).",
+      "1 nm = 10 Å, so 1 nm² = 100 Å² (35 nm² = 3500 Å²); cholesterol:sphingolipid = 2:1 → 50 cholesterol & 25 sphingolipids in the worked example.",
+      "Nexin = proteinaceous linker in ciliary axonemes (not actin-linked myosin or cofilin).",
+      "MCM helicase: LOADED in G1, ACTIVATED in S phase.",
+      "Cholesterol fills empty voids between sphingolipids → decreased mobility and increased rigidity in lipid rafts.",
+      "Differential centrifugation increases speed sequentially: 10,000 × g (20 min) pellet → supernatant spun at 100,000 × g (1 h)."
+    ],
+    "finalSummary": "This advanced problem-solving session trains CSIR NET candidates to decode graphs, numericals, and experimental traps across trafficking (COPII/COPI/SNARE, MPP), cytoskeleton (actin kinetics, nexin, colcemid), membrane physics (3500 Å² lipid raft stoichiometry, TMD length, cholesterol void-filling), SMC chromosome dynamics (condensin/cohesin/separase), MCM loading vs. activation, and differential centrifugation."
+  },
+  "timestamps": [
+    { "time": "00:26", "seconds": 26, "title": "Session Introduction & Exam Form Update", "description": "Opens Part 3 revision and announces the Dec 2026 CSIR NET application window (Oct 7 – Nov 5, late fee Nov 9)." },
+    { "time": "11:52", "seconds": 712, "title": "Post-Translational Translocation & Early MTS Recognition", "description": "Clarifies that MTS is recognized early while full translation finishes prior to translocation." },
+    { "time": "18:39", "seconds": 1119, "title": "Vesicle Budding vs. Fusion (SNARE / COPII / COPI)", "description": "Contrasts v-SNARE (fusion) with COPII (ER→Golgi), COPI (retrieval), and clathrin coats (22:29)." },
+    { "time": "27:19", "seconds": 1639, "title": "Actin Polymerization Kinetics", "description": "Maps nucleation (lag), elongation (growth/exponential), and steady-state (stationary) phases onto graph questions." },
+    { "time": "31:10", "seconds": 1870, "title": "CFTR Chloride ABC Transporter", "description": "Quick recap identifying CFTR as a eukaryotic ABC transporter controlling Cl⁻ transport." },
+    { "time": "33:09", "seconds": 1989, "title": "Axonemal Nexin Linker & Cofilin", "description": "Eliminates actin-related myosin/cofilin to identify nexin in cilia, then reviews cofilin binding ADP-G-actin (36:50)." },
+    { "time": "41:43", "seconds": 2503, "title": "Central Spindle & Cytokinesis Plane", "description": "Explains that the central spindle (not polar centrioles) determines the plane of cytokinesis." },
+    { "time": "44:33", "seconds": 2673, "title": "Membrane Fluidity & Bacterial Thermal Adaptation", "description": "Covers 20°C→37°C adaptation, acyl chain length, cis vs. trans bending, and gel-to-fluid transition temperature Tm." },
+    { "time": "53:16", "seconds": 3196, "title": "SERCA Pumps & Calcium Signaling", "description": "Recalls SERCA pumps in ER calcium signaling homeostasis." },
+    { "time": "55:06", "seconds": 3306, "title": "Lipid Raft Area Numerical (3500 Å²)", "description": "Solves raft stoichiometry (35 nm² = 3500 Å²; 2:1 cholesterol:sphingolipid → 50 cholesterol, 25 sphingolipids)." },
+    { "time": "1:01:43", "seconds": 3703, "title": "Colcemid & Cancer Chemotherapy", "description": "Shows colcemid blocks microtubule polymerization, disrupting spindle fibers and cell division." },
+    { "time": "1:07:48", "seconds": 4068, "title": "Membrane Protein Topology & Flippases", "description": "Explains maintaining inner/outer leaflet topology using flippases (outer→inner)." },
+    { "time": "1:18:52", "seconds": 4732, "title": "Condensin, Cohesin & Separase/Securin", "description": "Reviews SMC-family condensin (prophase condensation) and cohesin cleavage by separase after securin degradation (1:27:48)." },
+    { "time": "1:30:20", "seconds": 5420, "title": "MCM Helicase Loading vs. Activation", "description": "Highlights that MCM helicase loads in G1 phase and activates in S phase." },
+    { "time": "1:34:14", "seconds": 5654, "title": "TMD Length vs. Membrane Thickness & Cholesterol", "description": "Matches short TMDs to thinner membranes and long TMDs to thicker, cholesterol-rich membranes." },
+    { "time": "1:39:16", "seconds": 5956, "title": "Mitochondrial Matrix Processing Peptidase (MPP)", "description": "Demonstrates rapid MCQ elimination using MPP cleavage sites and IMS targeting signals." },
+    { "time": "1:45:21", "seconds": 6321, "title": "Cholesterol Void-Filling in Sphingolipid Rafts", "description": "Explains how cholesterol fills empty voids between sphingolipids, lowering mobility and increasing rigidity." },
+    { "time": "1:57:24", "seconds": 7044, "title": "Differential Centrifugation & Cyclin B", "description": "Walks through sequential 10,000 × g (20 min) and 100,000 × g (1 h) spins and cyclin B de novo synthesis/destruction (2:01:23)." }
+  ],
+  "study_notes": "## 1. Protein Trafficking & Vesicular Coats\n\n- **Post-Translational Targeting (MTS):** Early recognition of the **mitochondrial targeting sequence (MTS)** occurs post-translationally while waiting for **full translation** to finish before import.\n- **Mitochondrial Import:** A **Matrix Processing Peptidase (MPP)** cleavage site directs the protein into the **matrix**.\n- **Budding vs. Fusion Trap:**\n  - **v-SNARE / t-SNARE** → vesicle **fusion** (NOT budding).\n  - **COPII** → ER → ERGIC → Golgi **anterograde budding**.\n  - **COPI** → Golgi → ER **retrograde retrieval**.\n  - **Clathrin** → secretory/TGN vesicles *(verify slide note at 22:29 regarding COPI vs. clathrin)*.\n\n---\n\n## 2. Cytoskeleton, Cilia & Mitotic Complexes\n\n- **Actin Polymerization Curve:**\n  1. **Nucleation** (*lag phase*)\n  2. **Elongation** (*exponential growth phase*)\n  3. **Steady state** (*stationary phase*)\n- **Ciliary Axoneme:** **Nexin** is the proteinaceous linker between outer doublets (eliminate actin-associated **myosin** and **cofilin**).\n- **Cofilin:** Binds ADP-bound G-actin *(note: in actin kinetics, cofilin also severs ADP-F-actin while profilin promotes ADP→ATP exchange)*.\n- **Central Spindle:** Determines the **plane of cytokinesis** (not the polar centrioles).\n- **Colcemid:** Inhibits **microtubule polymerization** → halts spindle assembly → used in **cancer chemotherapy**.\n\n### SMC Family & Chromosome Segregation\n- **Condensin** & **Cohesin** both belong to the **SMC (Structural Maintenance of Chromosomes)** family.\n- **Condensin:** Drives chromatin condensation beginning in **prophase**.\n- **Cohesin:** Holds sister chromatids together along their length.\n- **Metaphase → Anaphase:** **Securin** is degraded → activates **separase** → cleaves **cohesin** → sister chromatids separate.\n- **MCM Helicase:** **Loaded** onto origins in **G1 phase**; **activated** in **S phase**.\n\n---\n\n## 3. Membrane Biophysics & Worked Numerical\n\n- **Thermal Adaptation (20°C → 37°C):** Rising temperature raises fluidity; cells balance it by adjusting saturation and chain length (longer chains = more interactions = lower fluidity; shorter chains = fewer interactions = higher fluidity; *cis* bends > *trans*).\n- **Cholesterol Void-Filling:** Cholesterol occupies empty spaces (**voids**) between sphingolipids → reduces mobility and increases local rigidity.\n- **TMD Length & Membrane Thickness:** Short transmembrane domain (TMD) → **thinner** membrane; long TMD → **thicker, cholesterol-rich** membrane.\n- **Flippases:** Move outer → inner leaflet to preserve final membrane topology.\n\n### Worked Lipid Raft Numerical (Lecture, 55:06–58:12)\n$$\n\\text{Raft Area} = 35\\text{ nm}^2 = 35 \\times 10 \\times 10\\text{ \\AA}^2 = 3500\\text{ \\AA}^2\n$$\n- Ratio **Cholesterol : Sphingolipid = 2 : 1** → let sphingolipids $= x$, cholesterol $= 2x$.\n- Using cholesterol surface area $= 40\\text{ \\AA}^2$ (per lecture setup), solving the raft-area equation yields **50 cholesterol** and **25 sphingolipids**.\n\n---\n\n## 4. Fractionation & Quick Recaps\n\n- **CFTR:** Eukaryotic **ABC transporter** transporting **Cl⁻**.\n- **SERCA Pumps:** Pump **Ca²⁺** back into the ER during calcium signaling.\n- **Differential Centrifugation Steps:**\n  1. Spin initial supernatant at **10,000 × g for 20 min** → collect pellet & supernatant.\n  2. Spin resulting supernatant at **100,000 × g for 1 h** → separate microsomal/membrane pellet & soluble supernatant.\n- **Cyclin B:** Undergoes *de novo* synthesis and destruction each cycle to drive cell-cycle progression *(verify CDK constancy at 2:01:23)*.\n\n---\n\n## 5. Examination-Oriented Summary\n1. Never pick **v-SNARE** for a **vesicle budding** defect — SNAREs mediate **fusion**.\n2. Remember **1 nm² = 100 Å²** (not 10 Å²!) in lipid raft numericals.\n3. **MCM helicase** is **loaded in G1**, **activated in S**.\n4. **Securin degradation → active separase → cohesin cleavage** triggers anaphase.\n5. **Short TMD → thinner membrane**; **long TMD → thicker, cholesterol-rich membrane**.",
+  "key_concepts": [
+    {
+      "name": "COPII, COPI & SNARE Trafficking Roles",
+      "definition": "Distinct protein complexes separating vesicle budding/coat formation from vesicle fusion.",
+      "explanation": "COPII buds vesicles from ER to Golgi, COPI mediates retrograde retrieval, and v-SNARE/t-SNARE drive vesicle fusion with target membranes.",
+      "importance": "Eliminates the most common experimental-trap distractors in vesicular trafficking MCQs.",
+      "relatedConcepts": ["Clathrin", "ER Retention", "MPP"],
+      "source": "lecture"
+    },
+    {
+      "name": "Actin Polymerization Phases",
+      "definition": "Three kinetic stages of actin filament assembly from monomeric G-actin.",
+      "explanation": "Follows nucleation (lag phase), elongation (exponential growth phase), and steady state (stationary phase), directly tested via polymerization graphs.",
+      "importance": "Directly prepares candidates for CSIR graph-matching questions.",
+      "relatedConcepts": ["Cofilin", "G-actin"],
+      "source": "lecture"
+    },
+    {
+      "name": "Lipid Raft Area Calculation & Void-Filling",
+      "definition": "Quantitative stoichiometry and physical packing of cholesterol with sphingolipids in membrane rafts.",
+      "explanation": "35 nm² converts to 3500 Å² (×100); cholesterol fills empty voids between sphingolipids, reducing lateral mobility and increasing raft rigidity.",
+      "importance": "Recurring Part C numerical and conceptual biophysics topic.",
+      "relatedConcepts": ["Transition Temperature (Tm)", "TMD Length"],
+      "source": "lecture"
+    },
+    {
+      "name": "Condensin, Cohesin & Separase/Securin",
+      "definition": "SMC-family chromosome organizers and the proteolytic switch initiating anaphase.",
+      "explanation": "Condensin condenses chromosomes in prophase; cohesin tethers sister chromatids until securin degradation activates separase to cleave cohesin at metaphase→anaphase.",
+      "importance": "Essential molecular basis of mitotic fidelity in Unit 2.",
+      "relatedConcepts": ["SMC Family", "Central Spindle", "Colcemid"],
+      "source": "lecture"
+    },
+    {
+      "name": "MCM Helicase Licensing (G1 vs. S)",
+      "definition": "Two-step temporal separation preventing DNA re-replication.",
+      "explanation": "MCM helicase is loaded onto replication origins during G1 phase but remains inactive until activation in S phase.",
+      "importance": "High-yield distinction between licensing (G1) and firing (S).",
+      "relatedConcepts": ["DNA Replication", "Cyclin B"],
+      "source": "lecture"
+    },
+    {
+      "name": "Transmembrane Domain (TMD) Length Sorting",
+      "definition": "Lipid-bilayer thickness matching governing organellar membrane localization.",
+      "explanation": "Short TMDs partition into thinner membranes, whereas longer TMDs sort into thicker membranes enriched in cholesterol.",
+      "importance": "Integrates protein structure with organellar lipid composition.",
+      "relatedConcepts": ["Cholesterol", "Golgi vs. Plasma Membrane"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Cell Biology Ultimate Revision Part 3 (Ou-xJdXsyRA)\n## 1. Protein Trafficking\n- Post-translational: early MTS recognition, transport after translation\n- MPP cleavage → mitochondrial matrix\n- Coats: COPII (ER→Golgi), COPI (retrieval), Clathrin (secretory)\n- Fusion: v-SNARE / t-SNARE (NOT budding)\n## 2. Cytoskeleton & Mitosis\n- Actin phases: Nucleation (lag) → Elongation (growth) → Steady state\n- Cilia: Nexin linker (not myosin/cofilin)\n- Central spindle → cytokinesis plane\n- Colcemid → inhibits microtubules (chemotherapy)\n## 3. Membrane Biophysics\n- 20°C→37°C adaptation, chain length, cis/trans, Tm\n- Cholesterol fills voids between sphingolipids → rigid\n- Raft numerical: 35 nm² = 3500 Å² (2:1 → 50 chol, 25 sphingo)\n- Short TMD → thinner membrane | Long TMD → thicker/cholesterol-rich\n## 4. Chromosome & Replication Control\n- SMC: Condensin (prophase condensation), Cohesin (sister chromatids)\n- M→A: securin degraded → separase → cleaves cohesin\n- MCM helicase: loaded in G1, activated in S\n## 5. Methods & Quick Recaps\n- CFTR (ABC, Cl⁻), SERCA (Ca²⁺), Flippase (topology)\n- Differential centrifugation: 10,000×g (20m) → 100,000×g (1h)\n- Cyclin B: de novo synthesis & destruction",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "If a protein fails to exit the ER due to a defect in vesicle BUDDING (not fusion), which protein listed below can be immediately eliminated as the primary cause?",
+      "options": ["COPII", "COPI", "v-SNARE", "Secretory coat protein"],
+      "answerIndex": 2,
+      "explanation": "At 18:39–20:10, the lecture emphasizes that v-SNARE functions in vesicle fusion rather than vesicle budding, so it can be eliminated for budding defects."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "During eukaryotic DNA replication, when is the MCM helicase loaded onto origins versus activated?",
+      "options": ["Loaded in S phase; activated in M phase", "Loaded in G1 phase; activated in S phase", "Loaded in G2 phase; activated in G1 phase", "Loaded and activated simultaneously in anaphase"],
+      "answerIndex": 1,
+      "explanation": "At 1:30:20, the lecture states that MCM helicase loading occurs in G1 phase while its activation occurs in S phase."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In the lipid raft numerical discussed in the lecture, a raft area of 35 nm² converts to how many square Ångströms (Å²)?",
+      "options": ["350 Å²", "3500 Å²", "35 Å²", "35,000 Å²"],
+      "answerIndex": 1,
+      "explanation": "Since 1 nm = 10 Å, 1 nm² = 10 × 10 = 100 Å². Therefore, 35 nm² = 35 × 100 = 3500 Å² (56:40)."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Describe the molecular cascade at the metaphase-to-anaphase transition that separates sister chromatids.",
+      "modelAnswer": "Sister chromatids are held together by cohesin (an SMC-family complex). At the metaphase-to-anaphase transition, securin is degraded, releasing active separase. Separase cleaves cohesin, allowing sister chromatids to separate.",
+      "explanation": "Directly reflects the SMC/cohesin/separase explanation at 1:18:52–1:27:48."
+    },
+    {
+      "type": "definition",
+      "difficulty": "easy",
+      "question": "List the three kinetic phases of actin polymerization and their equivalent microbiological growth-curve names stated in the lecture.",
+      "modelAnswer": "1. Nucleation (lag phase); 2. Elongation (growth / exponential phase); 3. Steady state (stationary phase).",
+      "explanation": "Matches the polymerization phase mapping at 27:19."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "How does cholesterol affect sphingolipid packing in lipid rafts, and where would a protein with a short transmembrane domain (TMD) preferentially localize compared to one with a long TMD?",
+      "modelAnswer": "Cholesterol occupies empty voids between sphingolipids, reducing their mobility and making the raft region more rigid. Proteins with short TMDs localize to thinner membranes (lower cholesterol), whereas proteins with long TMDs localize to thicker membranes enriched in cholesterol.",
+      "explanation": "Synthesizes the cholesterol void-filling concept (1:45:21–1:46:53) with TMD-length sorting (1:34:14–1:35:45)."
+    }
+  ]
+}

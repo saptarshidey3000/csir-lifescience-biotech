@@ -1,0 +1,206 @@
+{
+  "video_id": "3k9wN3soHuc",
+  "playlist_id": "youtube-PLRCavZUMOEC0",
+  "subject_id": "biochemistry",
+  "title": "Methods in Biology and Advanced Biotechnology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Transcript digest is evenly sampled (61 of 497 30-second blocks across 5:21:35), so intermediate gel diagrams, NMR spectra, and problem statement tables are not verbatim in the digest.",
+    "At 43:26, auto-captions printed '-52 जीरो' where the speaker refers to a downstream core promoter region near the TSS (likely '−50 to 0'); verify exact deletion coordinates against the lecture slide.",
+    "At 1:11:40, auto-captions printed 'वेस्टर्न रोड' for Western blot and 'एलाइजा' for ELISA; at 1:55:41, mass spec fragments 44, 43, 29 appear — verify exact parent molecule on the slide (44 corresponds to C3H8 propane molecular weight).",
+    "At 2:28:16, auto-captions rendered 'EtBr' as 'ईटीबीआर'; at 2:41:15, 'pBR322' as 'पीबीआर 322'; at 4:18:06, 'CDR' as 'सीडीआर' and 'MHC' possibly as 'एमआईसी' (check slide for MHC vs. target acronym).",
+    "At 4:22:43, auto-captions transcribed the FLAG tag composition as 8 amino acids with 5 aspartate residues (canonical FLAG tag DYKDDDDK has 5 D residues).",
+    "At 4:40:47–4:46:05, auto-captions printed 'लेंथ थ्री' for 'Lane 3' and 'हिस्टैक' for 'His-tag'."
+  ],
+  "summary": {
+    "overview": "A 5.3-hour one-shot revision covering Advanced Biotechnology and Methods in Biology with a strong emphasis on experimental data interpretation rather than step-by-step protocol memorization. Key modules include promoter deletion mapping, linear vs. conformational epitopes (Western blot vs. ELISA vs. live-cell binding), mass spectrometry and NMR splitting, nucleic acid isolation/EtBr/pBR322 cloning, reporter-gene placement pitfalls, PCR annealing optimization, restriction mapping, Co-IP, FLAG-tag/His-GST pull-down assays, autoradiography, and phosphorylation assay requirements.",
+    "mainTopics": [
+      "Data-interpretation exam strategy for molecular techniques (blots, PCR, cloning)",
+      "Promoter deletion mapping (~1 kb / 1050 bp promoter): silencers, neutral regions, ligand induction, and core promoter",
+      "Linear vs. conformational epitopes: resolving discrepancies across Western blot, ELISA, and live-cell binding",
+      "Spectroscopy fundamentals: mass spectrometry fragmentation (m/z 44, 43, 29) and NMR chemical environment / (n+1) splitting",
+      "DNA/RNA separation, salt-mediated binding, EtBr staining, and pBR322 vector construction",
+      "Reporter gene design (luciferase): upstream vs. downstream placement pitfalls",
+      "PCR specificity optimization (annealing temperature and annealing time) and restriction digestion band sizing",
+      "Protein–protein interaction methods: Co-IP, FLAG tag chemistry, His/GST pull-down lane analysis, autoradiography, and phosphorylation controls"
+    ],
+    "importantExplanations": [
+      "Exams rarely ask how to perform SDS-PAGE, Western blotting, or ELISA; instead, they give unexpected experimental outputs (missing bands, extra bands, blot/ELISA mismatch) and test mechanistic interpretation.",
+      "In serial 5′ promoter deletions of a ~1050 bp promoter, a rise in activity upon deleting −1000 to −800 reveals a negative/silencer element, whereas unchanged activity between −800 and −600 indicates no major net role for that interval.",
+      "Denaturing assays (Western blot) destroy conformational epitopes while exposing buried linear epitopes; thus an antibody recognizing a linear/buried epitope may work in Western blot yet fail in native ELISA or live-cell binding.",
+      "Placing a luciferase reporter gene upstream of the gene of interest risks false positives if transcription initiates at the reporter and terminates before reaching the target gene.",
+      "Reducing PCR annealing time (e.g., from 45 s to 30 s) alongside optimizing annealing temperature prevents mismatched/non-specific primer binding while still permitting rapid specific hybridization.",
+      "In a pull-down assay with His-tagged Protein 1 and GST-tagged Protein 2, a missing Protein 2 band in Lane 4 (despite both proteins being present) is explained by an antibody blocking the Protein 1–Protein 2 interaction interface."
+    ],
+    "keyTakeaways": [
+      "Distinguish linear vs. conformational epitopes whenever comparing Western blot (denaturing), ELISA (native/semi-native), and live-cell staining.",
+      "In 1H-NMR, identify chemically distinct carbon environments first, then apply the neighboring-carbon hydrogen count for peak splitting.",
+      "In cloning with pBR322, recognize the modular origin of ampicillin resistance, tetracycline resistance, and ori regions.",
+      "Double-check reporter gene orientation and downstream vs. upstream placement to avoid truncated-transcript false positives.",
+      "In phosphorylation experiments using autoradiography, remember that having a hydroxyl residue (e.g., serine) alone is insufficient—both the enzyme/kinase conditions and accessible target residue are required."
+    ],
+    "finalSummary": "This methods-and-biotechnology marathon trains students to diagnose real experimental data across genomics, cloning, spectroscopy, immunology, and proteomics. Whether interpreting promoter deletions, antibody epitope accessibility, PCR specificity, restriction gels, or pull-down lanes, every answer reduces to tracing what each reagent physically binds, cleaves, amplifies, or disrupts."
+  },
+  "timestamps": [
+    { "time": "02:25", "seconds": 145, "title": "Exam Strategy: Interpret Data, Not Protocols", "description": "Emphasizes that CSIR asks students to interpret blot/PCR/cloning anomalies rather than recite protocol steps." },
+    { "time": "03:48", "seconds": 228, "title": "Advances in Biotechnology Begins", "description": "Opening transition into the Advanced Biotechnology section." },
+    { "time": "09:18", "seconds": 558, "title": "Promoter Deletion Problem Setup (1050 bp)", "description": "Introduces a ~1 kb (1050 bp) promoter deletion analysis mapping regulatory regions." },
+    { "time": "20:53", "seconds": 1253, "title": "Silencer vs. Neutral Promoter Regions", "description": "Deduces that −1000 to −800 acts as a negative/silencer element while −800 to −600 shows no additional role." },
+    { "time": "25:54", "seconds": 1554, "title": "Serial 5′ Deletions: Induced vs. Uninduced", "description": "Compares reporter activity across 900 bp and 600 bp deletions under induced (red) vs. uninduced conditions." },
+    { "time": "36:14", "seconds": 2174, "title": "Ligand-Dependent Induction", "description": "Defines induced (ligand present) vs. uninduced (ligand absent) states driving activity differences." },
+    { "time": "43:26", "seconds": 2606, "title": "Core Promoter Region Deletion", "description": "Evaluates deleting the proximal ~50 bp upstream of 0 (caption prints −52 to 0; verify on slide)." },
+    { "time": "57:50", "seconds": 3470, "title": "Linear vs. Conformational Epitopes", "description": "Contrasts antibodies recognizing continuous linear epitopes against discontinuous conformational epitopes." },
+    { "time": "1:11:40", "seconds": 4300, "title": "Western Blot (+) vs. ELISA (−) Case", "description": "Examines why an antibody binds denatured protein in Western blot yet fails to bind native protein in ELISA." },
+    { "time": "1:17:00", "seconds": 4620, "title": "Why Binding Fails on Live Cells", "description": "Explains that without denaturation, a buried epitope remains inaccessible in intact live cells." },
+    { "time": "1:31:09", "seconds": 5469, "title": "Relative Gene Expression Analysis", "description": "Discusses measuring expression of a target gene relative to reference/other genes (followed by statistical significance)." },
+    { "time": "1:55:41", "seconds": 6941, "title": "Mass Spectrometry Fragmentation (m/z 44, 43, 29)", "description": "Breaks down small hydrocarbon fragment ions (44, 43, 29) in mass spectrometry interpretation." },
+    { "time": "2:00:44", "seconds": 7244, "title": "NMR Chemical Environments & Peaks", "description": "Explains that hydrogens on carbons with identical environments share one peak, while distinct environments split separately." },
+    { "time": "2:05:26", "seconds": 7526, "title": "NMR Neighboring-Carbon Splitting Rule", "description": "Determines multiplicity by counting hydrogens attached to adjacent (neighboring) carbon atoms." },
+    { "time": "2:17:43", "seconds": 8263, "title": "DNA & RNA Separation Recap", "description": "Shifts into Methods in Biology starting with nucleic acid separation fundamentals." },
+    { "time": "2:22:41", "seconds": 8561, "title": "Salt-Mediated DNA Binding & Concentration", "description": "Reviews how salt affects DNA binding to matrices and how purified DNA is subsequently concentrated." },
+    { "time": "2:28:16", "seconds": 8896, "title": "EtBr Staining on Agarose Gels", "description": "Explores differential ethidium bromide (EtBr) binding across nucleic acid samples." },
+    { "time": "2:41:15", "seconds": 9675, "title": "pBR322 Vector Construction", "description": "Reviews modular assembly of pBR322 (ampicillin resistance, tetracycline resistance, and origin elements)." },
+    { "time": "2:46:28", "seconds": 9988, "title": "Luciferase Reporter Gene Positioning", "description": "Compares upstream vs. downstream placement of luciferase reporter constructs." },
+    { "time": "3:02:30", "seconds": 10950, "title": "False-Positive Risk of Upstream Reporters", "description": "Explains how early transcription termination yields positive reporter signal without full transcription of the target gene." },
+    { "time": "3:13:09", "seconds": 11589, "title": "PCR Annealing Temperature Optimization", "description": "Explains why annealing temperature is targeted to eliminate non-specific primer binding." },
+    { "time": "3:19:10", "seconds": 11950, "title": "Reducing PCR Annealing Time", "description": "Shows how shortening annealing time (e.g., 45 s → 30 s) favors perfect matches over slow mismatches." },
+    { "time": "3:25:07", "seconds": 12307, "title": "Restriction Digestion Agarose Gel Sizing", "description": "Predicts three digestion bands on agarose gel: 2.5 kb, 1.0 kb, and 0.5 kb." },
+    { "time": "4:07:10", "seconds": 14830, "title": "Co-Immunoprecipitation (Co-IP)", "description": "Introduces Co-IP workflow for testing protein–protein interactions." },
+    { "time": "4:22:43", "seconds": 15763, "title": "FLAG Affinity Tag Properties", "description": "Explains the 8-amino-acid FLAG tag containing 5 aspartate residues, imparting a strong negative charge." },
+    { "time": "4:40:47", "seconds": 16847, "title": "His/GST Pull-Down Assay Lane Interpretation", "description": "Interprets pull-down matrix lanes containing His-tagged Protein 1 and GST-tagged Protein 2." },
+    { "time": "4:51:57", "seconds": 17517, "title": "Explaining Missing Band in Lane 4", "description": "Concludes Protein 2 is absent in Lane 4 because an antibody sterically blocks Protein 2 from binding Protein 1." },
+    { "time": "5:09:18", "seconds": 18558, "title": "Autoradiography Overview", "description": "Reviews radiolabeled detection by autoradiography." },
+    { "time": "5:14:48", "seconds": 18888, "title": "Phosphorylation Assay Requirements", "description": "Emphasizes that a serine hydroxyl group alone does not guarantee phosphorylation; both required reaction partners must be present." }
+  ],
+  "study_notes": "## 1. Core Exam Mindset\n\nFor **Methods in Biology** and **Advanced Biotechnology**, exams rarely test rote protocols (e.g., how to pour an SDS-PAGE gel). Instead, they present **experimental outputs and anomalies** (missing bands, extra bands, contradictory blot vs. ELISA signals) and ask you to diagnose the underlying molecular cause.\n\n---\n\n## 2. Promoter Deletion Mapping\n\nUsing a **full-length promoter of ~1050 bp (~1 kb)** driving a reporter gene:\n- **Negative / Silencer element (`−1000` to `−800`):** Deleting this region causes activity to jump (suppressing basal transcription when present; e.g., activity 450 observed upon deletion vs. much lower full-length activity).\n- **Neutral region (`−800` to `−600`):** Deleting this interval produces essentially identical activity (~430 vs. ~450), indicating no major net regulatory contribution under that condition.\n- **Ligand-dependent induction:** Compare **induced** (ligand present) vs. **uninduced** (ligand absent) reporter bars to locate response elements.\n- **Core promoter (`~−50` to `0`):** Proximal region essential for basal initiation *(auto-caption printed `−52 to 0`; verify slide label)*.\n\n---\n\n## 3. Antibody Epitopes: Western Blot vs. ELISA vs. Live Cells\n\n| Epitope Type | Nature | Western Blot (Denatured) | ELISA (Native) | Live Cells |\n| :--- | :--- | :---: | :---: | :---: |\n| **Linear (buried)** | Continuous sequence, hidden inside folded core | **Positive (+)** | **Negative (−)** | **Negative (−)** |\n| **Conformational** | Discontinuous residues brought together by 3D folding | **Negative (−)** | **Positive (+)** | **Positive (+)** *(if surface-exposed)* |\n\n- **Rule of thumb:** If an antibody recognizes an epitope that is **buried inside the native fold**, it binds only after **denaturation** and fails in live, undenatured cells.\n\n---\n\n## 4. Spectroscopy Essentials\n\n### Mass Spectrometry Fragmentation\n- Lecture walks through small hydrocarbon ion series:\n  - **`m/z 44`**: e.g., $\\text{CH}_3\\text{CH}_2\\text{CH}_3$ *(propane parent mass)*\n  - **`m/z 43`**: $\\text{CH}_3\\text{CH}_2\\text{CH}_2^+$ or isopropyl fragment $\\text{CH}_3\\text{CH}^+\\text{CH}_3$\n  - **`m/z 29`**: ethyl fragment *(verify slide illustration)*\n\n### Proton NMR ($^1\\text{H}$-NMR)\n1. **Number of signals:** Determined by distinct **chemical environments** of carbon-attached hydrogens (identical environments give one peak).\n2. **Peak splitting:** Inspect **neighboring carbon(s)** and count their attached hydrogens *(supplementary standard formula: $n + 1$ multiplicity rule)*.\n\n---\n\n## 5. Nucleic Acid Methods, Vectors & PCR\n\n### Isolation & Visualization\n- **Salt-mediated binding:** Modulate salt concentration to control DNA binding vs. elution from matrices, followed by concentration.\n- **EtBr staining:** Signal depends on extent of **ethidium bromide (EtBr)** intercalation.\n- **Restriction digestion sizing:** Example map yields **3 distinct bands** on agarose gel: **2.5 kb, 1.0 kb, and 0.5 kb** (total = 4.0 kb).\n\n### Vector Construction & Reporter Gene Design\n- **`pBR322`:** Know the modular assembly of its **ampicillin resistance ($Amp^R$)**, **tetracycline resistance ($Tet^R$)**, and origin elements.\n- **Luciferase reporter placement pitfall:** Placing a reporter **upstream** of the gene of interest can cause **false positives** if transcription transcribes the reporter and terminates early before reading through the target gene.\n\n### PCR Specificity Optimization\nTwo practical levers highlighted in the lecture:\n1. **Annealing temperature ($T_a$):** Primary lever preventing non-specific primer hybridization.\n2. **Annealing time:** Shortening annealing duration (e.g., **45 s $\\rightarrow$ 30 s**) selectively allows rapid, perfectly matched binding while suppressing slower mismatched binding.\n\n---\n\n## 6. Protein–Protein Interaction & Modification Assays\n\n### Co-IP & Affinity Tags\n- **Co-immunoprecipitation (Co-IP):** Isolates interacting protein complexes using target-specific antibodies.\n- **FLAG tag:** An **8-amino-acid tag** containing **5 aspartate (D) residues**, making the tagged protein **highly negatively charged** *(supplementary sequence: `DYKDDDDK`)*.\n\n### His/GST Pull-Down Case Study (4:40:47–4:51:57)\n- **System:** His-tagged **Protein 1** immobilized on matrix + GST-tagged **Protein 2**.\n- **Lane 3 (both loaded, no blocking antibody):** Both Protein 1 and Protein 2 appear.\n- **Lane 4 (Protein 2 missing):** Even though Protein 1 is captured on the matrix, **Protein 2 is absent** because an **antibody bound the interaction site**, preventing Protein 2 from binding Protein 1.\n\n### Autoradiography & Phosphorylation Controls\n- **Autoradiography** visualizes radiolabeled biomolecules.\n- **Phosphorylation logic:** Possessing a hydroxyl side chain (e.g., **serine**) does **not** automatically mean phosphorylation occurs; the appropriate modifying machinery/conditions must also be present.\n\n---\n\n## 7. Examination-Oriented Summary\n1. Always read **experimental anomalies** mechanically: ask *what was denatured, truncated, blocked, or omitted?*\n2. In **promoter deletion plots**, rising activity after deletion $\\rightarrow$ you removed a **silencer/repressor** element.\n3. **Western (+) / ELISA (−) / Live cell (−)** points directly to a **buried linear epitope**.\n4. **Upstream reporter gene** $\\rightarrow$ watch for **early-termination false positives**.\n5. **Missing prey band in pull-down** $\\rightarrow$ check whether an **antibody or mutation blocked the binding interface**.",
+  "key_concepts": [
+    {
+      "name": "Promoter Deletion Mapping",
+      "definition": "Serial removal of upstream promoter segments to localize silencers, neutral spacers, response elements, and core promoter regions.",
+      "explanation": "In the lecture's ~1050 bp promoter example, deleting −1000 to −800 removes a negative/silencer element and boosts activity, while −800 to −600 behaves neutrally.",
+      "importance": "Classic CSIR NET experimental-design and bar-graph interpretation problem.",
+      "relatedConcepts": ["Silencer Element", "Ligand Induction", "Reporter Gene"],
+      "source": "lecture"
+    },
+    {
+      "name": "Linear vs. Conformational Epitopes",
+      "definition": "Distinction between continuous sequence epitopes and 3D-folding-dependent discontinuous epitopes.",
+      "explanation": "Explains why an antibody may bind strongly in denaturing Western blots yet fail in native ELISA or live-cell assays when the target epitope is buried.",
+      "importance": "Frequently tested cross-technique immunoassay troubleshooting scenario.",
+      "relatedConcepts": ["Western Blot", "ELISA", "Live-Cell Staining"],
+      "source": "lecture"
+    },
+    {
+      "name": "1H-NMR Environment & Splitting",
+      "definition": "Spectral interpretation using chemical equivalence for signal count and neighboring-carbon H count for multiplicity.",
+      "explanation": "Protons attached to chemically identical carbons yield one peak; splitting arises from hydrogens on adjacent carbon atoms.",
+      "importance": "Rapid rule for solving biophysical spectroscopy questions.",
+      "relatedConcepts": ["Mass Spectrometry", "Chemical Environment"],
+      "source": "lecture"
+    },
+    {
+      "name": "Upstream Reporter Gene False-Positive Pitfall",
+      "definition": "Artifact arising when a reporter (e.g., luciferase) is cloned upstream of a target gene.",
+      "explanation": "If transcription initiates at the reporter and terminates prematurely before the gene of interest, the assay still outputs a positive reporter signal.",
+      "importance": "Tests careful molecular construct design reasoning.",
+      "relatedConcepts": ["Luciferase", "pBR322", "Gene Expression"],
+      "source": "lecture"
+    },
+    {
+      "name": "PCR Annealing Temperature & Time Tuning",
+      "definition": "Adjusting both Ta and annealing duration to enhance primer binding specificity.",
+      "explanation": "Shortening annealing time (e.g., from 45 s to 30 s) alongside proper Ta lets exact matches hybridize quickly while denying mismatched primers enough time to bind.",
+      "importance": "Practical troubleshooting principle for non-specific PCR bands.",
+      "relatedConcepts": ["Primer Specificity", "Melting Temperature"],
+      "source": "lecture"
+    },
+    {
+      "name": "FLAG Affinity Tag",
+      "definition": "Short 8-amino-acid epitope tag carrying 5 aspartate residues.",
+      "explanation": "Because 5 of its 8 residues are aspartate, FLAG imparts a strong negative charge to the tagged fusion protein.",
+      "importance": "High-yield factual and charge-property detail in protein tagging.",
+      "relatedConcepts": ["Co-IP", "His-Tag", "GST Pull-Down"],
+      "source": "lecture"
+    },
+    {
+      "name": "Pull-Down Interface Blocking",
+      "definition": "Absence of a prey protein band in a specific pull-down lane despite presence of both proteins and capture matrix.",
+      "explanation": "In the lecture's His–Protein 1 / GST–Protein 2 example, Lane 4 loses Protein 2 because an antibody binds and blocks the interaction interface.",
+      "importance": "Demonstrates negative-control and competitive-interference logic in proteomics.",
+      "relatedConcepts": ["Co-IP", "His-Tag", "GST-Tag"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Methods in Biology & Advanced Biotech (3k9wN3soHuc)\n## 1. Promoter Deletion Mapping\n- ~1 kb (1050 bp) full-length promoter\n- −1000 to −800: Silencer / negative element\n- −800 to −600: Neutral region\n- Induced (ligand +) vs Uninduced (ligand −)\n- Core promoter near 0 (TSS)\n## 2. Antibody & Epitope Diagnostics\n- Linear (buried) vs Conformational epitopes\n- Western blot (denatured) vs ELISA (native)\n- Live cells lack denaturation → buried epitopes fail\n## 3. Spectroscopy & Expression\n- Relative gene expression comparison\n- Mass spectrometry fragments: m/z 44, 43, 29\n- NMR: chemical environment + neighboring-C H splitting\n## 4. Nucleic Acids, Cloning & PCR\n- Salt-mediated DNA binding & concentration\n- EtBr staining & agarose gel bands (2.5, 1.0, 0.5 kb)\n- pBR322 vector construction (AmpR, TetR)\n- Upstream luciferase pitfall (early termination false positive)\n- PCR specificity: ↑ Ta & ↓ annealing time (45 s → 30 s)\n## 5. Protein Interaction & PTM Assays\n- Co-IP workflow\n- FLAG tag: 8 aa, 5 Asp → highly negative\n- His-P1 / GST-P2 pull-down\n  - Lane 3: both bands present\n  - Lane 4: P2 missing (antibody blocks interface)\n- Autoradiography & phosphorylation requirements",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "An antibody strongly detects a protein in a denaturing Western blot, but fails to detect it in native ELISA and intact live cells. What is the most likely explanation?",
+      "options": [
+        "The antibody only recognizes a conformational epitope",
+        "The antibody recognizes a buried linear epitope exposed only upon denaturation",
+        "The protein lacks any epitopes",
+        "ELISA always degrades linear peptides"
+      ],
+      "answerIndex": 1,
+      "explanation": "Between 57:50 and 1:17:00, the lecture explains that buried linear epitopes remain hidden in native folded proteins (ELISA / live cells) and become accessible only after denaturation (Western blot)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Why is a FLAG-tagged protein strongly negatively charged at physiological pH?",
+      "options": [
+        "It is an 8-amino-acid tag containing 5 aspartate residues",
+        "It is a 6-histidine positively charged tag",
+        "It contains 5 arginine residues",
+        "It covalently binds DNA"
+      ],
+      "answerIndex": 0,
+      "explanation": "At 4:22:43, the lecture states that the FLAG tag consists of 8 amino acids, 5 of which are aspartate, imparting a strong negative charge."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In a promoter deletion experiment (full length ~1050 bp), deleting the −1000 to −800 segment increases reporter activity dramatically. What is the functional role of the −1000 to −800 segment?",
+      "options": [
+        "Core promoter",
+        "Essential enhancer",
+        "Negative regulatory / silencer element",
+        "Neutral spacer"
+      ],
+      "answerIndex": 2,
+      "explanation": "At 20:53, deleting −1000 to −800 relieves repression, identifying that region as a negative/silencer element."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "In the His-tagged Protein 1 / GST-tagged Protein 2 pull-down assay discussed at 4:40–4:51, why was Protein 2 missing specifically in Lane 4 despite both proteins being added?",
+      "options": [
+        "His-tag failed to bind the matrix in Lane 4",
+        "An antibody bound Protein 1 and blocked the Protein 1–Protein 2 interaction",
+        "Protein 2 had no methionine residues",
+        "DTT degraded the GST tag completely"
+      ],
+      "answerIndex": 1,
+      "explanation": "At 4:51:57, the lecturer explains that Protein 2 is absent in Lane 4 because an antibody bound to the site preventing Protein 2 from interacting with Protein 1."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Explain why cloning a luciferase reporter gene upstream of your gene of interest can produce false-positive expression results.",
+      "modelAnswer": "If luciferase is placed upstream, RNA polymerase transcribes the reporter first. Even if transcription terminates prematurely before reaching the downstream gene of interest, functional luciferase is still produced, giving a misleading positive signal.",
+      "explanation": "Summarizes the construct-design warning presented between 2:46:28 and 3:02:30."
+    },
+    {
+      "type": "application",
+      "difficulty": "medium",
+      "question": "Besides raising annealing temperature, how can adjusting annealing time (e.g., from 45 s to 30 s) improve PCR specificity?",
+      "modelAnswer": "A fully complementary primer binds rapidly and completes annealing within 30 s, whereas mismatched/non-specific primers require longer contact to stabilize binding. Shortening annealing time selectively suppresses non-specific amplicons without losing specific product.",
+      "explanation": "Directly reflects the kinetic primer-binding explanation at 3:19:10."
+    }
+  ]
+}

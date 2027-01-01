@@ -1,0 +1,198 @@
+{
+  "video_id": "Ox5LSXcL0H4",
+  "playlist_id": "youtube-PLO9m41W-wvDE",
+  "subject_id": "methods-in-biology",
+  "title": "Bioinformatics & Computational Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (auto-generated)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:45:00Z",
+  "verification_notes": [
+    "Generated from the evenly sampled transcript digest (61 of 577 30-second blocks across 5:15:58); detailed worked scoring matrices and intermediate BLAST examples between sampled blocks are summarized faithfully only where present.",
+    "Auto-captions rendered several technical names phonetically: 'SCOP'/'CATH' as 'स्कोप'/'कैट', 'STRING' as 'स्ट्रिंग', 'PAM' as 'पाम', 'BLOSUM' as 'ब्लॉसम', 'chymotrypsin/subtilisin' as 'काइमोट्रिप्सिन और सबटाइलाइसिन', 'Human Cell Atlas' as 'एचसीए', and 'OMIM' in English. Standard names are used throughout.",
+    "At 3:28:59, the caption omitted the spoken global alignment algorithm name (Needleman–Wunsch in standard bioinformatics) right before 'एल्गोरिदम इस्तेमाल होता है अलाइनमेंट के लिए'; flagged as supplementary context in study notes.",
+    "At 3:34:38, the digest mentions time complexity repeating in 2008, 2013, and 2014 exams, but the exact Big-O expression (O(mn) / O(n^2) for Needleman–Wunsch DP) is outside the 30s snippet; labeled as supplementary where mentioned.",
+    "At 40:22, Swiss-Prot is cited as having '5,70,000' (~570,000) reviewed entries as of 2025 per the lecture slide; verify current release counts externally if needed."
+  ],
+  "summary": {
+    "overview": "A comprehensive 5-hour one-shot revision lecture on Bioinformatics and Computational Biology for the CSIR–DBT merged syllabus. Covering roughly half the unit in depth, it sweeps from biological databases (GenBank/ENA/DDBJ, RefSeq, UniProt, GEO, HCA, PDB, SCOP, CATH, AlphaFold DB, PRINTS, STRING, metagenomic archives, OMIM) into sequence comparison (homology vs similarity, dot-matrix plots, pairwise vs MSA, global/local alignment, affine gap penalties), scoring matrices (PAM vs BLOSUM, log-odds), and heuristic searching (BLAST word seeding, 6-frame translation, bit score, and E-value).",
+    "mainTopics": [
+      "Applications of bioinformatics (DNA markers, plant breeding) and genome annotation",
+      "Nucleotide, protein, expression, and single-cell databases (GenBank/ENA/DDBJ, RefSeq, UniProt, GEO, Human Cell Atlas)",
+      "Structural & predicted-structure repositories (PDB, SCOP, CATH, AlphaFold DB) and functional/disease archives (PRINTS, STRING, metagenomics, OMIM)",
+      "Homology vs similarity, qualitative vs quantitative comparison, and convergent example (chymotrypsin vs subtilisin)",
+      "Dot-matrix visual alignment plots (identity diagonals, genomic inversions, insertions/deletions)",
+      "Pairwise vs multiple sequence alignment, global alignment, match/mismatch scoring, and gap open vs extension penalties",
+      "Protein substitution matrices: PAM vs BLOSUM construction, log-odds ratio, and inverse numbering logic",
+      "Heuristic search with BLAST: short-word seeding, 6-frame ORF translation, normalized bit score, and E-value dependence on database size"
+    ],
+    "importantExplanations": [
+      "GenBank, ENA, and DDBJ exchange submitted records within 24 hours so any deposited entry receives consistent cross-reflection via its accession ID; accession updates increment version numbers.",
+      "UniProt Swiss-Prot holds ~570,000 reviewed entries (2025 figure cited in lecture) marked with a green reviewed badge, while TrEMBL contains unreviewed automated translations; OMIM tracks Mendelian single-gene disorders and STRING stores protein–protein interactions.",
+      "PRINTS checks whether multiple conserved motifs occur in an ungapped sequential order (illustrated with GPCRs having 4 ordered motifs).",
+      "Homology is qualitative (yes/no shared ancestry), whereas similarity is quantitative (measurable percentage). Chymotrypsin (mammalian) and subtilisin (bacterial) illustrate functional comparison discussed in the lecture; lysine↔arginine illustrates conservative substitution preserving protein properties.",
+      "In dot-matrix plots, a continuous diagonal marks identical sequences, a reversed/opposite-slope diagonal reveals genomic inversion, and parallel shifted diagonals indicate insertions or deletions.",
+      "PAM and BLOSUM numbers follow opposite directions: higher BLOSUM numbers (e.g., BLOSUM80 vs BLOSUM62) represent MORE closely related/similar sequences, whereas higher PAM numbers represent greater evolutionary divergence; both derive scores from log-odds of observed vs expected substitution frequencies.",
+      "BLAST accelerates searching by splitting queries into short words (e.g., 3-amino-acid words for proteins), translating DNA queries into 6 reading frames when searching protein space for higher specificity, computing a normalized bit score, and reporting E-value — which scales directly with database size (larger DB → more random matches → higher E-value for the same alignment)."
+    ],
+    "keyTakeaways": [
+      "Memorize key specialized databases: HCA (single-cell expression across developmental states), AlphaFold DB (computationally predicted 3D structures), STRING (PPIs), metagenomic archives (collective community genomes), OMIM (Mendelian single-gene disorders).",
+      "Dot matrix signatures: main diagonal = identity; perpendicular/flipped diagonal = inversion; shifted diagonal = indel.",
+      "Gap extension penalty applies separately to additional consecutive gaps beyond opening a gap.",
+      "BLOSUM is the conceptual inverse of PAM: higher BLOSUM number = higher similarity; higher PAM number = more divergence.",
+      "Protein alignments have higher specificity/sensitivity than DNA alignments, explaining why DNA queries are translated into 6 ORFs for protein-level searches.",
+      "E-value is directly proportional to database size: the identical match in a larger database yields a higher E-value (lower match significance)."
+    ],
+    "finalSummary": "This 5-hour marathon unifies database literacy with quantitative sequence comparison and heuristic searching. By pairing concrete visual intuitions (dot-matrix inversions, ungapped GPCR motifs in PRINTS, conservative Lys→Arg substitutions) with core algorithmic principles (global alignment penalties, PAM vs BLOSUM inverse numbering, BLAST 6-frame word seeding, and database-size dependence of E-value), it establishes a high-yield revision framework for the bioinformatics section."
+  },
+  "timestamps": [
+    { "time": "00:26", "seconds": 26, "title": "One-Shot Revision Introduction", "description": "Opens the 5-hour bioinformatics and computational biology one-shot revision session." },
+    { "time": "08:04", "seconds": 484, "title": "Applications in Agriculture & Breeding", "description": "Mentions DNA markers linked to traits supporting agriculture and plant breeding." },
+    { "time": "18:53", "seconds": 1133, "title": "Genome Annotation", "description": "Explains why raw genome sequences require analysis and annotation to locate genes, exons, and introns." },
+    { "time": "23:58", "seconds": 1438, "title": "GenBank/ENA/DDBJ 24-Hour Sharing", "description": "Entries submitted to one nucleotide archive reflect across the other two within 24 hours via the same accession ID." },
+    { "time": "29:34", "seconds": 1774, "title": "RefSeq vs GenBank Check", "description": "Interactive revision question distinguishing RefSeq from GenBank." },
+    { "time": "34:42", "seconds": 2082, "title": "Genome Databases Overview", "description": "Summarizes repositories storing complete organism genome assemblies and annotations." },
+    { "time": "40:22", "seconds": 2422, "title": "Swiss-Prot Reviewed Entries (~570k)", "description": "Notes Swiss-Prot has ~570,000 reviewed entries (2025 figure, green badge) vs TrEMBL." },
+    { "time": "45:26", "seconds": 2726, "title": "Accession & Version Revision", "description": "Reviews how completing an initially partial sequence updates the version suffix." },
+    { "time": "56:45", "seconds": 3405, "title": "GEO Sample Identifiers", "description": "Distinguishes individual sample entries from multi-sample experiment series (GSE) in expression archives." },
+    { "time": "1:01:51", "seconds": 3711, "title": "Human Cell Atlas (HCA)", "description": "Single-cell gene expression across distinct developmental states rather than bulk tissue averages." },
+    { "time": "1:07:26", "seconds": 4046, "title": "PDB, SCOP & CATH Introduction", "description": "Transitions from PDB 3D coordinates to structural classification databases SCOP and CATH." },
+    { "time": "1:18:12", "seconds": 4692, "title": "CATH Topology & Homologous Superfamily", "description": "Explains topology (fold connectivity) and homologous superfamily (common evolutionary origin)." },
+    { "time": "1:23:15", "seconds": 4995, "title": "SCOP Hierarchy Recap", "description": "Reviews top-to-bottom SCOP order: Class → Fold → Superfamily → Family." },
+    { "time": "1:28:49", "seconds": 5329, "title": "AlphaFold DB & Motif Databases", "description": "Highlights AlphaFold DB for computationally predicted protein structures and pivots to motif/pattern databases." },
+    { "time": "1:39:31", "seconds": 5971, "title": "PRINTS Ungapped Conserved Motifs", "description": "Explains ungapped ordered motifs in PRINTS, later reinforced with the 4-motif GPCR example (1:45:36)." },
+    { "time": "1:56:50", "seconds": 7010, "title": "STRING PPI Database", "description": "Covers protein–protein interaction networks stored in the STRING database." },
+    { "time": "2:01:55", "seconds": 7315, "title": "Metagenomic Archives", "description": "Collective sequencing of uncultured microbial community genomes and microbiomes." },
+    { "time": "2:20:55", "seconds": 8455, "title": "OMIM Genetic Disorders", "description": "Catalog of Mendelian single-gene disorders and phenotypic alleles." },
+    { "time": "2:38:00", "seconds": 9480, "title": "Homology vs Similarity", "description": "Contrasts qualitative homology (ancestry) with quantitative measurable similarity." },
+    { "time": "2:43:36", "seconds": 9816, "title": "Chymotrypsin vs Subtilisin", "description": "Compares mammalian chymotrypsin and bacterial subtilisin cleavage/function." },
+    { "time": "3:06:02", "seconds": 11162, "title": "Dot-Matrix Alignment Plots", "description": "Visual alignment plots showing diagonal identity, genomic inversions (3:11:08), and indels (3:18:10)." },
+    { "time": "3:23:24", "seconds": 12204, "title": "Pairwise vs Multiple Sequence Alignment", "description": "Comparing 2 sequences (pairwise) vs 3 or more sequences (MSA)." },
+    { "time": "3:28:59", "seconds": 12539, "title": "Global Alignment Algorithm", "description": "Introduces the dynamic programming algorithm for global alignment and notes recurring time-complexity questions (3:34:38)." },
+    { "time": "3:45:30", "seconds": 13530, "title": "Scoring Schemes & Gap Extension Penalty", "description": "Explains match/mismatch scoring and additional penalty for extending consecutive gaps (3:50:34)." },
+    { "time": "4:11:55", "seconds": 15115, "title": "PAM Scoring Matrices", "description": "Explains protein substitution scoring based on common vs rare mutations across evolution." },
+    { "time": "4:22:38", "seconds": 15758, "title": "Log-Odds Scores", "description": "Ratio of observed substitution frequency to expected frequency underlying scoring matrices." },
+    { "time": "4:28:14", "seconds": 16094, "title": "BLOSUM vs PAM Inverse Numbering", "description": "Higher BLOSUM numbers denote greater sequence similarity — the opposite trend of PAM numbering." },
+    { "time": "4:33:54", "seconds": 16434, "title": "Heuristic Search Approaches", "description": "Introduces heuristic alternatives to exhaustive dynamic programming for fast database scanning." },
+    { "time": "4:44:39", "seconds": 17079, "title": "BLAST Short-Word Seeding & 6-Frame ORFs", "description": "Breaks queries into short words (e.g., 3 aa) and translates DNA queries into 6 reading frames (4:50:15)." },
+    { "time": "5:02:12", "seconds": 18132, "title": "Bit Score & E-Value vs Database Size", "description": "Defines normalized bit score and proves E-value scales directly with database size (5:08:11–5:14:37)." }
+  ],
+  "study_notes": "## 1. Biological Databases Landscape\n\n### Core Archives & Specialized Repositories\n| Database | Primary Scope Highlighted in Lecture |\n| :--- | :--- |\n| **GenBank / ENA / DDBJ** | Primary nucleotide archives sharing entries **within 24 hours** via the same accession ID |\n| **RefSeq** | Curated, non-redundant NCBI secondary database |\n| **UniProt Swiss-Prot** | Manually reviewed (~**570,000** entries cited as of 2025; green reviewed badge) |\n| **TrEMBL** | Unreviewed automatically translated EMBL protein records |\n| **GEO** | Gene expression series (**GSE**) and individual sample entries |\n| **HCA** (*Human Cell Atlas*) | **Single-cell** gene expression across developmental states (not bulk tissue) |\n| **PDB / SCOP / CATH** | Experimental 3D structures & hierarchies (**SCOP**: Class → Fold → Superfamily → Family; **CATH**: Class → Architecture → Topology → Homologous Superfamily) |\n| **AlphaFold DB** | **Computationally predicted** 3D protein structures |\n| **PRINTS** | Conserved **ungapped ordered motifs** (e.g., 4-motif GPCR fingerprint) |\n| **STRING** | **Protein–protein interaction (PPI)** networks |\n| **Metagenomic archives** | Collective genomes of microbial communities / microbiomes (no single-species isolation) |\n| **OMIM** | **Mendelian single-gene disorders** and phenotypic alleles |\n\n### Raw Sequence vs. Annotation\n- Submitting a raw genome string alone does not reveal genes, exons, or introns; **genome annotation** identifies and labels those functional features.\n- **DNA markers** linked to traits enable bioinformatics-assisted **plant breeding**.\n\n---\n\n## 2. Sequence Comparison Fundamentals\n\n### Homology vs. Similarity & Identity\n- **Homology:** **Qualitative** (binary — sequences share common ancestry or they do not).\n- **Similarity:** **Quantitative** (measurable percentage accounting for conservative substitutions).\n  - *Lecture example:* Substituting **lysine $\\leftrightarrow$ arginine** preserves basic charge properties (conservative substitution).\n- **Random nucleotide probability:** Each of the 4 DNA bases occurs with baseline probability **$1/4 = 0.25\\ (25\\%)$**.\n- **Functional comparison example:** Mammalian **chymotrypsin** vs. bacterial **subtilisin**.\n- **Why compare proteins over DNA?** Protein sequences offer **higher specificity** and evolutionary signal than raw nucleotide sequences.\n\n### Dot-Matrix Plots (Visual Alignment)\n- **Continuous main diagonal:** Two sequences are identical/similar along the same orientation.\n- **Inverted (opposite-slope) diagonal:** **Genomic inversion** (e.g., `...GFED...` reversed relative to `...DEFG...`).\n- **Shifted / offset diagonal:** **Insertion or deletion (indel)** in one of the sequences.\n\n---\n\n## 3. Pairwise & Multiple Sequence Alignment\n\n- **Pairwise alignment:** Compares **2 sequences**.\n- **Multiple sequence alignment (MSA):** Compares **3 or more sequences**.\n- **Global alignment:** End-to-end alignment using dynamic programming *(supplementary context: Needleman–Wunsch algorithm; time complexity $O(mn)$ for lengths $m, n$ — exact algorithm name and Big-O expression were clipped in the digest snippets)*.\n- **Gap penalties:** Separate penalties are applied for gap opening vs. **gap extension** (each additional consecutive gap position adds an extension penalty).\n\n---\n\n## 4. Substitution Scoring Matrices: PAM vs. BLOSUM\n\n### Log-Odds Foundation\n$$\\text{Log-odds score} \\propto \\log\\!\\left(\\frac{\\text{Observed substitution frequency}}{\\text{Expected substitution frequency}}\\right)$$\n\n### PAM vs. BLOSUM Numbering Direction *(High-Yield Exam Rule)*\n| Matrix | Higher Matrix Number Means… |\n| :--- | :--- |\n| **PAM** *(e.g., PAM1 → PAM250)* | Greater evolutionary distance / more divergence *(lower similarity)* |\n| **BLOSUM** *(e.g., BLOSUM62 → BLOSUM80)* | **Higher sequence similarity** *(BLOSUM is the opposite trend of PAM!)* |\n\n---\n\n## 5. Heuristic Search (BLAST) & Statistics\n\n### How Heuristic Word Seeding Works\n1. Exhaustive dynamic programming is too slow for massive databases, so **BLAST** uses a **heuristic** approach.\n2. The query is split into **short words** (e.g., **3 amino acids** for protein searches) to rapidly find exact/high-scoring seed matches.\n3. For DNA-to-protein searches, DNA queries are translated into **all 6 open reading frames (ORFs)** so comparison occurs at the higher-specificity protein level.\n\n### Bit Score vs. E-Value\n- **Bit score:** **Normalized alignment score** (independent of scoring matrix scale).\n- **E-value (Expect value):** Directly proportional to **database size**:\n\n$$E \\propto \\text{Database Size}$$\n\n- **Crucial exam implication:** Larger database $\\implies$ higher probability of random chance matches $\\implies$ **higher E-value** (same exact match gets a **lower E-value** in a **smaller** database!).",
+  "key_concepts": [
+    {
+      "name": "Specialized Bioinformatics Databases",
+      "definition": "Domain-specific repositories including HCA, AlphaFold DB, STRING, metagenomic archives, and OMIM.",
+      "explanation": "HCA maps single-cell expression; AlphaFold DB provides predicted 3D structures; STRING stores PPIs; metagenomics stores community genomes; OMIM catalogs Mendelian single-gene disorders.",
+      "importance": "High-yield matching-style questions across CSIR–DBT exams.",
+      "relatedConcepts": ["Swiss-Prot", "PRINTS", "GEO"],
+      "source": "lecture"
+    },
+    {
+      "name": "PRINTS Ungapped Motif Fingerprints",
+      "definition": "Database defining protein families via multiple conserved motifs appearing in ungapped sequential order.",
+      "explanation": "Illustrated by GPCRs containing 4 conserved motifs positioned sequentially without arbitrary dispersion.",
+      "importance": "Distinguishes fingerprint scanning from single-motif patterns.",
+      "relatedConcepts": ["PROSITE", "GPCR"],
+      "source": "lecture"
+    },
+    {
+      "name": "Homology vs Similarity",
+      "definition": "Homology is a qualitative statement of shared ancestry; similarity is a quantitative percentage measure.",
+      "explanation": "Never report 'percent homology'. Similarity quantifies both identical and conservative residues (e.g., Lys↔Arg).",
+      "importance": "Fundamental terminology distinction tested repeatedly.",
+      "relatedConcepts": ["Conservative Substitution", "Identity"],
+      "source": "lecture"
+    },
+    {
+      "name": "Dot-Matrix Alignment Signatures",
+      "definition": "Graphical 2D comparison plot displaying sequence matches along a diagonal grid.",
+      "explanation": "Main diagonal = identity; flipped/reversed diagonal = genomic inversion; shifted parallel diagonal = insertion/deletion.",
+      "importance": "Common figure-based interpretation question.",
+      "relatedConcepts": ["Genomic Inversion", "Indel"],
+      "source": "lecture"
+    },
+    {
+      "name": "PAM vs BLOSUM Numbering",
+      "definition": "Protein substitution scoring matrices derived from log-odds of observed vs expected frequencies.",
+      "explanation": "Higher BLOSUM number indicates higher sequence similarity; PAM scales in the opposite direction (higher PAM = greater divergence).",
+      "importance": "Classic exam trap comparing matrix selection for close vs distant homologs.",
+      "relatedConcepts": ["Log-Odds Score", "Conservative Substitution"],
+      "source": "lecture"
+    },
+    {
+      "name": "BLAST Heuristic Seeding & 6-Frame Translation",
+      "definition": "Fast sequence similarity search using short-word matching and optional 6-ORF translation.",
+      "explanation": "Splits queries into short words (e.g., 3 aa) for fast scanning; translates DNA into 6 ORFs to leverage higher protein specificity.",
+      "importance": "Explains both speed advantage and why protein searches outperform DNA searches.",
+      "relatedConcepts": ["Bit Score", "E-value", "ORF"],
+      "source": "lecture"
+    },
+    {
+      "name": "E-Value & Database Size",
+      "definition": "Expected number of random alignments matching or exceeding a given score in a database search.",
+      "explanation": "Directly proportional to database size: comparing the same query alignment against a smaller database yields a lower (more significant) E-value.",
+      "importance": "Direct subject of the final practice MCQ in the lecture.",
+      "relatedConcepts": ["Bit Score", "BLAST"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Bioinformatics & Computational Biology One Shot (Ox5LSXcL0H4)\n## 1. Biological Databases\n- Nucleotide: GenBank / ENA / DDBJ (24h exchange), RefSeq\n- Protein: Swiss-Prot (~570k reviewed) vs TrEMBL\n- Expression: GEO (samples/GSE), HCA (single-cell)\n- Structure: PDB, SCOP, CATH, AlphaFold DB (predicted)\n- Motifs & Networks: PRINTS (ungapped GPCR motifs), STRING (PPI)\n- Metagenomics & Disease: Microbiome archives, OMIM (Mendelian)\n## 2. Sequence Comparison\n- Homology (qualitative) vs Similarity (quantitative)\n- Conservative swap example: Lys ↔ Arg\n- Dot-matrix: Diagonal = identity, Flipped = inversion, Shift = indel\n- Protein > DNA specificity\n## 3. Alignment & Scoring\n- Pairwise (2 seqs) vs MSA (3+ seqs)\n- Global alignment + gap extension penalty\n- Log-odds: observed / expected frequency\n- BLOSUM ↑ = higher similarity (opposite of PAM)\n## 4. Heuristic Search (BLAST)\n- Short word seeding (e.g., 3 aa)\n- 6-frame ORF translation for DNA queries\n- Bit score = normalized alignment score\n- E-value ∝ database size (smaller DB → lower E-value)",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which database specifically catalogs Mendelian single-gene genetic disorders and phenotypic alleles?",
+      "options": ["STRING", "OMIM", "PRINTS", "AlphaFold DB"],
+      "answerIndex": 1,
+      "explanation": "OMIM (Online Mendelian Inheritance in Man) stores single-gene Mendelian disorders and phenotypic alleles (2:20:55)."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "An identical sequence alignment score is obtained when searching Database A (large) and Database B (much smaller). How do their E-values compare?",
+      "options": [
+        "Both databases give the exact same E-value",
+        "Database B has a lower E-value than Database A",
+        "Database A has a lower E-value than Database B",
+        "E-values cannot be compared across databases"
+      ],
+      "answerIndex": 1,
+      "explanation": "E-value is directly proportional to database size (5:08:11–5:14:37). Smaller Database B has fewer random matches, so the match yields a lower E-value."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which statement correctly contrasts BLOSUM and PAM matrix numbering?",
+      "options": [
+        "Higher BLOSUM number indicates higher sequence similarity, opposite to PAM numbering",
+        "Higher PAM number indicates higher sequence similarity, identical to BLOSUM",
+        "Both BLOSUM and PAM ignore observed-to-expected substitution frequencies",
+        "BLOSUM is strictly used for nucleotide sequences"
+      ],
+      "answerIndex": 0,
+      "explanation": "The lecture emphasizes (4:28:14) that BLOSUM behaves inversely to PAM: higher BLOSUM numbers reflect higher sequence similarity."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "In a dot-matrix plot comparing two DNA sequences, a diagonal segment angled opposite to the main diagonal indicates what?",
+      "options": ["Exact sequence identity", "A point substitution only", "A genomic inversion", "A sequencing gap outside the plot"],
+      "answerIndex": 2,
+      "explanation": "An opposite-slope reversed diagonal marks a genomic inversion where a segment runs in reverse orientation (3:11:08)."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Explain why DNA query sequences are often translated into 6 open reading frames (ORFs) when performing heuristic homology searches.",
+      "modelAnswer": "Protein sequences have higher specificity than nucleotide sequences (4-letter DNA alphabet vs 20-letter amino acid alphabet and conservative substitutions). Translating a DNA query into all 6 possible reading frames allows searching directly in protein sequence space for greater sensitivity and accuracy.",
+      "explanation": "Connects 4:50:15 (6-frame translation) with 4:55:20 (protein vs DNA specificity)."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "medium",
+      "question": "Differentiate between the Human Cell Atlas (HCA), AlphaFold DB, and STRING in one line each.",
+      "modelAnswer": "HCA maps single-cell gene expression across distinct developmental states; AlphaFold DB provides computationally predicted 3D protein structures; STRING stores protein–protein interaction (PPI) networks.",
+      "explanation": "Directly grounded in 1:01:51, 1:28:49, and 1:56:50 of the lecture."
+    }
+  ]
+}
