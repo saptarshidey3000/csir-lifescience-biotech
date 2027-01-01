@@ -44,6 +44,18 @@ export function MindmapView({ chapter, isReviewed, onMarkReviewed }: MindmapView
   useEffect(() => {
     const svg = svgRef.current;
     if (!svg) return;
+    const parent = svg.parentElement;
+
+    const syncSvgSize = () => {
+      if (!parent) return;
+      const rect = parent.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0) {
+        svg.setAttribute('width', String(Math.round(rect.width)));
+        svg.setAttribute('height', String(Math.round(rect.height)));
+      }
+    };
+
+    syncSvgSize();
 
     const { root } = transformer.transform(chapter.mindmapMarkdown);
     rootRef.current = root as unknown as { payload?: { fold?: number }; children?: unknown[] };
@@ -63,12 +75,24 @@ export function MindmapView({ chapter, isReviewed, onMarkReviewed }: MindmapView
     );
     mmRef.current = mm;
 
-    const fitTimer = window.setTimeout(() => {
-      mm.fit();
-    }, 90);
+    const safeFit = () => {
+      try {
+        syncSvgSize();
+        if (svg.clientWidth > 0 && svg.clientHeight > 0) {
+          mm.fit();
+        }
+      } catch {
+        // Ignore transient SVG measurement error while unmounting
+      }
+    };
+
+    const fitTimer = window.setTimeout(safeFit, 120);
+    const ro = parent && typeof ResizeObserver !== 'undefined' ? new ResizeObserver(safeFit) : null;
+    if (ro && parent) ro.observe(parent);
 
     return () => {
       window.clearTimeout(fitTimer);
+      ro?.disconnect();
       mm.destroy();
       mmRef.current = null;
     };

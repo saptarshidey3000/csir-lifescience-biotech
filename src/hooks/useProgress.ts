@@ -7,6 +7,7 @@ import type {
   RecentAccessEntry,
   RevisionStatus,
   SavedQuestion,
+  WatchStatus,
   WorkspaceResourceTab,
 } from '../types';
 
@@ -21,6 +22,7 @@ const DEFAULT_STATE: ProgressState = {
   importantTopics: [],
   revisionNotes: {},
   savedQuestions: [],
+  playlistProgress: {},
 };
 
 export function taskKey(lectureId: string, task: ProgressTaskKey): string {
@@ -77,6 +79,10 @@ function normalizeState(parsed: Partial<ProgressState>): ProgressState {
             Boolean(q) && typeof q.id === 'string' && typeof q.chapterId === 'string' && typeof q.question === 'string',
         )
       : [],
+    playlistProgress:
+      parsed.playlistProgress && typeof parsed.playlistProgress === 'object'
+        ? parsed.playlistProgress
+        : {},
   };
 }
 
@@ -221,6 +227,16 @@ export function useProgress() {
     }));
   }, []);
 
+  const setPlaylistProgress = useCallback((playlistId: string, status: WatchStatus) => {
+    setState((prev) => ({
+      ...prev,
+      playlistProgress: {
+        ...(prev.playlistProgress || {}),
+        [playlistId]: status,
+      },
+    }));
+  }, []);
+
   const setScratchpad = useCallback((lectureId: string, text: string) => {
     setState((prev) => ({
       ...prev,
@@ -331,6 +347,7 @@ export function useProgress() {
     removeImportantTopic,
     toggleSavedQuestion,
     removeSavedQuestion,
+    setPlaylistProgress,
     setScratchpad,
     setExamDate,
     setDailyTarget,

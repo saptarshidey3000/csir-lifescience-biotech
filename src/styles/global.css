@@ -1051,6 +1051,7 @@ a:hover {
 
 .workspace-header-card.has-tabs {
   padding-bottom: 0;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
 }
 
 .workspace-header-top {
@@ -1088,11 +1089,16 @@ a:hover {
 .workspace-tabs-bar {
   display: flex;
   align-items: center;
-  gap: 4px;
+  flex-wrap: nowrap;
+  gap: 2px;
   margin-top: 14px;
   border-top: 1px solid var(--border);
-  padding-top: 2px;
+  margin-left: -22px;
+  margin-right: -22px;
+  padding: 0 18px;
   overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
 }
 
@@ -1102,23 +1108,35 @@ a:hover {
 
 .workspace-tab {
   appearance: none;
-  background: none;
+  background: transparent;
   border: none;
   border-bottom: 2px solid transparent;
-  padding: 12px 14px 11px;
+  margin-bottom: -1px;
+  padding: 12px 11px 11px;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  font-size: 13px;
+  gap: 6px;
+  font-size: 12.75px;
   font-weight: 500;
   color: var(--text-muted);
   cursor: pointer;
   white-space: nowrap;
+  flex-shrink: 0;
   transition: color var(--t-fast), border-color var(--t-fast);
+}
+
+.workspace-tab svg {
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition: color var(--t-fast);
 }
 
 .workspace-tab:hover {
   color: var(--text-primary);
+}
+
+.workspace-tab:hover svg {
+  color: var(--secondary);
 }
 
 .workspace-tab.active {
@@ -1131,12 +1149,12 @@ a:hover {
   color: var(--accent);
 }
 
-.workspace-tab.back-tab {
-  color: var(--accent);
-}
-
 .workspace-tab.is-unavailable {
   opacity: 0.45;
+}
+
+.workspace-panel {
+  min-width: 0;
 }
 
 /* Resource Cards Grid */
@@ -2210,6 +2228,11 @@ a:hover {
   }
   .workspace-header-card.has-tabs {
     padding-bottom: 0;
+  }
+  .workspace-tabs-bar {
+    margin-left: -16px;
+    margin-right: -16px;
+    padding: 0 10px;
   }
   .mindmap-canvas-wrap {
     height: 440px;

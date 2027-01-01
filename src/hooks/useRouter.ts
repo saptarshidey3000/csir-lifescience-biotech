@@ -25,6 +25,13 @@ export function parseHash(hash: string): Route {
     if (segments.length === 2) {
       return { page: 'subject', subjectSlug: segments[1] };
     }
+    if (segments.length >= 3 && segments[2] === 'videos') {
+      return {
+        page: 'subject-videos',
+        subjectSlug: segments[1],
+        playlistId: segments[3] || params.get('playlist') || undefined,
+      };
+    }
     if (segments.length >= 4 && segments[2] === 'chapters') {
       const rawTab = params.get('tab') as WorkspaceResourceTab | null;
       const tab: WorkspaceResourceTab | null = rawTab && VALID_TABS.has(rawTab) ? rawTab : null;
@@ -55,6 +62,10 @@ export function routeToHash(route: Route): string {
       return '#/subjects';
     case 'subject':
       return `#/subjects/${encodeURIComponent(route.subjectSlug)}`;
+    case 'subject-videos': {
+      const base = `#/subjects/${encodeURIComponent(route.subjectSlug)}/videos`;
+      return route.playlistId ? `${base}/${encodeURIComponent(route.playlistId)}` : base;
+    }
     case 'chapter': {
       const base = `#/subjects/${encodeURIComponent(route.subjectSlug)}/chapters/${encodeURIComponent(route.chapterId)}`;
       return route.tab ? `${base}?tab=${route.tab}` : base;

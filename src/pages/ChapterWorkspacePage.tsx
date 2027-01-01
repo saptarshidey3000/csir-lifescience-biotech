@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   AlertTriangle,
   ArrowLeft,
@@ -52,7 +52,25 @@ interface ChapterWorkspacePageProps {
   onToggleSaveQuestion: (entry: Omit<SavedQuestion, 'id' | 'addedAt'>) => void;
   onScratchpadChange: (lectureId: string, text: string) => void;
   onRecordAccess: (subjectSlug: string, chapterId: string, tab?: WorkspaceResourceTab) => void;
-  onNavigate: (route: Route) => void;
+  onNavigate: (route: Route, options?: { replace?: boolean; preserveScroll?: boolean }) => void;
+}
+
+const TAB_ORDER: WorkspaceResourceTab[] = [
+  'pdf',
+  'notes',
+  'mindmap',
+  'infographic',
+  'video',
+  'quiz',
+  'revision',
+  'scratchpad',
+];
+
+function getDefaultTab(lec: LectureRecord, playlistUrl?: string): WorkspaceResourceTab {
+  if (lec.driveId || lec.driveViewUrl) return 'pdf';
+  if (lec.hasStudioContent) return 'notes';
+  if (lec.youtubeUrl || playlistUrl) return 'video';
+  return 'scratchpad';
 }
 
 export function ChapterWorkspacePage({
@@ -85,11 +103,38 @@ export function ChapterWorkspacePage({
       ? subject.lectures[lecIndex + 1]
       : null;
 
+  const activeTab: WorkspaceResourceTab = useMemo(() => {
+    if (!lecture || !subject) return 'pdf';
+    if (tab && TAB_ORDER.includes(tab)) {
+      if (tab === 'pdf' && !lecture.driveId && !lecture.driveViewUrl) {
+        return getDefaultTab(lecture, subject.playlistUrl);
+      }
+      return tab;
+    }
+    return getDefaultTab(lecture, subject.playlistUrl);
+  }, [lecture, subject, tab]);
+
+  // Persist resolved default tab in URL via replaceState so refresh & Back behave cleanly
+  useEffect(() => {
+    if (!subject || !lecture) return;
+    if (tab !== activeTab) {
+      onNavigate(
+        {
+          page: 'chapter',
+          subjectSlug: subject.slug,
+          chapterId: lecture.id,
+          tab: activeTab,
+        },
+        { replace: true, preserveScroll: true },
+      );
+    }
+  }, [subject, lecture, tab, activeTab, onNavigate]);
+
   useEffect(() => {
     if (subject && lecture) {
-      onRecordAccess(subject.slug, lecture.id, tab || undefined);
+      onRecordAccess(subject.slug, lecture.id, activeTab);
     }
-  }, [subject?.slug, lecture?.id, tab, onRecordAccess]);
+  }, [subject?.slug, lecture?.id, activeTab, onRecordAccess]);
 
   useEffect(() => {
     if (!lecture?.chapterPath) {
@@ -143,53 +188,86 @@ export function ChapterWorkspacePage({
   const isSaved = Boolean(progress.bookmarks[lecture.id]);
   const isDifficult = Boolean(progress.difficultChapters?.[lecture.id]);
   const revStatus: RevisionStatus = progress.revisionStatus?.[lecture.id] || 'not_revised';
+  const hasPdf = Boolean(lecture.driveId || lecture.driveViewUrl);
   const hasStudio = Boolean(lecture.hasStudioContent && lecture.chapterPath && chapter && !loadError);
-  const hasQuiz = Boolean(hasStudio && chapter?.recallQuiz && chapter.recallQuiz.length > 0);
+  const isStudioLoading = Boolean(lecture.hasStudioContent && lecture.chapterPath && loading);
   const scratchpadText = progress.scratchpads[lecture.id] || '';
-  const scratchpadWords = scratchpadText.trim() ? scratchpadText.trim().split(/\s+/).length : 0;
 
-  const openResource = (nextTab: WorkspaceResourceTab | null) => {
-    onNavigate({
-      page: 'chapter',
-      subjectSlug: subject.slug,
-      chapterId: lecture.id,
-      tab: nextTab,
-    });
+  const openResource = (nextTab: WorkspaceResourceTab) => {
+    if (nextTab === activeTab) return;
+    onNavigate(
+      {
+        page: 'chapter',
+        subjectSlug: subject.slug,
+        chapterId: lecture.id,
+        tab: nextTab,
+      },
+      { preserveScroll: true },
+    );
   };
 
-  const renderStudioUnavailable = (resourceLabel: string) => (
-    <div className="empty-state">
-      <Sparkles size={26} style={{ color: 'var(--accent)' }} />
-      <h3>{resourceLabel} not generated yet</h3>
-      <p>
-        {loading
-          ? 'Loading chapter studio data…'
-          : loadError
+  const renderStudioUnavailable = (resourceLabel: string) => {
+    if (isStudioLoading) {
+      return (
+        <div className="empty-state">
+          <Sparkles size={24} style={{ color: 'var(--accent)' }} />
+          <h3>Loading {resourceLabel}…</h3>
+          <p>Fetching chapter studio content from local data.</p>
+        </div>
+      );
+    }
+    return (
+      <div className="empty-state">
+        <Sparkles size={26} style={{ color: 'var(--accent)' }} />
+        <h3>{resourceLabel} not generated yet</h3>
+        <p>
+          {loadError
             ? `Could not load chapter JSON (${loadError}).`
             : `This chapter currently has its original PDF mapped from Google Drive. Its interactive ${resourceLabel.toLowerCase()} has not been generated yet.`}
-      </p>
-      <div style={{ display: 'flex', justifyContent: 'center', gap: 10, flexWrap: 'wrap' }}>
-        <button type="button" className="btn btn-primary" onClick={() => openResource('pdf')}>
-          <FileText size={15} />
-          Open Original PDF
-        </button>
-        <a
-          href={lecture.driveViewUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn"
-        >
-          Open on Drive
-          <ExternalLink size={13} />
-        </a>
+        </p>
+        <div style={{ display: 'flex', justifyContent: 'center', gap: 10, flexWrap: 'wrap' }}>
+          {hasPdf && (
+            <button type="button" className="btn btn-primary" onClick={() => openResource('pdf')}>
+              <FileText size={15} />
+              Open Original PDF
+            </button>
+          )}
+          {lecture.driveViewUrl && (
+            <a
+              href={lecture.driveViewUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn"
+            >
+              Open on Drive
+              <ExternalLink size={13} />
+            </a>
+          )}
+        </div>
       </div>
-    </div>
-  );
+    );
+  };
+
+  const tabItems: Array<{
+    key: WorkspaceResourceTab;
+    label: string;
+    icon: typeof FileText;
+    available: boolean;
+  }> = [
+    { key: 'pdf', label: 'Original PDF', icon: FileText, available: hasPdf },
+    { key: 'notes', label: 'Study Notes', icon: BookOpen, available: Boolean(lecture.hasStudioContent) },
+    { key: 'mindmap', label: 'Mind Map', icon: Network, available: Boolean(lecture.hasStudioContent) },
+    { key: 'infographic', label: 'Infographic', icon: Sparkles, available: Boolean(lecture.hasStudioContent) },
+    { key: 'video', label: 'Video', icon: PlayCircle, available: true },
+    { key: 'quiz', label: 'Practice Questions', icon: HelpCircle, available: Boolean(lecture.hasStudioContent) },
+    { key: 'revision', label: 'Quick Revision', icon: Zap, available: Boolean(lecture.hasStudioContent) },
+    { key: 'scratchpad', label: 'Scratchpad', icon: NotebookPen, available: true },
+  ];
 
   return (
-    <div>
-      {/* A. COMPACT CHAPTER HEADER */}
-      <nav className="breadcrumbs" aria-label="Breadcrumb" style={{ marginBottom: 12 }}>
+    <div className="chapter-workspace">
+      {/* Compact Breadcrumb */}
+      <nav className="breadcrumbs" aria-label="Breadcrumb" style={{ marginBottom: 10 }}>
         <button type="button" onClick={() => onNavigate({ page: 'subjects' })}>
           Subjects
         </button>
@@ -201,7 +279,8 @@ export function ChapterWorkspacePage({
         <span className="crumb-current">Lec {lecture.code}</span>
       </nav>
 
-      <header className={`workspace-header-card${tab ? ' has-tabs' : ''}`}>
+      {/* 1. COMPACT CHAPTER HEADER */}
+      <header className="workspace-header-card has-tabs">
         <div className="workspace-header-top">
           <div style={{ flex: 1, minWidth: 220 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
@@ -267,406 +346,126 @@ export function ChapterWorkspacePage({
           </div>
         </div>
 
-        {/* Resource switcher strip shown only when viewing a resource */}
-        {tab && (
-          <div className="workspace-tabs-bar" role="tablist" aria-label="Chapter resources">
-            <button
-              type="button"
-              className="workspace-tab back-tab"
-              onClick={() => openResource(null)}
-            >
-              <ArrowLeft size={13} />
-              All Resources
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={tab === 'pdf'}
-              className={`workspace-tab${tab === 'pdf' ? ' active' : ''}`}
-              onClick={() => openResource('pdf')}
-            >
-              <FileText size={14} />
-              Original PDF
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={tab === 'notes'}
-              className={`workspace-tab${tab === 'notes' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
-              onClick={() => openResource('notes')}
-            >
-              <BookOpen size={14} />
-              Study Notes
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={tab === 'mindmap'}
-              className={`workspace-tab${tab === 'mindmap' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
-              onClick={() => openResource('mindmap')}
-            >
-              <Network size={14} />
-              Mind Map
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={tab === 'infographic'}
-              className={`workspace-tab${tab === 'infographic' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
-              onClick={() => openResource('infographic')}
-            >
-              <Sparkles size={14} />
-              Infographic
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={tab === 'video'}
-              className={`workspace-tab${tab === 'video' ? ' active' : ''}`}
-              onClick={() => openResource('video')}
-            >
-              <PlayCircle size={14} />
-              Video
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={tab === 'quiz'}
-              className={`workspace-tab${tab === 'quiz' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
-              onClick={() => openResource('quiz')}
-            >
-              <HelpCircle size={14} />
-              Practice Questions
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={tab === 'revision'}
-              className={`workspace-tab${tab === 'revision' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
-              onClick={() => openResource('revision')}
-            >
-              <Zap size={14} />
-              Quick Revision
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={tab === 'scratchpad'}
-              className={`workspace-tab${tab === 'scratchpad' ? ' active' : ''}`}
-              onClick={() => openResource('scratchpad')}
-            >
-              <NotebookPen size={14} />
-              Scratchpad
-            </button>
-          </div>
-        )}
+        {/* 2. HORIZONTAL RESOURCE TAB NAVIGATION (EXACT 8 TABS, NO ALL RESOURCES) */}
+        <div className="workspace-tabs-bar" role="tablist" aria-label="Chapter resources">
+          {tabItems.map((item) => {
+            const TabIcon = item.icon;
+            const isActive = activeTab === item.key;
+            return (
+              <button
+                key={item.key}
+                id={`tab-${item.key}`}
+                type="button"
+                role="tab"
+                aria-selected={isActive}
+                aria-controls={`panel-${item.key}`}
+                className={`workspace-tab${isActive ? ' active' : ''}${!item.available ? ' is-unavailable' : ''}`}
+                onClick={() => openResource(item.key)}
+              >
+                <TabIcon size={14} strokeWidth={1.85} />
+                <span>{item.label}</span>
+              </button>
+            );
+          })}
+        </div>
       </header>
 
-      {/* B. LEARNING RESOURCES (Consistent Deep Indigo cards & #A78BFA icons) */}
-      {tab === null && (
-        <div>
-          <div className="resource-section-label">Primary Resources</div>
-          <div className="resource-primary-grid">
-            {/* 1. Original PDF */}
-            <article className="resource-card featured">
-              <div className="resource-card-top">
-                <div className="resource-icon-wrap">
-                  <FileText size={20} />
-                </div>
-                <span className="pill pill-success">Available · {lecture.sizeMB.toFixed(1)} MB</span>
-              </div>
-              <h2 className="resource-card-title">Original PDF</h2>
-              <p className="resource-card-desc">
-                Read the original mapped class notes PDF inline or open it directly on Google Drive.
-              </p>
-              <div className="resource-card-foot">
-                <a
-                  href={lecture.driveViewUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-sm btn-ghost"
-                >
-                  Open Drive <ExternalLink size={12} />
-                </a>
-                <button type="button" className="btn btn-primary btn-sm" onClick={() => openResource('pdf')}>
-                  Open PDF <ArrowRight size={13} />
-                </button>
-              </div>
-            </article>
+      {/* 3. SELECTED RESOURCE CONTENT */}
+      <section
+        id={`panel-${activeTab}`}
+        role="tabpanel"
+        aria-labelledby={`tab-${activeTab}`}
+        className="workspace-panel"
+      >
+        {activeTab === 'pdf' && <PdfViewerView lecture={lecture} subjectName={subject.name} />}
 
-            {/* 2. Study Notes */}
-            <article className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}>
-              <div className="resource-card-top">
-                <div className="resource-icon-wrap">
-                  <BookOpen size={20} />
-                </div>
-                {lecture.hasStudioContent ? (
-                  <span className="pill pill-primary">
-                    Available{chapter?.readTimeMin ? ` · ${chapter.readTimeMin} min` : ''}
-                  </span>
-                ) : (
-                  <span className="pill pill-warning">Not Generated</span>
-                )}
-              </div>
-              <h2 className="resource-card-title">Study Notes</h2>
-              <p className="resource-card-desc">
-                Structured digital notes with TL;DR, Part B vs Part C focus, tables, and table of contents.
-              </p>
-              <div className="resource-card-foot">
-                <span className="mono" style={{ fontSize: 11, color: 'var(--text-muted)' }}>
-                  {progress.checks[taskKey(lecture.id, 'notes')] ? 'Marked read' : 'Unread'}
-                </span>
-                <button
-                  type="button"
-                  className={`btn btn-sm${lecture.hasStudioContent ? ' btn-primary' : ''}`}
-                  onClick={() => openResource('notes')}
-                >
-                  {lecture.hasStudioContent ? 'Open Notes' : 'Unavailable'} <ArrowRight size={13} />
-                </button>
-              </div>
-            </article>
+        {activeTab === 'notes' &&
+          (hasStudio && chapter ? (
+            <NotesView
+              chapter={chapter}
+              isRead={Boolean(progress.checks[taskKey(lecture.id, 'notes')])}
+              onMarkRead={() =>
+                onSetCheck(lecture.id, 'notes', !progress.checks[taskKey(lecture.id, 'notes')])
+              }
+            />
+          ) : (
+            renderStudioUnavailable('Study Notes')
+          ))}
 
-            {/* 3. Mind Map */}
-            <article className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}>
-              <div className="resource-card-top">
-                <div className="resource-icon-wrap">
-                  <Network size={20} />
-                </div>
-                {lecture.hasStudioContent ? (
-                  <span className="pill pill-primary">Available</span>
-                ) : (
-                  <span className="pill pill-warning">Not Generated</span>
-                )}
-              </div>
-              <h2 className="resource-card-title">Mind Map</h2>
-              <p className="resource-card-desc">
-                Interactive dark-mode hierarchy with zoom, pan, expand/collapse, and SVG export.
-              </p>
-              <div className="resource-card-foot">
-                <span className="mono" style={{ fontSize: 11, color: 'var(--text-muted)' }}>
-                  {progress.checks[taskKey(lecture.id, 'mindmap')] ? 'Reviewed' : 'Not reviewed'}
-                </span>
-                <button
-                  type="button"
-                  className={`btn btn-sm${lecture.hasStudioContent ? ' btn-primary' : ''}`}
-                  onClick={() => openResource('mindmap')}
-                >
-                  {lecture.hasStudioContent ? 'Open Mind Map' : 'Unavailable'} <ArrowRight size={13} />
-                </button>
-              </div>
-            </article>
+        {activeTab === 'mindmap' &&
+          (hasStudio && chapter ? (
+            <MindmapView
+              chapter={chapter}
+              isReviewed={Boolean(progress.checks[taskKey(lecture.id, 'mindmap')])}
+              onMarkReviewed={() =>
+                onSetCheck(lecture.id, 'mindmap', !progress.checks[taskKey(lecture.id, 'mindmap')])
+              }
+            />
+          ) : (
+            renderStudioUnavailable('Mind Map')
+          ))}
 
-            {/* 4. Infographic */}
-            <article className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}>
-              <div className="resource-card-top">
-                <div className="resource-icon-wrap">
-                  <Sparkles size={20} />
-                </div>
-                {lecture.hasStudioContent ? (
-                  <span className="pill pill-primary">Available</span>
-                ) : (
-                  <span className="pill pill-warning">Not Generated</span>
-                )}
-              </div>
-              <h2 className="resource-card-title">Infographic</h2>
-              <p className="resource-card-desc">
-                Visual summary poster with pathways, key stats, comparison matrices, mnemonics, and exam traps.
-              </p>
-              <div className="resource-card-foot">
-                <span className="mono" style={{ fontSize: 11, color: 'var(--text-muted)' }}>
-                  {progress.checks[taskKey(lecture.id, 'infographic')] ? 'Reviewed' : 'Not reviewed'}
-                </span>
-                <button
-                  type="button"
-                  className={`btn btn-sm${lecture.hasStudioContent ? ' btn-primary' : ''}`}
-                  onClick={() => openResource('infographic')}
-                >
-                  {lecture.hasStudioContent ? 'Open Infographic' : 'Unavailable'} <ArrowRight size={13} />
-                </button>
-              </div>
-            </article>
-          </div>
+        {activeTab === 'infographic' &&
+          (hasStudio && chapter ? (
+            <InfographicView
+              chapter={chapter}
+              isReviewed={Boolean(progress.checks[taskKey(lecture.id, 'infographic')])}
+              onMarkReviewed={() =>
+                onSetCheck(
+                  lecture.id,
+                  'infographic',
+                  !progress.checks[taskKey(lecture.id, 'infographic')],
+                )
+              }
+            />
+          ) : (
+            renderStudioUnavailable('Infographic')
+          ))}
 
-          <div className="resource-section-label">Additional Resources</div>
-          <div className="resource-secondary-grid">
-            {/* 5. Video Lectures */}
-            <article className="resource-card">
-              <div className="resource-card-top">
-                <div className="resource-icon-wrap">
-                  <PlayCircle size={19} />
-                </div>
-                <span className={`pill${lecture.youtubeUrl || subject.playlistUrl ? ' pill-success' : ' pill-warning'}`}>
-                  {lecture.youtubeUrl || subject.playlistUrl ? 'Available' : 'Not Linked'}
-                </span>
-              </div>
-              <h3 className="resource-card-title">Video Lectures</h3>
-              <p className="resource-card-desc">
-                {lecture.youtubeUrl
-                  ? lecture.youtubeTitle || 'Embedded YouTube lecture ready to watch.'
-                  : 'YouTube lecture playlist attachment ready via script.'}
-              </p>
-              <div className="resource-card-foot">
-                <button type="button" className="btn btn-sm" onClick={() => openResource('video')}>
-                  Open <ArrowRight size={12} />
-                </button>
-              </div>
-            </article>
-
-            {/* 6. Practice Questions */}
-            <article className={`resource-card${!hasQuiz ? ' is-pending' : ''}`}>
-              <div className="resource-card-top">
-                <div className="resource-icon-wrap">
-                  <HelpCircle size={19} />
-                </div>
-                <span className={`pill${hasQuiz ? ' pill-primary' : ' pill-warning'}`}>
-                  {hasQuiz ? `${chapter?.recallQuiz?.length} Qs` : 'Not Available'}
-                </span>
-              </div>
-              <h3 className="resource-card-title">Practice Questions</h3>
-              <p className="resource-card-desc">
-                Part B and Part C active recall quiz with explanations and save-to-Revision.
-              </p>
-              <div className="resource-card-foot">
-                <button type="button" className="btn btn-sm" onClick={() => openResource('quiz')}>
-                  {hasQuiz ? 'Practice' : 'Unavailable'} <ArrowRight size={12} />
-                </button>
-              </div>
-            </article>
-
-            {/* 7. Quick Revision */}
-            <article className={`resource-card${!lecture.hasStudioContent ? ' is-pending' : ''}`}>
-              <div className="resource-card-top">
-                <div className="resource-icon-wrap">
-                  <Zap size={19} />
-                </div>
-                <span className={`pill${lecture.hasStudioContent ? ' pill-primary' : ' pill-warning'}`}>
-                  {lecture.hasStudioContent ? 'Available' : 'Not Available'}
-                </span>
-              </div>
-              <h3 className="resource-card-title">Quick Revision</h3>
-              <p className="resource-card-desc">
-                Condensed TL;DR, Part B/C checklist, mnemonic, and CSIR exam traps.
-              </p>
-              <div className="resource-card-foot">
-                <button type="button" className="btn btn-sm" onClick={() => openResource('revision')}>
-                  {lecture.hasStudioContent ? 'Revise' : 'Unavailable'} <ArrowRight size={12} />
-                </button>
-              </div>
-            </article>
-
-            {/* 8. Personal Scratchpad */}
-            <article className="resource-card">
-              <div className="resource-card-top">
-                <div className="resource-icon-wrap">
-                  <NotebookPen size={19} />
-                </div>
-                <span className={`pill${scratchpadWords > 0 ? ' pill-info' : ' pill-primary'}`}>
-                  {scratchpadWords > 0 ? `${scratchpadWords} words` : 'Available'}
-                </span>
-              </div>
-              <h3 className="resource-card-title">Personal Scratchpad</h3>
-              <p className="resource-card-desc">
-                Auto-saved private chapter notes, doubts, mnemonics, and PYQ references.
-              </p>
-              <div className="resource-card-foot">
-                <button type="button" className="btn btn-sm" onClick={() => openResource('scratchpad')}>
-                  Open <ArrowRight size={12} />
-                </button>
-              </div>
-            </article>
-          </div>
-        </div>
-      )}
-
-      {/* INDIVIDUAL RESOURCE VIEWS */}
-      {tab === 'pdf' && <PdfViewerView lecture={lecture} subjectName={subject.name} />}
-
-      {tab === 'notes' &&
-        (hasStudio && chapter ? (
-          <NotesView
-            chapter={chapter}
-            isRead={Boolean(progress.checks[taskKey(lecture.id, 'notes')])}
-            onMarkRead={() =>
-              onSetCheck(lecture.id, 'notes', !progress.checks[taskKey(lecture.id, 'notes')])
+        {activeTab === 'video' && (
+          <VideoPdfView
+            lecture={lecture}
+            subjectName={subject.name}
+            subjectPlaylistUrl={subject.playlistUrl}
+            isVideoWatched={Boolean(progress.checks[taskKey(lecture.id, 'video')])}
+            onMarkVideoWatched={() =>
+              onSetCheck(lecture.id, 'video', !progress.checks[taskKey(lecture.id, 'video')])
             }
           />
-        ) : (
-          renderStudioUnavailable('Study Notes')
-        ))}
+        )}
 
-      {tab === 'mindmap' &&
-        (hasStudio && chapter ? (
-          <MindmapView
-            chapter={chapter}
-            isReviewed={Boolean(progress.checks[taskKey(lecture.id, 'mindmap')])}
-            onMarkReviewed={() =>
-              onSetCheck(lecture.id, 'mindmap', !progress.checks[taskKey(lecture.id, 'mindmap')])
-            }
+        {activeTab === 'quiz' &&
+          (hasStudio && chapter ? (
+            <QuizView
+              chapter={chapter}
+              savedQuestions={progress.savedQuestions || []}
+              onToggleSaveQuestion={onToggleSaveQuestion}
+            />
+          ) : (
+            renderStudioUnavailable('Practice Questions')
+          ))}
+
+        {activeTab === 'revision' &&
+          (hasStudio && chapter ? (
+            <QuickRevisionView
+              chapter={chapter}
+              onOpenNotes={() => openResource('notes')}
+              onOpenMindmap={() => openResource('mindmap')}
+              onOpenInfographic={() => openResource('infographic')}
+            />
+          ) : (
+            renderStudioUnavailable('Quick Revision')
+          ))}
+
+        {activeTab === 'scratchpad' && (
+          <ScratchpadView
+            lecture={lecture}
+            subjectName={subject.name}
+            value={scratchpadText}
+            onChange={(txt) => onScratchpadChange(lecture.id, txt)}
           />
-        ) : (
-          renderStudioUnavailable('Mind Map')
-        ))}
-
-      {tab === 'infographic' &&
-        (hasStudio && chapter ? (
-          <InfographicView
-            chapter={chapter}
-            isReviewed={Boolean(progress.checks[taskKey(lecture.id, 'infographic')])}
-            onMarkReviewed={() =>
-              onSetCheck(
-                lecture.id,
-                'infographic',
-                !progress.checks[taskKey(lecture.id, 'infographic')],
-              )
-            }
-          />
-        ) : (
-          renderStudioUnavailable('Infographic')
-        ))}
-
-      {tab === 'video' && (
-        <VideoPdfView
-          lecture={lecture}
-          subjectName={subject.name}
-          subjectPlaylistUrl={subject.playlistUrl}
-          isVideoWatched={Boolean(progress.checks[taskKey(lecture.id, 'video')])}
-          onMarkVideoWatched={() =>
-            onSetCheck(lecture.id, 'video', !progress.checks[taskKey(lecture.id, 'video')])
-          }
-        />
-      )}
-
-      {tab === 'quiz' &&
-        (hasStudio && chapter ? (
-          <QuizView
-            chapter={chapter}
-            savedQuestions={progress.savedQuestions || []}
-            onToggleSaveQuestion={onToggleSaveQuestion}
-          />
-        ) : (
-          renderStudioUnavailable('Practice Questions')
-        ))}
-
-      {tab === 'revision' &&
-        (hasStudio && chapter ? (
-          <QuickRevisionView
-            chapter={chapter}
-            onOpenNotes={() => openResource('notes')}
-            onOpenMindmap={() => openResource('mindmap')}
-            onOpenInfographic={() => openResource('infographic')}
-          />
-        ) : (
-          renderStudioUnavailable('Quick Revision')
-        ))}
-
-      {tab === 'scratchpad' && (
-        <ScratchpadView
-          lecture={lecture}
-          subjectName={subject.name}
-          value={scratchpadText}
-          onChange={(txt) => onScratchpadChange(lecture.id, txt)}
-        />
-      )}
+        )}
+      </section>
 
       {/* Prev / Next Chapter Navigation */}
       <footer className="chapter-nav-footer">

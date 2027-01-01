@@ -146,6 +146,41 @@ export interface RecentAccessEntry {
   resource?: WorkspaceResourceTab;
 }
 
+export type PlaylistScope = 'subject-wide' | 'chapter-specific';
+
+export type WatchStatus = 'not_started' | 'watching' | 'completed';
+
+export interface PlaylistVideoPreview {
+  title: string;
+  videoId?: string;
+}
+
+export interface VideoPlaylist {
+  id: string;
+  subjectId: string;
+  subjectIds?: string[];
+  title: string;
+  youtubePlaylistId: string;
+  youtubeUrl: string;
+  thumbnail: string;
+  channelName: string;
+  curatedBy?: string;
+  videoCount?: number;
+  language: string;
+  description: string;
+  topics: string[];
+  scope: PlaylistScope;
+  chapterIds: string[];
+  active: boolean;
+  sampleVideos?: PlaylistVideoPreview[];
+  isCustom?: boolean;
+}
+
+export interface PlaylistCatalog {
+  schemaVersion: number;
+  playlists: VideoPlaylist[];
+}
+
 export interface ProgressState {
   checks: Record<string, boolean>; // `${lectureId}:${taskKey}`
   bookmarks: Record<string, boolean>; // Preserved for saved chapters in Revision
@@ -161,6 +196,8 @@ export interface ProgressState {
   importantTopics?: ImportantTopic[];
   revisionNotes?: Record<string, string>;
   savedQuestions?: SavedQuestion[];
+  // Video Library watch progress (keyed by playlist.id)
+  playlistProgress?: Record<string, WatchStatus>;
 }
 
 export type WorkspaceResourceTab =
@@ -176,6 +213,7 @@ export type WorkspaceResourceTab =
 export type Route =
   | { page: 'subjects' }
   | { page: 'subject'; subjectSlug: string }
+  | { page: 'subject-videos'; subjectSlug: string; playlistId?: string }
   | { page: 'chapter'; subjectSlug: string; chapterId: string; tab: WorkspaceResourceTab | null }
   | { page: 'revision' }
   | { page: 'progress' }
