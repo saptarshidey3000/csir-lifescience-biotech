@@ -1,16 +1,15 @@
-import { CheckCircle2, ExternalLink, FileText, PlayCircle } from 'lucide-react';
+import { CheckCircle2, ExternalLink, PlayCircle, PlaySquare } from 'lucide-react';
 import type { LectureRecord } from '../../types';
 
 interface VideoPdfViewProps {
   lecture: LectureRecord;
   subjectName: string;
-  scratchpad: string;
-  onScratchpadChange: (text: string) => void;
+  subjectPlaylistUrl?: string;
   isVideoWatched: boolean;
   onMarkVideoWatched: () => void;
 }
 
-function extractYouTubeEmbedUrl(url: string): string | null {
+function extractYouTubeEmbedUrl(url?: string): string | null {
   if (!url) return null;
   try {
     const u = new URL(url);
@@ -33,91 +32,82 @@ function extractYouTubeEmbedUrl(url: string): string | null {
 export function VideoPdfView({
   lecture,
   subjectName,
-  scratchpad,
-  onScratchpadChange,
+  subjectPlaylistUrl,
   isVideoWatched,
   onMarkVideoWatched,
 }: VideoPdfViewProps) {
-  const embedUrl = extractYouTubeEmbedUrl(lecture.youtubeUrl);
+  const videoEmbed = extractYouTubeEmbedUrl(lecture.youtubeUrl);
+  const playlistEmbed = !videoEmbed ? extractYouTubeEmbedUrl(subjectPlaylistUrl) : null;
+  const activeEmbed = videoEmbed || playlistEmbed;
 
   return (
     <div>
       <div
+        className="surface-card"
         style={{
+          marginBottom: 16,
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
-          gap: 10,
+          gap: 12,
           flexWrap: 'wrap',
-          marginBottom: 12,
         }}
       >
-        <p className="sec-label" style={{ margin: 0 }}>
-          Video Lecture · {subjectName} {lecture.code}
-        </p>
-        <button
-          type="button"
-          className={`btn${isVideoWatched ? '' : ' btn-primary'}`}
-          onClick={onMarkVideoWatched}
-        >
-          <CheckCircle2 size={14} />
-          {isVideoWatched ? 'Video marked watched' : 'Mark video watched'}
-        </button>
+        <div>
+          <div className="card-kicker">
+            Video Lectures · {subjectName} · Lecture {lecture.code}
+          </div>
+          <div style={{ fontSize: 15, fontWeight: 600, color: 'var(--text-primary)', marginTop: 2 }}>
+            {lecture.youtubeTitle || lecture.title}
+          </div>
+        </div>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          {(lecture.youtubeUrl || subjectPlaylistUrl) && (
+            <a
+              href={lecture.youtubeUrl || subjectPlaylistUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-sm"
+            >
+              <PlaySquare size={13} />
+              Open on YouTube
+              <ExternalLink size={12} />
+            </a>
+          )}
+          <button
+            type="button"
+            className={`btn btn-sm${isVideoWatched ? ' btn-sage' : ' btn-gold'}`}
+            onClick={onMarkVideoWatched}
+          >
+            <CheckCircle2 size={14} />
+            {isVideoWatched ? 'Marked Watched' : 'Mark Watched'}
+          </button>
+        </div>
       </div>
 
       <div className="video-frame-wrap">
-        {embedUrl ? (
+        {activeEmbed ? (
           <iframe
-            src={embedUrl}
+            src={activeEmbed}
             title={lecture.youtubeTitle || lecture.title}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
           />
         ) : (
           <div className="video-placeholder">
-            <PlayCircle size={34} />
-            <strong style={{ color: 'var(--ink)' }}>YouTube playlist link not added yet</strong>
-            <span style={{ maxWidth: 420, fontSize: 13 }}>
-              Share the YouTube playlist for <strong>{subjectName}</strong> and this player will automatically
-              embed the matching lecture here.
-            </span>
+            <PlayCircle size={40} style={{ color: 'var(--gold)' }} />
+            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 22, color: 'var(--text-primary)', margin: 0 }}>
+              No YouTube playlist attached yet
+            </h3>
+            <p style={{ maxWidth: 480, fontSize: 13.5, margin: 0 }}>
+              This platform is ready for YouTube playlists and individual lecture embeds. Run{' '}
+              <span className="mono" style={{ color: 'var(--gold)' }}>
+                python scripts/attach_playlist.py {lecture.id.replace(/-\d+$/, '')} "&lt;playlist-url&gt;"
+              </span>{' '}
+              to link videos for <strong>{subjectName}</strong>.
+            </p>
           </div>
         )}
-      </div>
-
-      <div className="pdf-box">
-        <div>
-          <p className="sec-label" style={{ margin: '0 0 3px' }}>
-            Original Class Notes PDF
-          </p>
-          <div style={{ fontWeight: 600, fontSize: 14 }}>{lecture.originalFilename}</div>
-          <div style={{ fontFamily: 'var(--mono)', fontSize: 11.5, color: 'var(--muted)' }}>
-            {lecture.sizeMB.toFixed(1)} MB · Google Drive
-          </div>
-        </div>
-        <div style={{ display: 'flex', gap: 8 }}>
-          <a
-            href={lecture.driveViewUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-primary"
-          >
-            <FileText size={14} />
-            Open on Drive
-            <ExternalLink size={12} />
-          </a>
-        </div>
-      </div>
-
-      <div>
-        <p className="sec-label">Personal Scratchpad (Auto-saved in this browser)</p>
-        <textarea
-          className="backup-box"
-          style={{ minHeight: 150, fontFamily: 'var(--body)', fontSize: 13.5 }}
-          value={scratchpad}
-          onChange={(e) => onScratchpadChange(e.target.value)}
-          placeholder="Jot down doubts, teacher mnemonics, or PYQ years for this lecture…"
-        />
       </div>
     </div>
   );

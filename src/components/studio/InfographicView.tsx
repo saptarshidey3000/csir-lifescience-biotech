@@ -1,5 +1,13 @@
 import { useState } from 'react';
-import { AlertTriangle, CheckCircle2, Lightbulb, Printer } from 'lucide-react';
+import {
+  AlertTriangle,
+  CheckCircle2,
+  Lightbulb,
+  Maximize2,
+  Minimize2,
+  Printer,
+  X,
+} from 'lucide-react';
 import type { ChapterContent } from '../../types';
 
 interface InfographicViewProps {
@@ -9,12 +17,13 @@ interface InfographicViewProps {
 }
 
 export function InfographicView({ chapter, isReviewed, onMarkReviewed }: InfographicViewProps) {
-  const { infographic, recallQuiz } = chapter;
-  const [selectedAnswers, setSelectedAnswers] = useState<Record<number, number>>({});
+  const { infographic } = chapter;
+  const [isFullscreen, setIsFullscreen] = useState(false);
 
   return (
     <div>
       <div
+        className="no-print"
         style={{
           display: 'flex',
           alignItems: 'center',
@@ -22,30 +31,47 @@ export function InfographicView({ chapter, isReviewed, onMarkReviewed }: Infogra
           gap: 10,
           flexWrap: 'wrap',
           marginBottom: 14,
+          padding: '12px 16px',
+          background: 'var(--surface-1)',
+          border: '1px solid var(--border)',
+          borderRadius: 'var(--radius-md)',
         }}
       >
-        <div style={{ fontSize: 13, color: 'var(--muted)' }}>
-          1-page visual summary &amp; quick recall sheet designed for rapid pre-exam revision.
+        <div style={{ fontSize: 13, color: 'var(--text-secondary)' }}>
+          Scientific summary poster crafted for rapid pre-exam visual recall.
         </div>
-        <div style={{ display: 'flex', gap: 8 }}>
-          <button type="button" className="btn" onClick={() => window.print()}>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <button type="button" className="btn btn-sm" onClick={() => setIsFullscreen((v) => !v)}>
+            {isFullscreen ? <Minimize2 size={13} /> : <Maximize2 size={13} />}
+            Fullscreen
+          </button>
+          <button type="button" className="btn btn-sm" onClick={() => window.print()}>
             <Printer size={13} />
-            Print sheet
+            Print / Export
           </button>
           <button
             type="button"
-            className={`btn${isReviewed ? '' : ' btn-primary'}`}
+            className={`btn btn-sm${isReviewed ? ' btn-sage' : ' btn-gold'}`}
             onClick={onMarkReviewed}
           >
             <CheckCircle2 size={14} />
-            {isReviewed ? 'Sheet reviewed' : 'Mark reviewed'}
+            {isReviewed ? 'Reviewed' : 'Mark Reviewed'}
           </button>
         </div>
       </div>
 
-      <div className="infographic-sheet">
+      <div className={`infographic-poster${isFullscreen ? ' is-fullscreen' : ''}`}>
+        {isFullscreen && (
+          <div style={{ display: 'flex', justifyContent: 'flex-end', marginBottom: 14 }}>
+            <button type="button" className="btn btn-sm btn-gold" onClick={() => setIsFullscreen(false)}>
+              <X size={14} />
+              Exit Fullscreen
+            </button>
+          </div>
+        )}
+
         <div className="info-hero">
-          <span className="weight-pill">{infographic.examWeight}</span>
+          <span className="pill pill-gold">{infographic.examWeight}</span>
           <h3>{infographic.headline}</h3>
           <p>{infographic.tagline}</p>
         </div>
@@ -63,8 +89,8 @@ export function InfographicView({ chapter, isReviewed, onMarkReviewed }: Infogra
         )}
 
         {infographic.flowSteps && infographic.flowSteps.length > 0 && (
-          <div className="info-flow-box">
-            <h4>{infographic.flowTitle || 'Key Pathway / Sequence'}</h4>
+          <div className="info-panel">
+            <h4>{infographic.flowTitle || 'Key Biological Pathway / Sequence'}</h4>
             <div className="flow-track">
               {infographic.flowSteps.map((s, i) => (
                 <div className="flow-step" key={i}>
@@ -92,10 +118,10 @@ export function InfographicView({ chapter, isReviewed, onMarkReviewed }: Infogra
         </div>
 
         {infographic.comparison && (
-          <div className="info-flow-box">
+          <div className="info-panel">
             <h4>{infographic.comparison.title}</h4>
-            <div className="md-prose" style={{ fontSize: 13 }}>
-              <table style={{ margin: 0 }}>
+            <div className="md-prose table-scroll" style={{ maxWidth: '100%', fontSize: 13.5 }}>
+              <table>
                 <thead>
                   <tr>
                     {infographic.comparison.headers.map((h, i) => (
@@ -120,7 +146,7 @@ export function InfographicView({ chapter, isReviewed, onMarkReviewed }: Infogra
         {infographic.mnemonic && (
           <div className="info-mnemonic">
             <div className="mn-tag">
-              <Lightbulb size={11} style={{ verticalAlign: -2, marginRight: 4 }} />
+              <Lightbulb size={12} />
               {infographic.mnemonic.title}
             </div>
             <div className="mn-formula">{infographic.mnemonic.formula}</div>
@@ -131,8 +157,8 @@ export function InfographicView({ chapter, isReviewed, onMarkReviewed }: Infogra
         {infographic.examTraps.length > 0 && (
           <div className="info-traps">
             <h4>
-              <AlertTriangle size={12} style={{ verticalAlign: -2, marginRight: 5 }} />
-              Common CSIR-NET Traps to Watch
+              <AlertTriangle size={13} />
+              CSIR-NET Examination Traps
             </h4>
             <ul>
               {infographic.examTraps.map((t, i) => (
@@ -142,56 +168,6 @@ export function InfographicView({ chapter, isReviewed, onMarkReviewed }: Infogra
           </div>
         )}
       </div>
-
-      {recallQuiz && recallQuiz.length > 0 && (
-        <div style={{ marginTop: 24 }}>
-          <h3 style={{ fontFamily: 'var(--display)', fontSize: 18, margin: '0 0 12px' }}>
-            Quick Active-Recall Check (Part B &amp; C Style)
-          </h3>
-          {recallQuiz.map((q, qi) => {
-            const chosen = selectedAnswers[qi];
-            const answered = chosen !== undefined;
-            return (
-              <div className="quiz-card" key={qi}>
-                <span
-                  className={q.part === 'C' ? 'tag tag-pdf' : 'tag tag-map'}
-                  style={{ marginLeft: 0 }}
-                >
-                  Part {q.part} · {q.part === 'C' ? '4 marks' : '2 marks'}
-                </span>
-                <p className="quiz-q">
-                  {qi + 1}. {q.question}
-                </p>
-                <div className="quiz-opts">
-                  {q.options.map((opt, oi) => {
-                    let cls = 'quiz-opt';
-                    if (answered) {
-                      if (oi === q.answerIndex) cls += ' correct';
-                      else if (oi === chosen) cls += ' wrong';
-                    }
-                    return (
-                      <button
-                        key={oi}
-                        type="button"
-                        className={cls}
-                        onClick={() =>
-                          setSelectedAnswers((prev) => ({
-                            ...prev,
-                            [qi]: oi,
-                          }))
-                        }
-                      >
-                        {String.fromCharCode(65 + oi)}. {opt}
-                      </button>
-                    );
-                  })}
-                </div>
-                {answered && <div className="quiz-exp">{q.explanation}</div>}
-              </div>
-            );
-          })}
-        </div>
-      )}
     </div>
   );
 }

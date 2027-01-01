@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -37,10 +37,10 @@ export function ChapterStudio({
   lecture,
   subjectName,
   initialTab,
-  theme,
+  theme: _theme,
   checks,
-  scratchpad,
-  onScratchpadChange,
+  scratchpad: _scratchpad,
+  onScratchpadChange: _onScratchpadChange,
   onSetCheck,
   onClose,
   onPrev,
@@ -52,10 +52,17 @@ export function ChapterStudio({
   const [chapter, setChapter] = useState<ChapterContent | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
+  const backdropRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     setTab(initialTab);
   }, [initialTab, lecture.id]);
+
+  useEffect(() => {
+    if (backdropRef.current) {
+      backdropRef.current.scrollTop = 0;
+    }
+  }, [tab, lecture.id]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -100,7 +107,13 @@ export function ChapterStudio({
   }, [lecture.chapterPath]);
 
   return (
-    <div className="studio-backdrop" role="dialog" aria-modal="true" aria-label={lecture.title}>
+    <div
+      ref={backdropRef}
+      className="studio-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-label={lecture.title}
+    >
       <div className="studio-shell">
         <div className="studio-topbar">
           <div className="studio-head-row">
@@ -160,7 +173,7 @@ export function ChapterStudio({
           </div>
         </div>
 
-        <div className="studio-body">
+        <div className="studio-body" role="tabpanel">
           {loading && <p style={{ color: 'var(--muted)' }}>Loading Chapter Studio…</p>}
           {error && <p style={{ color: 'var(--rose)' }}>{error}</p>}
 
@@ -175,7 +188,6 @@ export function ChapterStudio({
           {!loading && !error && tab === 'mindmap' && chapter && (
             <MindmapView
               chapter={chapter}
-              theme={theme}
               isReviewed={Boolean(checks[taskKey(lecture.id, 'mindmap')])}
               onMarkReviewed={() =>
                 onSetCheck(lecture.id, 'mindmap', !checks[taskKey(lecture.id, 'mindmap')])
@@ -197,8 +209,6 @@ export function ChapterStudio({
             <VideoPdfView
               lecture={lecture}
               subjectName={subjectName}
-              scratchpad={scratchpad}
-              onScratchpadChange={onScratchpadChange}
               isVideoWatched={Boolean(checks[taskKey(lecture.id, 'video')])}
               onMarkVideoWatched={() =>
                 onSetCheck(lecture.id, 'video', !checks[taskKey(lecture.id, 'video')])

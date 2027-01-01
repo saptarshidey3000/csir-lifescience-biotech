@@ -1,110 +1,73 @@
-/* Botanical Sage Palette — Calm Biology Lab Journal (Light & Dark) */
+/* BIOPREP — Dark Academic Library Design Tokens */
 :root {
-  --display: 'Bricolage Grotesque', system-ui, sans-serif;
-  --body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
-  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  color-scheme: dark;
 
-  /* Light Mode (default) */
-  --paper: #f6f7f3;
-  --surface: #ffffff;
-  --surface-2: #edf1ea;
-  --surface-3: #e3e9df;
-  --ink: #17211b;
-  --ink-soft: #2e3d34;
-  --muted: #58695f;
-  --border: #d7dfd3;
-  --border-strong: #bac7b5;
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --accent: #2d6a4f;
-  --accent-hover: #245740;
-  --accent-soft: #e6f2ec;
-  --accent-ink: #1e4d38;
+  /* Core Backgrounds */
+  --bg-main: #080d10;
+  --bg-secondary: #0d1417;
+  --bg-sidebar: #090f12;
 
-  --done: #2d6a4f;
-  --done-soft: #e1f0e8;
+  /* Card & Panel Surfaces */
+  --surface-1: #111b1e;
+  --surface-2: #172326;
+  --surface-3: #1c2a2d;
 
-  --amber: #b86a1f;
-  --amber-soft: #fdf2e4;
+  /* Borders */
+  --border: #29383a;
+  --border-subtle: rgba(41, 56, 58, 0.55);
+  --border-strong: #394d50;
 
-  --teal: #0f766e;
-  --teal-soft: #e4f4f2;
+  /* Text Hierarchy */
+  --text-primary: #eae4d8;
+  --text-secondary: #a6aca8;
+  --text-muted: #77837f;
 
-  --rose: #b44353;
-  --rose-soft: #fcecef;
+  /* Scientific & Editorial Accents */
+  --gold: #d6aa70;
+  --gold-soft: rgba(214, 170, 112, 0.13);
+  --gold-border: rgba(214, 170, 112, 0.34);
 
-  --shadow-sm: 0 1px 2px rgba(23, 33, 27, 0.05);
-  --shadow: 0 12px 30px -14px rgba(23, 33, 27, 0.14), 0 2px 6px rgba(23, 33, 27, 0.05);
-  --shadow-lg: 0 24px 60px -20px rgba(23, 33, 27, 0.25);
+  --sage: #91aa99;
+  --sage-soft: rgba(145, 170, 153, 0.13);
+  --sage-border: rgba(145, 170, 153, 0.32);
 
-  --radius-sm: 8px;
-  --radius: 11px;
+  --teal: #739b98;
+  --teal-soft: rgba(115, 155, 152, 0.14);
+  --teal-border: rgba(115, 155, 152, 0.32);
+
+  --lavender: #a69ab9;
+  --lavender-soft: rgba(166, 154, 185, 0.14);
+  --lavender-border: rgba(166, 154, 185, 0.32);
+
+  --terracotta: #b77f6a;
+  --terracotta-soft: rgba(183, 127, 106, 0.14);
+  --terracotta-border: rgba(183, 127, 106, 0.34);
+
+  /* Layout */
+  --sidebar-width: 256px;
+  --topbar-height: 64px;
+  --max-content-width: 1240px;
+  --max-reading-width: 780px;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 9px;
+  --radius-md: 12px;
   --radius-lg: 16px;
-}
+  --radius-xl: 20px;
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    --paper: #101613;
-    --surface: #171f1b;
-    --surface-2: #1f2a24;
-    --surface-3: #27352d;
-    --ink: #e9f0eb;
-    --ink-soft: #d1ddd5;
-    --muted: #93a69a;
-    --border: #28352e;
-    --border-strong: #394b41;
+  /* Restrained Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 4px 16px -6px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 14px 36px -14px rgba(0, 0, 0, 0.65);
 
-    --accent: #68c195;
-    --accent-hover: #82cfa9;
-    --accent-soft: rgba(104, 193, 149, 0.13);
-    --accent-ink: #97dab9;
-
-    --done: #4fb082;
-    --done-soft: rgba(79, 176, 130, 0.14);
-
-    --amber: #e6a95c;
-    --amber-soft: rgba(230, 169, 92, 0.13);
-
-    --teal: #4fd1c5;
-    --teal-soft: rgba(79, 209, 197, 0.13);
-
-    --rose: #f08a99;
-    --rose-soft: rgba(240, 138, 153, 0.13);
-
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
-    --shadow: 0 14px 34px -14px rgba(0, 0, 0, 0.52), 0 2px 6px rgba(0, 0, 0, 0.3);
-    --shadow-lg: 0 28px 70px -20px rgba(0, 0, 0, 0.72);
-  }
-}
-
-:root[data-theme='dark'] {
-  --paper: #101613;
-  --surface: #171f1b;
-  --surface-2: #1f2a24;
-  --surface-3: #27352d;
-  --ink: #e9f0eb;
-  --ink-soft: #d1ddd5;
-  --muted: #93a69a;
-  --border: #28352e;
-  --border-strong: #394b41;
-
-  --accent: #68c195;
-  --accent-hover: #82cfa9;
-  --accent-soft: rgba(104, 193, 149, 0.13);
-  --accent-ink: #97dab9;
-
-  --done: #4fb082;
-  --done-soft: rgba(79, 176, 130, 0.14);
-
-  --amber: #e6a95c;
-  --amber-soft: rgba(230, 169, 92, 0.13);
-
-  --teal: #4fd1c5;
-  --teal-soft: rgba(79, 209, 197, 0.13);
-
-  --rose: #f08a99;
-  --rose-soft: rgba(240, 138, 153, 0.13);
-
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
-  --shadow: 0 14px 34px -14px rgba(0, 0, 0, 0.52), 0 2px 6px rgba(0, 0, 0, 0.3);
-  --shadow-lg: 0 28px 70px -20px rgba(0, 0, 0, 0.72);
+  /* Transitions */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-fast: 150ms var(--ease);
+  --t-base: 220ms var(--ease);
 }

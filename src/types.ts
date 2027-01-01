@@ -118,9 +118,42 @@ export interface ChapterContent {
 
 export type ProgressTaskKey = 'video' | 'notes' | 'mindmap' | 'infographic';
 
+export interface RecentAccessEntry {
+  subjectSlug: string;
+  chapterId: string;
+  accessedAt: string;
+  resource?: WorkspaceResourceTab;
+}
+
 export interface ProgressState {
   checks: Record<string, boolean>; // `${lectureId}:${taskKey}`
   bookmarks: Record<string, boolean>; // `${lectureId}`
   scratchpads: Record<string, string>; // `${lectureId}`
   examDate?: string;
+  dailyTarget?: number;
+  profileName?: string;
+  lastAccessed?: RecentAccessEntry;
+  recentHistory?: RecentAccessEntry[];
 }
+
+export type WorkspaceResourceTab =
+  | 'overview'
+  | 'pdf'
+  | 'notes'
+  | 'mindmap'
+  | 'infographic'
+  | 'video'
+  | 'quiz'
+  | 'revision'
+  | 'scratchpad';
+
+export type Route =
+  | { page: 'dashboard' }
+  | { page: 'subjects' }
+  | { page: 'subject'; subjectSlug: string }
+  | { page: 'chapter'; subjectSlug: string; chapterId: string; tab: WorkspaceResourceTab }
+  | { page: 'bookmarks' }
+  | { page: 'planner' }
+  | { page: 'progress' }
+  | { page: 'settings' }
+  | { page: 'profile' };
