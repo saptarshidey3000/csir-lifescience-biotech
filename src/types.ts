@@ -118,6 +118,27 @@ export interface ChapterContent {
 
 export type ProgressTaskKey = 'video' | 'notes' | 'mindmap' | 'infographic';
 
+export type RevisionStatus = 'not_revised' | 'pending' | 'revised';
+
+export interface ImportantTopic {
+  id: string;
+  subjectSlug: string;
+  chapterId: string;
+  title: string;
+  note?: string;
+  createdAt: string;
+}
+
+export interface SavedQuestion {
+  id: string;
+  subjectSlug: string;
+  chapterId: string;
+  questionIndex: number;
+  question: string;
+  part: 'B' | 'C';
+  addedAt: string;
+}
+
 export interface RecentAccessEntry {
   subjectSlug: string;
   chapterId: string;
@@ -127,17 +148,22 @@ export interface RecentAccessEntry {
 
 export interface ProgressState {
   checks: Record<string, boolean>; // `${lectureId}:${taskKey}`
-  bookmarks: Record<string, boolean>; // `${lectureId}`
+  bookmarks: Record<string, boolean>; // Preserved for saved chapters in Revision
   scratchpads: Record<string, string>; // `${lectureId}`
   examDate?: string;
   dailyTarget?: number;
   profileName?: string;
   lastAccessed?: RecentAccessEntry;
   recentHistory?: RecentAccessEntry[];
+  // Revision additions (optional for full backward compatibility)
+  revisionStatus?: Record<string, RevisionStatus>;
+  difficultChapters?: Record<string, boolean>;
+  importantTopics?: ImportantTopic[];
+  revisionNotes?: Record<string, string>;
+  savedQuestions?: SavedQuestion[];
 }
 
 export type WorkspaceResourceTab =
-  | 'overview'
   | 'pdf'
   | 'notes'
   | 'mindmap'
@@ -148,12 +174,10 @@ export type WorkspaceResourceTab =
   | 'scratchpad';
 
 export type Route =
-  | { page: 'dashboard' }
   | { page: 'subjects' }
   | { page: 'subject'; subjectSlug: string }
-  | { page: 'chapter'; subjectSlug: string; chapterId: string; tab: WorkspaceResourceTab }
-  | { page: 'bookmarks' }
-  | { page: 'planner' }
+  | { page: 'chapter'; subjectSlug: string; chapterId: string; tab: WorkspaceResourceTab | null }
+  | { page: 'revision' }
   | { page: 'progress' }
   | { page: 'settings' }
   | { page: 'profile' };

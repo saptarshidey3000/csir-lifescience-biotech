@@ -1,9 +1,12 @@
 import { useCallback, useEffect, useState } from 'react';
 import type {
+  ImportantTopic,
   LectureRecord,
   ProgressState,
   ProgressTaskKey,
   RecentAccessEntry,
+  RevisionStatus,
+  SavedQuestion,
   WorkspaceResourceTab,
 } from '../types';
 
@@ -13,6 +16,11 @@ const DEFAULT_STATE: ProgressState = {
   checks: {},
   bookmarks: {},
   scratchpads: {},
+  revisionStatus: {},
+  difficultChapters: {},
+  importantTopics: [],
+  revisionNotes: {},
+  savedQuestions: [],
 };
 
 export function taskKey(lectureId: string, task: ProgressTaskKey): string {
@@ -49,6 +57,26 @@ function normalizeState(parsed: Partial<ProgressState>): ProgressState {
             Boolean(x) && typeof x.chapterId === 'string' && typeof x.subjectSlug === 'string',
         )
       : undefined,
+    revisionStatus:
+      parsed.revisionStatus && typeof parsed.revisionStatus === 'object' ? parsed.revisionStatus : {},
+    difficultChapters:
+      parsed.difficultChapters && typeof parsed.difficultChapters === 'object'
+        ? parsed.difficultChapters
+        : {},
+    importantTopics: Array.isArray(parsed.importantTopics)
+      ? parsed.importantTopics.filter(
+          (t): t is ImportantTopic =>
+            Boolean(t) && typeof t.id === 'string' && typeof t.title === 'string' && typeof t.chapterId === 'string',
+        )
+      : [],
+    revisionNotes:
+      parsed.revisionNotes && typeof parsed.revisionNotes === 'object' ? parsed.revisionNotes : {},
+    savedQuestions: Array.isArray(parsed.savedQuestions)
+      ? parsed.savedQuestions.filter(
+          (q): q is SavedQuestion =>
+            Boolean(q) && typeof q.id === 'string' && typeof q.chapterId === 'string' && typeof q.question === 'string',
+        )
+      : [],
   };
 }
 
@@ -111,6 +139,85 @@ export function useProgress() {
         ...prev.bookmarks,
         [lectureId]: !prev.bookmarks[lectureId],
       },
+    }));
+  }, []);
+
+  const toggleDifficult = useCallback((lectureId: string) => {
+    setState((prev) => {
+      const current = prev.difficultChapters || {};
+      return {
+        ...prev,
+        difficultChapters: {
+          ...current,
+          [lectureId]: !current[lectureId],
+        },
+      };
+    });
+  }, []);
+
+  const setRevisionStatus = useCallback((lectureId: string, status: RevisionStatus) => {
+    setState((prev) => ({
+      ...prev,
+      revisionStatus: {
+        ...(prev.revisionStatus || {}),
+        [lectureId]: status,
+      },
+    }));
+  }, []);
+
+  const setRevisionNote = useCallback((lectureId: string, note: string) => {
+    setState((prev) => ({
+      ...prev,
+      revisionNotes: {
+        ...(prev.revisionNotes || {}),
+        [lectureId]: note,
+      },
+    }));
+  }, []);
+
+  const addImportantTopic = useCallback(
+    (entry: Omit<ImportantTopic, 'id' | 'createdAt'>) => {
+      const topic: ImportantTopic = {
+        ...entry,
+        id: `topic-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+        createdAt: new Date().toISOString(),
+      };
+      setState((prev) => ({
+        ...prev,
+        importantTopics: [topic, ...(prev.importantTopics || [])],
+      }));
+    },
+    [],
+  );
+
+  const removeImportantTopic = useCallback((id: string) => {
+    setState((prev) => ({
+      ...prev,
+      importantTopics: (prev.importantTopics || []).filter((t) => t.id !== id),
+    }));
+  }, []);
+
+  const toggleSavedQuestion = useCallback(
+    (entry: Omit<SavedQuestion, 'id' | 'addedAt'>) => {
+      const qid = `${entry.chapterId}:q${entry.questionIndex}`;
+      setState((prev) => {
+        const list = prev.savedQuestions || [];
+        const exists = list.some((q) => q.id === qid);
+        return {
+          ...prev,
+          savedQuestions: exists
+            ? list.filter((q) => q.id !== qid)
+            : [{ ...entry, id: qid, addedAt: new Date().toISOString() }, ...list],
+        };
+      });
+    },
+    [],
+  );
+
+  const removeSavedQuestion = useCallback((id: string) => {
+    setState((prev) => ({
+      ...prev,
+      savedQuestions: (prev.savedQuestions || []).filter((q) => q.id !== id),
     }));
   }, []);
 
@@ -217,6 +324,13 @@ export function useProgress() {
     setCheck,
     setLectureDone,
     toggleBookmark,
+    toggleDifficult,
+    setRevisionStatus,
+    setRevisionNote,
+    addImportantTopic,
+    removeImportantTopic,
+    toggleSavedQuestion,
+    removeSavedQuestion,
     setScratchpad,
     setExamDate,
     setDailyTarget,

@@ -1,10 +1,8 @@
 import {
   BarChart3,
-  Bookmark,
   BookOpen,
-  CalendarClock,
   Dna,
-  LayoutDashboard,
+  RefreshCw,
   Settings,
   User,
   X,
@@ -16,7 +14,7 @@ interface SidebarProps {
   route: Route;
   onNavigate: (route: Route) => void;
   totalSubjects: number;
-  bookmarkCount: number;
+  revisionCount: number;
   examDate: string;
   isOpen: boolean;
   onClose: () => void;
@@ -26,7 +24,7 @@ export function Sidebar({
   route,
   onNavigate,
   totalSubjects,
-  bookmarkCount,
+  revisionCount,
   examDate,
   isOpen,
   onClose,
@@ -34,9 +32,9 @@ export function Sidebar({
   const daysLeft = getDaysUntil(examDate);
 
   const isActive = (target: string) => {
-    if (target === 'dashboard') return route.page === 'dashboard';
-    if (target === 'subjects')
+    if (target === 'subjects') {
       return route.page === 'subjects' || route.page === 'subject' || route.page === 'chapter';
+    }
     return route.page === target;
   };
 
@@ -50,13 +48,15 @@ export function Sidebar({
       {isOpen && <div className="drawer-backdrop" onClick={onClose} aria-hidden="true" />}
       <aside className={`sidebar${isOpen ? ' is-open' : ''}`} aria-label="Main navigation">
         <div className="sidebar-brand">
-          <button type="button" className="brand-mark-btn" onClick={() => go({ page: 'dashboard' })}>
+          <button type="button" className="brand-mark-btn" onClick={() => go({ page: 'subjects' })}>
             <div className="brand-emblem">
               <Dna size={20} strokeWidth={1.8} />
             </div>
             <div>
-              <div className="brand-title">BIOPREP</div>
-              <div className="brand-subtitle">CSIR NET LS-BT Preparation</div>
+              <div className="brand-title" style={{ fontSize: 15.5, letterSpacing: '0.015em', lineHeight: 1.18 }}>
+                CSIR NET Preparation
+              </div>
+              <div className="brand-subtitle">Life Sciences &amp; Biotechnology</div>
             </div>
           </button>
           <button
@@ -74,15 +74,6 @@ export function Sidebar({
 
           <button
             type="button"
-            className={`nav-item${isActive('dashboard') ? ' active' : ''}`}
-            onClick={() => go({ page: 'dashboard' })}
-          >
-            <LayoutDashboard size={17} className="nav-icon" />
-            <span>Dashboard</span>
-          </button>
-
-          <button
-            type="button"
             className={`nav-item${isActive('subjects') ? ' active' : ''}`}
             onClick={() => go({ page: 'subjects' })}
           >
@@ -93,21 +84,12 @@ export function Sidebar({
 
           <button
             type="button"
-            className={`nav-item${isActive('bookmarks') ? ' active' : ''}`}
-            onClick={() => go({ page: 'bookmarks' })}
+            className={`nav-item${isActive('revision') ? ' active' : ''}`}
+            onClick={() => go({ page: 'revision' })}
           >
-            <Bookmark size={17} className="nav-icon" />
-            <span>Bookmarks</span>
-            {bookmarkCount > 0 && <span className="nav-badge">{bookmarkCount}</span>}
-          </button>
-
-          <button
-            type="button"
-            className={`nav-item${isActive('planner') ? ' active' : ''}`}
-            onClick={() => go({ page: 'planner' })}
-          >
-            <CalendarClock size={17} className="nav-icon" />
-            <span>Study Planner</span>
+            <RefreshCw size={17} className="nav-icon" />
+            <span>Revision</span>
+            {revisionCount > 0 && <span className="nav-badge">{revisionCount}</span>}
           </button>
 
           <button

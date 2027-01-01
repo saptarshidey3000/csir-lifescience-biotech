@@ -2,7 +2,6 @@ import { useCallback, useEffect, useState } from 'react';
 import type { Route, WorkspaceResourceTab } from '../types';
 
 const VALID_TABS = new Set<WorkspaceResourceTab>([
-  'overview',
   'pdf',
   'notes',
   'mindmap',
@@ -19,7 +18,8 @@ export function parseHash(hash: string): Route {
   const segments = pathPart.split('/').filter(Boolean).map(decodeURIComponent);
   const params = new URLSearchParams(queryPart || '');
 
-  if (segments.length === 0) return { page: 'dashboard' };
+  if (segments.length === 0) return { page: 'subjects' };
+
   if (segments[0] === 'subjects') {
     if (segments.length === 1) return { page: 'subjects' };
     if (segments.length === 2) {
@@ -27,7 +27,7 @@ export function parseHash(hash: string): Route {
     }
     if (segments.length >= 4 && segments[2] === 'chapters') {
       const rawTab = params.get('tab') as WorkspaceResourceTab | null;
-      const tab: WorkspaceResourceTab = rawTab && VALID_TABS.has(rawTab) ? rawTab : 'overview';
+      const tab: WorkspaceResourceTab | null = rawTab && VALID_TABS.has(rawTab) ? rawTab : null;
       return {
         page: 'chapter',
         subjectSlug: segments[1],
@@ -37,31 +37,30 @@ export function parseHash(hash: string): Route {
     }
     return { page: 'subject', subjectSlug: segments[1] };
   }
-  if (segments[0] === 'bookmarks') return { page: 'bookmarks' };
-  if (segments[0] === 'planner') return { page: 'planner' };
+
+  // Backward-compatible redirect from old #/bookmarks route to #/revision
+  if (segments[0] === 'revision' || segments[0] === 'bookmarks') {
+    return { page: 'revision' };
+  }
   if (segments[0] === 'progress') return { page: 'progress' };
   if (segments[0] === 'settings') return { page: 'settings' };
   if (segments[0] === 'profile') return { page: 'profile' };
 
-  return { page: 'dashboard' };
+  return { page: 'subjects' };
 }
 
 export function routeToHash(route: Route): string {
   switch (route.page) {
-    case 'dashboard':
-      return '#/';
     case 'subjects':
       return '#/subjects';
     case 'subject':
       return `#/subjects/${encodeURIComponent(route.subjectSlug)}`;
     case 'chapter': {
       const base = `#/subjects/${encodeURIComponent(route.subjectSlug)}/chapters/${encodeURIComponent(route.chapterId)}`;
-      return route.tab && route.tab !== 'overview' ? `${base}?tab=${route.tab}` : base;
+      return route.tab ? `${base}?tab=${route.tab}` : base;
     }
-    case 'bookmarks':
-      return '#/bookmarks';
-    case 'planner':
-      return '#/planner';
+    case 'revision':
+      return '#/revision';
     case 'progress':
       return '#/progress';
     case 'settings':
@@ -73,16 +72,25 @@ export function routeToHash(route: Route): string {
 
 export function useRouter() {
   const [route, setRoute] = useState<Route>(() => {
-    if (typeof window === 'undefined') return { page: 'dashboard' };
+    if (typeof window === 'undefined') return { page: 'subjects' };
     return parseHash(window.location.hash);
   });
 
+  // Ensure root/empty/removed routes normalize directly to #/subjects (and #/bookmarks -> #/revision)
   useEffect(() => {
-    const onHashChange = () => {
-      setRoute(parseHash(window.location.hash));
+    const syncCanonical = () => {
+      const raw = window.location.hash;
+      const parsed = parseHash(raw);
+      const canonical = routeToHash(parsed);
+      if (raw === '' || raw === '#' || raw === '#/' || raw.startsWith('#/bookmarks') || raw.startsWith('#/planner') || raw.startsWith('#/dashboard')) {
+        window.history.replaceState(null, '', canonical);
+      }
+      setRoute(parsed);
     };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
+
+    syncCanonical();
+    window.addEventListener('hashchange', syncCanonical);
+    return () => window.removeEventListener('hashchange', syncCanonical);
   }, []);
 
   const navigate = useCallback((next: Route, options?: { replace?: boolean; preserveScroll?: boolean }) => {

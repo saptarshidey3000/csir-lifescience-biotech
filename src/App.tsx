@@ -4,12 +4,10 @@ import { ErrorBoundary } from './components/ErrorBoundary';
 import { Sidebar } from './components/Sidebar';
 import { useProgress } from './hooks/useProgress';
 import { useRouter } from './hooks/useRouter';
-import { BookmarksPage } from './pages/BookmarksPage';
 import { ChapterWorkspacePage } from './pages/ChapterWorkspacePage';
-import { DashboardPage } from './pages/DashboardPage';
-import { PlannerPage } from './pages/PlannerPage';
 import { ProfilePage } from './pages/ProfilePage';
 import { ProgressPage } from './pages/ProgressPage';
+import { RevisionPage } from './pages/RevisionPage';
 import { SettingsPage } from './pages/SettingsPage';
 import { SubjectDetailPage } from './pages/SubjectDetailPage';
 import { SubjectsPage } from './pages/SubjectsPage';
@@ -23,10 +21,16 @@ export function App() {
   const { route, navigate } = useRouter();
   const {
     state,
-    toggleCheck,
     setCheck,
     setLectureDone,
     toggleBookmark,
+    toggleDifficult,
+    setRevisionStatus,
+    setRevisionNote,
+    addImportantTopic,
+    removeImportantTopic,
+    toggleSavedQuestion,
+    removeSavedQuestion,
     setScratchpad,
     setExamDate,
     setDailyTarget,
@@ -61,10 +65,13 @@ export function App() {
     );
   }, [manifest]);
 
-  const bookmarkCount = useMemo(
-    () => Object.values(state.bookmarks).filter(Boolean).length,
-    [state.bookmarks],
-  );
+  const revisionCount = useMemo(() => {
+    const savedChapters = Object.values(state.bookmarks).filter(Boolean).length;
+    const difficult = Object.values(state.difficultChapters || {}).filter(Boolean).length;
+    const topics = (state.importantTopics || []).length;
+    const questions = (state.savedQuestions || []).length;
+    return savedChapters + difficult + topics + questions;
+  }, [state.bookmarks, state.difficultChapters, state.importantTopics, state.savedQuestions]);
 
   if (loadError) {
     return (
@@ -95,11 +102,11 @@ export function App() {
           >
             <Dna size={24} />
           </div>
-          <div className="brand-title" style={{ letterSpacing: '0.12em' }}>
-            BIOPREP
+          <div className="brand-title" style={{ letterSpacing: '0.04em' }}>
+            CSIR NET Preparation
           </div>
           <p className="mono" style={{ fontSize: 11.5, color: 'var(--text-muted)', marginTop: 8 }}>
-            Loading academic library…
+            Loading subject library…
           </p>
         </div>
       </div>
@@ -115,7 +122,7 @@ export function App() {
           route={route}
           onNavigate={navigate}
           totalSubjects={manifest.totalSubjects}
-          bookmarkCount={bookmarkCount}
+          revisionCount={revisionCount}
           examDate={effectiveExamDate}
           isOpen={sidebarOpen}
           onClose={() => setSidebarOpen(false)}
@@ -136,10 +143,10 @@ export function App() {
             <button
               type="button"
               className="brand-mark-btn"
-              onClick={() => navigate({ page: 'dashboard' })}
+              onClick={() => navigate({ page: 'subjects' })}
             >
-              <span className="brand-title" style={{ fontSize: 17 }}>
-                BIOPREP
+              <span className="brand-title" style={{ fontSize: 15.5, letterSpacing: '0.02em' }}>
+                CSIR NET Preparation
               </span>
             </button>
 
@@ -147,7 +154,7 @@ export function App() {
               type="button"
               className="mobile-menu-btn"
               onClick={() => navigate({ page: 'subjects' })}
-              aria-label="Open Subject Library"
+              aria-label="Open Subjects"
               title="Subjects"
             >
               <BookOpen size={17} />
@@ -155,15 +162,6 @@ export function App() {
           </header>
 
           <main className="page-container">
-            {route.page === 'dashboard' && (
-              <DashboardPage
-                manifest={manifest}
-                progress={state}
-                isLectureDone={isLectureDone}
-                onNavigate={navigate}
-              />
-            )}
-
             {route.page === 'subjects' && (
               <SubjectsPage
                 manifest={manifest}
@@ -193,33 +191,29 @@ export function App() {
                 progress={state}
                 isLectureDone={isLectureDone}
                 onSetCheck={setCheck}
-                onToggleCheck={toggleCheck}
                 onSetLectureDone={setLectureDone}
-                onToggleBookmark={toggleBookmark}
+                onToggleSavedChapter={toggleBookmark}
+                onToggleDifficultChapter={toggleDifficult}
+                onSetRevisionStatus={setRevisionStatus}
+                onToggleSaveQuestion={toggleSavedQuestion}
                 onScratchpadChange={setScratchpad}
                 onRecordAccess={recordAccess}
                 onNavigate={navigate}
               />
             )}
 
-            {route.page === 'bookmarks' && (
-              <BookmarksPage
+            {route.page === 'revision' && (
+              <RevisionPage
                 manifest={manifest}
                 progress={state}
                 isLectureDone={isLectureDone}
-                onToggleBookmark={toggleBookmark}
-                onNavigate={navigate}
-              />
-            )}
-
-            {route.page === 'planner' && (
-              <PlannerPage
-                manifest={manifest}
-                progress={state}
-                examDate={effectiveExamDate}
-                onChangeExamDate={setExamDate}
-                onChangeDailyTarget={setDailyTarget}
-                isLectureDone={isLectureDone}
+                onToggleSavedChapter={toggleBookmark}
+                onToggleDifficultChapter={toggleDifficult}
+                onSetRevisionStatus={setRevisionStatus}
+                onSetRevisionNote={setRevisionNote}
+                onAddImportantTopic={addImportantTopic}
+                onRemoveImportantTopic={removeImportantTopic}
+                onRemoveSavedQuestion={removeSavedQuestion}
                 onNavigate={navigate}
               />
             )}
@@ -260,7 +254,7 @@ export function App() {
 
           <footer className="site-mini-footer">
             <span>
-              BIOPREP · Joint CSIR-UGC NET Life Sciences &amp; Biotechnology
+              CSIR NET Preparation · Life Sciences &amp; Biotechnology
             </span>
             <span>
               {manifest.totalSubjects} subjects · {manifest.totalLectures} mapped PDFs · {studioReadyCount} studios ready

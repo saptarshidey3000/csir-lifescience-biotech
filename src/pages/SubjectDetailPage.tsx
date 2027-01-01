@@ -86,10 +86,6 @@ export function SubjectDetailPage({
     <div>
       {/* Breadcrumb */}
       <nav className="breadcrumbs" aria-label="Breadcrumb">
-        <button type="button" onClick={() => onNavigate({ page: 'dashboard' })}>
-          Dashboard
-        </button>
-        <ChevronRight size={13} />
         <button type="button" onClick={() => onNavigate({ page: 'subjects' })}>
           Subjects
         </button>
@@ -202,7 +198,7 @@ export function SubjectDetailPage({
             onClick={() => setOnlySaved((v) => !v)}
           >
             <Bookmark size={12} />
-            Bookmarked
+            Saved for Revision
           </button>
 
           <button
@@ -269,7 +265,7 @@ export function SubjectDetailPage({
                         page: 'chapter',
                         subjectSlug: subject.slug,
                         chapterId: lec.id,
-                        tab: 'overview',
+                        tab: null,
                       })
                     }
                   >
@@ -279,7 +275,8 @@ export function SubjectDetailPage({
                     type="button"
                     className="btn btn-ghost btn-icon-sm"
                     onClick={() => onToggleBookmark(lec.id)}
-                    aria-label={isBookmarked ? 'Remove bookmark' : 'Bookmark chapter'}
+                    aria-label={isBookmarked ? 'Remove from Revision' : 'Save for Revision'}
+                    title={isBookmarked ? 'Saved for Revision' : 'Save for Revision'}
                     style={{ color: isBookmarked ? 'var(--gold)' : 'var(--text-muted)' }}
                   >
                     <Bookmark size={16} fill={isBookmarked ? 'currentColor' : 'none'} />
@@ -324,7 +321,7 @@ export function SubjectDetailPage({
                         page: 'chapter',
                         subjectSlug: subject.slug,
                         chapterId: lec.id,
-                        tab: 'overview',
+                        tab: null,
                       })
                     }
                   >

@@ -54,8 +54,8 @@ export function SubjectsPage({ manifest, isLectureDone, onNavigate }: SubjectsPa
     <div>
       <div className="section-head">
         <div>
-          <p className="section-eyebrow">Primary Navigation · Level 1</p>
-          <h1 className="page-title">Subject Library</h1>
+          <p className="section-eyebrow">CSIR NET Preparation</p>
+          <h1 className="page-title">Subjects</h1>
           <p className="section-sub">
             Browse all {manifest.totalSubjects} CSIR NET Life Sciences &amp; Biotechnology subjects containing{' '}
             {manifest.totalLectures} original mapped PDFs. {studioSubjectCount} subject currently has complete

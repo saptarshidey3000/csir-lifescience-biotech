@@ -123,7 +123,7 @@ export function GlobalSearch({
                           page: 'chapter',
                           subjectSlug: subject.slug,
                           chapterId: lecture.id,
-                          tab: 'overview',
+                          tab: null,
                         });
                       }}
                     >

@@ -1,12 +1,14 @@
 import { useState } from 'react';
-import { HelpCircle, RotateCcw } from 'lucide-react';
-import type { ChapterContent } from '../../types';
+import { Bookmark, HelpCircle, RotateCcw } from 'lucide-react';
+import type { ChapterContent, SavedQuestion } from '../../types';
 
 interface QuizViewProps {
   chapter: ChapterContent;
+  savedQuestions?: SavedQuestion[];
+  onToggleSaveQuestion?: (entry: Omit<SavedQuestion, 'id' | 'addedAt'>) => void;
 }
 
-export function QuizView({ chapter }: QuizViewProps) {
+export function QuizView({ chapter, savedQuestions = [], onToggleSaveQuestion }: QuizViewProps) {
   const questions = chapter.recallQuiz || [];
   const [selected, setSelected] = useState<Record<number, number>>({});
 
@@ -40,7 +42,7 @@ export function QuizView({ chapter }: QuizViewProps) {
         }}
       >
         <div>
-          <div className="card-kicker">Active Recall Quiz · Part B &amp; C Style</div>
+          <div className="card-kicker">Practice Questions · Part B &amp; C Style</div>
           <div style={{ fontSize: 15, fontWeight: 600, color: 'var(--text-primary)', marginTop: 2 }}>
             {questions.length} Chapter Practice Questions
           </div>
@@ -64,11 +66,32 @@ export function QuizView({ chapter }: QuizViewProps) {
       {questions.map((q, qi) => {
         const chosen = selected[qi];
         const answered = chosen !== undefined;
+        const isSaved = savedQuestions.some((sq) => sq.id === `${chapter.id}:q${qi}`);
         return (
           <div className="quiz-card" key={qi}>
-            <span className={`pill ${q.part === 'C' ? 'pill-terracotta' : 'pill-teal'}`}>
-              Part {q.part} · {q.part === 'C' ? '4 Marks' : '2 Marks'}
-            </span>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
+              <span className={`pill ${q.part === 'C' ? 'pill-terracotta' : 'pill-teal'}`}>
+                Part {q.part} · {q.part === 'C' ? '4 Marks' : '2 Marks'}
+              </span>
+              {onToggleSaveQuestion && (
+                <button
+                  type="button"
+                  className={`btn btn-sm${isSaved ? ' btn-gold' : ' btn-ghost'}`}
+                  onClick={() =>
+                    onToggleSaveQuestion({
+                      subjectSlug: chapter.subjectSlug,
+                      chapterId: chapter.id,
+                      questionIndex: qi,
+                      question: q.question,
+                      part: q.part,
+                    })
+                  }
+                >
+                  <Bookmark size={13} fill={isSaved ? 'currentColor' : 'none'} />
+                  {isSaved ? 'Saved for Revision' : 'Save Question'}
+                </button>
+              )}
+            </div>
             <p className="quiz-q">
               {qi + 1}. {q.question}
             </p>

@@ -1,5 +1,6 @@
 import { useEffect, useState, type CSSProperties } from 'react';
 import {
+  AlertTriangle,
   ArrowLeft,
   ArrowRight,
   Bookmark,
@@ -9,7 +10,6 @@ import {
   ExternalLink,
   FileText,
   HelpCircle,
-  LayoutGrid,
   Network,
   NotebookPen,
   PlayCircle,
@@ -24,14 +24,16 @@ import { QuizView } from '../components/studio/QuizView';
 import { QuickRevisionView } from '../components/studio/QuickRevisionView';
 import { ScratchpadView } from '../components/studio/ScratchpadView';
 import { VideoPdfView } from '../components/studio/VideoPdfView';
-import { getLectureTaskList, taskKey } from '../hooks/useProgress';
+import { taskKey } from '../hooks/useProgress';
 import type {
   ChapterContent,
   LectureRecord,
   Manifest,
   ProgressState,
   ProgressTaskKey,
+  RevisionStatus,
   Route,
+  SavedQuestion,
   WorkspaceResourceTab,
 } from '../types';
 
@@ -39,24 +41,19 @@ interface ChapterWorkspacePageProps {
   manifest: Manifest;
   subjectSlug: string;
   chapterId: string;
-  tab: WorkspaceResourceTab;
+  tab: WorkspaceResourceTab | null;
   progress: ProgressState;
   isLectureDone: (lec: LectureRecord) => boolean;
   onSetCheck: (lectureId: string, task: ProgressTaskKey, value: boolean) => void;
-  onToggleCheck: (lectureId: string, task: ProgressTaskKey) => void;
   onSetLectureDone: (lec: LectureRecord, done: boolean) => void;
-  onToggleBookmark: (lectureId: string) => void;
+  onToggleSavedChapter: (lectureId: string) => void;
+  onToggleDifficultChapter: (lectureId: string) => void;
+  onSetRevisionStatus: (lectureId: string, status: RevisionStatus) => void;
+  onToggleSaveQuestion: (entry: Omit<SavedQuestion, 'id' | 'addedAt'>) => void;
   onScratchpadChange: (lectureId: string, text: string) => void;
-  onRecordAccess: (subjectSlug: string, chapterId: string, tab: WorkspaceResourceTab) => void;
+  onRecordAccess: (subjectSlug: string, chapterId: string, tab?: WorkspaceResourceTab) => void;
   onNavigate: (route: Route) => void;
 }
-
-const TASK_LABELS: Record<ProgressTaskKey, string> = {
-  video: 'Video Lecture',
-  notes: 'Notes Read',
-  mindmap: 'Mind Map Reviewed',
-  infographic: 'Infographic Reviewed',
-};
 
 export function ChapterWorkspacePage({
   manifest,
@@ -66,9 +63,11 @@ export function ChapterWorkspacePage({
   progress,
   isLectureDone,
   onSetCheck,
-  onToggleCheck,
   onSetLectureDone,
-  onToggleBookmark,
+  onToggleSavedChapter,
+  onToggleDifficultChapter,
+  onSetRevisionStatus,
+  onToggleSaveQuestion,
   onScratchpadChange,
   onRecordAccess,
   onNavigate,
@@ -88,7 +87,7 @@ export function ChapterWorkspacePage({
 
   useEffect(() => {
     if (subject && lecture) {
-      onRecordAccess(subject.slug, lecture.id, tab);
+      onRecordAccess(subject.slug, lecture.id, tab || undefined);
     }
   }, [subject?.slug, lecture?.id, tab, onRecordAccess]);
 
@@ -134,20 +133,22 @@ export function ChapterWorkspacePage({
         <p>The requested chapter could not be located in the curriculum manifest.</p>
         <button type="button" className="btn btn-gold" onClick={() => onNavigate({ page: 'subjects' })}>
           <ArrowLeft size={15} />
-          Back to Subject Library
+          Back to Subjects
         </button>
       </div>
     );
   }
 
   const isDone = isLectureDone(lecture);
-  const isBookmarked = Boolean(progress.bookmarks[lecture.id]);
+  const isSaved = Boolean(progress.bookmarks[lecture.id]);
+  const isDifficult = Boolean(progress.difficultChapters?.[lecture.id]);
+  const revStatus: RevisionStatus = progress.revisionStatus?.[lecture.id] || 'not_revised';
   const hasStudio = Boolean(lecture.hasStudioContent && lecture.chapterPath && chapter && !loadError);
   const hasQuiz = Boolean(hasStudio && chapter?.recallQuiz && chapter.recallQuiz.length > 0);
   const scratchpadText = progress.scratchpads[lecture.id] || '';
-  const taskList = getLectureTaskList(lecture);
+  const scratchpadWords = scratchpadText.trim() ? scratchpadText.trim().split(/\s+/).length : 0;
 
-  const setTab = (nextTab: WorkspaceResourceTab) => {
+  const openResource = (nextTab: WorkspaceResourceTab | null) => {
     onNavigate({
       page: 'chapter',
       subjectSlug: subject.slug,
@@ -168,7 +169,7 @@ export function ChapterWorkspacePage({
             : `This chapter currently has its original PDF mapped from Google Drive. Its interactive ${resourceLabel.toLowerCase()} has not been generated yet.`}
       </p>
       <div style={{ display: 'flex', justifyContent: 'center', gap: 10, flexWrap: 'wrap' }}>
-        <button type="button" className="btn btn-gold" onClick={() => setTab('pdf')}>
+        <button type="button" className="btn btn-gold" onClick={() => openResource('pdf')}>
           <FileText size={15} />
           Open Original PDF
         </button>
@@ -187,12 +188,8 @@ export function ChapterWorkspacePage({
 
   return (
     <div>
-      {/* Breadcrumb */}
-      <nav className="breadcrumbs" aria-label="Breadcrumb">
-        <button type="button" onClick={() => onNavigate({ page: 'dashboard' })}>
-          Dashboard
-        </button>
-        <ChevronRight size={13} />
+      {/* A. COMPACT CHAPTER HEADER */}
+      <nav className="breadcrumbs" aria-label="Breadcrumb" style={{ marginBottom: 12 }}>
         <button type="button" onClick={() => onNavigate({ page: 'subjects' })}>
           Subjects
         </button>
@@ -204,158 +201,190 @@ export function ChapterWorkspacePage({
         <span className="crumb-current">Lec {lecture.code}</span>
       </nav>
 
-      {/* Workspace Header & Resource Tab Bar */}
-      <header className="workspace-header-card">
-        <div className="workspace-header-top">
-          <div style={{ flex: 1, minWidth: 260 }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-              <span className="pill">{subject.name}</span>
-              <span className="pill mono">Lecture {lecture.code}</span>
-              {lecture.hasStudioContent ? (
-                <span className="pill pill-gold">
-                  <Sparkles size={10} />
-                  Studio Ready
-                </span>
-              ) : (
-                <span className="pill">PDF Linked</span>
-              )}
+      <header
+        className="workspace-header-card"
+        style={{
+          padding: tab ? '18px 22px 0' : '18px 22px',
+          marginBottom: 20,
+        }}
+      >
+        <div className="workspace-header-top" style={{ alignItems: 'center', gap: 14 }}>
+          <div style={{ flex: 1, minWidth: 220 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginBottom: 4 }}>
+              <span className="mono" style={{ fontSize: 11, color: 'var(--gold)', letterSpacing: '0.06em', textTransform: 'uppercase' }}>
+                {subject.name} · Lecture {lecture.code}
+              </span>
               {isDone && (
                 <span className="pill pill-sage">
-                  <CheckCircle2 size={11} />
+                  <CheckCircle2 size={10} />
                   Completed
                 </span>
               )}
+              {isDifficult && (
+                <span className="pill pill-terracotta">
+                  <AlertTriangle size={10} />
+                  Difficult
+                </span>
+              )}
             </div>
-            <h1 className="workspace-title">{chapter?.title || lecture.title}</h1>
-            {(chapter?.topicSummary || lecture.topicSummary) && (
-              <p style={{ margin: 0, fontSize: 13.5, color: 'var(--text-secondary)', maxWidth: 780 }}>
-                {chapter?.topicSummary || lecture.topicSummary}
-              </p>
-            )}
+            <h1
+              className="workspace-title"
+              style={{
+                fontSize: 'clamp(21px, 2.5vw, 27px)',
+                margin: 0,
+              }}
+            >
+              {chapter?.title || lecture.title}
+            </h1>
           </div>
 
-          <div className="workspace-actions">
-            <button
-              type="button"
-              className={`btn${isBookmarked ? ' btn-gold' : ''}`}
-              onClick={() => onToggleBookmark(lecture.id)}
+          <div className="workspace-actions" style={{ gap: 7 }}>
+            <select
+              className="select"
+              style={{ height: 34, width: 'auto', minWidth: 140, fontSize: 12 }}
+              value={revStatus}
+              aria-label="Chapter revision status"
+              onChange={(e) => onSetRevisionStatus(lecture.id, e.target.value as RevisionStatus)}
             >
-              <Bookmark size={14} fill={isBookmarked ? 'currentColor' : 'none'} />
-              {isBookmarked ? 'Bookmarked' : 'Bookmark'}
-            </button>
+              <option value="not_revised">Not revised</option>
+              <option value="pending">Revision pending</option>
+              <option value="revised">Revised</option>
+            </select>
+
             <button
               type="button"
-              className={`btn${isDone ? ' btn-sage' : ' btn-gold'}`}
+              className={`btn btn-sm${isDifficult ? ' btn-danger' : ''}`}
+              onClick={() => onToggleDifficultChapter(lecture.id)}
+              title="Mark chapter as difficult for extra revision"
+            >
+              <AlertTriangle size={13} />
+              {isDifficult ? 'Difficult' : 'Mark Difficult'}
+            </button>
+
+            <button
+              type="button"
+              className={`btn btn-sm${isSaved ? ' btn-gold' : ''}`}
+              onClick={() => onToggleSavedChapter(lecture.id)}
+            >
+              <Bookmark size={13} fill={isSaved ? 'currentColor' : 'none'} />
+              {isSaved ? 'Saved' : 'Save for Revision'}
+            </button>
+
+            <button
+              type="button"
+              className={`btn btn-sm${isDone ? ' btn-sage' : ' btn-gold'}`}
               onClick={() => onSetLectureDone(lecture, !isDone)}
             >
-              <CheckCircle2 size={15} />
+              <CheckCircle2 size={14} />
               {isDone ? 'Completed' : 'Mark Completed'}
             </button>
           </div>
         </div>
 
-        {/* Resource Navigation Tabs */}
-        <div className="workspace-tabs-bar" role="tablist" aria-label="Chapter resources">
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === 'overview'}
-            className={`workspace-tab${tab === 'overview' ? ' active' : ''}`}
-            onClick={() => setTab('overview')}
-          >
-            <LayoutGrid size={14} />
-            Overview
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === 'pdf'}
-            className={`workspace-tab${tab === 'pdf' ? ' active' : ''}`}
-            onClick={() => setTab('pdf')}
-          >
-            <FileText size={14} />
-            Original PDF
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === 'notes'}
-            className={`workspace-tab${tab === 'notes' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
-            onClick={() => setTab('notes')}
-          >
-            <BookOpen size={14} />
-            Website Notes
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === 'mindmap'}
-            className={`workspace-tab${tab === 'mindmap' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
-            onClick={() => setTab('mindmap')}
-          >
-            <Network size={14} />
-            Mind Map
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === 'infographic'}
-            className={`workspace-tab${tab === 'infographic' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
-            onClick={() => setTab('infographic')}
-          >
-            <Sparkles size={14} />
-            Infographic
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === 'video'}
-            className={`workspace-tab${tab === 'video' ? ' active' : ''}`}
-            onClick={() => setTab('video')}
-          >
-            <PlayCircle size={14} />
-            Video
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === 'quiz'}
-            className={`workspace-tab${tab === 'quiz' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
-            onClick={() => setTab('quiz')}
-          >
-            <HelpCircle size={14} />
-            Quiz
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === 'revision'}
-            className={`workspace-tab${tab === 'revision' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
-            onClick={() => setTab('revision')}
-          >
-            <Zap size={14} />
-            Revision
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={tab === 'scratchpad'}
-            className={`workspace-tab${tab === 'scratchpad' ? ' active' : ''}`}
-            onClick={() => setTab('scratchpad')}
-          >
-            <NotebookPen size={14} />
-            Scratchpad
-          </button>
-        </div>
+        {/* Resource switcher strip shown ONLY when viewing a specific resource (no Overview tab) */}
+        {tab && (
+          <div className="workspace-tabs-bar" role="tablist" aria-label="Chapter resources" style={{ marginTop: 14 }}>
+            <button
+              type="button"
+              className="workspace-tab"
+              onClick={() => openResource(null)}
+              style={{ color: 'var(--gold)' }}
+            >
+              <ArrowLeft size={13} />
+              All Resources
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={tab === 'pdf'}
+              className={`workspace-tab${tab === 'pdf' ? ' active' : ''}`}
+              onClick={() => openResource('pdf')}
+            >
+              <FileText size={14} />
+              Original PDF
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={tab === 'notes'}
+              className={`workspace-tab${tab === 'notes' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
+              onClick={() => openResource('notes')}
+            >
+              <BookOpen size={14} />
+              Study Notes
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={tab === 'mindmap'}
+              className={`workspace-tab${tab === 'mindmap' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
+              onClick={() => openResource('mindmap')}
+            >
+              <Network size={14} />
+              Mind Map
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={tab === 'infographic'}
+              className={`workspace-tab${tab === 'infographic' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
+              onClick={() => openResource('infographic')}
+            >
+              <Sparkles size={14} />
+              Infographic
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={tab === 'video'}
+              className={`workspace-tab${tab === 'video' ? ' active' : ''}`}
+              onClick={() => openResource('video')}
+            >
+              <PlayCircle size={14} />
+              Video
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={tab === 'quiz'}
+              className={`workspace-tab${tab === 'quiz' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
+              onClick={() => openResource('quiz')}
+            >
+              <HelpCircle size={14} />
+              Practice Questions
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={tab === 'revision'}
+              className={`workspace-tab${tab === 'revision' ? ' active' : ''}${!lecture.hasStudioContent ? ' is-unavailable' : ''}`}
+              onClick={() => openResource('revision')}
+            >
+              <Zap size={14} />
+              Quick Revision
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={tab === 'scratchpad'}
+              className={`workspace-tab${tab === 'scratchpad' ? ' active' : ''}`}
+              onClick={() => openResource('scratchpad')}
+            >
+              <NotebookPen size={14} />
+              Scratchpad
+            </button>
+          </div>
+        )}
       </header>
 
-      {/* TAB CONTENT */}
-      {tab === 'overview' && (
+      {/* B. LEARNING RESOURCES (Immediately after compact header — NO Overview section) */}
+      {tab === null && (
         <div>
-          {/* Primary Learning Resources */}
-          <div className="resource-section-label">Primary Learning Resources</div>
+          <div className="resource-section-label" style={{ marginTop: 0 }}>
+            Primary Resources
+          </div>
           <div className="resource-primary-grid">
-            {/* 1. Original PDF Notes */}
+            {/* 1. Original PDF */}
             <article
               className="resource-card featured"
               style={
@@ -368,14 +397,13 @@ export function ChapterWorkspacePage({
             >
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
-                  <FileText size={21} />
+                  <FileText size={20} />
                 </div>
                 <span className="pill pill-gold">Available · {lecture.sizeMB.toFixed(1)} MB</span>
               </div>
-              <h2 className="resource-card-title">Original PDF Notes</h2>
+              <h2 className="resource-card-title">Original PDF</h2>
               <p className="resource-card-desc">
-                Read the original mapped class notes PDF directly inside the embedded viewer or open it on
-                Google Drive. File: <span className="mono">{lecture.originalFilename}</span>
+                Read the original mapped class notes PDF inline or open it directly on Google Drive.
               </p>
               <div className="resource-card-foot">
                 <a
@@ -386,13 +414,13 @@ export function ChapterWorkspacePage({
                 >
                   Open Drive <ExternalLink size={12} />
                 </a>
-                <button type="button" className="btn btn-gold btn-sm" onClick={() => setTab('pdf')}>
-                  Open PDF Viewer <ArrowRight size={13} />
+                <button type="button" className="btn btn-gold btn-sm" onClick={() => openResource('pdf')}>
+                  Open PDF <ArrowRight size={13} />
                 </button>
               </div>
             </article>
 
-            {/* 2. Detailed Website Notes */}
+            {/* 2. Study Notes */}
             <article
               className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}
               style={
@@ -405,20 +433,19 @@ export function ChapterWorkspacePage({
             >
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
-                  <BookOpen size={21} />
+                  <BookOpen size={20} />
                 </div>
                 {lecture.hasStudioContent ? (
                   <span className="pill pill-sage">
-                    Studio Ready{chapter?.readTimeMin ? ` · ${chapter.readTimeMin} min` : ''}
+                    Available{chapter?.readTimeMin ? ` · ${chapter.readTimeMin} min` : ''}
                   </span>
                 ) : (
                   <span className="pill">Not Generated</span>
                 )}
               </div>
-              <h2 className="resource-card-title">Detailed Website Notes</h2>
+              <h2 className="resource-card-title">Study Notes</h2>
               <p className="resource-card-desc">
-                Structured digital textbook edition with 2-minute TL;DR, Part B vs Part C distinctions,
-                tables, exam traps, table of contents, and print/PDF export.
+                Structured digital notes with TL;DR, Part B vs Part C focus, tables, and table of contents.
               </p>
               <div className="resource-card-foot">
                 <span className="mono" style={{ fontSize: 11, color: 'var(--text-muted)' }}>
@@ -427,14 +454,14 @@ export function ChapterWorkspacePage({
                 <button
                   type="button"
                   className={`btn btn-sm${lecture.hasStudioContent ? ' btn-gold' : ''}`}
-                  onClick={() => setTab('notes')}
+                  onClick={() => openResource('notes')}
                 >
-                  {lecture.hasStudioContent ? 'Read Notes' : 'Status'} <ArrowRight size={13} />
+                  {lecture.hasStudioContent ? 'Open Notes' : 'Unavailable'} <ArrowRight size={13} />
                 </button>
               </div>
             </article>
 
-            {/* 3. Interactive Mind Map */}
+            {/* 3. Mind Map */}
             <article
               className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}
               style={
@@ -447,18 +474,17 @@ export function ChapterWorkspacePage({
             >
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
-                  <Network size={21} />
+                  <Network size={20} />
                 </div>
                 {lecture.hasStudioContent ? (
-                  <span className="pill pill-teal">Interactive SVG</span>
+                  <span className="pill pill-teal">Available</span>
                 ) : (
                   <span className="pill">Not Generated</span>
                 )}
               </div>
-              <h2 className="resource-card-title">Interactive Mind Map</h2>
+              <h2 className="resource-card-title">Mind Map</h2>
               <p className="resource-card-desc">
-                Dark-mode Markmap hierarchy with zoom, pan, expand/collapse nodes, fit-to-screen,
-                full-screen study mode, and SVG export.
+                Interactive dark-mode hierarchy with zoom, pan, expand/collapse, and SVG export.
               </p>
               <div className="resource-card-foot">
                 <span className="mono" style={{ fontSize: 11, color: 'var(--text-muted)' }}>
@@ -467,14 +493,14 @@ export function ChapterWorkspacePage({
                 <button
                   type="button"
                   className={`btn btn-sm${lecture.hasStudioContent ? ' btn-gold' : ''}`}
-                  onClick={() => setTab('mindmap')}
+                  onClick={() => openResource('mindmap')}
                 >
-                  Open Map <ArrowRight size={13} />
+                  {lecture.hasStudioContent ? 'Open Mind Map' : 'Unavailable'} <ArrowRight size={13} />
                 </button>
               </div>
             </article>
 
-            {/* 4. Scientific Infographic */}
+            {/* 4. Infographic */}
             <article
               className={`resource-card featured${!lecture.hasStudioContent ? ' is-pending' : ''}`}
               style={
@@ -487,18 +513,17 @@ export function ChapterWorkspacePage({
             >
               <div className="resource-card-top">
                 <div className="resource-icon-wrap">
-                  <Sparkles size={21} />
+                  <Sparkles size={20} />
                 </div>
                 {lecture.hasStudioContent ? (
-                  <span className="pill pill-lavender">Visual Poster</span>
+                  <span className="pill pill-lavender">Available</span>
                 ) : (
                   <span className="pill">Not Generated</span>
                 )}
               </div>
-              <h2 className="resource-card-title">Scientific Infographic</h2>
+              <h2 className="resource-card-title">Infographic</h2>
               <p className="resource-card-desc">
-                High-yield educational poster summarizing key statistics, biological pathways,
-                comparison matrices, mnemonics, and CSIR exam traps.
+                Visual summary poster with pathways, key stats, comparison matrices, mnemonics, and exam traps.
               </p>
               <div className="resource-card-foot">
                 <span className="mono" style={{ fontSize: 11, color: 'var(--text-muted)' }}>
@@ -507,17 +532,17 @@ export function ChapterWorkspacePage({
                 <button
                   type="button"
                   className={`btn btn-sm${lecture.hasStudioContent ? ' btn-gold' : ''}`}
-                  onClick={() => setTab('infographic')}
+                  onClick={() => openResource('infographic')}
                 >
-                  View Poster <ArrowRight size={13} />
+                  {lecture.hasStudioContent ? 'Open Infographic' : 'Unavailable'} <ArrowRight size={13} />
                 </button>
               </div>
             </article>
           </div>
 
-          {/* Secondary Resources */}
-          <div className="resource-section-label">Secondary Resources</div>
+          <div className="resource-section-label">Additional Resources</div>
           <div className="resource-secondary-grid">
+            {/* 5. Video Lectures */}
             <article
               className="resource-card"
               style={
@@ -532,25 +557,26 @@ export function ChapterWorkspacePage({
                 <div className="resource-icon-wrap">
                   <PlayCircle size={19} />
                 </div>
-                <span className={`pill${lecture.youtubeUrl ? ' pill-sage' : ''}`}>
-                  {lecture.youtubeUrl ? 'Linked' : 'Pending'}
+                <span className={`pill${lecture.youtubeUrl || subject.playlistUrl ? ' pill-sage' : ''}`}>
+                  {lecture.youtubeUrl || subject.playlistUrl ? 'Available' : 'Not Linked'}
                 </span>
               </div>
               <h3 className="resource-card-title">Video Lectures</h3>
               <p className="resource-card-desc">
                 {lecture.youtubeUrl
                   ? lecture.youtubeTitle || 'Embedded YouTube lecture ready to watch.'
-                  : 'Ready for YouTube playlist attachment via attach_playlist.py.'}
+                  : 'YouTube lecture playlist attachment ready via script.'}
               </p>
               <div className="resource-card-foot">
-                <button type="button" className="btn btn-sm" onClick={() => setTab('video')}>
+                <button type="button" className="btn btn-sm" onClick={() => openResource('video')}>
                   Open <ArrowRight size={12} />
                 </button>
               </div>
             </article>
 
+            {/* 6. Practice Questions */}
             <article
-              className={`resource-card${!lecture.hasStudioContent ? ' is-pending' : ''}`}
+              className={`resource-card${!hasQuiz ? ' is-pending' : ''}`}
               style={
                 {
                   '--res-accent': 'var(--gold)',
@@ -564,20 +590,21 @@ export function ChapterWorkspacePage({
                   <HelpCircle size={19} />
                 </div>
                 <span className={`pill${hasQuiz ? ' pill-gold' : ''}`}>
-                  {hasQuiz ? `${chapter?.recallQuiz?.length} Qs` : 'Pending'}
+                  {hasQuiz ? `${chapter?.recallQuiz?.length} Qs` : 'Not Available'}
                 </span>
               </div>
-              <h3 className="resource-card-title">Active Recall Quiz</h3>
+              <h3 className="resource-card-title">Practice Questions</h3>
               <p className="resource-card-desc">
-                Part B (2-mark) and Part C (4-mark) style practice questions with detailed explanations.
+                Part B and Part C active recall quiz with explanations and save-to-Revision.
               </p>
               <div className="resource-card-foot">
-                <button type="button" className="btn btn-sm" onClick={() => setTab('quiz')}>
-                  Start <ArrowRight size={12} />
+                <button type="button" className="btn btn-sm" onClick={() => openResource('quiz')}>
+                  {hasQuiz ? 'Practice' : 'Unavailable'} <ArrowRight size={12} />
                 </button>
               </div>
             </article>
 
+            {/* 7. Quick Revision */}
             <article
               className={`resource-card${!lecture.hasStudioContent ? ' is-pending' : ''}`}
               style={
@@ -593,20 +620,21 @@ export function ChapterWorkspacePage({
                   <Zap size={19} />
                 </div>
                 <span className={`pill${lecture.hasStudioContent ? ' pill-lavender' : ''}`}>
-                  {lecture.hasStudioContent ? 'Ready' : 'Pending'}
+                  {lecture.hasStudioContent ? 'Available' : 'Not Available'}
                 </span>
               </div>
               <h3 className="resource-card-title">Quick Revision</h3>
               <p className="resource-card-desc">
-                Rapid pre-exam capsule: TL;DR, Part B/C focus hooks, mnemonic, and trap checklist.
+                Condensed TL;DR, Part B/C checklist, mnemonic, and CSIR exam traps.
               </p>
               <div className="resource-card-foot">
-                <button type="button" className="btn btn-sm" onClick={() => setTab('revision')}>
-                  Revise <ArrowRight size={12} />
+                <button type="button" className="btn btn-sm" onClick={() => openResource('revision')}>
+                  {lecture.hasStudioContent ? 'Revise' : 'Unavailable'} <ArrowRight size={12} />
                 </button>
               </div>
             </article>
 
+            {/* 8. Personal Scratchpad */}
             <article
               className="resource-card"
               style={
@@ -621,45 +649,25 @@ export function ChapterWorkspacePage({
                 <div className="resource-icon-wrap">
                   <NotebookPen size={19} />
                 </div>
-                <span className={`pill${scratchpadText.trim() ? ' pill-teal' : ''}`}>
-                  {scratchpadText.trim() ? `${scratchpadText.trim().split(/\s+/).length} words` : 'Empty'}
+                <span className={`pill${scratchpadWords > 0 ? ' pill-teal' : ''}`}>
+                  {scratchpadWords > 0 ? `${scratchpadWords} words` : 'Available'}
                 </span>
               </div>
               <h3 className="resource-card-title">Personal Scratchpad</h3>
               <p className="resource-card-desc">
-                Private chapter notes, mnemonics, doubts, and PYQ years auto-saved in your browser.
+                Auto-saved private chapter notes, doubts, mnemonics, and PYQ references.
               </p>
               <div className="resource-card-foot">
-                <button type="button" className="btn btn-sm" onClick={() => setTab('scratchpad')}>
-                  Write <ArrowRight size={12} />
+                <button type="button" className="btn btn-sm" onClick={() => openResource('scratchpad')}>
+                  Open <ArrowRight size={12} />
                 </button>
               </div>
             </article>
           </div>
-
-          {/* Interactive Study Checklist */}
-          <div className="checklist-strip">
-            <span className="card-kicker" style={{ marginRight: 6 }}>
-              Chapter Checklist
-            </span>
-            {taskList.map((task) => {
-              const checked = Boolean(progress.checks[taskKey(lecture.id, task)]);
-              return (
-                <button
-                  key={task}
-                  type="button"
-                  className={`checklist-pill-btn${checked ? ' done' : ''}`}
-                  onClick={() => onToggleCheck(lecture.id, task)}
-                >
-                  <CheckCircle2 size={14} />
-                  {TASK_LABELS[task]}
-                </button>
-              );
-            })}
-          </div>
         </div>
       )}
 
+      {/* INDIVIDUAL RESOURCE VIEWS */}
       {tab === 'pdf' && <PdfViewerView lecture={lecture} subjectName={subject.name} />}
 
       {tab === 'notes' &&
@@ -672,7 +680,7 @@ export function ChapterWorkspacePage({
             }
           />
         ) : (
-          renderStudioUnavailable('Detailed Website Notes')
+          renderStudioUnavailable('Study Notes')
         ))}
 
       {tab === 'mindmap' &&
@@ -685,7 +693,7 @@ export function ChapterWorkspacePage({
             }
           />
         ) : (
-          renderStudioUnavailable('Interactive Mind Map')
+          renderStudioUnavailable('Mind Map')
         ))}
 
       {tab === 'infographic' &&
@@ -702,7 +710,7 @@ export function ChapterWorkspacePage({
             }
           />
         ) : (
-          renderStudioUnavailable('Scientific Infographic')
+          renderStudioUnavailable('Infographic')
         ))}
 
       {tab === 'video' && (
@@ -719,21 +727,25 @@ export function ChapterWorkspacePage({
 
       {tab === 'quiz' &&
         (hasStudio && chapter ? (
-          <QuizView chapter={chapter} />
+          <QuizView
+            chapter={chapter}
+            savedQuestions={progress.savedQuestions || []}
+            onToggleSaveQuestion={onToggleSaveQuestion}
+          />
         ) : (
-          renderStudioUnavailable('Active Recall Quiz')
+          renderStudioUnavailable('Practice Questions')
         ))}
 
       {tab === 'revision' &&
         (hasStudio && chapter ? (
           <QuickRevisionView
             chapter={chapter}
-            onOpenNotes={() => setTab('notes')}
-            onOpenMindmap={() => setTab('mindmap')}
-            onOpenInfographic={() => setTab('infographic')}
+            onOpenNotes={() => openResource('notes')}
+            onOpenMindmap={() => openResource('mindmap')}
+            onOpenInfographic={() => openResource('infographic')}
           />
         ) : (
-          renderStudioUnavailable('Quick Revision Capsule')
+          renderStudioUnavailable('Quick Revision')
         ))}
 
       {tab === 'scratchpad' && (
@@ -756,7 +768,7 @@ export function ChapterWorkspacePage({
                 page: 'chapter',
                 subjectSlug: subject.slug,
                 chapterId: prevLecture.id,
-                tab: 'overview',
+                tab: null,
               })
             }
           >
@@ -783,7 +795,7 @@ export function ChapterWorkspacePage({
                 page: 'chapter',
                 subjectSlug: subject.slug,
                 chapterId: nextLecture.id,
-                tab: 'overview',
+                tab: null,
               })
             }
           >

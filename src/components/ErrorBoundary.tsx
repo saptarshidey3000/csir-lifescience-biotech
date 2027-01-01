@@ -17,7 +17,7 @@ export class ErrorBoundary extends Component<Props, State> {
   }
 
   componentDidCatch(error: Error, info: ErrorInfo) {
-    console.error('BIOPREP ErrorBoundary:', error, info);
+    console.error('CSIR NET Preparation ErrorBoundary:', error, info);
   }
 
   render() {
@@ -41,11 +41,11 @@ export class ErrorBoundary extends Component<Props, State> {
               className="btn btn-gold"
               onClick={() => {
                 this.setState({ hasError: false, message: '' });
-                window.location.hash = '#/';
+                window.location.hash = '#/subjects';
                 window.location.reload();
               }}
             >
-              Reload BIOPREP
+              Reload CSIR NET Preparation
             </button>
           </div>
         </div>

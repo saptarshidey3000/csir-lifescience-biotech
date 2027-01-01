@@ -51,7 +51,7 @@ export function SettingsPage({
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `bioprep-csir-lsbt-progress-${new Date().toISOString().slice(0, 10)}.txt`;
+    a.download = `csir-net-preparation-progress-${new Date().toISOString().slice(0, 10)}.txt`;
     a.click();
     URL.revokeObjectURL(url);
     setStatus('Backup file downloaded.');
@@ -69,7 +69,7 @@ export function SettingsPage({
   const handleReset = () => {
     if (!confirmReset) {
       setConfirmReset(true);
-      setStatus('Click "Confirm Reset?" again to clear all saved progress, bookmarks, and scratchpads.');
+      setStatus('Click "Confirm Reset?" again to clear all saved progress, revision items, and scratchpads.');
       window.setTimeout(() => setConfirmReset(false), 5000);
       return;
     }
@@ -145,7 +145,7 @@ export function SettingsPage({
           Backup &amp; Restore Progress
         </div>
         <p style={{ margin: '0 0 16px', fontSize: 13.5, color: 'var(--text-secondary)' }}>
-          All checkboxes, bookmarks, recent history, and personal chapter scratchpads are stored privately in
+          All checkboxes, revision items, recent history, and personal chapter scratchpads are stored privately in
           your browser under <span className="mono">csir_lsbt_progress_v1</span>. Export a backup code to
           sync across laptop and phone.
         </p>

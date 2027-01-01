@@ -21,7 +21,7 @@ export function ProfilePage({
     (sum, s) => sum + s.lectures.filter((l) => isLectureDone(l)).length,
     0,
   );
-  const bookmarkCount = Object.values(progress.bookmarks).filter(Boolean).length;
+  const savedCount = Object.values(progress.bookmarks).filter(Boolean).length;
   const notesCount = Object.values(progress.scratchpads).filter((v) => v && v.trim().length > 0).length;
 
   const recentItems = (progress.recentHistory || [])
@@ -39,7 +39,7 @@ export function ProfilePage({
         <div>
           <p className="section-eyebrow">Scholar Profile</p>
           <h1 className="page-title">Profile</h1>
-          <p className="section-sub">Your local BIOPREP study identity and recent reading history.</p>
+          <p className="section-sub">Your local study identity and recent reading history.</p>
         </div>
       </div>
 
@@ -85,8 +85,8 @@ export function ProfilePage({
             <div className="metric-label">Chapters Completed</div>
           </div>
           <div>
-            <div className="metric-value">{bookmarkCount}</div>
-            <div className="metric-label">Bookmarks Saved</div>
+            <div className="metric-value">{savedCount}</div>
+            <div className="metric-label">Saved for Revision</div>
           </div>
           <div>
             <div className="metric-value">{notesCount}</div>
@@ -129,7 +129,7 @@ export function ProfilePage({
                     page: 'chapter',
                     subjectSlug: subject.slug,
                     chapterId: lecture.id,
-                    tab: 'overview',
+                    tab: null,
                   })
                 }
               >
