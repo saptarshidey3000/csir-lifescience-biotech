@@ -2705,9 +2705,14 @@ a:hover {
 }
 
 .vstudio-tabs-bar .workspace-tab {
-  padding: 11px 9px 10px;
-  font-size: 12.25px;
-  gap: 5px;
+  padding: 11px 7px 10px;
+  font-size: 11.75px;
+  gap: 4px;
+}
+
+.vstudio-tabs-bar .workspace-tab svg {
+  width: 13px;
+  height: 13px;
 }
 
 .vstudio-inline-toc {

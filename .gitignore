@@ -6,3 +6,4 @@ pdfs/
 .env
 .env.*
 scripts/drive_files.json
+transcripts/
