@@ -5,14 +5,14 @@ import { VideoPlaylistCard } from '../VideoPlaylistCard';
 interface VideoPdfViewProps {
   lecture: LectureRecord;
   subjectName: string;
-  subjectSlug: string;
-  chapterSpecificPlaylists: VideoPlaylist[];
-  subjectWidePlaylists: VideoPlaylist[];
-  playlistProgress: Record<string, WatchStatus>;
+  subjectSlug?: string;
+  chapterSpecificPlaylists?: VideoPlaylist[];
+  subjectWidePlaylists?: VideoPlaylist[];
+  playlistProgress?: Record<string, WatchStatus>;
   isVideoWatched: boolean;
   onMarkVideoWatched: () => void;
-  onChangeWatchStatus: (playlistId: string, status: WatchStatus) => void;
-  onOpenVideoLibrary: (playlistId?: string) => void;
+  onChangeWatchStatus?: (playlistId: string, status: WatchStatus) => void;
+  onOpenVideoLibrary?: (playlistId?: string) => void;
 }
 
 function extractYouTubeEmbedUrl(url?: string): string | null {
@@ -38,13 +38,13 @@ function extractYouTubeEmbedUrl(url?: string): string | null {
 export function VideoPdfView({
   lecture,
   subjectName,
-  chapterSpecificPlaylists,
-  subjectWidePlaylists,
-  playlistProgress,
+  chapterSpecificPlaylists = [],
+  subjectWidePlaylists = [],
+  playlistProgress = {},
   isVideoWatched,
   onMarkVideoWatched,
   onChangeWatchStatus,
-  onOpenVideoLibrary,
+  onOpenVideoLibrary = () => {},
 }: VideoPdfViewProps) {
   const directVideoEmbed = extractYouTubeEmbedUrl(lecture.youtubeUrl);
   const hasChapterSpecific = chapterSpecificPlaylists.length > 0 || Boolean(directVideoEmbed);

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { BookOpen, Dna, Menu } from 'lucide-react';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { Sidebar } from './components/Sidebar';
+import { usePlaylists } from './hooks/usePlaylists';
 import { useProgress } from './hooks/useProgress';
 import { useRouter } from './hooks/useRouter';
 import { ChapterWorkspacePage } from './pages/ChapterWorkspacePage';
@@ -11,6 +12,9 @@ import { RevisionPage } from './pages/RevisionPage';
 import { SettingsPage } from './pages/SettingsPage';
 import { SubjectDetailPage } from './pages/SubjectDetailPage';
 import { SubjectsPage } from './pages/SubjectsPage';
+import { VideoLibraryPage } from './pages/VideoLibraryPage';
+import { VideoSubjectPage } from './pages/VideoSubjectPage';
+import { VideoWatchPage } from './pages/VideoWatchPage';
 import type { Manifest } from './types';
 
 export function App() {
@@ -19,6 +23,16 @@ export function App() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   const { route, navigate } = useRouter();
+  const {
+    allPlaylists,
+    getVideoCount,
+    getPlaylistsForSubject,
+    addPlaylist,
+    togglePlaylistActive,
+    removeCustomPlaylist,
+    exportPlaylistsJson,
+  } = usePlaylists();
+
   const {
     state,
     setCheck,
@@ -31,6 +45,12 @@ export function App() {
     removeImportantTopic,
     toggleSavedQuestion,
     removeSavedQuestion,
+    toggleVideoComplete,
+    isVideoComplete,
+    setVideoScratchpad,
+    toggleVideoQuestionBookmark,
+    saveUploadedTranscript,
+    removeUploadedTranscript,
     setScratchpad,
     setExamDate,
     setDailyTarget,
@@ -64,6 +84,14 @@ export function App() {
       0,
     );
   }, [manifest]);
+
+  const totalActiveVideos = useMemo(
+    () =>
+      allPlaylists
+        .filter((p) => p.active)
+        .reduce((sum, p) => sum + getVideoCount(p), 0),
+    [allPlaylists, getVideoCount],
+  );
 
   const revisionCount = useMemo(() => {
     const savedChapters = Object.values(state.bookmarks).filter(Boolean).length;
@@ -122,6 +150,7 @@ export function App() {
           route={route}
           onNavigate={navigate}
           totalSubjects={manifest.totalSubjects}
+          totalVideos={totalActiveVideos}
           revisionCount={revisionCount}
           examDate={effectiveExamDate}
           isOpen={sidebarOpen}
@@ -182,6 +211,50 @@ export function App() {
               />
             )}
 
+            {route.page === 'videos' && (
+              <VideoLibraryPage
+                manifest={manifest}
+                playlists={allPlaylists}
+                isVideoComplete={isVideoComplete}
+                onAddPlaylist={addPlaylist}
+                onToggleActive={togglePlaylistActive}
+                onRemoveCustom={removeCustomPlaylist}
+                onExportJson={exportPlaylistsJson}
+                onNavigate={navigate}
+              />
+            )}
+
+            {route.page === 'video-subject' && (
+              <VideoSubjectPage
+                manifest={manifest}
+                subjectSlug={route.subjectSlug}
+                playlists={getPlaylistsForSubject(route.subjectSlug)}
+                isVideoComplete={isVideoComplete}
+                onNavigate={navigate}
+              />
+            )}
+
+            {route.page === 'video-watch' && (
+              <VideoWatchPage
+                manifest={manifest}
+                subjectSlug={route.subjectSlug}
+                playlistId={route.playlistId}
+                selectedVideoId={route.videoId}
+                selectedTab={route.tab}
+                playlist={allPlaylists.find((p) => p.id === route.playlistId) || null}
+                videoScratchpads={state.videoScratchpads || {}}
+                videoQuestionBookmarks={state.videoQuestionBookmarks || {}}
+                uploadedTranscripts={state.uploadedTranscripts || {}}
+                isVideoComplete={isVideoComplete}
+                onToggleVideoComplete={toggleVideoComplete}
+                onChangeVideoScratchpad={setVideoScratchpad}
+                onToggleQuestionBookmark={toggleVideoQuestionBookmark}
+                onSaveTranscript={saveUploadedTranscript}
+                onRemoveTranscript={removeUploadedTranscript}
+                onNavigate={navigate}
+              />
+            )}
+
             {route.page === 'chapter' && (
               <ChapterWorkspacePage
                 manifest={manifest}
@@ -222,6 +295,8 @@ export function App() {
               <ProgressPage
                 manifest={manifest}
                 progress={state}
+                playlists={allPlaylists}
+                isVideoComplete={isVideoComplete}
                 isLectureDone={isLectureDone}
                 onNavigate={navigate}
               />
@@ -231,6 +306,11 @@ export function App() {
               <SettingsPage
                 manifest={manifest}
                 studioReadyCount={studioReadyCount}
+                playlists={allPlaylists}
+                onAddPlaylist={addPlaylist}
+                onTogglePlaylistActive={togglePlaylistActive}
+                onRemoveCustomPlaylist={removeCustomPlaylist}
+                onExportPlaylistsJson={exportPlaylistsJson}
                 examDate={effectiveExamDate}
                 dailyTarget={state.dailyTarget || 2}
                 onChangeExamDate={setExamDate}
@@ -257,7 +337,7 @@ export function App() {
               CSIR NET Preparation · Life Sciences &amp; Biotechnology
             </span>
             <span>
-              {manifest.totalSubjects} subjects · {manifest.totalLectures} mapped PDFs · {studioReadyCount} studios ready
+              {manifest.totalSubjects} subjects · {manifest.totalLectures} mapped PDFs · {totalActiveVideos} videos
             </span>
           </footer>
         </div>

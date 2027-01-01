@@ -12,7 +12,6 @@ import {
   HelpCircle,
   Network,
   NotebookPen,
-  PlayCircle,
   Sparkles,
   Zap,
 } from 'lucide-react';
@@ -23,7 +22,6 @@ import { PdfViewerView } from '../components/studio/PdfViewerView';
 import { QuizView } from '../components/studio/QuizView';
 import { QuickRevisionView } from '../components/studio/QuickRevisionView';
 import { ScratchpadView } from '../components/studio/ScratchpadView';
-import { VideoPdfView } from '../components/studio/VideoPdfView';
 import { taskKey } from '../hooks/useProgress';
 import type {
   ChapterContent,
@@ -60,16 +58,14 @@ const TAB_ORDER: WorkspaceResourceTab[] = [
   'notes',
   'mindmap',
   'infographic',
-  'video',
   'quiz',
   'revision',
   'scratchpad',
 ];
 
-function getDefaultTab(lec: LectureRecord, playlistUrl?: string): WorkspaceResourceTab {
+function getDefaultTab(lec: LectureRecord): WorkspaceResourceTab {
   if (lec.driveId || lec.driveViewUrl) return 'pdf';
   if (lec.hasStudioContent) return 'notes';
-  if (lec.youtubeUrl || playlistUrl) return 'video';
   return 'scratchpad';
 }
 
@@ -107,11 +103,11 @@ export function ChapterWorkspacePage({
     if (!lecture || !subject) return 'pdf';
     if (tab && TAB_ORDER.includes(tab)) {
       if (tab === 'pdf' && !lecture.driveId && !lecture.driveViewUrl) {
-        return getDefaultTab(lecture, subject.playlistUrl);
+        return getDefaultTab(lecture);
       }
       return tab;
     }
-    return getDefaultTab(lecture, subject.playlistUrl);
+    return getDefaultTab(lecture);
   }, [lecture, subject, tab]);
 
   // Persist resolved default tab in URL via replaceState so refresh & Back behave cleanly
@@ -258,7 +254,6 @@ export function ChapterWorkspacePage({
     { key: 'notes', label: 'Study Notes', icon: BookOpen, available: Boolean(lecture.hasStudioContent) },
     { key: 'mindmap', label: 'Mind Map', icon: Network, available: Boolean(lecture.hasStudioContent) },
     { key: 'infographic', label: 'Infographic', icon: Sparkles, available: Boolean(lecture.hasStudioContent) },
-    { key: 'video', label: 'Video', icon: PlayCircle, available: true },
     { key: 'quiz', label: 'Practice Questions', icon: HelpCircle, available: Boolean(lecture.hasStudioContent) },
     { key: 'revision', label: 'Quick Revision', icon: Zap, available: Boolean(lecture.hasStudioContent) },
     { key: 'scratchpad', label: 'Scratchpad', icon: NotebookPen, available: true },
@@ -346,7 +341,7 @@ export function ChapterWorkspacePage({
           </div>
         </div>
 
-        {/* 2. HORIZONTAL RESOURCE TAB NAVIGATION (EXACT 8 TABS, NO ALL RESOURCES) */}
+        {/* 2. HORIZONTAL RESOURCE TAB NAVIGATION (7 CHAPTER TABS — VIDEOS LIVE IN MAIN SIDEBAR) */}
         <div className="workspace-tabs-bar" role="tablist" aria-label="Chapter resources">
           {tabItems.map((item) => {
             const TabIcon = item.icon;
@@ -421,18 +416,6 @@ export function ChapterWorkspacePage({
           ) : (
             renderStudioUnavailable('Infographic')
           ))}
-
-        {activeTab === 'video' && (
-          <VideoPdfView
-            lecture={lecture}
-            subjectName={subject.name}
-            subjectPlaylistUrl={subject.playlistUrl}
-            isVideoWatched={Boolean(progress.checks[taskKey(lecture.id, 'video')])}
-            onMarkVideoWatched={() =>
-              onSetCheck(lecture.id, 'video', !progress.checks[taskKey(lecture.id, 'video')])
-            }
-          />
-        )}
 
         {activeTab === 'quiz' &&
           (hasStudio && chapter ? (

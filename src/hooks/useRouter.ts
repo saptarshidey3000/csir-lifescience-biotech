@@ -1,14 +1,22 @@
 import { useCallback, useEffect, useState } from 'react';
-import type { Route, WorkspaceResourceTab } from '../types';
+import type { Route, VideoStudioTab, WorkspaceResourceTab } from '../types';
 
 const VALID_TABS = new Set<WorkspaceResourceTab>([
   'pdf',
   'notes',
   'mindmap',
   'infographic',
-  'video',
   'quiz',
   'revision',
+  'scratchpad',
+]);
+
+const VALID_VIDEO_TABS = new Set<VideoStudioTab>([
+  'summary',
+  'notes',
+  'concepts',
+  'mindmap',
+  'questions',
   'scratchpad',
 ]);
 
@@ -20,17 +28,36 @@ export function parseHash(hash: string): Route {
 
   if (segments.length === 0) return { page: 'subjects' };
 
+  if (segments[0] === 'videos') {
+    if (segments.length === 1) return { page: 'videos' };
+    if (segments.length === 2) return { page: 'video-subject', subjectSlug: segments[1] };
+    const rawVTab = params.get('tab') as VideoStudioTab | null;
+    const vTab: VideoStudioTab | undefined = rawVTab && VALID_VIDEO_TABS.has(rawVTab) ? rawVTab : undefined;
+    return {
+      page: 'video-watch',
+      subjectSlug: segments[1],
+      playlistId: segments[2],
+      videoId: segments[3] || params.get('v') || undefined,
+      tab: vTab,
+    };
+  }
+
   if (segments[0] === 'subjects') {
     if (segments.length === 1) return { page: 'subjects' };
     if (segments.length === 2) {
       return { page: 'subject', subjectSlug: segments[1] };
     }
+    // Redirect legacy #/subjects/:slug/videos[/:playlistId] to #/videos/:slug[/:playlistId]
     if (segments.length >= 3 && segments[2] === 'videos') {
-      return {
-        page: 'subject-videos',
-        subjectSlug: segments[1],
-        playlistId: segments[3] || params.get('playlist') || undefined,
-      };
+      if (segments[3]) {
+        return {
+          page: 'video-watch',
+          subjectSlug: segments[1],
+          playlistId: segments[3],
+          videoId: params.get('v') || undefined,
+        };
+      }
+      return { page: 'video-subject', subjectSlug: segments[1] };
     }
     if (segments.length >= 4 && segments[2] === 'chapters') {
       const rawTab = params.get('tab') as WorkspaceResourceTab | null;
@@ -45,7 +72,6 @@ export function parseHash(hash: string): Route {
     return { page: 'subject', subjectSlug: segments[1] };
   }
 
-  // Backward-compatible redirect from old #/bookmarks route to #/revision
   if (segments[0] === 'revision' || segments[0] === 'bookmarks') {
     return { page: 'revision' };
   }
@@ -62,9 +88,14 @@ export function routeToHash(route: Route): string {
       return '#/subjects';
     case 'subject':
       return `#/subjects/${encodeURIComponent(route.subjectSlug)}`;
-    case 'subject-videos': {
-      const base = `#/subjects/${encodeURIComponent(route.subjectSlug)}/videos`;
-      return route.playlistId ? `${base}/${encodeURIComponent(route.playlistId)}` : base;
+    case 'videos':
+      return '#/videos';
+    case 'video-subject':
+      return `#/videos/${encodeURIComponent(route.subjectSlug)}`;
+    case 'video-watch': {
+      const base = `#/videos/${encodeURIComponent(route.subjectSlug)}/${encodeURIComponent(route.playlistId)}`;
+      const withVid = route.videoId ? `${base}/${encodeURIComponent(route.videoId)}` : base;
+      return route.tab && route.tab !== 'summary' ? `${withVid}?tab=${route.tab}` : withVid;
     }
     case 'chapter': {
       const base = `#/subjects/${encodeURIComponent(route.subjectSlug)}/chapters/${encodeURIComponent(route.chapterId)}`;
@@ -87,13 +118,20 @@ export function useRouter() {
     return parseHash(window.location.hash);
   });
 
-  // Ensure root/empty/removed routes normalize directly to #/subjects (and #/bookmarks -> #/revision)
   useEffect(() => {
     const syncCanonical = () => {
       const raw = window.location.hash;
       const parsed = parseHash(raw);
       const canonical = routeToHash(parsed);
-      if (raw === '' || raw === '#' || raw === '#/' || raw.startsWith('#/bookmarks') || raw.startsWith('#/planner') || raw.startsWith('#/dashboard')) {
+      if (
+        raw === '' ||
+        raw === '#' ||
+        raw === '#/' ||
+        raw.startsWith('#/bookmarks') ||
+        raw.startsWith('#/planner') ||
+        raw.startsWith('#/dashboard') ||
+        /\/subjects\/[^/]+\/videos/.test(raw)
+      ) {
         window.history.replaceState(null, '', canonical);
       }
       setRoute(parsed);

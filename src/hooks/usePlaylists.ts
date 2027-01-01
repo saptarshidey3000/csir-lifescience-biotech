@@ -41,6 +41,22 @@ export function normalizePlaylistUrl(playlistId: string): string {
   return `https://www.youtube.com/playlist?list=${encodeURIComponent(playlistId)}`;
 }
 
+export function getPlaylistSubjectSlugs(playlist: VideoPlaylist): string[] {
+  const list = [playlist.subjectId, ...(Array.isArray(playlist.subjectIds) ? playlist.subjectIds : [])].filter(Boolean);
+  return Array.from(new Set(list));
+}
+
+export function getPlaylistGroupKey(playlist: VideoPlaylist): string {
+  return [...getPlaylistSubjectSlugs(playlist)].sort().join('__');
+}
+
+export function getCombinedSubjectTitle(
+  subjectSlugs: string[],
+  subjectNameBySlug: Map<string, string>,
+): string {
+  return subjectSlugs.map((slug) => subjectNameBySlug.get(slug) || slug).join(' + ');
+}
+
 export function matchesSubject(playlist: VideoPlaylist, subjectSlug: string): boolean {
   if (playlist.subjectId === subjectSlug) return true;
   if (Array.isArray(playlist.subjectIds) && playlist.subjectIds.includes(subjectSlug)) return true;
@@ -125,6 +141,11 @@ export function usePlaylists() {
       ),
     [allPlaylists],
   );
+
+  const getVideoCount = useCallback((pl: VideoPlaylist): number => {
+    if (Array.isArray(pl.videos) && pl.videos.length > 0) return pl.videos.length;
+    return typeof pl.videoCount === 'number' && pl.videoCount > 0 ? pl.videoCount : 0;
+  }, []);
 
   const getSubjectWidePlaylists = useCallback(
     (subjectSlug: string): VideoPlaylist[] =>
@@ -212,12 +233,13 @@ export function usePlaylists() {
 
   const exportPlaylistsJson = useCallback((): string => {
     const clean = allPlaylists.map(({ isCustom: _c, ...rest }) => rest);
-    return JSON.stringify({ schemaVersion: 1, playlists: clean }, null, 2);
+    return JSON.stringify({ schemaVersion: 2, playlists: clean }, null, 2);
   }, [allPlaylists]);
 
   return {
     loaded,
     allPlaylists,
+    getVideoCount,
     getPlaylistsForSubject,
     getSubjectWidePlaylists,
     getChapterSpecificPlaylists,

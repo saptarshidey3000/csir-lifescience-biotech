@@ -1,10 +1,18 @@
 import { useState } from 'react';
 import { Copy, Download, ExternalLink, RotateCcw, Upload } from 'lucide-react';
-import type { Manifest } from '../types';
+import { PlaylistManagerPanel } from '../components/PlaylistManagerPanel';
+import type { Manifest, VideoPlaylist } from '../types';
 
 interface SettingsPageProps {
   manifest: Manifest;
   studioReadyCount: number;
+  playlists: VideoPlaylist[];
+  onAddPlaylist: (
+    entry: Omit<VideoPlaylist, 'id' | 'youtubePlaylistId' | 'youtubeUrl' | 'isCustom'> & { url: string },
+  ) => { ok: boolean; error?: string };
+  onTogglePlaylistActive: (playlistId: string, nextActive: boolean) => void;
+  onRemoveCustomPlaylist: (playlistId: string) => void;
+  onExportPlaylistsJson: () => string;
   examDate: string;
   dailyTarget: number;
   onChangeExamDate: (d: string) => void;
@@ -17,6 +25,11 @@ interface SettingsPageProps {
 export function SettingsPage({
   manifest,
   studioReadyCount,
+  playlists,
+  onAddPlaylist,
+  onTogglePlaylistActive,
+  onRemoveCustomPlaylist,
+  onExportPlaylistsJson,
   examDate,
   dailyTarget,
   onChangeExamDate,
@@ -182,6 +195,18 @@ export function SettingsPage({
             {status}
           </p>
         )}
+      </section>
+
+      {/* YouTube Playlist Content Management */}
+      <section style={{ marginBottom: 20 }}>
+        <PlaylistManagerPanel
+          manifest={manifest}
+          playlists={playlists}
+          onAddPlaylist={onAddPlaylist}
+          onToggleActive={onTogglePlaylistActive}
+          onRemoveCustom={onRemoveCustomPlaylist}
+          onExportJson={onExportPlaylistsJson}
+        />
       </section>
 
       {/* Dataset Integrity Summary */}

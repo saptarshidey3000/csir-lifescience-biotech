@@ -150,9 +150,10 @@ export type PlaylistScope = 'subject-wide' | 'chapter-specific';
 
 export type WatchStatus = 'not_started' | 'watching' | 'completed';
 
-export interface PlaylistVideoPreview {
+export interface PlaylistVideoItem {
+  id: string; // Real YouTube 11-char video ID
+  position: number; // 1-indexed playlist order
   title: string;
-  videoId?: string;
 }
 
 export interface VideoPlaylist {
@@ -172,7 +173,7 @@ export interface VideoPlaylist {
   scope: PlaylistScope;
   chapterIds: string[];
   active: boolean;
-  sampleVideos?: PlaylistVideoPreview[];
+  videos?: PlaylistVideoItem[];
   isCustom?: boolean;
 }
 
@@ -181,7 +182,87 @@ export interface PlaylistCatalog {
   playlists: VideoPlaylist[];
 }
 
+export type VideoStudioTab =
+  | 'summary'
+  | 'notes'
+  | 'concepts'
+  | 'mindmap'
+  | 'questions'
+  | 'scratchpad';
+
+export type TranscriptStatus = 'available' | 'unavailable' | 'uploaded';
+
+export type VideoContentStatus = 'ready' | 'pending_transcript' | 'needs_review';
+
+export interface TranscriptSegment {
+  time: string;
+  seconds: number;
+  text: string;
+}
+
+export interface VideoTimestamp {
+  time: string;
+  seconds: number;
+  title: string;
+  description: string;
+}
+
+export interface VideoKeyConcept {
+  name: string;
+  definition: string;
+  explanation: string;
+  importance: string;
+  relatedConcepts: string[];
+  source: 'lecture' | 'supplementary';
+}
+
+export interface VideoRevisionQuestion {
+  type: 'mcq' | 'short_answer' | 'conceptual' | 'definition' | 'application';
+  difficulty: 'easy' | 'medium' | 'hard';
+  question: string;
+  options?: string[];
+  answerIndex?: number;
+  modelAnswer?: string;
+  explanation: string;
+}
+
+export interface VideoSummaryData {
+  overview: string;
+  mainTopics: string[];
+  importantExplanations: string[];
+  keyTakeaways: string[];
+  finalSummary: string;
+}
+
+export interface VideoLearningContent {
+  video_id: string;
+  playlist_id: string;
+  subject_id: string;
+  title: string;
+  transcript_status: TranscriptStatus;
+  transcript_language?: string;
+  transcript_segments?: TranscriptSegment[];
+  content_status: VideoContentStatus;
+  generated_at: string;
+  verification_notes?: string[];
+  summary?: VideoSummaryData;
+  study_notes?: string;
+  key_concepts?: VideoKeyConcept[];
+  timestamps?: VideoTimestamp[];
+  mindmap_data?: string;
+  revision_questions?: VideoRevisionQuestion[];
+}
+
+export interface UploadedTranscriptRecord {
+  videoId: string;
+  rawText: string;
+  segments: TranscriptSegment[];
+  uploadedAt: string;
+  filename?: string;
+}
+
 export interface ProgressState {
+  userId?: string;
   checks: Record<string, boolean>; // `${lectureId}:${taskKey}`
   bookmarks: Record<string, boolean>; // Preserved for saved chapters in Revision
   scratchpads: Record<string, string>; // `${lectureId}`
@@ -196,8 +277,14 @@ export interface ProgressState {
   importantTopics?: ImportantTopic[];
   revisionNotes?: Record<string, string>;
   savedQuestions?: SavedQuestion[];
-  // Video Library watch progress (keyed by playlist.id)
+  // Video Library progress
   playlistProgress?: Record<string, WatchStatus>;
+  // Individual video completion keyed strictly by `${userId}:${playlistId}:${videoId}`
+  videoCompletions?: Record<string, boolean>;
+  // Video Learning Studio per-video state
+  videoScratchpads?: Record<string, string>; // keyed by `${videoId}`
+  videoQuestionBookmarks?: Record<string, boolean>; // keyed by `${videoId}:q${idx}`
+  uploadedTranscripts?: Record<string, UploadedTranscriptRecord>; // keyed by `${videoId}`
 }
 
 export type WorkspaceResourceTab =
@@ -205,7 +292,6 @@ export type WorkspaceResourceTab =
   | 'notes'
   | 'mindmap'
   | 'infographic'
-  | 'video'
   | 'quiz'
   | 'revision'
   | 'scratchpad';
@@ -213,7 +299,15 @@ export type WorkspaceResourceTab =
 export type Route =
   | { page: 'subjects' }
   | { page: 'subject'; subjectSlug: string }
-  | { page: 'subject-videos'; subjectSlug: string; playlistId?: string }
+  | { page: 'videos' }
+  | { page: 'video-subject'; subjectSlug: string }
+  | {
+      page: 'video-watch';
+      subjectSlug: string;
+      playlistId: string;
+      videoId?: string;
+      tab?: VideoStudioTab;
+    }
   | { page: 'chapter'; subjectSlug: string; chapterId: string; tab: WorkspaceResourceTab | null }
   | { page: 'revision' }
   | { page: 'progress' }

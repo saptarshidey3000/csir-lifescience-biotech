@@ -7,13 +7,17 @@ import type {
   RecentAccessEntry,
   RevisionStatus,
   SavedQuestion,
+  UploadedTranscriptRecord,
   WatchStatus,
   WorkspaceResourceTab,
 } from '../types';
 
 const STORAGE_KEY = 'csir_lsbt_progress_v1';
 
+const DEFAULT_USER_ID = 'local-scholar';
+
 const DEFAULT_STATE: ProgressState = {
+  userId: DEFAULT_USER_ID,
   checks: {},
   bookmarks: {},
   scratchpads: {},
@@ -23,7 +27,15 @@ const DEFAULT_STATE: ProgressState = {
   revisionNotes: {},
   savedQuestions: [],
   playlistProgress: {},
+  videoCompletions: {},
+  videoScratchpads: {},
+  videoQuestionBookmarks: {},
+  uploadedTranscripts: {},
 };
+
+export function videoCompletionKey(userId: string, playlistId: string, videoId: string): string {
+  return `${userId}:${playlistId}:${videoId}`;
+}
 
 export function taskKey(lectureId: string, task: ProgressTaskKey): string {
   return `${lectureId}:${task}`;
@@ -31,13 +43,14 @@ export function taskKey(lectureId: string, task: ProgressTaskKey): string {
 
 export function getLectureTaskList(lec: LectureRecord): ProgressTaskKey[] {
   if (lec.hasStudioContent) {
-    return ['video', 'notes', 'mindmap', 'infographic'];
+    return ['notes', 'mindmap', 'infographic'];
   }
-  return ['video', 'notes'];
+  return ['notes'];
 }
 
 function normalizeState(parsed: Partial<ProgressState>): ProgressState {
   return {
+    userId: typeof parsed.userId === 'string' && parsed.userId.trim() ? parsed.userId : DEFAULT_USER_ID,
     checks: parsed.checks && typeof parsed.checks === 'object' ? parsed.checks : {},
     bookmarks: parsed.bookmarks && typeof parsed.bookmarks === 'object' ? parsed.bookmarks : {},
     scratchpads: parsed.scratchpads && typeof parsed.scratchpads === 'object' ? parsed.scratchpads : {},
@@ -82,6 +95,22 @@ function normalizeState(parsed: Partial<ProgressState>): ProgressState {
     playlistProgress:
       parsed.playlistProgress && typeof parsed.playlistProgress === 'object'
         ? parsed.playlistProgress
+        : {},
+    videoCompletions:
+      parsed.videoCompletions && typeof parsed.videoCompletions === 'object'
+        ? parsed.videoCompletions
+        : {},
+    videoScratchpads:
+      parsed.videoScratchpads && typeof parsed.videoScratchpads === 'object'
+        ? parsed.videoScratchpads
+        : {},
+    videoQuestionBookmarks:
+      parsed.videoQuestionBookmarks && typeof parsed.videoQuestionBookmarks === 'object'
+        ? parsed.videoQuestionBookmarks
+        : {},
+    uploadedTranscripts:
+      parsed.uploadedTranscripts && typeof parsed.uploadedTranscripts === 'object'
+        ? parsed.uploadedTranscripts
         : {},
   };
 }
@@ -237,6 +266,71 @@ export function useProgress() {
     }));
   }, []);
 
+  const toggleVideoComplete = useCallback((playlistId: string, videoId: string) => {
+    setState((prev) => {
+      const uid = prev.userId || DEFAULT_USER_ID;
+      const key = videoCompletionKey(uid, playlistId, videoId);
+      const current = prev.videoCompletions || {};
+      const next = { ...current };
+      if (next[key]) {
+        delete next[key];
+      } else {
+        next[key] = true;
+      }
+      return {
+        ...prev,
+        videoCompletions: next,
+      };
+    });
+  }, []);
+
+  const isVideoComplete = useCallback(
+    (playlistId: string, videoId: string): boolean => {
+      const uid = state.userId || DEFAULT_USER_ID;
+      return Boolean(state.videoCompletions?.[videoCompletionKey(uid, playlistId, videoId)]);
+    },
+    [state.userId, state.videoCompletions],
+  );
+
+  const setVideoScratchpad = useCallback((videoId: string, text: string) => {
+    setState((prev) => ({
+      ...prev,
+      videoScratchpads: {
+        ...(prev.videoScratchpads || {}),
+        [videoId]: text,
+      },
+    }));
+  }, []);
+
+  const toggleVideoQuestionBookmark = useCallback((videoId: string, questionIndex: number) => {
+    const key = `${videoId}:q${questionIndex}`;
+    setState((prev) => ({
+      ...prev,
+      videoQuestionBookmarks: {
+        ...(prev.videoQuestionBookmarks || {}),
+        [key]: !prev.videoQuestionBookmarks?.[key],
+      },
+    }));
+  }, []);
+
+  const saveUploadedTranscript = useCallback((record: UploadedTranscriptRecord) => {
+    setState((prev) => ({
+      ...prev,
+      uploadedTranscripts: {
+        ...(prev.uploadedTranscripts || {}),
+        [record.videoId]: record,
+      },
+    }));
+  }, []);
+
+  const removeUploadedTranscript = useCallback((videoId: string) => {
+    setState((prev) => {
+      const next = { ...(prev.uploadedTranscripts || {}) };
+      delete next[videoId];
+      return { ...prev, uploadedTranscripts: next };
+    });
+  }, []);
+
   const setScratchpad = useCallback((lectureId: string, text: string) => {
     setState((prev) => ({
       ...prev,
@@ -348,6 +442,12 @@ export function useProgress() {
     toggleSavedQuestion,
     removeSavedQuestion,
     setPlaylistProgress,
+    toggleVideoComplete,
+    isVideoComplete,
+    setVideoScratchpad,
+    toggleVideoQuestionBookmark,
+    saveUploadedTranscript,
+    removeUploadedTranscript,
     setScratchpad,
     setExamDate,
     setDailyTarget,

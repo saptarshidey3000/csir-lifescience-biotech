@@ -2,6 +2,7 @@ import {
   BarChart3,
   BookOpen,
   Dna,
+  PlaySquare,
   RefreshCw,
   Settings,
   User,
@@ -14,6 +15,7 @@ interface SidebarProps {
   route: Route;
   onNavigate: (route: Route) => void;
   totalSubjects: number;
+  totalVideos: number;
   revisionCount: number;
   examDate: string;
   isOpen: boolean;
@@ -24,6 +26,7 @@ export function Sidebar({
   route,
   onNavigate,
   totalSubjects,
+  totalVideos,
   revisionCount,
   examDate,
   isOpen,
@@ -34,6 +37,9 @@ export function Sidebar({
   const isActive = (target: string) => {
     if (target === 'subjects') {
       return route.page === 'subjects' || route.page === 'subject' || route.page === 'chapter';
+    }
+    if (target === 'videos') {
+      return route.page === 'videos' || route.page === 'video-subject' || route.page === 'video-watch';
     }
     return route.page === target;
   };
@@ -80,6 +86,16 @@ export function Sidebar({
             <BookOpen size={17} className="nav-icon" />
             <span>Subjects</span>
             <span className="nav-badge">{totalSubjects}</span>
+          </button>
+
+          <button
+            type="button"
+            className={`nav-item${isActive('videos') ? ' active' : ''}`}
+            onClick={() => go({ page: 'videos' })}
+          >
+            <PlaySquare size={17} className="nav-icon" />
+            <span>Videos</span>
+            {totalVideos > 0 && <span className="nav-badge">{totalVideos}</span>}
           </button>
 
           <button

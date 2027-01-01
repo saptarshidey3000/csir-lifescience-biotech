@@ -1,0 +1,177 @@
+{
+  "video_id": "AI8Hd-Z6Tug",
+  "playlist_id": "youtube-PLdrssI0Y3cR4",
+  "subject_id": "plant-developmental-biology",
+  "title": "Genetic Floral Development | CSIR NET Life Science 2026 | Rapid Revision in 20 Minutes | PW",
+  "transcript_status": "available",
+  "transcript_language": "Hindi (Devanagari / Hinglish auto-captions)",
+  "content_status": "ready",
+  "generated_at": "2027-01-02T02:15:00Z",
+  "verification_notes": [
+    "At 05:41, auto-captions transcribed the CRY2-pathway partner as 'सिप प्रोटीन' (phonetically 'SIP/CIP'); in Arabidopsis literature the CRY2 partner is CIB (CRY2-Interacting bHLH) — verify against lecture slide visuals.",
+    "At 14:19–14:27, auto-captions printed 'एगोनिस्ट' (agonist) where the speaker clearly describes mutual inhibition/repression between Class A and Class C genes (biologically: mutually antagonistic).",
+    "At 01:50–02:18, auto-captions rendered 'CONSTANS' as 'कॉन्स्टेंट' ('constant') and 'APETALA' as 'ए पटला'; standard gene names are used in the notes for clarity."
+  ],
+  "summary": {
+    "overview": "A concise 20-minute rapid revision lecture by Dr. Ankita H. Tripathi covering how flowering is genetically triggered in Arabidopsis thaliana (blue-light photoreceptors CRY1/CRY2 → CONSTANS → FT protein → phloem translocation to SAM → FT+FD activation of floral meristem identity genes) followed by the ABC and ABCDE models of floral organ identity across all four concentric whorls plus ovule development.",
+    "mainTopics": [
+      "Photoreceptor-triggered flowering induction in leaves (CRY1 & CRY2 blue-light receptors)",
+      "CONSTANS (CO) gene/protein acting as a transcription factor to activate FLOWERING LOCUS T (FT)",
+      "Phloem translocation of FT protein from leaf to Shoot Apical Meristem (SAM)",
+      "Conversion of SAM into Floral Meristem via FT + FD activating AP1, CAL, and LFY",
+      "Floral Organ Identity Genes: ABC model (Class A, B, C) and four concentric floral whorls",
+      "Mutual antagonism between Class A and Class C genes (and consequence when one is mutated)",
+      "ABCDE model upgrade: ubiquitous Class E (SEPALLATA/SEP) and ovule-specifying Class D (SHP, STK)"
+    ],
+    "importantExplanations": [
+      "CRY1 and CRY2 both sense blue light in the leaf and ultimately converge on activating FLOWERING LOCUS T (FT), leading to FT mRNA and FT protein synthesis.",
+      "Because FT protein is produced in the leaf while flowering occurs at the shoot apex, FT must translocate upward through the phloem to reach the SAM.",
+      "FT pairs with FD (FLOWERING LOCUS D) as transcription factors at the SAM to turn on Floral Meristem Identity Genes (APETALA1, CAULIFLOWER, LEAFY), switching vegetative SAM into floral meristem.",
+      "The ABC model assigns whorls from outside to inside: Whorl 1 Sepal (A), Whorl 2 Petal (A+B), Whorl 3 Stamen (B+C), and Whorl 4 Carpel/Pistil (C).",
+      "In functional wild-type flowers, Class A prevents Class C from acting in outer whorls and Class C prevents Class A from acting in inner whorls; only when one gene is mutated can the other expand into its domain.",
+      "In the ABCDE model, Class E (SEPALLATA / SEP) is required in every whorl, and Class D (SHATTERPROOF/SHP, SEEDSTICK/STK) cannot form ovules alone—it requires the C+D+E combination."
+    ],
+    "keyTakeaways": [
+      "Blue-light receptors CRY1/CRY2 (in leaf) → CO transcription factor → FT gene → FT protein → phloem → SAM + FD.",
+      "Floral Meristem Identity Genes come FIRST (AP1, CAL, LFY); Floral Organ Identity Genes (ABC/ABCDE) act AFTER the floral meristem forms.",
+      "ABC proteins: Class A = AP1 & AP2; Class B = AP3 & PI (PISTILLATA); Class C = AG (AGAMOUS).",
+      "ABCDE additions: Class E = SEPALLATA (all whorls); Class D = SHP & STK (ovule via C + D + E).",
+      "Note: Mutation-solving problems are deferred by the lecturer to the next rapid-revision video."
+    ],
+    "finalSummary": "Floral development in Arabidopsis progresses in two strictly ordered genetic steps: (1) initiating the floral meristem at the SAM via the leaf-born blue-light signal CRY1/CRY2 → CO → FT transported by phloem to pair with FD and activate AP1/CAL/LFY, and (2) specifying the four concentric floral whorls (Sepal, Petal, Stamen, Carpel) plus ovules using combinatorial ABCDE gene expression—anchored by mutual A/C antagonism, ubiquitous Class E (SEP), and ovule-specific Class D (SHP/STK) in a C+D+E module."
+  },
+  "timestamps": [
+    { "time": "00:04", "seconds": 4, "title": "Session Introduction", "description": "Dr. Ankita H. Tripathi introduces the 20-minute rapid revision on genetic floral development in Arabidopsis." },
+    { "time": "00:51", "seconds": 51, "title": "Blue-Light Photoreceptors in Leaves", "description": "CRY1 and CRY2 perceive blue light in leaves to initiate the flowering pathway." },
+    { "time": "01:50", "seconds": 110, "title": "CONSTANS (CO) & FT Activation", "description": "CO gene produces CO transcription factor, which activates FLOWERING LOCUS T (FT) gene expression." },
+    { "time": "03:31", "seconds": 211, "title": "FT Translocation via Phloem to SAM", "description": "FT protein synthesized in the leaf travels through the phloem to the Shoot Apical Meristem." },
+    { "time": "04:06", "seconds": 246, "title": "SAM → Floral Meristem (FT + FD)", "description": "FT pairs with FD to activate floral meristem identity genes: APETALA1 (AP1), CAULIFLOWER (CAL), and LEAFY (LFY)." },
+    { "time": "07:14", "seconds": 434, "title": "ABC Model: Organ Identity Genes", "description": "Introduction to Class A (AP1, AP2), Class B (AP3, PI), and Class C (AG) genes." },
+    { "time": "09:47", "seconds": 587, "title": "Four Concentric Floral Whorls", "description": "Outside-to-inside arrangement: Sepal (1), Petal (2), Stamen (3), and Carpel/Pistil (4)." },
+    { "time": "11:05", "seconds": 665, "title": "Gene Combinations Per Whorl", "description": "A = Sepal, A+B = Petal, B+C = Stamen, C = Carpel with protein-level breakdown." },
+    { "time": "13:52", "seconds": 832, "title": "Mutual Antagonism Between A & C", "description": "Why functional A blocks C (and vice versa), and what changes if one is mutated." },
+    { "time": "14:58", "seconds": 898, "title": "ABCDE Model: Class D & Class E", "description": "Class E (SEPALLATA/SEP) acts in all whorls; Class D (SHP, STK) forms ovules via C+D+E." }
+  ],
+  "study_notes": "## 1. Lecture Overview\n\nThis rapid-revision session covers the **genetic regulation of floral development** in the model plant ***Arabidopsis thaliana***, divided into two sequential genetic phases:\n1. **Flowering Induction & Floral Meristem Identity** — how blue light perceived in the leaf triggers conversion of the vegetative **Shoot Apical Meristem (SAM)** into a **Floral Meristem**.\n2. **Floral Organ Identity (ABC & ABCDE Models)** — how combinatorial transcription-factor classes specify the four concentric floral whorls (**sepal, petal, stamen, carpel**) and the **ovule**.\n\n---\n\n## 2. Photoreceptor-Mediated Flowering Induction\n\n### Blue-Light Perception in the Leaf\n- Flowering begins in the **leaves**, which carry blue-light photoreceptors: **`CRY1`** and **`CRY2`** (*cryptochromes*).\n- Both photoreceptors sense blue light and converge on one central goal: activating the **`FLOWERING LOCUS T` (`FT`)** gene.\n- As described in the lecture:\n  - **`CRY1` pathway:** Activates the **`CONSTANS` (`CO`)** gene → produces **CO protein**, which acts as a **transcription factor (TF)** to turn on the **`FT` gene**.\n  - **`CRY2` pathway:** Described in the lecture as activating `FT` via a partner protein *(flagged for verification: auto-captions read 'सिप प्रोटीन' — standard Arabidopsis literature identifies the CRY2-interacting partner as `CIB`)*.\n\n### Phloem Translocation of FT Protein\n- `FT` gene transcription produces **`FT` mRNA**, translated into **`FT` protein inside the leaf**.\n- **Critical spatial step:** Because flowers form at the shoot apex rather than the leaf, **`FT` protein translocates upward through the phloem** to reach the **Shoot Apical Meristem (SAM)**.\n\n---\n\n## 3. Converting SAM → Floral Meristem\n\nFlower organs cannot form until the vegetative **SAM** acquires **floral meristem identity**.\n\n$$\\text{Blue Light (Leaf)} \\xrightarrow{\\text{CRY1/CRY2}} \\text{CO (TF)} \\longrightarrow \\text{FT Protein} \\xrightarrow{\\text{Phloem}} \\text{SAM (FT + FD)} \\longrightarrow \\text{AP1, CAL, LFY}$$\n\n- At the SAM, **`FT` protein** pairs with **`FD` protein (*FLOWERING LOCUS D*)**.\n- Together, **`FT + FD`** act as transcription factors to activate **Floral Meristem Identity Genes**:\n  1. **`APETALA1` (`AP1`)**\n  2. **`CAULIFLOWER` (`CAL`)**\n  3. **`LEAFY` (`LFY`)**\n- Once activated, the apex transitions permanently from a vegetative SAM to a **floral meristem**, ready to differentiate floral organs.\n\n---\n\n## 4. Floral Organ Identity: The ABC Model\n\nAfter floral meristem formation, a second set of master regulators—**Floral Organ Identity Genes**—turns on across **four concentric whorls** (mapped outside → inside):\n\n| Class | Genes / Protein Products | Functional Domain (ABC Model) |\n| :--- | :--- | :--- |\n| **Class A** | **`APETALA1` (`AP1`)**, **`APETALA2` (`AP2`)** | Whorls 1 & 2 |\n| **Class B** | **`APETALA3` (`AP3`)**, **`PISTILLATA` (`PI`)** | Whorls 2 & 3 |\n| **Class C** | **`AGAMOUS` (`AG`)** | Whorls 3 & 4 |\n\n### Concentric Whorl Specification (Outside → Inside)\n\n| Whorl # | Floral Organ | ABC Gene Formula | Proteins Expressed |\n| :---: | :--- | :---: | :--- |\n| **1 (Outer)** | **Sepal** | **`A`** | `AP1`, `AP2` |\n| **2** | **Petal** | **`A + B`** | `AP1`, `AP2`, `AP3`, `PI` |\n| **3** | **Stamen** *(male)* | **`B + C`** | `AP3`, `PI`, `AG` |\n| **4 (Inner)** | **Carpel / Pistil** *(female)* | **`C`** | `AG` |\n\n### Mutual Antagonism Between Class A & Class C\n- In a **wild-type (functional)** flower, **Class A** prevents **Class C** from being expressed in the outer whorls, and **Class C** prevents **Class A** from being expressed in the inner whorls.\n- Expression boundary rule:\n\n$$A \\dashv C \\quad \\text{and} \\quad C \\dashv A$$\n\n- **Mutant implication noted in lecture:** If **Class A is mutated (non-functional)**, Class C is no longer inhibited in the outer whorls and **expands into A's domain**. Conversely, if **Class C is mutated**, Class A expands inward. *(Note: the lecturer notes that auto-captioning wrote 'agonist' here; biologically, A and C are **mutually antagonistic**.)*\n\n---\n\n## 5. Extension: The ABCDE Model\n\nSubsequent research added two more gene classes (**`D`** and **`E`**) to explain the complete floral program, including ovules:\n\n- **Class E — `SEPALLATA` (`SEP`):**\n  - Required **equally in every single whorl** (whorls 1–4 and ovules).\n  - Exists in multiple forms (*supplementary context: `SEP1–SEP4` in Arabidopsis*).\n- **Class D — `SHATTERPROOF` (`SHP`) & `SEEDSTICK` (`STK`):**\n  - Specifies **ovule development**.\n  - **Crucial exam rule:** Class D **cannot** form ovules alone—it strictly requires the **`C + D + E`** combination!\n\n### ABC vs. ABCDE Model Comparison\n\n| Organ / Structure | ABC Model | ABCDE Model |\n| :--- | :---: | :---: |\n| **Sepal (Whorl 1)** | `A` | **`A + E`** |\n| **Petal (Whorl 2)** | `A + B` | **`A + B + E`** |\n| **Stamen (Whorl 3)** | `B + C` | **`B + C + E`** |\n| **Carpel / Pistil (Whorl 4)** | `C` | **`C + E`** |\n| **Ovule** *(inside carpel)* | *Not specified* | **`C + D + E`** |\n\n---\n\n## 6. Key Definitions\n- **Floral Meristem Identity Genes:** Genes (`AP1`, `CAL`, `LFY`) activated by `FT + FD` that convert a vegetative SAM into a floral meristem.\n- **Floral Organ Identity Genes:** Homeotic gene classes (`A`, `B`, `C`, `D`, `E`) that act inside concentric whorls to determine organ type (sepal, petal, stamen, carpel, ovule).\n- **Mutual Antagonism (`A ⊣ C`, `C ⊣ A`):** Cross-repression keeping Class A restricted to outer whorls and Class C restricted to inner whorls in wild-type flowers.\n\n---\n\n## 7. Examination-Oriented Summary\n1. Always keep **pathway order** straight: Leaf blue-light perception (`CRY1`/`CRY2`) → `CO` → `FT` → **phloem transport** → SAM (`FT + FD`) → `AP1`/`CAL`/`LFY` → Floral meristem → `ABCDE` organ identity.\n2. Remember **`FT` protein moves via phloem**, NOT xylem.\n3. Remember **`D` alone ≠ ovule** — ovule requires **`C + D + E`** (`AG` + `SHP`/`STK` + `SEP`).\n4. Remember **`E` (`SEPALLATA`)** is present in **all floral whorls**.\n5. *Scope note from lecture:* Full worked mutation-case problems are promised for the **next** rapid-revision session.",
+  "key_concepts": [
+    {
+      "name": "CRY1 & CRY2 (Blue-Light Photoreceptors)",
+      "definition": "Blue-light sensing photoreceptor proteins located in plant leaves that initiate flowering.",
+      "explanation": "Both CRY1 and CRY2 perceive blue light from sunlight and drive signaling pathways converging on FLOWERING LOCUS T (FT) activation. CRY1 signals through CONSTANS (CO).",
+      "importance": "Starts the spatial leaf-to-SAM flowering signal.",
+      "relatedConcepts": ["CONSTANS (CO)", "FLOWERING LOCUS T (FT)"],
+      "source": "lecture"
+    },
+    {
+      "name": "CONSTANS (CO)",
+      "definition": "A gene and transcription factor protein activated downstream of blue-light perception.",
+      "explanation": "Once synthesized in the leaf, CO protein acts directly as a transcription factor to turn on transcription of the FLOWERING LOCUS T (FT) gene.",
+      "importance": "Bridges photoreceptor signaling to FT mRNA/protein production.",
+      "relatedConcepts": ["CRY1", "FT Gene"],
+      "source": "lecture"
+    },
+    {
+      "name": "FT Protein Phloem Translocation",
+      "definition": "Long-distance movement of FLOWERING LOCUS T protein from leaf to Shoot Apical Meristem via phloem.",
+      "explanation": "Because FT is synthesized inside the leaf while floral initiation occurs at the shoot apex, FT must travel upward through phloem tissue to meet FD at the SAM.",
+      "importance": "High-yield CSIR concept distinguishing site of perception (leaf) from site of action (SAM).",
+      "relatedConcepts": ["FD Protein", "SAM"],
+      "source": "lecture"
+    },
+    {
+      "name": "Floral Meristem Identity Genes (AP1, CAL, LFY)",
+      "definition": "Genes that convert a vegetative Shoot Apical Meristem into a floral meristem.",
+      "explanation": "Activated at the SAM by the FT + FD transcription factor complex. Must turn on before floral organ identity genes build individual flower whorls.",
+      "importance": "Distinguishes floral meristem specification from floral organ specification.",
+      "relatedConcepts": ["FT + FD Complex", "ABC Model"],
+      "source": "lecture"
+    },
+    {
+      "name": "ABC Floral Organ Identity Classes",
+      "definition": "Three concentric homeotic gene classes (A, B, C) defining sepal, petal, stamen, and carpel identity.",
+      "explanation": "Class A (AP1, AP2), Class B (AP3, PI), and Class C (AG) combine as A (sepal), A+B (petal), B+C (stamen), and C (carpel).",
+      "importance": "Core foundational framework tested repeatedly in CSIR NET Unit 5.",
+      "relatedConcepts": ["AP1", "AP2", "AP3", "PI", "AGAMOUS"],
+      "source": "lecture"
+    },
+    {
+      "name": "A–C Mutual Antagonism",
+      "definition": "Reciprocal inhibition keeping Class A out of inner whorls and Class C out of outer whorls.",
+      "explanation": "As long as Class A is functional, Class C cannot be expressed in whorls 1–2; likewise functional Class C blocks A in whorls 3–4. Loss-of-function of one lets the other invade.",
+      "importance": "Essential rule used to predict ABC mutant flower phenotypes.",
+      "relatedConcepts": ["Class A", "Class C", "Loss-of-function mutation"],
+      "source": "lecture"
+    },
+    {
+      "name": "Class E — SEPALLATA (SEP)",
+      "definition": "Ubiquitous floral organ identity gene class required in every floral whorl.",
+      "explanation": "In the ABCDE model, E expression combines with A, B, C, and D across sepals (A+E), petals (A+B+E), stamens (B+C+E), carpels (C+E), and ovules (C+D+E).",
+      "importance": "Key upgrade differentiating the ABCDE model from the original ABC model.",
+      "relatedConcepts": ["ABCDE Model", "Class D"],
+      "source": "lecture"
+    },
+    {
+      "name": "Class D — SHATTERPROOF (SHP) & SEEDSTICK (STK)",
+      "definition": "Ovule-specifying gene class added in the ABCDE model.",
+      "explanation": "Class D codes for SHATTERPROOF (SHP) and SEEDSTICK (STK) proteins. It cannot form ovules independently and acts only in the C + D + E combination.",
+      "importance": "Frequently tested distinction between carpel (C+E) and ovule (C+D+E).",
+      "relatedConcepts": ["Ovule Development", "SEPALLATA", "AGAMOUS"],
+      "source": "lecture"
+    }
+  ],
+  "mindmap_data": "# Genetic Floral Development (AI8Hd-Z6Tug)\n## 1. Flowering Induction (Leaf → SAM)\n- Blue-light receptors: CRY1 & CRY2\n- CONSTANS (CO) gene → CO TF protein\n- Activates FLOWERING LOCUS T (FT) gene\n- FT mRNA → FT protein (in leaf)\n- Translocates via PHLOEM → SAM\n## 2. Floral Meristem Identity\n- FT + FD (FLOWERING LOCUS D) complex\n- Activates meristem identity genes\n  - APETALA1 (AP1)\n  - CAULIFLOWER (CAL)\n  - LEAFY (LFY)\n- Converts vegetative SAM → Floral meristem\n## 3. ABC Model (Organ Identity)\n- Gene Classes\n  - Class A: AP1, AP2\n  - Class B: AP3, PISTILLATA (PI)\n  - Class C: AGAMOUS (AG)\n- Concentric Whorls (Out → In)\n  - Whorl 1 Sepal: A\n  - Whorl 2 Petal: A + B\n  - Whorl 3 Stamen: B + C\n  - Whorl 4 Carpel / Pistil: C\n- Mutual Antagonism\n  - A blocks C in outer whorls\n  - C blocks A in inner whorls\n## 4. ABCDE Model Extension\n- Class E: SEPALLATA (SEP)\n  - Expressed in ALL whorls\n  - A+E, A+B+E, B+C+E, C+E\n- Class D: SHP & STK\n  - Ovule development\n  - Requires C + D + E (cannot act alone)",
+  "revision_questions": [
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Through which vascular tissue does the FT protein translocate from the leaf to the Shoot Apical Meristem (SAM)?",
+      "options": ["Xylem", "Phloem", "Cortex parenchyma", "Epidermis"],
+      "answerIndex": 1,
+      "explanation": "According to the lecture (03:39–03:58), FT protein is synthesized in the leaf and translocates upward through the phloem to reach the SAM."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which combination of floral organ identity gene classes is required for ovule development under the ABCDE model?",
+      "options": ["D alone", "A + D + E", "C + D + E", "B + D + E"],
+      "answerIndex": 2,
+      "explanation": "The lecture emphasizes (16:42–17:44) that Class D (SHP, STK) cannot specify ovules alone; it requires the C + D + E combination."
+    },
+    {
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which gene class encodes SEPALLATA (SEP) proteins and is required in every floral whorl in the ABCDE model?",
+      "options": ["Class A", "Class C", "Class D", "Class E"],
+      "answerIndex": 3,
+      "explanation": "Class E encodes SEPALLATA (SEP) and is expressed in all floral whorls: sepals (A+E), petals (A+B+E), stamens (B+C+E), carpels (C+E), and ovules (C+D+E)."
+    },
+    {
+      "type": "conceptual",
+      "difficulty": "medium",
+      "question": "Explain why Class C cannot express in Whorls 1 and 2 in a wild-type flower, and what changes if Class A is mutated.",
+      "modelAnswer": "In wild-type flowers, functional Class A and Class C are mutually antagonistic: Class A represses Class C in Whorls 1 and 2, while Class C represses Class A in Whorls 3 and 4. If Class A is mutated (loss-of-function), inhibition disappears and Class C expands into the outer whorls.",
+      "explanation": "This cross-repression rule (13:52–14:49) is the basis for predicting homeotic organ conversions in ABC mutants."
+    },
+    {
+      "type": "definition",
+      "difficulty": "easy",
+      "question": "Distinguish between Floral Meristem Identity Genes and Floral Organ Identity Genes.",
+      "modelAnswer": "Floral Meristem Identity Genes (AP1, CAL, LFY) are activated by FT + FD to convert the vegetative SAM into a floral meristem. Floral Organ Identity Genes (Classes A, B, C, D, E) act afterward inside concentric whorls to specify sepals, petals, stamens, carpels, and ovules.",
+      "explanation": "Floral meristem identity must be established first (06:05–07:48) before organ identity genes specify flower parts."
+    },
+    {
+      "type": "application",
+      "difficulty": "hard",
+      "question": "A plant receives blue light on its leaves, and CO protein is produced normally, but phloem transport from leaf to apex is completely blocked. Predict the developmental consequence.",
+      "modelAnswer": "FT mRNA and FT protein will accumulate in the leaf, but FT protein cannot reach the SAM to pair with FD. Consequently, AP1, CAL, and LFY will not be activated at the SAM, blocking the transition from vegetative SAM to floral meristem.",
+      "explanation": "Because blue light is perceived in the leaf while floral conversion occurs at the apex, phloem translocation of FT protein is essential."
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "medium",
+      "question": "List the exact protein products mentioned in the lecture for Class A, Class B, Class C, Class D, and Class E.",
+      "modelAnswer": "Class A: APETALA1 (AP1), APETALA2 (AP2) | Class B: APETALA3 (AP3), PISTILLATA (PI) | Class C: AGAMOUS (AG) | Class D: SHATTERPROOF (SHP), SEEDSTICK (STK) | Class E: SEPALLATA (SEP).",
+      "explanation": "Directly matches the gene-to-protein mapping summarized across 08:11–17:44 of the lecture."
+    }
+  ]
+}

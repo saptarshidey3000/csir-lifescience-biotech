@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "playlists": [
     {
       "id": "youtube-PLRCavZUMOEC0",
@@ -18,10 +18,10 @@
       "scope": "subject-wide",
       "chapterIds": [],
       "active": true,
-      "sampleVideos": [
-        { "title": "Biochemistry One Shot | CSIR-DBT Merged Dec 2026 Life Sciences", "videoId": "NL8ue-gIwsY" },
-        { "title": "Methods in Biology and Advanced Biotechnology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences" },
-        { "title": "Biochemistry | CSIR NET Life Science Dec 2026 | 60 Days Challenge" }
+      "videos": [
+        { "id": "NL8ue-gIwsY", "position": 1, "title": "Biochemistry One Shot | CSIR-DBT Merged Dec 2026 Life Sciences" },
+        { "id": "3k9wN3soHuc", "position": 2, "title": "Methods in Biology and Advanced Biotechnology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences" },
+        { "id": "JOhQ3flaQaI", "position": 3, "title": "Biochemistry | CSIR NET Life Science Dec 2026 | 60 Days Challenge" }
       ]
     },
     {
@@ -41,17 +41,23 @@
       "scope": "subject-wide",
       "chapterIds": [],
       "active": true,
-      "sampleVideos": [
-        { "title": "Plant Physiology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences | CSIR NET One shot Class", "videoId": "0P5x8rohMik" },
-        { "title": "Molecular Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences | CSIR NET One shot Class" },
-        { "title": "CSIR NET June 2026 Life Science | Molecular Biology Part 1 | JRF Selection Party" },
-        { "title": "Organisation of Genome & Structure of Chromosome | CSIR NET Life Sciences June 2027" },
-        { "title": "DNA replication part 1 | CSIR NET Life Science Dec 2026 | Sankalp JRF | Complete Concept | PW" },
-        { "title": "CSIR NET Question practice | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "CSIR NET June 2026 Life Science | Ecology part 2 | JRF Selection Party | PW" },
-        { "title": "Genetic Floral Development | CSIR NET Life Science 2026 | Rapid Revision in 20 Minutes | PW" },
-        { "title": "DNA replication part 4 | CSIR NET Life Science Dec 2026 | Sankalp JRF | Complete Concept | PW" },
-        { "title": "CSIR NET Question practice Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" }
+      "videos": [
+        { "id": "0P5x8rohMik", "position": 1, "title": "Plant Physiology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences | CSIR NET One shot Class" },
+        { "id": "0zC8wRv31xA", "position": 2, "title": "Molecular Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences | CSIR NET One shot Class" },
+        { "id": "NngekVGkUIk", "position": 3, "title": "CSIR NET June 2026 Life Science | Molecular Biology Part 1 | JRF Selection Party" },
+        { "id": "RL-TcBx7Jl4", "position": 4, "title": "Organisation of Genome & Structure of Chromosome | CSIR NET Life Sciences June 2027" },
+        { "id": "AjG-nCq4oMo", "position": 5, "title": "DNA replication part 1 | CSIR NET Life Science Dec 2026 | Sankalp JRF | Complete Concept | PW" },
+        { "id": "a284g2zCUQ0", "position": 6, "title": "CSIR NET Question practice | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "p26Ogq7slf4", "position": 7, "title": "CSIR NET June 2026 Life Science | Ecology part 2 | JRF Selection Party | PW" },
+        { "id": "AI8Hd-Z6Tug", "position": 8, "title": "Genetic Floral Development | CSIR NET Life Science 2026 | Rapid Revision in 20 Minutes | PW" },
+        { "id": "B_XxLKiLOYg", "position": 9, "title": "DNA replication part 4 | CSIR NET Life Science Dec 2026 | Sankalp JRF | Complete Concept | PW" },
+        { "id": "SmojaZBOvys", "position": 10, "title": "CSIR NET Question practice Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "OxQAfkfroyo", "position": 11, "title": "CSIR NET Question practice Part 4 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "6LRKZio4j14", "position": 12, "title": "CSIR NET Life Sciences : CSIR NET Plant Physiology (Concepts and PYQs) for CSIR NET Exam 2024" },
+        { "id": "D4EDrQelpLw", "position": 13, "title": "CSIR-DBT Merged Dec 2026 Life Sciences Maha Marathon #5 | 60 Hours Non-Stop" },
+        { "id": "mjYk7Kd-22E", "position": 14, "title": "CSIR NET Question practice Part 6 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "nPbdukJK0S4", "position": 15, "title": "CSIR NET Question practice Part 5 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "7pQHOUA_BTg", "position": 16, "title": "CSIR NET Question practice Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" }
       ]
     },
     {
@@ -71,17 +77,17 @@
       "scope": "subject-wide",
       "chapterIds": [],
       "active": true,
-      "sampleVideos": [
-        { "title": "Tool Kit Development Biology Part 2 One Shot | CSIR-DBT Merged Dec 2026 Life Sciences", "videoId": "qO7iXPX1heM" },
-        { "title": "Tool Kit Development Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences" },
-        { "title": "Evolution and Behavior One Shot | CSIR-DBT Merged Dec 2026 Life Sciences | 60 Days Challenge" },
-        { "title": "Developmental biology part 1 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Developmental Biology part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Evolution of Behaviour Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Evolution of behaviour | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Evolution Concept and PYQs Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Evolution Concept and PYQs Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Evolution Concept and PYQs | CSIR NET Life Science Dec 2026 | 60 Days Challenge" }
+      "videos": [
+        { "id": "qO7iXPX1heM", "position": 1, "title": "Tool Kit Development Biology Part 2 One Shot | CSIR-DBT Merged Dec 2026 Life Sciences" },
+        { "id": "Nzq6knnx6Vs", "position": 2, "title": "Tool Kit Development Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences" },
+        { "id": "O2YYCBBP95s", "position": 3, "title": "Evolution and Behavior One Shot | CSIR-DBT Merged Dec 2026 Life Sciences | 60 Days Challenge" },
+        { "id": "T3Cu2B07Cjc", "position": 4, "title": "Developmental biology part 1 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "jJ2fv_fi7uk", "position": 5, "title": "Developmental Biology part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "5kC-TlmhLys", "position": 6, "title": "Evolution of Behaviour Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "qLQQpzKtU9g", "position": 7, "title": "Evolution of behaviour | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "OSH58zurSgY", "position": 8, "title": "Evolution Concept and PYQs Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "3lRmfk1ECuY", "position": 9, "title": "Evolution Concept and PYQs Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "CThuPeaojOk", "position": 10, "title": "Evolution Concept and PYQs | CSIR NET Life Science Dec 2026 | 60 Days Challenge" }
       ]
     },
     {
@@ -101,17 +107,20 @@
       "scope": "subject-wide",
       "chapterIds": [],
       "active": true,
-      "sampleVideos": [
-        { "title": "Cell Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences | 60 Days Challenge", "videoId": "2dhje_qLjco" },
-        { "title": "Structure of Plasma Membrane Part 1 | CSIR NET Life Science Dec 2026 | SANKALP JRF" },
-        { "title": "Cell Signalling Revision Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Cell Biology Ultimate Revision Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Cell Biology Ultimate Revision Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Cell Biology Ultimate Revision | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Cell Signalling Revision | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Practice Session | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Practice Session Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Practice Session Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" }
+      "videos": [
+        { "id": "2dhje_qLjco", "position": 1, "title": "Cell Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences | 60 Days Challenge" },
+        { "id": "tqSUuRU8l6g", "position": 2, "title": "Structure of Plasma Membrane Part 1 | CSIR NET Life Science Dec 2026 | SANKALP JRF" },
+        { "id": "TYtErbud9Lg", "position": 3, "title": "Cell Signalling Revision Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "jdfuzjr9P4U", "position": 4, "title": "Cell Biology Ultimate Revision Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "Ou-xJdXsyRA", "position": 5, "title": "Cell Biology Ultimate Revision Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "BmUidN727TU", "position": 6, "title": "Cell Biology Ultimate Revision | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "o58Ngs1zg18", "position": 7, "title": "Cell Signalling Revision | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "yHMgBZkS2JA", "position": 8, "title": "Practice Session | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "w8EVsDZq7Wc", "position": 9, "title": "Practice Session Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "2hIh1ZSWs0o", "position": 10, "title": "Practice Session Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "UglogF5aX0M", "position": 11, "title": "Cell Signalling One Shot | CSIR-DBT Merged Dec 2026 Life Sciences" },
+        { "id": "FIPcXl_wU_Y", "position": 12, "title": "Cell Biology Ultimate Revision Part 4 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "seH2w8gDVPA", "position": 13, "title": "Cell Signalling Revision Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" }
       ]
     },
     {
@@ -131,17 +140,19 @@
       "scope": "subject-wide",
       "chapterIds": [],
       "active": true,
-      "sampleVideos": [
-        { "title": "Biochemical Engineering Practice Session | CSIR NET Life Science Dec 2026 | 60 Days Challenge", "videoId": "QV_5GfZ3_Lc" },
-        { "title": "Biological Databases | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Bioinformatics & Computational Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences" },
-        { "title": "Biochemical Engineering One Shot | CSIR-DBT Merged Dec 2026 Life Sciences" },
-        { "title": "CSIR NET June 2026 Life Science | Molecular Biology Part 1 | JRF Selection Party" },
-        { "title": "Biochemical Engineering Practice Session Part 4 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Biochemical Engineering Practice Session Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Biochemical Engineering Practice Session Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Sequence Alignments & Algorithms | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
-        { "title": "Database Searches & File Formats | CSIR NET Life Science Dec 2026 | 60 Days Challenge" }
+      "videos": [
+        { "id": "QV_5GfZ3_Lc", "position": 1, "title": "Biochemical Engineering Practice Session | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "kn3X4cgSwoY", "position": 2, "title": "Biological Databases | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "Ox5LSXcL0H4", "position": 3, "title": "Bioinformatics & Computational Biology One Shot | CSIR-DBT Merged Dec 2026 Life Sciences" },
+        { "id": "tIsMqgycjTk", "position": 4, "title": "Biochemical Engineering One Shot | CSIR-DBT Merged Dec 2026 Life Sciences" },
+        { "id": "NngekVGkUIk", "position": 5, "title": "CSIR NET June 2026 Life Science | Molecular Biology Part 1 | JRF Selection Party" },
+        { "id": "Fuotwz-oJ7M", "position": 6, "title": "Biochemical Engineering Practice Session Part 4 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "AjnToF4v5r0", "position": 7, "title": "Biochemical Engineering Practice Session Part 3 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "BjnMYCoUSaY", "position": 8, "title": "Biochemical Engineering Practice Session Part 2 | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "3Z_HGC5Ma-Y", "position": 9, "title": "Sequence Alignments & Algorithms | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "s0MSi_QlKqQ", "position": 10, "title": "Database Searches & File Formats | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "jBoimFF02sg", "position": 11, "title": "Multiple Sequence Alignment & Phylogenetics | CSIR NET Life Science Dec 2026 | 60 Days Challenge" },
+        { "id": "FociAgejyNo", "position": 12, "title": "Molecular Modelling | CSIR NET Life Science Dec 2026 | 60 Days Challenge" }
       ]
     }
   ]

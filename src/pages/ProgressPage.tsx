@@ -1,21 +1,29 @@
 import { ArrowRight } from 'lucide-react';
 import { taskKey } from '../hooks/useProgress';
-import type { LectureRecord, Manifest, ProgressState, Route } from '../types';
+import type { LectureRecord, Manifest, ProgressState, Route, VideoPlaylist } from '../types';
 import { getSubjectVisual, shortPhaseLabel } from '../utils/subjects';
 
 interface ProgressPageProps {
   manifest: Manifest;
   progress: ProgressState;
+  playlists: VideoPlaylist[];
+  isVideoComplete: (playlistId: string, videoId: string) => boolean;
   isLectureDone: (lec: LectureRecord) => boolean;
   onNavigate: (route: Route) => void;
 }
 
-export function ProgressPage({ manifest, progress, isLectureDone, onNavigate }: ProgressPageProps) {
+export function ProgressPage({
+  manifest,
+  progress,
+  playlists,
+  isVideoComplete,
+  isLectureDone,
+  onNavigate,
+}: ProgressPageProps) {
   const allLectures = manifest.subjects.flatMap((s) => s.lectures);
   const totalLectures = allLectures.length;
 
   let lecturesDone = 0;
-  let videosDone = 0;
   let notesDone = 0;
   let mindmapsDone = 0;
   let infographicsDone = 0;
@@ -23,10 +31,6 @@ export function ProgressPage({ manifest, progress, isLectureDone, onNavigate }: 
 
   for (const lec of allLectures) {
     if (isLectureDone(lec)) lecturesDone += 1;
-    if (progress.checks[taskKey(lec.id, 'video')]) {
-      videosDone += 1;
-      estMinutes += Math.round(lec.estMinutes * 0.55);
-    }
     if (progress.checks[taskKey(lec.id, 'notes')]) {
       notesDone += 1;
       estMinutes += Math.round(lec.estMinutes * 0.3);
@@ -38,6 +42,18 @@ export function ProgressPage({ manifest, progress, isLectureDone, onNavigate }: 
     if (progress.checks[taskKey(lec.id, 'infographic')]) {
       infographicsDone += 1;
       estMinutes += 10;
+    }
+  }
+
+  // Independent Video Library stats (real playlists & videos)
+  const activePlaylists = playlists.filter((p) => p.active);
+  let totalVideos = 0;
+  let videosDone = 0;
+  for (const pl of activePlaylists) {
+    const vids = pl.videos || [];
+    totalVideos += vids.length;
+    for (const v of vids) {
+      if (isVideoComplete(pl.id, v.id)) videosDone += 1;
     }
   }
 
@@ -84,12 +100,12 @@ export function ProgressPage({ manifest, progress, isLectureDone, onNavigate }: 
         </div>
 
         <div className="surface-card">
-          <div className="card-kicker">Videos Watched</div>
+          <div className="card-kicker">Videos Completed</div>
           <div className="metric-value" style={{ marginTop: 8, fontSize: 30 }}>
             {videosDone}
           </div>
           <div className="mono" style={{ fontSize: 11.5, color: 'var(--text-muted)', marginTop: 4 }}>
-            of {totalLectures} lectures
+            of {totalVideos} videos across {activePlaylists.length} playlists
           </div>
         </div>
 

@@ -5,10 +5,8 @@ import {
   Bookmark,
   CheckCircle2,
   ChevronRight,
-  ExternalLink,
   EyeOff,
   FileText,
-  PlaySquare,
   Search,
   Sparkles,
 } from 'lucide-react';
@@ -113,18 +111,6 @@ export function SubjectDetailPage({
           </div>
 
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-            {subject.playlistUrl && (
-              <a
-                href={subject.playlistUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn"
-              >
-                <PlaySquare size={15} />
-                YouTube Playlist
-                <ExternalLink size={12} />
-              </a>
-            )}
             <button type="button" className="btn" onClick={() => onNavigate({ page: 'subjects' })}>
               <ArrowLeft size={14} />
               All Subjects
