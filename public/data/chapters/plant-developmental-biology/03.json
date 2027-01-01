@@ -1,0 +1,204 @@
+{
+  "id": "plant-developmental-biology-03",
+  "subject": "Plant Developmental Biology",
+  "subjectSlug": "plant-developmental-biology",
+  "lectureNumber": 3,
+  "title": "Sexual Reproduction Part-02: Double Fertilization, Endosperm & ABC/ABCDE Model",
+  "topicSummary": "Pollen tube entry routes (porogamy, chalazogamy, mesogamy), LURE attractants, double fertilization & triple fusion, endosperm types, FT–FD/LFY flowering pathway, ABC model mutant whorls, and ABCDE floral quartet model.",
+  "sourcePdf": "Plant Developmental Biology 03 _ Class Notes.pdf",
+  "driveViewUrl": "https://drive.google.com/file/d/1AsCg4oUdFj1eB6VoWFHfOfR6WAWVMxbX/view",
+  "pageCount": 33,
+  "readTimeMin": 15,
+  "partBFocus": [
+    "Pollen tube entry: Micropyle (Porogamy), Chalaza (Chalazogamy), Integuments (Mesogamy)",
+    "Double fertilization = Syngamy (zygote, 2n) + Triple fusion (PEN, 3n)",
+    "Endosperm examples: Nuclear (coconut water, maize, wheat, rice), Cellular (Datura, Petunia, Adoxa), Helobial (Hydrilla, Vallisneria, Eremurus)",
+    "ABC genes: A = AP1/AP2, B = AP3/PI, C = AG, D = STK/SHP, E = SEP1–4"
+  ],
+  "partCFocus": [
+    "Mutual antagonism between Class A and Class C genes and exact mutant whorl phenotypes",
+    "Predicting floral organ order for gene A, gene B, and gene C loss-of-function mutations",
+    "Blue-light Cryptochrome → CONSTANS (CO) → FT protein → SAM (+ FD) → LFY/AP1 floral meristem transition"
+  ],
+  "focusTip": "Practice writing the 4-whorl ABC mutant orders from scratch in 15 seconds: WT (S-P-St-C), a⁻ (C-St-St-C), b⁻ (S-S-C-C), c⁻ (S-P-P-S). Guaranteed marks almost every CSIR cycle!",
+  "tldr": [
+    "Synergids attract the pollen tube via LUREs (defensin-like peptides), Ca²⁺ ions, polyamines, and boron ions; entry occurs by porogamy, chalazogamy, or mesogamy.",
+    "Double fertilization combines syngamy (male n + egg n → zygote 2n) and triple fusion (male n + 2 polar nuclei → PEN 3n → endosperm).",
+    "Endosperm develops in 3 types: Nuclear, Cellular, and Helobial (mixed).",
+    "Blue light sensed by cryptochromes activates CO → FT gene in leaves; FT protein travels to SAM and pairs with FD to turn on floral meristem identity genes (LFY, AP1, CAL).",
+    "ABCDE model assigns whorls: Sepals (A+E), Petals (A+B+E), Stamens (B+C+E), Carpels (C+E), Ovules (C+D+E)."
+  ],
+  "notesMarkdown": "## 1. Pollen Tube Guidance, Entry & Double Fertilization\n\n### Attractants Released to Guide the Pollen Tube\n1. **LUREs** — defensin-like polypeptides (secreted by synergids)\n2. **Ca²⁺ ions**\n3. **Polyamines**\n4. **Boron ions**\n\n### Three Paths of Pollen Tube Entry into the Ovule\n- **Porogamy:** Entry through the **micropyle** (most common)\n- **Chalazogamy:** Entry through the **chalazal end**\n- **Mesogamy:** Entry through the **integuments**\n\n### Double Fertilization (Unique to Angiosperms)\n1. **Syngamy (True fertilization):** 1st male gamete (`n`) + Egg cell (`n`) → **Zygote (`2n`)** → Embryo.\n2. **Triple fusion:** 2nd male gamete (`n`) + 2 Polar nuclei in central cell (`n + n`) → **Primary Endosperm Nucleus / PEN (`3n`)** → **Endosperm** (nutritive tissue).\n\n---\n\n## 2. Types of Endosperm\n\n| Type | Cell Wall Timing | Examples from Slides |\n| :--- | :--- | :--- |\n| **Nuclear Endosperm** | Free-nuclear divisions first; wall forms later (or stays liquid) | **Coconut (liquid endosperm)**, maize, wheat, rice, sunflower |\n| **Cellular Endosperm** | Each nuclear division immediately followed by cell wall | *Datura*, *Petunia*, *Adoxa* |\n| **Helobial Endosperm** | Wall splits first 2 nuclei → mixed nuclear + cellular chambers | *Hydrilla*, *Vallisneria*, *Eremurus* |\n\n---\n\n## 3. Transition to Flowering (Photoperiod → SAM)\n\nIn *Arabidopsis thaliana* (long-day plant):\n- **Blue light** is perceived by **Cryptochromes** (`CRY1`, `CRY2` in cytoplasm/nucleus; `CRY3` in mitochondria).\n- Activates **CONSTANS (`CO`)** gene → **CO protein (TF)** → activates **`FT` (*FLOWERING LOCUS T*)** gene in the leaf.\n- **FT protein** acts as florigen, moves to the **SAM**, and combines with **FD protein (*FLOWERING LOCUS D*)**.\n- **FT–FD complex** activates **Floral Meristem Identity Genes**: **`LEAFY` (`LFY`)**, **`APETALA1` (`AP1`)**, and **`CAULIFLOWER` (`CAL`)**, converting vegetative SAM → **Floral meristem**.\n\n---\n\n## 4. ABC & ABCDE Models of Floral Organ Identity\n\n### Core Rule: Mutual Antagonism\n**Class A ⊣ Class C** and **Class C ⊣ Class A**. If A is lost, C spreads to whorls 1 & 2. If C is lost, A spreads to whorls 3 & 4.\n\n### Wild-Type Whorls & Gene Classes (Outside → Inside)\n- **Whorl 1 — Sepal:** **A + E** (*AP1, AP2* + *SEP*)\n- **Whorl 2 — Petal:** **A + B + E** (*AP1/AP2* + *AP3, PI* + *SEP*)\n- **Whorl 3 — Stamen:** **B + C + E** (*AP3, PI* + *AG* + *SEP*)\n- **Whorl 4 — Carpel:** **C + E** (*AG* + *SEP*)\n- **Ovule (inside carpel):** **C + D + E** (*AG* + *SHATTERPROOF / SEEDSTICK (STK)* + *SEP*)\n- **Class E (*SEPALLATA 1/2/3/4*):** Expressed in **all whorls**; acts as the glue for floral protein quartets.\n\n### Single-Gene Loss-of-Function Mutant Phenotypes\n| Genotype | Whorl 1 | Whorl 2 | Whorl 3 | Whorl 4 | Resulting Flower |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Wild-Type** | A (Sepal) | A+B (Petal) | B+C (Stamen) | C (Carpel) | **Sepal – Petal – Stamen – Carpel** |\n| **Class A mutant** | C (Carpel) | B+C (Stamen) | B+C (Stamen) | C (Carpel) | **Carpel – Stamen – Stamen – Carpel** |\n| **Class B mutant** | A (Sepal) | A (Sepal) | C (Carpel) | C (Carpel) | **Sepal – Sepal – Carpel – Carpel** |\n| **Class C mutant** | A (Sepal) | A+B (Petal) | A+B (Petal) | A (Sepal) | **Sepal – Petal – Petal – Sepal** |",
+  "mindmapMarkdown": "# Fertilization, Endosperm & ABCDE Model (Lec 03)\n## Pollen Tube & Fertilization\n- Entry Routes\n  - Porogamy (micropyle)\n  - Chalazogamy (chalaza)\n  - Mesogamy (integuments)\n- Attractants: LUREs, Ca²⁺, Polyamines, Boron\n- Double Fertilization\n  - Syngamy: n + n → Zygote (2n)\n  - Triple fusion: n + n + n → PEN (3n)\n## Endosperm Types\n- Nuclear: Coconut liquid, maize, wheat, rice, sunflower\n- Cellular: Datura, Petunia, Adoxa\n- Helobial: Hydrilla, Vallisneria, Eremurus\n## Flowering Signal (Arabidopsis)\n- Blue light → CRY1/2/3 → CO gene → CO protein\n- FT gene → FT protein moves leaf → SAM\n- FT + FD → Activate LFY, AP1, CAL\n- Vegetative SAM → Floral meristem\n## ABCDE Model\n- Mutual antagonism: A ⊣ C and C ⊣ A\n- Gene Classes\n  - A: AP1, AP2\n  - B: AP3, PISTILLATA (PI)\n  - C: AGAMOUS (AG)\n  - D: SHP, SEEDSTICK (STK) → Ovule\n  - E: SEPALLATA 1–4 (all whorls)\n- Mutant Whorls\n  - a⁻: Carpel-Stamen-Stamen-Carpel\n  - b⁻: Sepal-Sepal-Carpel-Carpel\n  - c⁻: Sepal-Petal-Petal-Sepal",
+  "infographic": {
+    "headline": "Double Fertilization & ABCDE Floral Model",
+    "tagline": "From LURE-guided pollen tube entry and 3n endosperm to the combinatorial genetic code of every flower whorl.",
+    "examWeight": "Very High Yield · Unit 5 · Guaranteed PYQ Zone",
+    "stats": [
+      {
+        "value": "3n",
+        "label": "PEN Ploidy",
+        "note": "Triple fusion endosperm"
+      },
+      {
+        "value": "A ⊣ C",
+        "label": "Mutual Repression",
+        "note": "Defines inner vs outer whorls"
+      },
+      {
+        "value": "C+D+E",
+        "label": "Ovule Code",
+        "note": "AG + SHP/STK + SEP"
+      },
+      {
+        "value": "FT + FD",
+        "label": "Florigen Complex",
+        "note": "Turns on LFY & AP1"
+      }
+    ],
+    "flowTitle": "ABCDE Floral Whorl Code (Outside → Inside)",
+    "flowSteps": [
+      {
+        "step": "Whorl 1",
+        "label": "Sepal",
+        "detail": "AP1 / AP2 + SEP1–4 form outer protective whorl.",
+        "highlight": "A + E"
+      },
+      {
+        "step": "Whorl 2",
+        "label": "Petal",
+        "detail": "AP1/2 + AP3/PI + SEP form showy petals.",
+        "highlight": "A + B + E"
+      },
+      {
+        "step": "Whorl 3",
+        "label": "Stamen",
+        "detail": "AP3/PI + AG + SEP specify male organs.",
+        "highlight": "B + C + E"
+      },
+      {
+        "step": "Whorl 4",
+        "label": "Carpel & Ovule",
+        "detail": "Carpel = C+E; Ovule adds Class D (SHP/STK).",
+        "highlight": "C+E / C+D+E"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Pollen Tube Entry Paths",
+        "accent": "sage",
+        "items": [
+          "Porogamy → through micropyle",
+          "Chalazogamy → through chalazal end",
+          "Mesogamy → through integuments",
+          "Attractants: LURE peptides, Ca²⁺, polyamines, boron"
+        ]
+      },
+      {
+        "title": "Endosperm Classification",
+        "accent": "teal",
+        "items": [
+          "Nuclear: Coconut water, maize, wheat, rice, sunflower",
+          "Cellular: Datura, Petunia, Adoxa",
+          "Helobial (mixed): Hydrilla, Vallisneria, Eremurus"
+        ]
+      },
+      {
+        "title": "Flowering Transition",
+        "accent": "amber",
+        "items": [
+          "CRY1/CRY2 (cytoplasm/nucleus), CRY3 (mitochondria)",
+          "CO activates FT gene inside the leaf",
+          "FT protein moves to SAM & binds FD protein",
+          "Turns on LFY, AP1, and CAL (floral meristem genes)"
+        ]
+      },
+      {
+        "title": "Quick Mutant Outcomes",
+        "accent": "rose",
+        "items": [
+          "Loss of A → C – St – St – C",
+          "Loss of B → S – S – C – C",
+          "Loss of C → S – P – P – S",
+          "Note: All A–C mutants still have sepals/carpels except a⁻!"
+        ]
+      }
+    ],
+    "comparison": {
+      "title": "ABC Single-Mutant Whorl Matrix",
+      "headers": [
+        "Genotype",
+        "W1",
+        "W2",
+        "W3",
+        "W4"
+      ],
+      "rows": [
+        [
+          "Wild-Type",
+          "Sepal",
+          "Petal",
+          "Stamen",
+          "Carpel"
+        ],
+        [
+          "a⁻ (A lost)",
+          "Carpel",
+          "Stamen",
+          "Stamen",
+          "Carpel"
+        ],
+        [
+          "b⁻ (B lost)",
+          "Sepal",
+          "Sepal",
+          "Carpel",
+          "Carpel"
+        ],
+        [
+          "c⁻ (C lost)",
+          "Sepal",
+          "Petal",
+          "Petal",
+          "Sepal"
+        ]
+      ]
+    },
+    "mnemonic": {
+      "title": "Memory Hook · ABC Mutant Palindromes",
+      "formula": "C·St·St·C  |  S·S·C·C  |  S·P·P·S",
+      "meaning": "a⁻ loses Sepals/Petals (C-St-St-C); b⁻ loses Petals/Stamens (S-S-C-C); c⁻ loses Stamens/Carpels (S-P-P-S)."
+    },
+    "examTraps": [
+      "Triple fusion involves 2 polar nuclei + 1 male gamete = 3n PEN (not 3 male gametes!).",
+      "Remember the exact protein-complex pair: FT moves from leaf to SAM and pairs with FD (not CO!) to activate LFY/AP1.",
+      "Double fertilization is characteristic of angiosperms — NOT gymnosperms."
+    ]
+  },
+  "recallQuiz": [
+    {
+      "part": "C",
+      "question": "A loss-of-function mutation in a Class B gene (AP3 or PI) produces which whorl sequence from outside to inside?",
+      "options": [
+        "Carpel – Stamen – Stamen – Carpel",
+        "Sepal – Sepal – Carpel – Carpel",
+        "Sepal – Petal – Petal – Sepal",
+        "Sepal – Sepal – Stamen – Stamen"
+      ],
+      "answerIndex": 1,
+      "explanation": "With B missing, whorls become A (Sepal), A (Sepal), C (Carpel), C (Carpel)."
+    },
+    {
+      "part": "B",
+      "question": "When the pollen tube enters the ovule through the integuments, the process is called:",
+      "options": [
+        "Porogamy",
+        "Chalazogamy",
+        "Mesogamy",
+        "Syngamy"
+      ],
+      "answerIndex": 2,
+      "explanation": "Micropyle = porogamy, chalaza = chalazogamy, integuments = mesogamy."
+    }
+  ]
+}

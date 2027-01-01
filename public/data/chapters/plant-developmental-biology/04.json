@@ -1,0 +1,166 @@
+{
+  "id": "plant-developmental-biology-04",
+  "subject": "Plant Developmental Biology",
+  "subjectSlug": "plant-developmental-biology",
+  "lectureNumber": 4,
+  "title": "Flower & Embryo Development: Ovule Types, Arabidopsis Embryogenesis & Auxin Patterning",
+  "topicSummary": "Complete vs incomplete flowers, 6 ovule types, endosperm development stages, zygotic embryogenesis in Arabidopsis (octant→globular→heart→torpedo→mature), axial & radial patterning, zygote polarity genes (YDA, GNOM, SSP, WRKY2), PIN/AUX1 auxin flow, and ABCDE quartet.",
+  "sourcePdf": "Plant Developmental Biology 04 _ Class Notes.pdf",
+  "driveViewUrl": "https://drive.google.com/file/d/1iRhc7CqTp4nD1GMkO0o8yA0em61IEpEU/view",
+  "pageCount": 35,
+  "readTimeMin": 16,
+  "partBFocus": [
+    "6 ovule types: Anatropous = most common (80% angiosperms, 180° bend); Amphitropous = horseshoe-shaped embryo sac",
+    "First zygote division is asymmetric/transverse → small Apical cell (embryo proper) + large Basal cell (suspensor)",
+    "Uppermost suspensor cell = Hypophysis (contributes to RAM, QC & columella root cap)",
+    "Radial patterning: Protoderm (epidermis), Ground meristem (cortex/endodermis), Procambium (vascular bundles)"
+  ],
+  "partCFocus": [
+    "Loss-of-function yda mutant fails to elongate → almost symmetrical first division (small BC)",
+    "16-cell auxin transport switch: TAA1/YUC1/YUC4 synthesize apical auxin; PIN7 & PIN1 redirect flow basipetally toward hypophysis",
+    "ABCDE protein quartet composition for all 5 organ identities (SEP always required)"
+  ],
+  "focusTip": "Know the exact fate of the basal cell vs. apical cell AND the exception (hypophysis = uppermost cell of the basal lineage contributes to the root meristem!). That single exception shows up constantly in Part C.",
+  "tldr": [
+    "Complete flowers have all 4 whorls; incomplete flowers lack one (staminate = lacks pistil; pistillate = lacks stamen).",
+    "Six ovule types are distinguished by curvature: Atropous (straight), Hemitropous (90°), Anatropous (180°, 80% angiosperms), Amphitropous (horseshoe embryo sac), Campylotropous (curved body, straight embryo sac), Circinotropous (coiled funicle).",
+    "In Arabidopsis, asymmetric first division yields a small Apical Cell (→ octant → embryo proper) and a large Basal Cell (→ 7–9 cell suspensor, with uppermost cell = hypophysis forming QC/columella).",
+    "Zygote polarity genes include YODA (YDA), GNOM (GN), GROUNDED (GRD), SHORT SUSPENSOR (SSP), WRKY2, and BSK1/2. At 16-cell stage, TAA1/YUC1/4 synthesize auxin and PIN1/PIN7 + AUX1/LAX1 route it basipetally to the hypophysis.",
+    "Embryo stages proceed: Zygote → 2-cell → Octant → Globular (32-cell, axial + radial patterning) → Heart (cotyledons, bilateral symmetry) → Torpedo → Bent cotyledonary / Mature dormant."
+  ],
+  "notesMarkdown": "## 1. Kinds of Flowers & 6 Ovule Types\n\n- **Complete flower:** Has all 4 whorls (sepal, petal, stamen, carpel).\n- **Incomplete flower:** Lacks ≥1 whorl. **Staminate** = pistil absent, stamen present; **Pistillate** = stamen absent, pistil present.\n\n| Ovule Type | Geometry & Key Diagnostic Feature | Examples |\n| :--- | :--- | :--- |\n| **Atropous (Orthotropous)** | Upright; micropyle, chalaza & hilum in a straight line | Betel, *Piper*, *Polygonum*, gymnosperms |\n| **Hemitropous (Hemianatropous)** | Bends **90°** on funiculus; body horizontal | *Ranunculus*, *Primula* |\n| **Anatropous** | Completely inverted **180°**; most common (**80% of angiosperms**) | Malvaceae, Cucurbitaceae, Solanaceae, Compositae |\n| **Amphitropous** | Curvature hits nucellus → **horseshoe-shaped embryo sac** | *Mirabilis*, *Lemna*, *Papaver* (poppy) |\n| **Campylotropous** | Curved ovule body; **embryo sac remains straight** | Leguminosae, Cruciferae (*Capsella*) |\n| **Circinotropous** | Funiculus grows into a full **coil** around ovule | Cactaceae (*Opuntia*) |\n\n---\n\n## 2. Endosperm Development Clarification\n\n- **Endosperm formation begins BEFORE embryo formation** (feeds the developing embryo).\n- Most common type in angiosperms: **Nuclear endosperm** (free-nuclear divisions first; e.g., liquid coconut endosperm). *Exam Note:* One slide briefly listed coconut water under cellular endosperm by typo — scientifically (and per Lecture 03!), **coconut liquid endosperm is free-nuclear**, while the solid white kernel cellularizes later.\n- **Cellular:** *Datura*, *Petunia*, *Balsam*. **Helobial:** *Hydrilla*, *Vallisneria* (1st wall splits micropylar free-nuclear & chalazal cellular chambers).\n\n---\n\n## 3. Zygotic Embryogenesis in *Arabidopsis thaliana* (Dicot)\n\n### Step-by-Step Stages\n1. **First Division (Asymmetric / Horizontal & Unequal):**\n   - **Apical Cell (AC / Terminal cell):** Small → undergoes **2 longitudinal (right-angle) + 1 transverse** division → **8-cell Octant stage** (upper tier UT + lower tier LT = **Embryo Proper**).\n   - **Basal Cell (BC):** Large → divides transversely → **7–9 cell filament (Suspensor)** + large basal **haustorium**. Suspensor pushes embryo into endosperm & delivers nutrients (later undergoes **PCD**).\n   - **Crucial Exception — Hypophysis:** The **uppermost cell of the suspensor (basal lineage)** contributes directly to the **embryo's root meristem (QC + columella root cap)**!\n2. **Globular Stage (32-cell):** Establishes both **Axial** and **Radial** patterning.\n3. **Heart Stage:** Cotyledons emerge via **auxin** maxima → transition from radial to **bilateral symmetry**.\n4. **Torpedo Stage:** Embryonal axis elongates (**epicotyl** above cotyledons; **hypocotyl** below cotyledons).\n5. **Mature / Bent Cotyledonary Stage:** Cells dehydrate (lose H₂O), fold inside the seed coat (from integuments), and enter **dormancy**.\n\n### Axial vs. Radial Patterning\n- **Axial (Shoot–Root Axis):** Apical domain (SAM & cotyledons) → Central domain (parts of cotyledons/hypocotyl/root) → Basal domain / Hypophysis (RAM, **Quiescent Centre**, **columella root cap**).\n- **Radial (Concentric Tissue Layers):**\n  1. **Protoderm** → **Epidermis**\n  2. **Ground meristem** → **Cortex & endodermis**\n  3. **Procambium** → **Vascular bundles (stele)**\n\n---\n\n## 4. Zygote Polarity Genes & Auxin Redistribution\n\n### Genes for First Asymmetric Division & Basal Identity\n- **`yoda` (`yda`):** Drives zygote elongation & basal cell lineage. **`yda` loss-of-function** fails to elongate → **nearly symmetrical 1st division** with normal AC and **smaller BC**.\n- Other core polarity mutants: **`gnom` (`gn`)**, **`grounded` (`grd`)**, **`short suspensor` (`ssp`)**, **`wrky2`**, and **`bsk1 bsk2` double mutant** (brassinosteroid signaling kinases).\n\n### 16-Cell Auxin Switch (Reversing Auxin Flow)\n- **Biosynthesis (apical source):** **`TAA1`** (tryptophan aminotransferase) and **`YUC1` / `YUC4`**.\n- **Efflux carriers (`PIN1–8`):** **`PIN7`** relocalizes to direct auxin **basipetally** (downward); **`PIN1`** builds the new auxin maximum at the **hypophysis & upper suspensor**.\n- **Influx carriers:** Redundant **`AUX1`** and **`LIKE AUX1` (`LAX1`)** reinforce basal auxin accumulation.\n\n---\n\n## 5. ABCDE Quartet Summary\n- **Sepals (A+E):** `AP1 · AP1 · SEP · SEP`\n- **Petals (A+B+E):** `AP1 · SEP · AP3 · PI`\n- **Stamens (B+C+E):** `AP3 · PI · AG · SEP`\n- **Carpels (C+E):** `AG · AG · SEP · SEP`\n- **Ovules (C+D+E):** `SHP1/2 · STK · AG · SEP`\n- **Class D:** *SHATTERPROOF 1/2* (`SHP1/2`) & *SEEDSTICK* (`STK`); **Class E:** *SEPALLATA 1–4* (`SEP`).",
+  "mindmapMarkdown": "# Flower & Embryo Development (Lec 04)\n## Flower & Ovule Types\n- Complete vs Incomplete (Staminate / Pistillate)\n- 6 Ovule Types\n  - Atropous: straight line\n  - Hemitropous: 90° bend\n  - Anatropous: 180° (80% angiosperms)\n  - Amphitropous: horseshoe embryo sac\n  - Campylotropous: curved body, straight sac\n  - Circinotropous: coiled funicle (Opuntia)\n## Arabidopsis Embryogenesis\n- 1st Asymmetric Division\n  - Apical Cell → 2 long + 1 trans → Octant (EP)\n  - Basal Cell → Suspensor (7–9 cells) + Haustorium\n  - Exception: Uppermost suspensor = Hypophysis (QC + columella)\n- Stage Sequence\n  - Zygote → 2-cell → Octant → Globular (32-cell)\n  - Heart (bilateral, auxin) → Torpedo (axis) → Mature dormant\n## Patterning\n- Axial (SAM ↔ RAM)\n- Radial\n  - Protoderm → Epidermis\n  - Ground meristem → Cortex / endodermis\n  - Procambium → Vascular bundles\n## Polarity & Auxin Genes\n- Polarity: YDA, GNOM, GRD, SSP, WRKY2, BSK1/2\n  - yda⁻ → Symmetrical division, small BC\n- 16-cell Auxin Switch\n  - Synthesis: TAA1, YUC1/YUC4\n  - Efflux: PIN7 & PIN1 (basipetal)\n  - Influx: AUX1, LAX1\n## ABCDE Quartet\n- SEP (E) present in all 5 organ quartets\n- D (SHP1/2, STK) specifies ovule",
+  "infographic": {
+    "headline": "Ovules, Embryogenesis & Auxin Patterning",
+    "tagline": "Six ovule geometries and the exact cell-lineage & PIN-auxin roadmap that builds a dicot seedling.",
+    "examWeight": "Very High Yield · Unit 5 · Part B & C",
+    "stats": [
+      {
+        "value": "80%",
+        "label": "Anatropous Ovules",
+        "note": "180° inverted, most common"
+      },
+      {
+        "value": "32-Cell",
+        "label": "Globular Stage",
+        "note": "Axial + radial patterning"
+      },
+      {
+        "value": "7–9 Cells",
+        "label": "Suspensor",
+        "note": "Basal cell lineage + PCD"
+      },
+      {
+        "value": "16-Cell",
+        "label": "Auxin Switch",
+        "note": "TAA1/YUC + PIN1/PIN7"
+      }
+    ],
+    "flowTitle": "Zygotic Embryogenesis Pipeline (Arabidopsis)",
+    "flowSteps": [
+      {
+        "step": "2-Cell",
+        "label": "Asymmetric Split",
+        "detail": "Small Apical cell (EP) + large Basal cell (suspensor). Controlled by YDA.",
+        "highlight": "Horizontal"
+      },
+      {
+        "step": "8-Cell",
+        "label": "Octant Stage",
+        "detail": "2 longitudinal + 1 transverse division; hypophysis forms atop suspensor.",
+        "highlight": "UT + LT"
+      },
+      {
+        "step": "32-Cell",
+        "label": "Globular Stage",
+        "detail": "Establishes axial (SAM–RAM) and radial (protoderm/ground/procambium) layers.",
+        "highlight": "Radial"
+      },
+      {
+        "step": "Heart→Torpedo",
+        "label": "Bilateral & Axis",
+        "detail": "Auxin initiates cotyledons; epicotyl & hypocotyl elongate before dormancy.",
+        "highlight": "Bilateral"
+      }
+    ],
+    "cards": [
+      {
+        "title": "6 Ovule Types (Quick ID)",
+        "accent": "sage",
+        "items": [
+          "Atropous — straight line (Polygonum, gymnosperms)",
+          "Hemitropous — 90° horizontal bend (Ranunculus)",
+          "Anatropous — 180° inverted (80% angiosperms)",
+          "Amphitropous — horseshoe embryo sac (Lemna, poppy)",
+          "Campylotropous — curved body, straight sac (Capsella)",
+          "Circinotropous — coiled funicle (Opuntia)"
+        ]
+      },
+      {
+        "title": "Radial Patterning Layers",
+        "accent": "teal",
+        "items": [
+          "Protoderm → Epidermis (outermost)",
+          "Ground meristem → Cortex & endodermis",
+          "Procambium → Vascular bundles (stele)"
+        ]
+      },
+      {
+        "title": "Polarity & Auxin Genes",
+        "accent": "amber",
+        "items": [
+          "Zygote polarity: YDA, GNOM, GRD, SSP, WRKY2, BSK1/2",
+          "Auxin synthesis (16-cell): TAA1, YUC1, YUC4",
+          "Efflux: PIN7 & PIN1 (basipetal → hypophysis)",
+          "Influx: AUX1 & LAX1 (redundant)"
+        ]
+      },
+      {
+        "title": "Key CSIR Facts",
+        "accent": "rose",
+        "items": [
+          "Endosperm starts BEFORE embryo formation",
+          "Protoderm IS part of root apical meristem (CSIR-NET PYQ)",
+          "Most common endosperm type: Nuclear",
+          "Seed coat develops from integuments"
+        ]
+      }
+    ],
+    "mnemonic": {
+      "title": "Memory Hook · Radial Tissues",
+      "formula": "P · G · P  →  E · C · V",
+      "meaning": "Protoderm → Epidermis | Ground meristem → Cortex | Procambium → Vascular."
+    },
+    "examTraps": [
+      "Lecture 04 slide 10 lists 'coconut water' under cellular endosperm by typo — coconut water (liquid) is FREE-NUCLEAR endosperm (correct on Lec 03 slide 14!).",
+      "Most of the mature embryo comes from the APICAL cell — the basal cell forms the suspensor (only its uppermost hypophysis contributes to QC/columella).",
+      "yda loss-of-function produces a symmetrical first division with a smaller basal cell."
+    ]
+  },
+  "recallQuiz": [
+    {
+      "part": "C",
+      "question": "What happens in a homozygous loss-of-function yoda (yda) mutant zygote in Arabidopsis?",
+      "options": [
+        "It produces two suspensors and no embryo proper",
+        "It fails to elongate and shows an almost symmetrical first division with a smaller basal cell",
+        "It skips the globular stage directly into torpedo stage",
+        "It loses all Class E SEPALLATA expression"
+      ],
+      "answerIndex": 1,
+      "explanation": "YDA drives zygote elongation and basal cell identity; loss-of-function causes symmetric division with normal AC and a smaller BC."
+    },
+    {
+      "part": "B",
+      "question": "Which ovule type features a horseshoe-shaped embryo sac?",
+      "options": [
+        "Anatropous",
+        "Atropous",
+        "Amphitropous",
+        "Hemitropous"
+      ],
+      "answerIndex": 2,
+      "explanation": "Amphitropous ovules curve into the nucellus itself, bending the embryo sac into a horseshoe shape (e.g., Mirabilis, Lemna, Papaver)."
+    }
+  ]
+}

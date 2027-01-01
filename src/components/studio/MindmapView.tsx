@@ -37,7 +37,7 @@ export function MindmapView({ chapter, theme, isReviewed, onMarkReviewed }: Mind
         spacingHorizontal: 92,
         spacingVertical: 8,
         paddingX: 16,
-        color: (node) => palette[node.state.depth % palette.length],
+        color: (node: { state: { depth: number } }) => palette[node.state.depth % palette.length],
       },
       root,
     );

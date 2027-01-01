@@ -1,0 +1,162 @@
+{
+  "id": "plant-developmental-biology-05",
+  "subject": "Plant Developmental Biology",
+  "subjectSlug": "plant-developmental-biology",
+  "lectureNumber": 5,
+  "title": "DPP Doubt Session & High-Yield CSIR-NET PYQ Synthesis",
+  "topicSummary": "Worked DPP & CSIR-NET PYQs covering SCARECROW (SCR) in RAM, DUO1 in generative cell mitosis, torpedo-stage adaxial/abaxial emergence, FERONIA pollen-tube reception, AP2 non-MADS exception (CSIR 2020), agamous mutants, LFY, and suspensor PCD.",
+  "sourcePdf": "Plant Developmental Biology 05 _ Class Notes.pdf",
+  "driveViewUrl": "https://drive.google.com/file/d/1ajv0L3Pg8xVhazdshdny_0ikmggAhRFV/view",
+  "pageCount": 21,
+  "readTimeMin": 10,
+  "partBFocus": [
+    "CSIR-NET 2020: AP2 (APETALA2) is the ONLY classic ABC gene that does NOT encode a MADS-box domain!",
+    "SCARECROW (SCR) controls RAM quiescent centre (QC) & radial patterning (no effect on SAM)",
+    "DUO1 regulates generative cell mitosis → 2 haploid male gametes",
+    "Adaxial/abaxial distinction in cotyledons first becomes visible at the TORPEDO stage"
+  ],
+  "partCFocus": [
+    "Pollen tube reception: synergids release LUREs + express FERONIA receptor kinase (NOT the egg cell guiding via diffusible signals!)",
+    "Multi-statement elimination on double fertilization (both synergids do NOT fuse with gametes; angiosperms only)",
+    "Seed development truths: endosperm precedes embryo, seed coat = integuments, suspensor undergoes PCD"
+  ],
+  "focusTip": "Treat this lecture as your final Plant Dev Bio exam drill! Notice how CSIR repeats the same 4 traps: AP2 (non-MADS), FERONIA (on synergids), TORPEDO (cotyledon polarity visible), and suspensor PCD.",
+  "tldr": [
+    "SCARECROW (SCR) acts exclusively in the Root Apical Meristem (RAM) for QC identity & radial patterning — no effect on SAM.",
+    "DUO1 is required for the generative cell to undergo mitosis into two sperm (male gametes).",
+    "FERONIA receptor kinase on synergids mediates pollen tube reception and rupture; LURE peptides from synergids (NOT egg cell) guide the tube.",
+    "AP2 is the famous NON-MADS-box exception among ABC floral homeotic genes (CSIR-NET 2020).",
+    "Cotyledon adaxial–abaxial polarity becomes visibly distinct at the torpedo stage; during seed maturation the suspensor undergoes programmed cell death (PCD)."
+  ],
+  "notesMarkdown": "## 1. High-Yield DPP Concept Spotlights\n\n### A. SCARECROW (`SCR`) Protein — RAM Only\n- Essential for **Root Apical Meristem (RAM)** **quiescent centre (QC)** maintenance and **radial patterning** (cortex/endodermis separation).\n- **Exam point:** `SCR` has **no effect on SAM**.\n\n### B. `DUO1` — Male Gamete Formation\n- Acts in the **generative cell** to drive the mitotic division yielding **two male gametes (sperm cells)**.\n- In a **`duo1` mutant**, generative cell mitosis fails → pollen remains arrested with **no twin sperm cells**.\n\n### C. Embryo Domain Recap\n- **Apical Domain (AD) + Central Domain (CD)** → Cotyledons / shoot regions.\n- **Hypophysis → Basal Domain** → RAM, **Quiescent Centre (QC)**, and **columella root cap**.\n\n---\n\n## 2. Solved CSIR-NET PYQ Rapid-Fire Table\n\n| PYQ Topic | Exact Correct Answer | Trap Statement Eliminated |\n| :--- | :--- | :--- |\n| **Cotyledon adaxial/abaxial visible stage** | **Torpedo stage** | Not globular, zygotic, or mature |\n| **Pollen tube guidance & reception** | **LUREs** (synergids) + **FERONIA** receptor kinase + male gamete release on rupture | Egg cell does **NOT** guide pollen tube via diffusible signals |\n| **Petal development gene combo** | **AP3 + PI + AP1** (`A + B + E`) | `AP1 + AP2` makes only sepals |\n| **Non-MADS-box floral gene (CSIR-NET 2020)** | **AP2 (*APETALA2*)** | AP1, AP3, PI, AG **all** have MADS-box domains! |\n| **Double fertilization** | Male + egg → zygote; 2nd male + central cell → PEN | Both synergids do **NOT** fuse; **NOT** unique to gymnosperms |\n| **`AGAMOUS` (`AG`) loss-of-function** | **Stamens & carpels replaced by petals & sepals** (`S–P–P–S`) | Does not lose sepals or turn petals into sepals |\n| **`LEAFY` (`LFY`) role** | Promotes **floral meristem identity** | Does not maintain vegetative SAM |\n| **Dicot embryogenesis** | Asymmetric division → AC + BC; suspensor = basal lineage; AC = embryo proper | Basal cell does **NOT** form most of mature embryo |\n| **Class C function** | **Stamen & carpel** development | Not ovule-only or sepal/petal |\n| **Seed & embryo sequence** | Endosperm precedes embryo; seed coat = integuments; **suspensor undergoes PCD** | Embryo development does **NOT** precede double fertilization |\n\n---\n\n## 3. Master ABCDE Quick-Check Recap\n- **Sepal:** `A + E`\n- **Petal:** `A + B + E`\n- **Stamen:** `B + C + E`\n- **Carpel:** `C + E`\n- **Ovule:** `C + D + E`",
+  "mindmapMarkdown": "# DPP Doubt Session & PYQs (Lec 05)\n## DPP Spotlights\n- SCARECROW (SCR)\n  - RAM only (no SAM effect)\n  - QC + Radial patterning\n- DUO1\n  - Generative cell mitosis → 2 male gametes\n  - Mutant fails to divide\n## Pollen Tube Signaling\n- LURE peptides (from synergids)\n- FERONIA receptor kinase (reception)\n- Rupture releases 2 male gametes\n- Trap: Egg cell does NOT guide tube\n## Floral Genetics PYQs\n- AP2 = NO MADS-box domain (CSIR 2020)\n- AP1, AP3, PI, AG = MADS-box present\n- LFY = Floral meristem identity\n- AG mutant = Sepal-Petal-Petal-Sepal\n- Petal requires AP1 + AP3 + PI (+ SEP)\n## Embryo & Seed PYQs\n- Adaxial/abaxial cotyledons visible: Torpedo stage\n- Endosperm develops BEFORE embryo\n- Seed coat derives from integuments\n- Suspensor undergoes PCD",
+  "infographic": {
+    "headline": "Plant Dev Bio · Master PYQ Cheat Sheet",
+    "tagline": "Every high-frequency CSIR-NET trap from Lectures 01–04 distilled into one last-minute revision card.",
+    "examWeight": "Exam Drill · Direct CSIR-NET PYQs",
+    "stats": [
+      {
+        "value": "AP2",
+        "label": "Non-MADS Gene",
+        "note": "CSIR-NET 2020 favorite"
+      },
+      {
+        "value": "SCR",
+        "label": "RAM Only",
+        "note": "QC + radial patterning"
+      },
+      {
+        "value": "Torpedo",
+        "label": "Leaf Polarity Seen",
+        "note": "Cotyledon ad/abaxial"
+      },
+      {
+        "value": "PCD",
+        "label": "Suspensor Fate",
+        "note": "Programmed cell death"
+      }
+    ],
+    "flowTitle": "Pollen Tube Reception & Double Fertilization Signals",
+    "flowSteps": [
+      {
+        "step": "1 · Guidance",
+        "label": "LURE Peptides",
+        "detail": "Released by synergids (NOT the egg cell) to attract the growing pollen tube.",
+        "highlight": "Synergid"
+      },
+      {
+        "step": "2 · Reception",
+        "label": "FERONIA Kinase",
+        "detail": "Receptor-like kinase on synergid membrane detects arriving pollen tube.",
+        "highlight": "Synergid"
+      },
+      {
+        "step": "3 · Rupture",
+        "label": "Gamete Release",
+        "detail": "Tube ruptures inside embryo sac, releasing both haploid male gametes.",
+        "highlight": "2 Sperm"
+      },
+      {
+        "step": "4 · Fusion",
+        "label": "2n + 3n",
+        "detail": "Egg + male → zygote (2n); central cell + male → PEN (3n).",
+        "highlight": "Angiosperms"
+      }
+    ],
+    "cards": [
+      {
+        "title": "MADS-Box Exception (2020 PYQ)",
+        "accent": "rose",
+        "items": [
+          "AP2 (Class A) → NO MADS-box domain!",
+          "AP1 (Class A) → MADS-box present",
+          "AP3 & PI (Class B) → MADS-box present",
+          "AG (Class C) → MADS-box present"
+        ]
+      },
+      {
+        "title": "DPP Key Regulators",
+        "accent": "teal",
+        "items": [
+          "SCARECROW (SCR) → RAM QC + radial patterning (no SAM effect)",
+          "DUO1 → Generative cell mitosis into 2 male gametes",
+          "LEAFY (LFY) → Promotes floral meristem identity"
+        ]
+      },
+      {
+        "title": "Seed Maturation Truths",
+        "accent": "sage",
+        "items": [
+          "Endosperm starts developing BEFORE the embryo",
+          "Seed coat originates from ovule integuments",
+          "Suspensor undergoes programmed cell death (PCD)"
+        ]
+      },
+      {
+        "title": "ABCDE Recap",
+        "accent": "amber",
+        "items": [
+          "Sepal: A+E · Petal: A+B+E (AP1 + AP3 + PI + SEP)",
+          "Stamen: B+C+E · Carpel: C+E",
+          "Ovule: C+D+E · ag⁻ mutant: S–P–P–S"
+        ]
+      }
+    ],
+    "mnemonic": {
+      "title": "Memory Hook · Non-MADS ABC Gene",
+      "formula": "Only AP2 is the Rebel!",
+      "meaning": "Every classic ABC homeotic gene (AP1, AP3, PI, AG) has a MADS-box domain EXCEPT AP2."
+    },
+    "examTraps": [
+      "FERONIA & LUREs both operate on SYNERGIDS — reject any option claiming the egg cell sends diffusible attractants.",
+      "Cotyledon adaxial–abaxial tissue distinction first appears at the TORPEDO stage.",
+      "Both synergids do NOT fuse with male gametes — one male fuses with the egg, the second with the central cell."
+    ]
+  },
+  "recallQuiz": [
+    {
+      "part": "B",
+      "question": "CSIR-NET 2020: Which plant floral homeotic gene does NOT encode a MADS-domain transcription factor?",
+      "options": [
+        "AP2",
+        "AP1",
+        "AP3 / PI",
+        "AG"
+      ],
+      "answerIndex": 0,
+      "explanation": "APETALA2 (AP2) belongs to the AP2/ERF family and is the classic non-MADS-box exception among ABC genes."
+    },
+    {
+      "part": "C",
+      "question": "Which combination of statements regarding pollen tube guidance and fertilization is TRUE?",
+      "options": [
+        "Synergids release LUREs; FERONIA mediates reception; pollen tube releases 2 male gametes on rupture",
+        "The egg cell guides the pollen tube via diffusible signals; both synergids fuse with sperm",
+        "Double fertilization is unique to gymnosperms",
+        "Embryo development precedes double fertilization"
+      ],
+      "answerIndex": 0,
+      "explanation": "Synergids release LURE attractants and host FERONIA receptor kinase for tube reception before rupture releases both male gametes."
+    }
+  ]
+}

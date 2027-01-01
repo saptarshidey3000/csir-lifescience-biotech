@@ -1,0 +1,207 @@
+{
+  "id": "plant-developmental-biology-01",
+  "subject": "Plant Developmental Biology",
+  "subjectSlug": "plant-developmental-biology",
+  "lectureNumber": 1,
+  "title": "Organization of Shoot & Root Apical Meristem (SAM & RAM)",
+  "topicSummary": "Meristem stem-cell properties, classical SAM/RAM theories (Apical Cell, Histogen, Tunica-Corpus, Mantle-Core, Korper-Kappe), WUS-CLV3 feedback loop, STM, cytokinin activation, leaf axes, and intro to anther development.",
+  "sourcePdf": "Plant Developmental Biology 01  Class Notes.pdf",
+  "driveViewUrl": "https://drive.google.com/file/d/18y4IUgGOZ7lL05u16WaYqJQvdtEU1HMo/view",
+  "pageCount": 33,
+  "readTimeMin": 14,
+  "partBFocus": [
+    "Scientist + theory matching (Hanstein Histogen, Schmidt Tunica-Corpus, Dermen L1–L3, Schuepp Korper-Kappe)",
+    "Homeobox = 180 bp DNA sequence encoding a 60 amino-acid homeodomain",
+    "CLV1 (LRR-receptor kinase), CLV2 (lacks kinase domain), CLV3 (small peptide ligand)",
+    "4 anther wall layers: Epidermis → Endothecium (dehiscence) → Middle layers (3–4) → Tapetum (nourishment)"
+  ],
+  "partCFocus": [
+    "Epistasis logic of WUS–CLV1/CLV3 single, double, and overexpression mutants (CSIR-PYQ)",
+    "Why CLV3 overexpression in a clv1 mutant still gives a BIGGER SAM (CLV3 acts through CLV1)",
+    "How cytokinin type-B ARRs bind directly to the WUS promoter for de novo axillary meristem initiation"
+  ],
+  "focusTip": "Master the double-mutant WUS/CLV table (especially clv1 + clv3 overexpression!) — it is a classic 4-mark Part C epistasis question. Also memorize the 5 SAM theories with years and exceptions.",
+  "tldr": [
+    "Apical meristems (SAM & RAM) house undifferentiated, self-renewing stem cells that continually divide to produce differentiated plant tissues.",
+    "Five classical theories explain SAM organization (Apical Cell, Histogen, Tunica-Corpus, Mantle-Core, Tunica/Dermen L1–L3) and Korper-Kappe explains RAM T-divisions.",
+    "SAM size is tightly buffered by the WUS–CLV negative feedback loop: WUS (organizing center) promotes stem-cell fate and CLV3, while CLV3 binds CLV1/CLV2 to repress WUS.",
+    "STM (KNOX family) keeps stem cells undifferentiated; cytokinin signaling (type-B ARRs) directly activates the WUS promoter during axillary meristem formation.",
+    "Introduction to angiosperm anther wall (derived from 1° parietal cells: epidermis, endothecium, middle layers, tapetum) and microsporogenesis (MMC 2n → meiosis → haploid microspore tetrad)."
+  ],
+  "notesMarkdown": "## 1. Apical Meristems & Stem-Cell Plasticity\n\nPlant apical meristems occur at the growing tips as the **Shoot Apical Meristem (SAM)** and **Root Apical Meristem (RAM)**. They act as a persistent **stem cell niche** with two defining properties:\n- **Self-renewal** (maintains the undifferentiated meristem pool)\n- **Cell division** (produces daughter cells that later differentiate and lose division capacity while acquiring specialized function)\n\nKey cellular state transitions:\n- **Differentiation:** Meristematic daughter cell → specialized non-dividing cell.\n- **Dedifferentiation:** Differentiated cell regains meristematic, dividing capacity.\n- **Redifferentiation:** Dedifferentiated meristematic cell specializes again into a functional tissue.\n\n---\n\n## 2. Classical Theories of SAM & RAM Organization\n\n| Theory | Scientists & Year | Core Idea | Key Example / Why Discarded |\n| :--- | :--- | :--- | :--- |\n| **Apical Cell Theory** | Nageli & Hofmeister (1878) | A single apical cell is the structural & functional unit giving rise to all cells. | Valid in **brown algae, bryophytes, pteridophytes**; discarded for angiosperms & gymnosperms (group of initials). |\n| **Histogen Theory** | Hanstein (1868–1870) | Three concentric layers (**histogens**): **Dermatogen** (epidermis), **Periblem** (cortex), **Plerome** (stele & pith). | More applicable to **root apex**; discarded for shoots because angiosperms/gymnosperms lack sharply distinct layers. |\n| **Tunica-Corpus Theory** | Schmidt (1924) | Based on **plane of cell division**: **Tunica** (outer, anticlinal division, single-layered → epidermis) and **Corpus** (inner, all planes → cortex & vascular tissue). | Discarded as universal rule because **gymnosperms** lack Tunica-Corpus layering. |\n| **Mantle-Core Hypothesis** | Popham & Chan (1950) | Extension of Tunica-Corpus dividing zones by position rather than division plane: outer **Mantle** surrounds inner **Core**. | Descriptive zonation model for shoot apices. |\n| **Histogen Layer Theory (L1–L3)** | Dermen (1947) | Three clonally independent layers: **L1** (outer tunica → epidermis), **L2** (inner tunica → cortex/subepidermis), **L3** (corpus → pith & vascular system). | Each layer retains its own stem cells and contributes to stem & lateral organs. |\n| **Korper-Kappe Theory (RAM)** | Schuepp (1917) | Based on **T-divisions** in root apex: outer **Kappe** (cap region, upright T) and inner **Korper** (body/core, inverted T). | Explains root cap vs. central root tissue orientation around the **quiescent centre (QC)**. |\n\n**Modern Functional Zonation of SAM:**\n- **Central / Core Zone:** Slow-dividing stem cells (L1, L2, L3 overlap).\n- **Peripheral Zone (PZ):** Actively dividing cells forming **leaf primordia** and lateral organs.\n- **Medullary / Rib Zone:** Forms central stem pith/internal tissues.\n\n**Stele Cross-Section (Inside → Out):** Pith (parenchyma) & vascular tissue (xylem/phloem) → Pericycle → Cortex (cortical cells) → Epidermis.\n\n---\n\n## 3. Genetic Control of SAM (*Arabidopsis thaliana*)\n\n### Homeobox Genes (Master Regulators)\n- Contain a conserved **180 bp DNA sequence** called the **homeobox**.\n- Encodes a **60 amino-acid** DNA-binding protein motif called the **homeodomain** (functions as a transcription factor).\n\n### Core SAM Regulators\n1. **STM (*SHOOT MERISTEMLESS*):** Member of the **KNOX** family; keeps stem cells in an **undifferentiated state**.\n2. **WUS (*WUSCHEL*):** Homeobox transcription factor expressed in the **Organizing Center (OC)**; promotes stem-cell fate and activates `CLV3` expression.\n3. **CLAVATA (*CLV1, CLV2, CLV3*):** Restricts `WUS` expression to maintain proper SAM size:\n   - **CLV1:** Leucine-Rich Repeat Receptor Kinase (**LRR-RK**)\n   - **CLV2:** Receptor protein **lacking a kinase domain**\n   - **CLV3:** Encodes a **small secreted peptide ligand** that binds the CLV1/CLV2 receptor complex\n\n### The WUS–CLV3 Negative Feedback Loop\n```text\nOrganizing Center (WUS)  ───(+)───▶  CLV3 gene → mRNA → peptide ligand\n          ▲                                         │\n          │                                   binds CLV1/CLV2\n          └───────────────(⊣ repression)────────────┘\n```\n- **Balance:** `WUS` positively maintains stem cells and turns on `CLV3`; `CLV3` signals back through `CLV1/CLV2` to negatively repress `WUS`, locking SAM size in homeostasis.\n- **Cytokinin Connection:** Cytokinin signaling precedes *de novo* `WUS` activation in leaf axils (axillary meristem initiation). **Type-B Arabidopsis Response Regulators (ARRs)** directly bind the **`WUS` promoter** to activate transcription.\n\n---\n\n## 4. CSIR-PYQ Logic: CLV–WUS Epistasis Table\n\n| Genotype / Manipulation | Observed SAM Size | Genetic Deduction |\n| :--- | :--- | :--- |\n| `clv1⁻` loss-of-function | **Bigger SAM** | CLV1 restricts SAM size |\n| `clv3⁻` loss-of-function | **Bigger SAM** | CLV3 restricts SAM size |\n| `wus⁻` loss-of-function | **Smaller SAM** | WUS promotes SAM size |\n| `clv1⁻ wus⁻` double mutant | **Smaller SAM** | **WUS is epistatic** (downstream) to CLV1 |\n| `clv3⁻ wus⁻` double mutant | **Smaller SAM** | **WUS is epistatic** (downstream) to CLV3 |\n| `clv1⁻ clv3⁻` double mutant | **Bigger SAM** | Same pathway (non-additive enlargement) |\n| `CLV3` overexpression | **Smaller SAM** | Excess ligand represses WUS |\n| `CLV3` OE in **`clv1⁻`** background | **Bigger SAM** | **CLV3 requires functional CLV1** to repress WUS! |\n\n> **Correct Genetic Pathway:** `CLV3 → CLV1/CLV2 ⊣ WUS → SAM size`\n\n---\n\n## 5. Leaf Axes & Intro to Angiosperm Reproduction\n\n### Leaf Developmental Axes\n- **Adaxial** = Upper / Dorsal surface (faces the SAM)\n- **Abaxial** = Lower / Ventral surface (faces away from SAM)\n- **Proximal → Distal:** Base (petiole) → Tip of leaf blade\n- **Medial → Lateral:** Midrib → Leaf margins\n\n### Floral Whorls & Anther Structure (Intro)\n- **Four whorls (outside → inside):** Calyx (sepals) → Corolla (petals) → Androecium (stamens = anther + filament) → Gynoecium (carpel/pistil).\n- A typical angiosperm anther is **bilobed and dithecous** with 4 microsporangia (pollen chambers) joined by a **connective**.\n- **Primary archesporial initials** enlarge and divide into:\n  1. **1° Parietal cells → 4 anther wall layers (outside → inside):**\n     - **Epidermis** (outermost protective layer)\n     - **Endothecium** (hygroscopic/cellulosic; absorbs water → **dehiscence of anther**)\n     - **Middle layers** (3–4 layers thick)\n     - **Tapetum** (innermost **nursing layer**; nourishes developing sporogenous cells, MMCs & microspores)\n  2. **1° Sporogenous cells (2n)** → *mitosis* → **Microspore Mother Cells / MMCs (2n)** → *meiosis* → **Microspore tetrad (n)** = pollen grains (male gametophyte).",
+  "mindmapMarkdown": "# SAM & RAM Organization (Lec 01)\n## Apical Meristem Basics\n- Self-renewing stem-cell niche\n- Division → Daughter → Differentiated cell\n- Plasticity\n  - Differentiation\n  - Dedifferentiation\n  - Redifferentiation\n## Classical SAM Theories\n- Apical Cell (Nageli & Hofmeister, 1878)\n  - Single apical cell\n  - Brown algae, bryophytes, pteridophytes\n- Histogen (Hanstein, 1868–1870)\n  - Dermatogen → Epidermis\n  - Periblem → Cortex\n  - Plerome → Stele & Pith\n- Tunica-Corpus (Schmidt, 1924)\n  - Tunica: Anticlinal → Epidermis\n  - Corpus: All planes → Cortex/Vascular\n  - Fails in Gymnosperms\n- Mantle-Core (Popham & Chan, 1950)\n  - Position-based outer Mantle & inner Core\n- Histogen Layer L1–L3 (Dermen, 1947)\n  - L1 Epidermis, L2 Cortex, L3 Pith/Vascular\n## RAM Organization\n- Korper-Kappe (Schuepp, 1917)\n  - T-divisions around Quiescent Centre\n  - Kappe: Outer cap (upright T)\n  - Korper: Inner body (inverted T)\n## WUS–CLV Feedback Loop\n- Homeobox: 180 bp DNA → 60 aa Homeodomain\n- STM (KNOX family): Keeps stem cells undifferentiated\n- WUS (Organizing Center): Promotes stem cell fate + activates CLV3\n- CLAVATA complex\n  - CLV3: Small peptide ligand\n  - CLV1: LRR receptor kinase\n  - CLV2: Receptor lacking kinase domain\n- Cytokinin link: Type-B ARRs bind WUS promoter\n- Pathway: CLV3 → CLV1/2 ⊣ WUS → SAM size\n## Anther Development Intro\n- 1° Parietal → Wall layers\n  - Epidermis\n  - Endothecium (dehiscence)\n  - Middle layers (3–4)\n  - Tapetum (nutrition)\n- 1° Sporogenous (2n) → MMC (2n) → Meiosis → Tetrad (n)",
+  "infographic": {
+    "headline": "Shoot & Root Apical Meristems",
+    "tagline": "From classical histogen theories to the WUS–CLV3 genetic loop that keeps plant stem cells balanced.",
+    "examWeight": "High Yield · Unit 5 · Part B & C",
+    "stats": [
+      {
+        "value": "180 bp",
+        "label": "Homeobox DNA",
+        "note": "Conserved motif"
+      },
+      {
+        "value": "60 aa",
+        "label": "Homeodomain",
+        "note": "DNA-binding TF"
+      },
+      {
+        "value": "L1–L3",
+        "label": "Dermen Layers",
+        "note": "Independent stem cells"
+      },
+      {
+        "value": "4 Layers",
+        "label": "Anther Wall",
+        "note": "From 1° parietal cells"
+      }
+    ],
+    "flowTitle": "The WUS–CLV3 Negative Feedback Loop",
+    "flowSteps": [
+      {
+        "step": "Step 1",
+        "label": "WUS in OC",
+        "detail": "Homeobox TF expressed in the organizing center drives stem-cell identity.",
+        "highlight": "Promotes SAM"
+      },
+      {
+        "step": "Step 2",
+        "label": "CLV3 Activation",
+        "detail": "WUS induces transcription of CLV3 in overlying stem cells.",
+        "highlight": "Peptide ligand"
+      },
+      {
+        "step": "Step 3",
+        "label": "CLV1/CLV2 Binding",
+        "detail": "CLV3 peptide binds CLV1 (LRR-RK) & CLV2 (no kinase domain).",
+        "highlight": "Signal relay"
+      },
+      {
+        "step": "Step 4",
+        "label": "WUS Repression",
+        "detail": "Downstream signal represses WUS so SAM size stays constant.",
+        "highlight": "Negative feedback"
+      }
+    ],
+    "cards": [
+      {
+        "title": "SAM Theories Rapid Recall",
+        "accent": "sage",
+        "items": [
+          "Apical Cell (1878) — Nageli & Hofmeister (single cell; bryophytes/pteridophytes)",
+          "Histogen (1868–70) — Hanstein (Dermatogen, Periblem, Plerome)",
+          "Tunica-Corpus (1924) — Schmidt (plane of division; fails in gymnosperms)",
+          "Mantle-Core (1950) — Popham & Chan (outer vs inner position)",
+          "L1–L3 Layers (1947) — Dermen (epidermis, cortex, stele)"
+        ]
+      },
+      {
+        "title": "Anther Wall Layers (Outside → In)",
+        "accent": "teal",
+        "items": [
+          "Epidermis — outermost single protective layer",
+          "Endothecium — hygroscopic cellulose; triggers anther dehiscence",
+          "Middle layers — 3–4 cell layers thick",
+          "Tapetum — innermost nursing layer supplying nutrition to MMCs"
+        ]
+      },
+      {
+        "title": "Key Mutant Phenotypes",
+        "accent": "amber",
+        "items": [
+          "wus⁻ → Smaller / arrested SAM",
+          "clv1⁻ or clv3⁻ → Enlarged (bigger) SAM",
+          "clv1⁻ wus⁻ → Smaller SAM (WUS is downstream)",
+          "CLV3 OE in clv1⁻ → Bigger SAM (needs CLV1!)"
+        ]
+      },
+      {
+        "title": "Leaf Axes Cheat Sheet",
+        "accent": "rose",
+        "items": [
+          "Adaxial = Upper / Dorsal (closest to SAM)",
+          "Abaxial = Lower / Ventral",
+          "Proximal = Petiole base · Distal = Blade tip",
+          "Medial = Midrib · Lateral = Margins"
+        ]
+      }
+    ],
+    "comparison": {
+      "title": "CLV Complex Subunits",
+      "headers": [
+        "Gene",
+        "Protein Type",
+        "Key Feature",
+        "Loss-of-Function"
+      ],
+      "rows": [
+        [
+          "CLV1",
+          "LRR Receptor Kinase",
+          "Transmembrane kinase domain",
+          "Bigger SAM"
+        ],
+        [
+          "CLV2",
+          "LRR Receptor Protein",
+          "Lacks kinase domain",
+          "Bigger SAM"
+        ],
+        [
+          "CLV3",
+          "Small Peptide Ligand",
+          "Secreted; binds CLV1/CLV2",
+          "Bigger SAM"
+        ]
+      ]
+    },
+    "mnemonic": {
+      "title": "Memory Hook · Anther Wall",
+      "formula": "E → E → M → T",
+      "meaning": "Epidermis (outer) → Endothecium (dehiscence) → Middle layers (3–4) → Tapetum (feeds pollen)."
+    },
+    "examTraps": [
+      "CLV3 overexpression does NOT shrink the SAM if CLV1 is mutated — it gives a BIGGER SAM because CLV3 acts upstream of CLV1.",
+      "CLV2 lacks a kinase domain (only CLV1 is an LRR receptor kinase).",
+      "Korper-Kappe (Schuepp, 1917) applies to RAM (inverted T in inner Korper), NOT SAM."
+    ]
+  },
+  "recallQuiz": [
+    {
+      "part": "C",
+      "question": "Overexpression of CLV3 in a loss-of-function clv1 mutant background results in a bigger SAM. What does this prove?",
+      "options": [
+        "CLV1 acts upstream of CLV3",
+        "CLV3 requires CLV1 to repress WUS",
+        "WUS activates CLV1 independently of CLV3",
+        "CLV3 promotes SAM enlargement directly"
+      ],
+      "answerIndex": 1,
+      "explanation": "Because excess CLV3 ligand cannot rescue loss of CLV1, CLV3 acts upstream of CLV1 in the pathway CLV3 → CLV1 ⊣ WUS → SAM size."
+    },
+    {
+      "part": "B",
+      "question": "Which protein in the Arabidopsis CLAVATA complex lacks a kinase domain?",
+      "options": [
+        "CLV1",
+        "CLV2",
+        "WUS",
+        "STM"
+      ],
+      "answerIndex": 1,
+      "explanation": "CLV1 is an LRR receptor kinase, CLV3 is a small peptide ligand, and CLV2 is a receptor protein lacking a kinase domain."
+    },
+    {
+      "part": "B",
+      "question": "A conserved 180 bp homeobox DNA sequence encodes a homeodomain of how many amino acids?",
+      "options": [
+        "30 aa",
+        "60 aa",
+        "90 aa",
+        "180 aa"
+      ],
+      "answerIndex": 1,
+      "explanation": "180 nucleotides = 60 codons = a 60 amino-acid DNA-binding homeodomain."
+    }
+  ]
+}

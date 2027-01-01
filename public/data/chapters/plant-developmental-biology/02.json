@@ -1,0 +1,163 @@
+{
+  "id": "plant-developmental-biology-02",
+  "subject": "Plant Developmental Biology",
+  "subjectSlug": "plant-developmental-biology",
+  "lectureNumber": 2,
+  "title": "Sexual Reproduction in Flowering Plants: Part-01 (Leaf Polarity, Pollen & Embryo Sac)",
+  "topicSummary": "Adaxial–abaxial leaf polarity genes (HD-ZIPIII, AS1/AS2, KAN, YABBY, ARF3/4, miR165/166, ta-siR ARF), microsporogenesis, microgametogenesis, pollination types, chasmogamous vs cleistogamous flowers, and monosporic 7-celled/8-nucleate embryo sac.",
+  "sourcePdf": "Plant Developmental Biology 02 _ Class Notes.pdf",
+  "driveViewUrl": "https://drive.google.com/file/d/1oWoNJO3UI3hWtEI4ZBr94MuRai5p-FSb/view",
+  "pageCount": 31,
+  "readTimeMin": 13,
+  "partBFocus": [
+    "Exine = sporopollenin (hard, resistant); Intine = pectocellulose (thin, continuous)",
+    "Pollen grains are generally released at the 2-celled stage (large vegetative + small generative cell)",
+    "Mature Polygonum-type embryo sac is 7-celled, 8-nucleate (monosporic; 3 mitotic divisions)",
+    "Viola, Oxalis, and Commelina produce BOTH chasmogamous and cleistogamous flowers"
+  ],
+  "partCFocus": [
+    "Mutual antagonism between adaxial (HD-ZIPIII, AS1/PHAN, AS2) and abaxial (KAN, YAB/FIL, ETT/ARF3–4)",
+    "Small RNA restriction: miR165/166 cleaves HD-ZIPIII mRNA on the abaxial side; ta-siR ARF degrades ARF3/4 on the adaxial side",
+    "Why miR166 does NOT degrade KANADI mRNA (CSIR-PYQ Q.105 trap!)"
+  ],
+  "focusTip": "Memorize the exact direction of both small RNAs: miR165/166 destroys HD-ZIPIII (adaxial factor) in the ABAXIAL zone, while ta-siR ARF destroys ETT/ARF4 (abaxial factor) in the ADAXIAL zone.",
+  "tldr": [
+    "Leaf adaxial (upper/dorsal) identity is specified by HD-ZIPIII (PHB, PHV, REV), AS2, and PHAN/AS1; abaxial (lower/ventral) identity by YABBY (FIL, YAB2/3/5), KANADI (KAN1–3), and ARF3(ETT)/ARF4.",
+    "Small RNAs sharpen the leaf boundary: miR165/166 cleaves HD-ZIPIII in the abaxial side; ta-siR ARF degrades ETT/ARF4 in the adaxial side.",
+    "Microsporogenesis produces haploid pollen grains with hard sporopollenin exine (germ pores lack sporopollenin) and thin pectocellulosic intine; usually shed at the 2-celled stage.",
+    "Pollination divides into autogamy, geitonogamy (same plant, different flower), and xenogamy (cross-pollination); insects account for ~80% of biotic pollination.",
+    "Megasporogenesis produces 4 megaspores where 3 degenerate and 1 functional megaspore undergoes 3 mitotic divisions → 7-celled, 8-nucleate embryo sac."
+  ],
+  "notesMarkdown": "## 1. Adaxial–Abaxial Leaf Polarity Genetics (*Arabidopsis*)\n\nFive transcription-factor families establish upper (**adaxial / dorsal**) vs. lower (**abaxial / ventral**) leaf polarity:\n\n| Side / Domain | Key Genes / Families | Molecular Role |\n| :--- | :--- | :--- |\n| **Adaxial (Upper / Dorsal)** | **HD-ZIPIII** (*PHB, PHV, REV*), **AS2**, **PHAN / AS1 / RS2** (MYB TF) | Specify dorsal surface. **PHAN/AS1/RS2** represses `KNOX1` in leaf primordia to separate shoot & leaf identity; binds **AS2** to coordinate adaxial fate. |\n| **Abaxial (Lower / Ventral)** | **YABBY** (*FIL, YAB2, YAB3, YAB5*), **KANADI** (*KAN1, KAN2, KAN3*), **ETT/ARF3 & ARF4** | Specify ventral surface. `FIL` upregulates `KAN1` & `ARF4`; `KAN1` works with `ETT` to repress `AS2`. |\n| **Lateral Outgrowth** | **WOX** (WUSCHEL-related homeobox) | Maintains stem cells and promotes lateral blade growth via auxin signaling. |\n\n### Mutual Antagonism & Small RNA Boundary Control\n- `HD-ZIPIII` downregulates `FIL` and antagonizes `KAN` genes.\n- `KAN1` directly represses `AS2`; `AS2` indirectly represses `KAN1`, `ETT`, `KAN2`, and `YAB5`.\n- **`miR165/166`** cleaves **`HD-ZIPIII`** transcripts specifically in the **abaxial (ventral)** region.\n- **`ta-siR ARF`** (trans-acting siRNA) degrades **`ETT (ARF3)` and `ARF4`** transcripts specifically in the **adaxial (dorsal)** region.\n\n> **CSIR-PYQ Trap (Q.105):** `miR166` degrades **`HD-ZIPIII`** mRNA (an adaxial factor) on the abaxial side — it does **NOT** degrade `KANADI` mRNA! Overexpression of `KNOX1` increases leaf complexity and indeterminacy.\n\n---\n\n## 2. Male Gametophyte: Microsporogenesis & Microgametogenesis\n\n### Microsporogenesis (Pollen Formation)\n- **Sporogenous cells (2n)** → **Microspore Mother Cells / MMCs (2n)** → *meiosis* → **Microspore tetrad (n)**.\n- **Callase** (secreted by tapetum) separates tetrads into free microspores — the **first cell of the male gametophyte**.\n\n### Microgametogenesis (Pollen Wall & Division)\n- **Exine:** Hard, outer sculptured wall made of **sporopollenin** (highly resistant). Gaps lacking sporopollenin form **germ pores** (for pollen tube emergence).\n- **Intine:** Thin, continuous inner wall made of **pectocellulose (pectin + cellulose)**.\n- **Asymmetric mitotic division** produces the **2-celled stage** (most angiosperms shed pollen here):\n  - **Vegetative cell:** Large, vacuolated (forms pollen tube).\n  - **Generative cell:** Small, divides later by **mitosis** inside the pollen tube to form **2 haploid male gametes (n)** (tricellular stage).\n\n---\n\n## 3. Pollination & Flower Types\n\n| Term | Definition | Notes |\n| :--- | :--- | :--- |\n| **Autogamy** | Pollen → stigma of the **same flower** | Strict self-pollination |\n| **Geitonogamy** | Pollen → stigma of a **different flower, same plant** | Functionally cross, genetically self |\n| **Xenogamy** | Pollen → stigma of a **different plant** | True cross-pollination |\n\n- **Agents:** Abiotic (water, wind) vs. Biotic (**insects/bees ≈ 80%**, snails, birds, bats).\n- **Chasmogamous flowers:** Open, exposed anthers & stigma (allow cross-pollination; e.g., sunflower, hibiscus, rose, pea, eggplant).\n- **Cleistogamous flowers:** Closed (*\"closed marriage\"*), never open → assured self-pollination.\n- **Both types on same plant:** ***Viola* (violet), *Oxalis*, and *Commelina***.\n- **Post-fertilization fate:** Ovary → **Fruit**; Ovule → **Seed**.\n\n---\n\n## 4. Female Gametophyte: Megasporogenesis & Embryo Sac\n\n### Ovule Structure (Integumented Megasporangium)\nKey landmarks: **Funicle** (stalk), **Hilum** (attachment point), **Raphe**, **Integuments**, **Nucellus** (nutritive tissue), **Chalazal end**, and **Micropyle** (pollen tube entry opening).\n\n### Monosporic Development (7-Celled, 8-Nucleate)\n1. A nucellar cell enlarges → **1° archesporial cell (2n)** → **Megaspore Mother Cell / MMC (2n)**.\n2. MMC undergoes **meiosis** → dyad → linear **tetrad of 4 haploid megaspores**.\n3. **3 megaspores degenerate**; **1 remains functional** (**monosporic** embryo sac).\n4. That single functional megaspore undergoes **3 sequential free-nuclear mitotic divisions** (1 → 2 → 4 → 8 nuclei):\n   - **Chalazal end:** **3 Antipodal cells (n)**\n   - **Center:** **1 Large Central cell** with **2 Polar nuclei (n + n)**\n   - **Micropylar end:** **Egg apparatus** = **1 Egg cell (n)** + **2 Synergids (n)** bearing finger-like **filiform apparatus** (guides pollen tube!).",
+  "mindmapMarkdown": "# Leaf Polarity, Pollen & Embryo Sac (Lec 02)\n## Leaf Polarity (Arabidopsis)\n- Adaxial (Dorsal / Upper)\n  - HD-ZIPIII (PHB, PHV, REV)\n  - AS2\n  - PHAN / AS1 / RS2 (represses KNOX1)\n- Abaxial (Ventral / Lower)\n  - YABBY (FIL, YAB2, YAB3, YAB5)\n  - KANADI (KAN1, KAN2, KAN3)\n  - ETT / ARF3 & ARF4\n- Small RNA Boundaries\n  - miR165/166 ⊣ HD-ZIPIII (abaxial side)\n  - ta-siR ARF ⊣ ETT/ARF4 (adaxial side)\n## Male Gametophyte\n- Microsporogenesis: MMC (2n) → Meiosis → Tetrad (n)\n- Pollen Wall\n  - Exine: Sporopollenin + Germ pores\n  - Intine: Pectocellulose\n- Shed usually at 2-celled stage\n  - Large Vegetative cell\n  - Small Generative cell → 2 male gametes\n## Pollination & Flowers\n- Autogamy (same flower)\n- Geitonogamy (same plant, diff flower)\n- Xenogamy (different plant)\n- Biotic (~80% insects/bees)\n- Chasmogamous (open) vs Cleistogamous (closed)\n  - Both: Viola, Oxalis, Commelina\n## Female Gametophyte\n- Monosporic: 1 of 4 megaspores functional\n- 3 mitotic divisions → 7-celled, 8-nucleate\n  - Chalazal: 3 Antipodals\n  - Center: Central cell (2 polar nuclei)\n  - Micropylar: 1 Egg + 2 Synergids (filiform apparatus)",
+  "infographic": {
+    "headline": "Leaf Polarity, Pollen & Embryo Sac",
+    "tagline": "Antagonistic TF circuits build a flat leaf, while asymmetric cell divisions build both gametophytes.",
+    "examWeight": "High Yield · Unit 5 · Part B & C",
+    "stats": [
+      {
+        "value": "7-Cell / 8-Nuc",
+        "label": "Embryo Sac",
+        "note": "Monosporic development"
+      },
+      {
+        "value": "2-Celled",
+        "label": "Pollen Shed",
+        "note": "Vegetative + Generative"
+      },
+      {
+        "value": "80%",
+        "label": "Insect Pollination",
+        "note": "Share of biotic agents"
+      },
+      {
+        "value": "3 Mitoses",
+        "label": "From 1 Megaspore",
+        "note": "1→2→4→8 nuclei"
+      }
+    ],
+    "flowTitle": "Adaxial–Abaxial Leaf Polarity Circuit",
+    "flowSteps": [
+      {
+        "step": "Dorsal Side",
+        "label": "HD-ZIPIII & AS2",
+        "detail": "PHB, PHV, REV + AS1/PHAN establish upper leaf fate & repress KNOX1.",
+        "highlight": "Adaxial"
+      },
+      {
+        "step": "Adaxial Shield",
+        "label": "ta-siR ARF",
+        "detail": "Degrades ETT/ARF3 & ARF4 transcripts on the upper side.",
+        "highlight": "Cleaves abaxial"
+      },
+      {
+        "step": "Ventral Side",
+        "label": "KAN · YAB · ARF",
+        "detail": "FIL upregulates KAN1 & ARF4; KAN1 + ETT repress AS2.",
+        "highlight": "Abaxial"
+      },
+      {
+        "step": "Abaxial Shield",
+        "label": "miR165/166",
+        "detail": "Cleaves HD-ZIPIII mRNA strictly on the lower leaf side.",
+        "highlight": "Cleaves adaxial"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Pollen Grain Layers",
+        "accent": "sage",
+        "items": [
+          "Exine — hard outer coat of sporopollenin",
+          "Germ pore — thin spot lacking sporopollenin",
+          "Intine — thin inner pectocellulose layer",
+          "Callase from tapetum frees microspores from tetrad"
+        ]
+      },
+      {
+        "title": "Mature Embryo Sac Layout",
+        "accent": "teal",
+        "items": [
+          "Chalazal end: 3 Antipodal cells (n each)",
+          "Center: 1 Central cell with 2 polar nuclei (n + n)",
+          "Micropylar end: 1 Egg cell (n) + 2 Synergids (n)",
+          "Filiform apparatus: finger-like guide on synergids"
+        ]
+      },
+      {
+        "title": "Flower Openness Examples",
+        "accent": "amber",
+        "items": [
+          "Chasmogamous (open): sunflower, hibiscus, rose, pea",
+          "Cleistogamous (closed): strict self-pollination",
+          "Both on same plant: Viola, Oxalis, Commelina"
+        ]
+      },
+      {
+        "title": "Small RNA Specificity",
+        "accent": "rose",
+        "items": [
+          "miR165/166 cleaves → HD-ZIPIII (NOT KANADI!)",
+          "ta-siR ARF cleaves → ETT/ARF3 & ARF4",
+          "PHAN/AS1/RS2 represses → KNOX1 in leaf primordia"
+        ]
+      }
+    ],
+    "mnemonic": {
+      "title": "Memory Hook · Both-Flower Plants",
+      "formula": "V · O · C",
+      "meaning": "Viola, Oxalis, and Commelina carry BOTH chasmogamous and cleistogamous flowers."
+    },
+    "examTraps": [
+      "CSIR-PYQ Trap: miR166 degrades HD-ZIPIII in the abaxial side — NEVER pick an option saying miR166 degrades KANADI!",
+      "Geitonogamy transfers pollen between two different flowers on the same plant (ecologically cross, genetically self).",
+      "Mature angiosperm embryo sac has 7 cells and 8 nuclei — NOT 8 cells."
+    ]
+  },
+  "recallQuiz": [
+    {
+      "part": "C",
+      "question": "Which statement about leaf polarity regulation in Arabidopsis is FALSE?",
+      "options": [
+        "KNOX1 and ARP (AS1/PHAN) are mutually repressive",
+        "PHANTASTICA is required for adaxial fate",
+        "KANADI promotes abaxial fate",
+        "miR166 degrades KANADI mRNA on the abaxial side"
+      ],
+      "answerIndex": 3,
+      "explanation": "miR165/166 cleaves HD-ZIPIII transcripts (adaxial regulators) on the abaxial side — it does not degrade KANADI mRNA."
+    },
+    {
+      "part": "B",
+      "question": "Which tough biopolymer forms the outer exine of pollen grains?",
+      "options": [
+        "Pectocellulose",
+        "Sporopollenin",
+        "Suberin",
+        "Callose"
+      ],
+      "answerIndex": 1,
+      "explanation": "Exine is composed of sporopollenin; the inner intine consists of pectocellulose."
+    }
+  ]
+}
